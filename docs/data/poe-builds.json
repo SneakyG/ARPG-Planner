@@ -6,15 +6,14 @@
       "label": "3.xx Covens",
       "patch": "3.xx",
       "name": "Covens",
-      "updatedAt": "2026-11-28T04:13:23.765Z",
+      "updatedAt": "2026-11-29T03:18:01.269Z",
       "builds": [],
-      "notes": "Các nguồn được cung cấp không chứa thông tin về game Path of Exile, build League Starter hay hướng dẫn build liên quan đến Path of Exile 3.xx Covens. Do quy định chỉ dùng thông tin từ nguồn, danh sách build trống.",
+      "notes": "Trong các NGUỒN được cung cấp không chứa thông tin về game Path of Exile hay bất kỳ thông tin build LEAGUE STARTER nào (các nguồn cung cấp chỉ chứa thông tin về tổ chức y tế phi lợi nhuận PATH).",
       "sources": [
         "https://www.path.org/",
-        "https://www.pathhelps.org/",
         "https://www.path.org/where-we-work/americas/united-states/"
       ],
-      "model": "gemini-3.5-flash-lite"
+      "model": "gemini-3.6-flash"
     },
     {
       "key": "3-29-curse-of-the-allflame",
@@ -422,5 +421,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T04:13:23.765Z"
+  "updatedAt": "2026-11-29T03:18:01.269Z"
 }

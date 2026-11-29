@@ -1,81 +1,8 @@
 {
   "season": "Torchlight: Infinite Tartarus Tartarus",
-  "stages": [
-    {
-      "key": "starter",
-      "title": "Giai đoạn Khởi đầu (Starter)",
-      "budget": "0 Flame Elementium",
-      "content": "Không có thông tin về Netherrealm trong các NGUỒN được cung cấp.",
-      "strategies": [
-        {
-          "name": "Không có dữ liệu chiến lược starter",
-          "where": "Các nguồn được cung cấp không đề cập đến thông tin cơ chế farm Flame Elementium hay Torchlight: Infinite.",
-          "setup": "Không có dữ liệu",
-          "steps": [
-            "Các NGUỒN cung cấp chỉ chứa thông tin về trò chơi Torchlight (2009), chương trình giáo dục Torchlight Curriculum và công ty bất động sản Torchlight Investors."
-          ],
-          "maps": [],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Không có dữ liệu",
-          "risk": "Thấp",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20starter",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20starter%20farming%20setup"
-        }
-      ]
-    },
-    {
-      "key": "mid",
-      "title": "Giai đoạn Trung cấp (Mid-game)",
-      "budget": "Chưa có số liệu",
-      "content": "Không có thông tin về Netherrealm trong các NGUỒN được cung cấp.",
-      "strategies": [
-        {
-          "name": "Không có dữ liệu chiến lược mid-game",
-          "where": "Không có thông tin trong nguồn được cung cấp.",
-          "setup": "Không có dữ liệu",
-          "steps": [
-            "Không có thông tin trong nguồn được cung cấp."
-          ],
-          "maps": [],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Không có dữ liệu",
-          "risk": "Trung bình",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20mid-game",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20mid-game%20farming%20setup"
-        }
-      ]
-    },
-    {
-      "key": "end",
-      "title": "Giai đoạn Endgame",
-      "budget": "Chưa có số liệu",
-      "content": "Không có thông tin về Netherrealm trong các NGUỒN được cung cấp.",
-      "strategies": [
-        {
-          "name": "Không có dữ liệu chiến lược endgame",
-          "where": "Không có thông tin trong nguồn được cung cấp.",
-          "setup": "Không có dữ liệu",
-          "steps": [
-            "Không có thông tin trong nguồn được cung cấp."
-          ],
-          "maps": [],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Không có dữ liệu",
-          "risk": "Cao",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20endgame",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Kh%C3%B4ng%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20endgame%20farming%20setup"
-        }
-      ]
-    }
-  ],
+  "stages": [],
   "tips": [
-    "Các nguồn dữ liệu hiện tại không bao gồm hướng dẫn farm Flame Elementium cho Torchlight: Infinite."
+    "Các nguồn được cung cấp không chứa thông tin về Torchlight: Infinite, mùa giải Tartarus, tiền tệ Flame Elementium (FE) hay các cơ chế Netherrealm để lập lộ trình farm (nguồn chỉ nói về game Torchlight 1 ra mắt năm 2009, giáo trình Torchlight Curriculum và quỹ đầu tư Torchlight Investors)."
   ],
   "sources": [
     "https://store.steampowered.com/app/41500/Torchlight/",
@@ -83,6 +10,6 @@
     "https://www.torchlight.com/"
   ],
   "trustedSources": [],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-11-28T04:15:46.774Z"
+  "model": "gemini-3.8-flash",
+  "updatedAt": "2026-11-29T03:30:18.789Z"
 }
