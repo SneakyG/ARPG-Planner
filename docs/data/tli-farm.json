@@ -1,15 +1,101 @@
 {
   "season": "Torchlight: Infinite Tartarus Tartarus",
-  "stages": [],
+  "stages": [
+    {
+      "key": "starter",
+      "title": "Giai đoạn Khởi động (Starter)",
+      "budget": "0 Flame Elementium",
+      "content": "Netherrealm cơ bản",
+      "strategies": [
+        {
+          "name": "Săn Caged Beasts và prison Riot mùa Tartarus",
+          "where": "Bắt Caged Beasts trên bảng (board) trong Netherrealm",
+          "setup": "Chưa có thông tin trong nguồn",
+          "steps": [
+            "Tiến vào Netherrealm",
+            "Tìm và bắt Caged Beasts trên bảng (board)",
+            "Đánh bại cuộc bạo loạn (prison Riot) để nhận các phần thưởng giá trị"
+          ],
+          "maps": [],
+          "trees": [],
+          "links": [
+            {
+              "title": "Trang chủ Torchlight: Infinite - Tartarus Season",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "Chưa có số liệu",
+          "requires": "Build khởi đầu đủ sức hoàn thành bản đồ Netherrealm",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20prison%20Riot%20m%C3%B9a%20Tartarus",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20prison%20Riot%20m%C3%B9a%20Tartarus%20farming%20setup"
+        }
+      ]
+    },
+    {
+      "key": "mid",
+      "title": "Giai đoạn Trung cấp (Mid-game)",
+      "budget": "Chưa có số liệu trong nguồn",
+      "content": "Netherrealm",
+      "strategies": [
+        {
+          "name": "Khai thác tài nguyên Tartarus trong Netherrealm",
+          "where": "Cơ chế Tartarus trên bảng Netherrealm",
+          "setup": "Chưa có thông tin trong nguồn",
+          "steps": [
+            "Tập trung bắt các Caged Beasts trên bảng trong Netherrealm",
+            "Crush các đợt bạo loạn prison Riot để thu thập vật phẩm và Flame Elementium"
+          ],
+          "maps": [],
+          "trees": [],
+          "links": [],
+          "profit": "Chưa có số liệu",
+          "requires": "Build có khả năng dọn map Netherrealm ổn định",
+          "risk": "Trung bình",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Khai%20th%C3%A1c%20t%C3%A0i%20nguy%C3%AAn%20Tartarus%20trong%20Netherrealm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Khai%20th%C3%A1c%20t%C3%A0i%20nguy%C3%AAn%20Tartarus%20trong%20Netherrealm%20farming%20setup"
+        }
+      ]
+    },
+    {
+      "key": "end",
+      "title": "Giai đoạn Cao cấp (Endgame)",
+      "budget": "Chưa có số liệu trong nguồn",
+      "content": "Netherrealm cấp cao",
+      "strategies": [
+        {
+          "name": "Tối ưu hóa farm Tartarus Endgame",
+          "where": "Bảng cơ chế Tartarus ở các map Netherrealm cấp độ cao",
+          "setup": "Chưa có thông tin trong nguồn",
+          "steps": [
+            "Bắt Caged Beasts cấp cao trên bảng Netherrealm",
+            "Chinh phục các trận prison Riot độ khó cao để tối đa hóa phần thưởng"
+          ],
+          "maps": [],
+          "trees": [],
+          "links": [],
+          "profit": "Chưa có số liệu",
+          "requires": "Build endgame hoàn chỉnh (như Youga - The Ultimate One sử dụng Clockwork Core)",
+          "risk": "Cao",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20farm%20Tartarus%20Endgame",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20farm%20Tartarus%20Endgame%20farming%20setup"
+        }
+      ]
+    }
+  ],
   "tips": [
-    "Các nguồn được cung cấp không chứa thông tin về Torchlight: Infinite, mùa giải Tartarus, tiền tệ Flame Elementium (FE) hay các cơ chế Netherrealm để lập lộ trình farm (nguồn chỉ nói về game Torchlight 1 ra mắt năm 2009, giáo trình Torchlight Curriculum và quỹ đầu tư Torchlight Investors)."
+    "Đăng nhập mùa giải mới để nhận Legendary Drop Pactspirit Selection Pack giúp hỗ trợ gia tăng lượng drop.",
+    "Trải nghiệm Hero Trait mới Youga - The Ultimate One sử dụng Clockwork Core để săn tìm các phiên bản song song.",
+    "Chú ý các Hero Model Revamps mới như Gemma - Frostbitten Heart, Carino - Lethal Flash và Bing - Blast Nova."
   ],
   "sources": [
+    "https://torchlight.xd.com/",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlightcurriculum.com/torchlight/",
-    "https://www.torchlight.com/"
+    "https://torchlightcurriculum.com/torchlight/"
   ],
-  "trustedSources": [],
-  "model": "gemini-3.8-flash",
-  "updatedAt": "2026-11-29T03:30:18.789Z"
+  "trustedSources": [
+    "https://torchlight.xd.com/"
+  ],
+  "model": "gemini-3.6-flash",
+  "updatedAt": "2026-11-30T03:52:38.003Z"
 }
