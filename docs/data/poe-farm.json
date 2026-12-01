@@ -1,268 +1,152 @@
 {
-  "season": "Path of Exile 3.xx Covens",
+  "season": "Path of Exile 3.30 Covens of Umbra",
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Đầu mùa (Starter / 0 vốn)",
-      "budget": "0 Chaos / Divine",
-      "content": "Map Tier thấp đến giữa (Yellow Maps - Red Maps early) tập trung Atlas Progression và Map Sustain",
+      "title": "Giai đoạn Starter (0 vốn / Khởi đầu League)",
+      "budget": "0 Divine Orb",
+      "content": "White và Yellow Maps",
       "strategies": [
         {
-          "name": "Map Progression & Overloaded Sustain",
-          "where": "Cày Map Tier thấp đến trung bình để mở khóa điểm Atlas Passive và đảm bảo lượng duy trì Map (sustain)",
-          "setup": "Bắt đầu bằng lộ trình Rush Unwavering, sau đó hoàn thiện các node sustain còn lại hoặc chuyển sang Overloaded Sustain",
+          "name": "Farm cơ chế League Covens of Umbra và thăng cấp item",
+          "where": "Tham gia league mechanic Covens of Umbra trong các map giai đoạn đầu, tận dụng việc thay đổi cách generate item trong patch 3.30",
+          "setup": "Sử dụng Atlas Tree cơ bản, tập trung vào tăng độ xuất hiện và phần thưởng của league mechanic",
           "steps": [
-            "Cộng điểm ưu tiên Rush Unwavering trên Atlas Tree",
-            "Tiếp tục lấy các node tăng cơ hội rơi Map Tier cao hơn (Grab Remaining sustain)",
-            "Chuyển dịch sang các chiến thuật farm chuyên sâu sau khi đã có sustain map vững chắc"
+            "Hoàn thành các map cấp độ thấp để mở rộng bản đồ và cộng điểm Atlas Skill Tree",
+            "Tiêu diệt các quái vật khó hơn trong cơ chế Covens of Umbra để nhận vật phẩm tốt hơn theo patch 3.30",
+            "Thu thập các nguyên liệu currency cơ bản và rớt ra trong map để giao dịch"
           ],
           "maps": [
             {
-              "name": "Map Tier 1-10",
-              "note": "Giai đoạn mở rộng Atlas bonus và đẩy cao Tier Map",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20Tier%201-10"
+              "name": "Wraeclast Map",
+              "note": "Khám phá các khu vực và map ngẫu nhiên trong hành trình khởi đầu",
+              "url": "https://www.pathofexile.com/game",
+              "lookup": "https://www.poewiki.net/index.php?search=Wraeclast%20Map"
             }
           ],
           "trees": [
             {
-              "title": "Rush Unwavering Atlas Tree",
-              "url": "https://poeplanner.com/a/6Z2v"
-            },
-            {
-              "title": "Grab Remaining Sustain Atlas Tree",
-              "url": "https://poeplanner.com/a/6glS"
-            },
-            {
-              "title": "Overloaded Sustain Atlas Tree",
-              "url": "https://poeplanner.com/a/6glB"
+              "title": "Atlas Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
+              "title": "Patch Notes",
+              "url": "https://www.pathofexile.com/forum/view-forum/patch-notes"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build League Starter cơ bản",
+          "requires": "Build cơ bản khởi đầu league, chống chịu tốt ở map trắng/vàng",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Map%20Progression%20%26%20Overloaded%20Sustain",
-          "treeSearch": "https://www.youtube.com/results?search_query=Map%20Progression%20%26%20Overloaded%20Sustain%20atlas%20tree%203.xx%20Covens"
-        },
-        {
-          "name": "Atroz's Lazy Farm - Expedition / Shrines / Blue Altars",
-          "where": "Farm Expedition kết hợp Shrines và Eldritch Altars (Eater of Worlds / Blue Altars)",
-          "setup": "1x Expedition Scarab of Infusion, 1x Expedition Scarab of Verisium Powder, 2x Expedition Scarab of Runefinding. Tránh dùng Expedition Scarab of Archaeology.",
-          "steps": [
-            "Kích hoạt các điểm nổ Expedition với diện tích lớn nhờ Scarab of Verisium Powder",
-            "Nhặt các Logbook luôn rơi ra với 4 modifier nhờ Scarab of Infusion",
-            "Tận dụng Buff từ Shrines và Eldritch Altars để gia tăng phần thưởng"
-          ],
-          "maps": [
-            {
-              "name": "Map Tier 11+",
-              "note": "Địa hình mở thuận tiện cho việc đặt nổ Expedition",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20Tier%2011%2B"
-            }
-          ],
-          "trees": [
-            {
-              "title": "Atroz's Lazy Farm Atlas Tree",
-              "url": "https://poeplanner.com/a/6glC"
-            }
-          ],
-          "links": [
-            {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
-            }
-          ],
-          "profit": "chưa me số liệu",
-          "requires": "Attack build hoặc raw DoT build (để tránh bị chặn bởi block stacking của Expedition)",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Atroz's%20Lazy%20Farm%20-%20Expedition%20%2F%20Shrines%20%2F%20Blue%20Altars",
-          "treeSearch": "https://www.youtube.com/results?search_query=Atroz's%20Lazy%20Farm%20-%20Expedition%20%2F%20Shrines%20%2F%20Blue%20Altars%20atlas%20tree%203.xx%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C6%A1%20ch%E1%BA%BF%20League%20Covens%20of%20Umbra%20v%C3%A0%20th%C4%83ng%20c%E1%BA%A5p%20item",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C6%A1%20ch%E1%BA%BF%20League%20Covens%20of%20Umbra%20v%C3%A0%20th%C4%83ng%20c%E1%BA%A5p%20item%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Giữa mùa (Mid-game)",
-      "budget": "Low - Medium Investment",
-      "content": "Map Tier 14-16 (Red Maps)",
+      "title": "Giai đoạn Mid-game (Tích lũy vốn & Tối ưu bản đồ)",
+      "budget": "1 - 50 Divine Orb",
+      "content": "Red Maps (Tập trung Map có mod tối ưu)",
       "strategies": [
         {
-          "name": "Heist / Ritual / Red Altars (HRR)",
-          "where": "Tối ưu tốc độ di chuyển, dọn dẹp quái Ritual, lấy passive income từ Heist và Red Altars",
-          "setup": "2x Ritual Scarab of Selectiveness, 2x Ritual Scarab of Abundance, Ritual Scarab of Corpses",
+          "name": "Chạy Map với mod tăng thử thách và phần thưởng",
+          "where": "Sử dụng Map items có random properties để thay đổi độ khó và phần thưởng",
+          "setup": "Đầu tư cộng điểm vào Atlas Tree cho việc rớt Map, dung dịch Fragment và Currency",
           "steps": [
-            "Chạy nhanh qua map thu thập bubblegum currency từ Red Altars và Heist",
-            "Hoàn thành các Ritual altar và tận dụng lượt reroll miễn phí",
-            "Thu thập các corpse và vật phẩm giá trị trong phần thưởng Ritual"
+            "Dùng các Orb để reroll các mod trên Map items nhằm tối ưu hoá số lượng quái và độ rơi đồ",
+            "Sử dụng Item Filters để lọc các loại currency giá trị như Divine Orb (hiện tại khoảng 173.0c)",
+            "Tận dụng các Fragment và vật phẩm rớt ra từ trùm map"
           ],
           "maps": [
             {
-              "name": "Map Tier 14-16",
-              "note": "Ưu tiên các map có bố cục nhanh, dễ chạy",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20Tier%2014-16"
+              "name": "End-game Map Items",
+              "note": "Khu vực bản đồ cấp độ cao được tìm thấy dưới dạng Map items có mod",
+              "url": "https://www.pathofexile.com/game",
+              "lookup": "https://www.poewiki.net/index.php?search=End-game%20Map%20Items"
             }
           ],
           "trees": [
             {
-              "title": "HRR Atlas Tree",
-              "url": "https://poeplanner.com/a/65-A"
+              "title": "Atlas Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
+              "title": "Trade Bulk Item Exchange",
+              "url": "https://www.pathofexile.com/trade/exchange"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build tốc độ chạy cao và dọn quái Ritual tốt",
+          "requires": "Build hoàn thiện kháng nguyên tố, DPS ổn định dọn map đỏ nhanh",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Heist%20%2F%20Ritual%20%2F%20Red%20Altars%20(HRR)",
-          "treeSearch": "https://www.youtube.com/results?search_query=Heist%20%2F%20Ritual%20%2F%20Red%20Altars%20(HRR)%20atlas%20tree%203.xx%20Covens"
-        },
-        {
-          "name": "Legion / Beyond / Red Altars (LBR)",
-          "where": "Săn trùm Beyond và rương Legion kết hợp Red Altars",
-          "setup": "1x Beyond Scarab of Resurgence, 1x Legion Scarab of Treasures, 1x Legion Scarab of Officers. Có thể dùng thêm Sacrifice fragments để tăng Quantity.",
-          "steps": [
-            "Giải phóng các Sergeants và Chests trong sự kiện Legion",
-            "Tiêu diệt 2 trùm Beyond xuất hiện khi triệu hồi trùm Beyond nhờ Scarab of Resurgence",
-            "Nhặt Currency, Incubators và phần thưởng Legion"
-          ],
-          "maps": [
-            {
-              "name": "Map Tier 14-16",
-              "note": "Các map có không gian rộng để Legion trải dài",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20Tier%2014-16"
-            }
-          ],
-          "trees": [
-            {
-              "title": "LBR Atlas Tree",
-              "url": "https://poeplanner.com/a/6glI"
-            }
-          ],
-          "links": [
-            {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Build có Clear Speed cực rộng và DPS trùm tốt",
-          "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=Legion%20%2F%20Beyond%20%2F%20Red%20Altars%20(LBR)",
-          "treeSearch": "https://www.youtube.com/results?search_query=Legion%20%2F%20Beyond%20%2F%20Red%20Altars%20(LBR)%20atlas%20tree%203.xx%20Covens"
-        },
-        {
-          "name": "Oops, All Map Bosses (Speedbossing)",
-          "where": "Tập trung tiêu diệt trùm Map kết hợp Destructive Play, Jun (Betrayal) và Shrines",
-          "setup": "Cơ chế Destructive Play + Jun + Shrines",
-          "steps": [
-            "Di chuyển thẳng đến phòng trùm map để kích hoạt Destructive Play triệu hồi thêm trùm",
-            "Tận dụng Shrines để tăng tốc độ di chuyển và sát thương",
-            "Dọn dẹp các cuộc chạm trán Betrayal của Jun"
-          ],
-          "maps": [
-            {
-              "name": "Map Tier 14-16 Boss Maps",
-              "note": "Các map có đường đi ngắn đến boss",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20Tier%2014-16%20Boss%20Maps"
-            }
-          ],
-          "trees": [
-            {
-              "title": "Speedbossing Atlas Tree",
-              "url": "https://poeplanner.com/a/6gl2"
-            }
-          ],
-          "links": [
-            {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Single-target DPS cao và di chuyển nhanh",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Oops%2C%20All%20Map%20Bosses%20(Speedbossing)",
-          "treeSearch": "https://www.youtube.com/results?search_query=Oops%2C%20All%20Map%20Bosses%20(Speedbossing)%20atlas%20tree%203.xx%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Ch%E1%BA%A1y%20Map%20v%E1%BB%9Bi%20mod%20t%C4%83ng%20th%E1%BB%AD%20th%C3%A1ch%20v%C3%A0%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng",
+          "treeSearch": "https://www.youtube.com/results?search_query=Ch%E1%BA%A1y%20Map%20v%E1%BB%9Bi%20mod%20t%C4%83ng%20th%E1%BB%AD%20th%C3%A1ch%20v%C3%A0%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Cuối mùa (Endgame Juicing)",
-      "budget": "Medium đến High Investment",
-      "content": "Map Tier 16 Dunes (80% Delirium)",
+      "title": "Giai đoạn Endgame (Tối ưu hóa giá trị & Săn Item hiếm)",
+      "budget": "50+ Divine Orb",
+      "content": "Tất cả Endgame Content và High-tier Maps",
       "strategies": [
         {
-          "name": "80% Delirium Farming (Dunes)",
-          "where": "Farm map Dunes ép 80% Delirium kết hợp Ore deposits (Verisium)",
-          "setup": "Dùng Map Dunes, 2x Delirium Scarab of Mania, 3x Delirium Scarab of Paranoia, 4x Fine Delirium Orb (Currency) hoặc 4x Diviner's Delirium Orb (Stacked Decks). Khai thác Verisium ore.",
+          "name": "Săn các item giá trị cao và giao dịch qua Trade",
+          "where": "Thị trường giao dịch Path of Exile Trade, tập trung vào các currency hiếm như Mirror of Kalandra (183794.0c), Hinekora's Lock (31798.0c) hoặc Divination Card giá trị",
+          "setup": "Setup Atlas Tree tối đa hóa tỷ lệ rớt Divination Cards, Boss Fragments và High-tier Currency",
           "steps": [
-            "Chuẩn bị map Dunes đã qua chế tạo và đập 4x Delirium Orbs",
-            "Đặt đủ 5 Scarabs vào thiết bị Map Device",
-            "Khai thác Verisium ore để sinh ra tối đa số quái và tìm cơ hội xuất hiện crater rơi Svalinn",
-            "Dọn dẹp quái Delirium và nhặt phần thưởng Stacked Decks / Currency"
+            "Chạy các map cấu hình cao và đối đầu với các con boss khó nhất",
+            "Theo dõi giá trị thị trường qua poe.ninja và trang Trade chính thức để trao đổi nguyên liệu",
+            "Sử dụng Bulk Item Exchange để bán nhanh các loại fragment và currency số lượng lớn"
           ],
           "maps": [
             {
-              "name": "Dunes Map",
-              "note": "Địa hình mở tối ưu cho quái Delirium và xuất hiện Verisium ore",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
-              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map"
+              "name": "Wraeclast Endgame Maps",
+              "note": "Khu vực bản đồ cấp độ cao nhất với độ nguy hiểm và phần thưởng tối đa",
+              "url": "https://www.pathofexile.com/game",
+              "lookup": "https://www.poewiki.net/index.php?search=Wraeclast%20Endgame%20Maps"
             }
           ],
           "trees": [
             {
-              "title": "80% Deli Farm Tree",
-              "url": "https://poeplanner.com/a/6glO"
+              "title": "Atlas Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Atlas Passive Skill Tree Strategies Guide",
-              "url": "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
+              "title": "Search Items Trade",
+              "url": "https://www.pathofexile.com/trade/search"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build Endgame chống chịu cực cao và khả năng dọn quái mật độ cao",
+          "requires": "Build meta endgame tối ưu cả phòng thủ lẫn sát thương diện rộng",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=80%25%20Delirium%20Farming%20(Dunes)",
-          "treeSearch": "https://www.youtube.com/results?search_query=80%25%20Delirium%20Farming%20(Dunes)%20atlas%20tree%203.xx%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20c%C3%A1c%20item%20gi%C3%A1%20tr%E1%BB%8B%20cao%20v%C3%A0%20giao%20d%E1%BB%8Bch%20qua%20Trade",
+          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20c%C3%A1c%20item%20gi%C3%A1%20tr%E1%BB%8B%20cao%20v%C3%A0%20giao%20d%E1%BB%8Bch%20qua%20Trade%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     }
   ],
   "tips": [
-    "Luôn luôn giữ một lượng node Map Sustain trên Atlas Passive Tree ở giai đoạn league start để đảm bảo tiến trình map không bị đứt đoạn.",
-    "Tránh sử dụng Expedition Scarab of Archaeology vì nó khiến các trận chiến Expedition trở nên vô cùng nguy hiểm.",
-    "Có thể linh hoạt thay thế các cơ chế phụ trợ (như Shrines hay Jun) trên cây Atlas tùy thuộc vào sở thích chơi của cá nhân.",
-    "Theo dõi biến động thị trường giá đồ (ví dụ: Divine Orb hiện ở mức ~122.5c) để đưa ra quyết định bán nguyên liệu hoặc đầu tư scarab hợp lý."
+    "Luôn cập nhật Item Filters để không bỏ lỡ các loại currency và divination cards giá trị.",
+    "Theo dõi các thay đổi từ Patch Notes và thông báo cân bằng league Covens of Umbra.",
+    "Sử dụng hệ thống Trade chính thức hoặc Bulk Item Exchange để tối ưu hóa việc quy đổi tài nguyên."
   ],
   "sources": [
-    "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game",
+    "https://epath.org/",
     "https://www.path.org/",
-    "https://www.path.org/where-we-work/americas/united-states/"
+    "https://epath.org/regions/greater-los-angeles/"
   ],
   "trustedSources": [
-    "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies",
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-11-29T03:18:47.267Z"
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-01T11:11:05.327Z"
 }

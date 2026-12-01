@@ -3,99 +3,113 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Khởi động (Starter)",
-      "budget": "0 Flame Elementium",
+      "title": "Giai đoạn khởi đầu (0 vốn)",
+      "budget": "0 Divine Orb / Flame Elementium",
       "content": "Netherrealm cơ bản",
       "strategies": [
         {
-          "name": "Săn Caged Beasts và prison Riot mùa Tartarus",
-          "where": "Bắt Caged Beasts trên bảng (board) trong Netherrealm",
-          "setup": "Chưa có thông tin trong nguồn",
+          "name": "Khám phá Dungeon và thu thập Loot",
+          "where": "Khám phá các ngục tối ngẫu nhiên và thị trấn trung tâm",
+          "setup": "Không yêu cầu Compass hay Probe",
           "steps": [
-            "Tiến vào Netherrealm",
-            "Tìm và bắt Caged Beasts trên bảng (board)",
-            "Đánh bại cuộc bạo loạn (prison Riot) để nhận các phần thưởng giá trị"
+            "Tiêu diệt quái vật để thu thập trang bị, vàng và các vật phẩm rơi ra.",
+            "Quay về thị trấn trung tâm để mua bán với NPC và nhận nhiệm vụ.",
+            "Vượt qua các con boss cốt truyện để tiến cấp."
           ],
-          "maps": [],
-          "trees": [],
-          "links": [
+          "maps": [
             {
-              "title": "Trang chủ Torchlight: Infinite - Tartarus Season",
-              "url": "https://torchlight.xd.com/"
+              "name": "Torchlight town và các khu vực hang động ngầm lân cận",
+              "note": "Khu vực cốt truyện khởi đầu cho phép khám phá dungeon ngẫu nhiên",
+              "url": "",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Torchlight%20town%20v%C3%A0%20c%C3%A1c%20khu%20v%E1%BB%B1c%20hang%20%C4%91%E1%BB%99ng%20ng%E1%BA%A7m%20l%C3%A2n%20c%E1%BA%ADn"
             }
           ],
-          "profit": "Chưa có số liệu",
-          "requires": "Build khởi đầu đủ sức hoàn thành bản đồ Netherrealm",
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build cơ bản ban đầu",
           "risk": "Thấp",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20prison%20Riot%20m%C3%B9a%20Tartarus",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20prison%20Riot%20m%C3%B9a%20Tartarus%20farming%20setup"
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Kh%C3%A1m%20ph%C3%A1%20Dungeon%20v%C3%A0%20thu%20th%E1%BA%ADp%20Loot",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Kh%C3%A1m%20ph%C3%A1%20Dungeon%20v%C3%A0%20thu%20th%E1%BA%ADp%20Loot%20farming%20setup"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Trung cấp (Mid-game)",
-      "budget": "Chưa có số liệu trong nguồn",
-      "content": "Netherrealm",
+      "title": "Giai đoạn giữa",
+      "budget": "Ít vốn",
+      "content": "Netherrealm tiến cấp",
       "strategies": [
         {
-          "name": "Khai thác tài nguyên Tartarus trong Netherrealm",
-          "where": "Cơ chế Tartarus trên bảng Netherrealm",
-          "setup": "Chưa có thông tin trong nguồn",
+          "name": "Farm cấp độ và nguyên liệu",
+          "where": "Các hầm ngục ngẫu nhiên",
+          "setup": "Sử dụng thiết bị cơ bản",
           "steps": [
-            "Tập trung bắt các Caged Beasts trên bảng trong Netherrealm",
-            "Crush các đợt bạo loạn prison Riot để thu thập vật phẩm và Flame Elementium"
+            "Tiếp tục cày cuốc các khu vực dungeon ngẫu nhiên.",
+            "Tích lũy tài nguyên và vật phẩm giá trị."
           ],
-          "maps": [],
+          "maps": [
+            {
+              "name": "Randomized dungeons",
+              "note": "Khu vực farm cấp độ trung gian",
+              "url": "",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Randomized%20dungeons"
+            }
+          ],
           "trees": [],
           "links": [],
-          "profit": "Chưa có số liệu",
-          "requires": "Build có khả năng dọn map Netherrealm ổn định",
+          "profit": "chưa có số liệu",
+          "requires": "Build hoàn thiện tầm trung",
           "risk": "Trung bình",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Khai%20th%C3%A1c%20t%C3%A0i%20nguy%C3%AAn%20Tartarus%20trong%20Netherrealm",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Khai%20th%C3%A1c%20t%C3%A0i%20nguy%C3%AAn%20Tartarus%20trong%20Netherrealm%20farming%20setup"
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Farm%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20v%C3%A0%20nguy%C3%AAn%20li%E1%BB%87u",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Farm%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20v%C3%A0%20nguy%C3%AAn%20li%E1%BB%87u%20farming%20setup"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Cao cấp (Endgame)",
-      "budget": "Chưa có số liệu trong nguồn",
-      "content": "Netherrealm cấp cao",
+      "title": "Giai đoạn Endgame",
+      "budget": "Vốn cao",
+      "content": "Netherrealm cấp độ cao",
       "strategies": [
         {
-          "name": "Tối ưu hóa farm Tartarus Endgame",
-          "where": "Bảng cơ chế Tartarus ở các map Netherrealm cấp độ cao",
-          "setup": "Chưa có thông tin trong nguồn",
+          "name": "Chinh phục Endgame Boss và Labyrinth",
+          "where": "Các tầng Netherrealm cao cấp",
+          "setup": "Tối ưu hóa chỉ số nhân vật và trang bị",
           "steps": [
-            "Bắt Caged Beasts cấp cao trên bảng Netherrealm",
-            "Chinh phục các trận prison Riot độ khó cao để tối đa hóa phần thưởng"
+            "Tham gia các hoạt động endgame khó nhất.",
+            "S săn các vật phẩm hiếm để gia tăng lượng Flame Elementium thu về."
           ],
-          "maps": [],
+          "maps": [
+            {
+              "name": "Endgame Netherrealm Dungeons",
+              "note": "Khu vực thử thách cao nhất cho nhân vật",
+              "url": "",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Endgame%20Netherrealm%20Dungeons"
+            }
+          ],
           "trees": [],
           "links": [],
-          "profit": "Chưa có số liệu",
-          "requires": "Build endgame hoàn chỉnh (như Youga - The Ultimate One sử dụng Clockwork Core)",
+          "profit": "chưa có số liệu",
+          "requires": "Build tối ưu endgame mạnh mẽ",
           "risk": "Cao",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20farm%20Tartarus%20Endgame",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20farm%20Tartarus%20Endgame%20farming%20setup"
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Chinh%20ph%E1%BB%A5c%20Endgame%20Boss%20v%C3%A0%20Labyrinth",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Chinh%20ph%E1%BB%A5c%20Endgame%20Boss%20v%C3%A0%20Labyrinth%20farming%20setup"
         }
       ]
     }
   ],
   "tips": [
-    "Đăng nhập mùa giải mới để nhận Legendary Drop Pactspirit Selection Pack giúp hỗ trợ gia tăng lượng drop.",
-    "Trải nghiệm Hero Trait mới Youga - The Ultimate One sử dụng Clockwork Core để săn tìm các phiên bản song song.",
-    "Chú ý các Hero Model Revamps mới như Gemma - Frostbitten Heart, Carino - Lethal Flash và Bing - Blast Nova."
+    "Luôn kiểm tra kỹ các trang bị và nâng cấp kỹ năng phù hợp với giai đoạn.",
+    "Tận dụng các khu vực dungeon ngẫu nhiên để tối ưu hóa lượng vật phẩm thu thập."
   ],
   "sources": [
-    "https://torchlight.xd.com/",
+    "https://en.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://torchlightcurriculum.com/torchlight/",
+    "https://www.torchlight.com/"
   ],
-  "trustedSources": [
-    "https://torchlight.xd.com/"
-  ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-11-30T03:52:38.003Z"
+  "trustedSources": [],
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-01T11:13:05.938Z"
 }

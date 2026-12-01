@@ -1,32 +1,14 @@
 {
   "kind": "ai",
   "season": "Torchlight: Infinite Tartarus Tartarus",
-  "items": [
-    {
-      "name": "Legendary Drop Pactspirit Selection Pack",
-      "category": "Pactspirit",
-      "price": "",
-      "trend": "unknown",
-      "source": "https://torchlight.xd.com/",
-      "where": "Đăng nhập nhận phần thưởng mùa giải (Season Rewards)",
-      "why": "Phần thưởng đăng nhập miễn phí trong mùa Tartarus."
-    },
-    {
-      "name": "Caged Beasts",
-      "category": "Seasonal Feature",
-      "price": "",
-      "trend": "unknown",
-      "source": "https://torchlight.xd.com/",
-      "where": "Bảng Netherrealm",
-      "why": "Bắt Caged Beasts trên bảng trong Netherrealm và dập tắt bạo loạn nhà tù (prison Riot) để nhận nhiều phần thưởng giá trị."
-    }
-  ],
-  "notes": "Các nguồn thông tin được cung cấp không có danh sách chi tiết 10–25 vật phẩm/trang bị cụ thể cùng giá cả FE hay xu hướng thị trường cho mùa Tartarus.",
+  "items": [],
+  "notes": "Các nguồn được cung cấp chỉ chứa thông tin về tựa game Torchlight gốc (2009) của Runic Games, Torchlight Curriculum và Torchlight Investors, không có thông tin về Torchlight: Infinite hay mùa Tartarus cũng như không có dữ liệu về giá FE hay vật phẩm.",
   "sources": [
+    "https://en.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlight.xd.com/",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://torchlightcurriculum.com/torchlight/",
+    "https://www.torchlight.com/"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-11-30T03:55:14.188Z"
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-01T11:14:01.410Z"
 }

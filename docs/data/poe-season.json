@@ -1,30 +1,21 @@
 {
   "name": "Covens of Umbra",
-  "patch": "3.30.0",
+  "patch": "3.30",
   "start": "2026-11-13",
   "end": "",
   "mechanics": [
     {
-      "name": "Fates",
-      "desc": "Tiêu diệt các covenites để phá rối nghi lễ và chọn Fate nhằm gia tăng độ khó cũng như phần thưởng cho boss của khu vực."
-    },
-    {
-      "name": "Wickerman",
-      "desc": "Đánh bại boss được cường hóa bởi Fate để lấy trophy gắn vào Wickerman, giúp nhân vật sở hữu một phần sức mạnh của boss."
+      "name": "Covens of Umbra",
+      "desc": "Mùa giải hiện tại của Path of Exile, đi kèm các bản cập nhật nội dung và hệ thống mới từ Grinding Gear Games."
     }
   ],
   "changes": [
-    "Loại bỏ Scarab và thay thế bằng Threads để bổ sung cơ chế League và tăng độ khó, phần thưởng cho Map.",
-    "Tái thiết lập hệ thống Shaped Region (10 loại Shaped Region liên kết với từng loại Thread) và làm lại Atlas Passive Tree.",
-    "Mirage chính thức trở thành cơ chế cốt lõi (Core League).",
-    "Thêm kỹ năng Arcane Link và kỹ năng Transfigured Fireball of Radiation."
+    "Chuyển các nhân vật và tiến trình từ mùa giải Curse of the Allflame sang Standard sau khi mùa cũ kết thúc vào ngày 9 tháng 11 năm 2026."
   ],
-  "next": "",
+  "next": "Mùa tiếp theo dự kiến diễn ra sau khi Covens of Umbra kết thúc, duy trì chu kỳ khoảng bốn tháng giữa các lần phát hành bản mở rộng.",
   "sources": [
-    "https://www.pathofexile.com/forum/view-post/26881208",
-    "https://maxroll.gg/poe/news/3-30-covens-of-umbra-reveal-summary",
     "https://senseos.gg/guides/path-of-exile/league-end/"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-11-30T03:41:50.106Z"
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-01T11:10:32.733Z"
 }
