@@ -1,6 +1,20 @@
 {
-  "current": "3-30-covens-of-umbra",
+  "current": "covens",
   "seasons": [
+    {
+      "key": "covens",
+      "label": "Covens",
+      "patch": "",
+      "name": "Covens",
+      "updatedAt": "2026-12-02T17:50:17.297Z",
+      "builds": [],
+      "notes": "Các nguồn thông tin được cung cấp thuộc về tổ chức y tế phi lợi nhuận PATH và không chứa bất kỳ thông tin nào về trò chơi Path of Exile hay các bài hướng dẫn build.",
+      "sources": [
+        "https://www.path.org/",
+        "https://www.path.org/where-we-work/americas/united-states/"
+      ],
+      "model": "gemini-3.6-flash"
+    },
     {
       "key": "3-30-covens-of-umbra",
       "label": "3.30 Covens of Umbra",
@@ -436,5 +450,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T11:10:36.526Z"
+  "updatedAt": "2026-12-02T17:50:17.297Z"
 }

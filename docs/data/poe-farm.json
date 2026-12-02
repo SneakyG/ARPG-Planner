@@ -1,152 +1,151 @@
 {
-  "season": "Path of Exile 3.30 Covens of Umbra",
+  "season": "Path of Exile Covens",
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Starter (0 vốn / Khởi đầu League)",
-      "budget": "0 Divine Orb",
-      "content": "White và Yellow Maps",
+      "title": "Giai đoạn Khởi đầu (Starter - Vốn thấp)",
+      "budget": "0 - 1 Divine Orb (0 - 170 Chaos Orb)",
+      "content": "White và Yellow Maps (Tier 1 - Tier 10)",
       "strategies": [
         {
-          "name": "Farm cơ chế League Covens of Umbra và thăng cấp item",
-          "where": "Tham gia league mechanic Covens of Umbra trong các map giai đoạn đầu, tận dụng việc thay đổi cách generate item trong patch 3.30",
-          "setup": "Sử dụng Atlas Tree cơ bản, tập trung vào tăng độ xuất hiện và phần thưởng của league mechanic",
+          "name": "Farm Covens of Umbra League Mechanic & Map Progression",
+          "where": "Tận dụng cơ chế Covens of Umbra trong các Map cấp thấp đến trung bình sau khi điều chỉnh giảm độ khó Thread và tăng phần thưởng.",
+          "setup": "Tập trung Atlas Passive vào hoàn thành bản đồ (Map Progression) và gia tăng xuất hiện cơ chế Covens of Umbra.",
           "steps": [
-            "Hoàn thành các map cấp độ thấp để mở rộng bản đồ và cộng điểm Atlas Skill Tree",
-            "Tiêu diệt các quái vật khó hơn trong cơ chế Covens of Umbra để nhận vật phẩm tốt hơn theo patch 3.30",
-            "Thu thập các nguyên liệu currency cơ bản và rớt ra trong map để giao dịch"
+            "Chạy White và Yellow Maps để mở khóa điểm trên Atlas Skill Tree.",
+            "Tập trung hoàn thành cơ chế Covens of Umbra trong Map để tích lũy Currency cơ bản.",
+            "Quy đổi Chaos Orb kiếm được sang Divine Orb thông qua hệ thống Trade (tỷ giá hiện tại khoảng 169.6 Chaos Orb / 1 Divine Orb)."
           ],
           "maps": [
             {
-              "name": "Wraeclast Map",
-              "note": "Khám phá các khu vực và map ngẫu nhiên trong hành trình khởi đầu",
-              "url": "https://www.pathofexile.com/game",
-              "lookup": "https://www.poewiki.net/index.php?search=Wraeclast%20Map"
+              "name": "White & Yellow Maps",
+              "note": "Các bản đồ cấp thấp giúp hoàn thiện Atlas và tích lũy vốn an toàn cho build khởi đầu.",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=White%20%26%20Yellow%20Maps"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree",
+              "title": "Cây Atlas Skill Tree cho Starter Progression",
               "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Patch Notes",
-              "url": "https://www.pathofexile.com/forum/view-forum/patch-notes"
+              "title": "Thread Difficulty and League Mechanic Changes",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build cơ bản khởi đầu league, chống chịu tốt ở map trắng/vàng",
+          "requires": "Build Starter cơ bản có khả năng dọn Map White/Yellow",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C6%A1%20ch%E1%BA%BF%20League%20Covens%20of%20Umbra%20v%C3%A0%20th%C4%83ng%20c%E1%BA%A5p%20item",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C6%A1%20ch%E1%BA%BF%20League%20Covens%20of%20Umbra%20v%C3%A0%20th%C4%83ng%20c%E1%BA%A5p%20item%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Covens%20of%20Umbra%20League%20Mechanic%20%26%20Map%20Progression",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Covens%20of%20Umbra%20League%20Mechanic%20%26%20Map%20Progression%20atlas%20tree%20Covens"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Mid-game (Tích lũy vốn & Tối ưu bản đồ)",
-      "budget": "1 - 50 Divine Orb",
-      "content": "Red Maps (Tập trung Map có mod tối ưu)",
+      "title": "Giai đoạn Trung cấp (Mid-game - Tích lũy vốn)",
+      "budget": "2 - 10 Divine Orb",
+      "content": "Red Maps (Tier 14 - Tier 16)",
       "strategies": [
         {
-          "name": "Chạy Map với mod tăng thử thách và phần thưởng",
-          "where": "Sử dụng Map items có random properties để thay đổi độ khó và phần thưởng",
-          "setup": "Đầu tư cộng điểm vào Atlas Tree cho việc rớt Map, dung dịch Fragment và Currency",
+          "name": "Farm Red Maps & Săn Fragment / Currency Giá Trị",
+          "where": "Chạy Red Maps cấp T14-T16 tận dụng cơ chế thay đổi drop ở 3.30 (quái khó hơn rớt đồ tốt hơn).",
+          "setup": "Atlas Passive tăng mật độ quái vật, Item Quantity, Rarity và các điểm gia tăng phần thưởng League Mechanic.",
           "steps": [
-            "Dùng các Orb để reroll các mod trên Map items nhằm tối ưu hoá số lượng quái và độ rơi đồ",
-            "Sử dụng Item Filters để lọc các loại currency giá trị như Divine Orb (hiện tại khoảng 173.0c)",
-            "Tận dụng các Fragment và vật phẩm rớt ra từ trùm map"
+            "Reroll mod cho Red Maps để tăng số lượng và độ khó của quái vật.",
+            "Thu thập các Fragment và Currency giá trị trung bình từ quái vật và boss như Valdo's Puzzle Box (207.4c), Reality Fragment (179.1c), Voidborn Reliquary Key (685.1c), Tempering Orb (891.9c).",
+            "Bán các vật phẩm này trên Trade market lấy Divine Orb."
           ],
           "maps": [
             {
-              "name": "End-game Map Items",
-              "note": "Khu vực bản đồ cấp độ cao được tìm thấy dưới dạng Map items có mod",
-              "url": "https://www.pathofexile.com/game",
-              "lookup": "https://www.poewiki.net/index.php?search=End-game%20Map%20Items"
+              "name": "Red Maps (T14 - T16)",
+              "note": "Cấp độ bản đồ cao giúp tăng cơ hội rớt các món Currency và Fragment đắt giá.",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Red%20Maps%20(T14%20-%20T16)"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree",
+              "title": "Cây Atlas Skill Tree cho Red Maps Farming",
               "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Trade Bulk Item Exchange",
-              "url": "https://www.pathofexile.com/trade/exchange"
+              "title": "Improvements to Core Item Drops",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build hoàn thiện kháng nguyên tố, DPS ổn định dọn map đỏ nhanh",
+          "requires": "Build có DPS khá và khả năng sinh tồn tốt ở Red Maps T14-T16",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Ch%E1%BA%A1y%20Map%20v%E1%BB%9Bi%20mod%20t%C4%83ng%20th%E1%BB%AD%20th%C3%A1ch%20v%C3%A0%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng",
-          "treeSearch": "https://www.youtube.com/results?search_query=Ch%E1%BA%A1y%20Map%20v%E1%BB%9Bi%20mod%20t%C4%83ng%20th%E1%BB%AD%20th%C3%A1ch%20v%C3%A0%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Red%20Maps%20%26%20S%C4%83n%20Fragment%20%2F%20Currency%20Gi%C3%A1%20Tr%E1%BB%8B",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Red%20Maps%20%26%20S%C4%83n%20Fragment%20%2F%20Currency%20Gi%C3%A1%20Tr%E1%BB%8B%20atlas%20tree%20Covens"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Endgame (Tối ưu hóa giá trị & Săn Item hiếm)",
-      "budget": "50+ Divine Orb",
-      "content": "Tất cả Endgame Content và High-tier Maps",
+      "title": "Giai đoạn Cao cấp (Endgame - Tối ưu lợi nhuận)",
+      "budget": "10+ Divine Orb",
+      "content": "High Tier Endgame Maps (T16+) & Chuyên sâu League Mechanics",
       "strategies": [
         {
-          "name": "Săn các item giá trị cao và giao dịch qua Trade",
-          "where": "Thị trường giao dịch Path of Exile Trade, tập trung vào các currency hiếm như Mirror of Kalandra (183794.0c), Hinekora's Lock (31798.0c) hoặc Divination Card giá trị",
-          "setup": "Setup Atlas Tree tối đa hóa tỷ lệ rớt Divination Cards, Boss Fragments và High-tier Currency",
+          "name": "Endgame Target Farming & Săn Divination Card / Fragment Đắt Giá",
+          "where": "Tối ưu hóa các League Mechanic hiệu năng cao nhất ở Endgame để săn Divination Cards và Currency siêu cấp.",
+          "setup": "Đầu tư tối đa Atlas Tree kết hợp Scarab/Map mods để nhân bản lượng quái vật và phần thưởng rớt ra.",
           "steps": [
-            "Chạy các map cấu hình cao và đối đầu với các con boss khó nhất",
-            "Theo dõi giá trị thị trường qua poe.ninja và trang Trade chính thức để trao đổi nguyên liệu",
-            "Sử dụng Bulk Item Exchange để bán nhanh các loại fragment và currency số lượng lớn"
+            "Tập trung farm các khu vực endgame có League Mechanic mang lại lượng phần thưởng cao nhất.",
+            "Tích lũy các Divination Cards giá trị cao như The Doctor (2762.0c), The Eye of Terror (5378.0c), The Apothecary (9097.0c), Unrequited Love (13422.0c), History (13825.0c), House of Mirrors (24580.0c), Damnation (70223.0c).",
+            "Săn các vật phẩm cực hiếm như Volatile Vaal Orb (1250.0c), Fracturing Orb (1455.0c), The Black Barya (2156.0c), Mirror Shard (10833.0c), Hinekora's Lock (34711.0c) hoặc Mirror of Kalandra (207491.0c) để quy đổi ra Divine Orb."
           ],
           "maps": [
             {
-              "name": "Wraeclast Endgame Maps",
-              "note": "Khu vực bản đồ cấp độ cao nhất với độ nguy hiểm và phần thưởng tối đa",
-              "url": "https://www.pathofexile.com/game",
-              "lookup": "https://www.poewiki.net/index.php?search=Wraeclast%20Endgame%20Maps"
+              "name": "High Tier Endgame Maps",
+              "note": "Yêu cầu build cực mạnh để dọn dẹp các map có mật độ quái và độ khó cao nhất.",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=High%20Tier%20Endgame%20Maps"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree",
+              "title": "Cây Atlas Skill Tree Tối Ưu Endgame Farming",
               "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Search Items Trade",
-              "url": "https://www.pathofexile.com/trade/search"
+              "title": "What We’re Working On: Endgame",
+              "url": "https://www.pathofexile.com/forum/view-thread/4015729"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build meta endgame tối ưu cả phòng thủ lẫn sát thương diện rộng",
+          "requires": "Build Endgame hoàn chỉnh với DPS rất cao và sức chống chịu vượt trội",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20c%C3%A1c%20item%20gi%C3%A1%20tr%E1%BB%8B%20cao%20v%C3%A0%20giao%20d%E1%BB%8Bch%20qua%20Trade",
-          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20c%C3%A1c%20item%20gi%C3%A1%20tr%E1%BB%8B%20cao%20v%C3%A0%20giao%20d%E1%BB%8Bch%20qua%20Trade%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Endgame%20Target%20Farming%20%26%20S%C4%83n%20Divination%20Card%20%2F%20Fragment%20%C4%90%E1%BA%AFt%20Gi%C3%A1",
+          "treeSearch": "https://www.youtube.com/results?search_query=Endgame%20Target%20Farming%20%26%20S%C4%83n%20Divination%20Card%20%2F%20Fragment%20%C4%90%E1%BA%AFt%20Gi%C3%A1%20atlas%20tree%20Covens"
         }
       ]
     }
   ],
   "tips": [
-    "Luôn cập nhật Item Filters để không bỏ lỡ các loại currency và divination cards giá trị.",
-    "Theo dõi các thay đổi từ Patch Notes và thông báo cân bằng league Covens of Umbra.",
-    "Sử dụng hệ thống Trade chính thức hoặc Bulk Item Exchange để tối ưu hóa việc quy đổi tài nguyên."
+    "Luôn theo dõi biến động giá thị trường trên Trade market; tỷ giá hiện tại là khoảng 169.6 Chaos Orb cho 1 Divine Orb.",
+    "Bán các Fragment có giá trị ổn định như Voidborn Reliquary Key (685.1c) hay Valdo's Puzzle Box (207.4c) để quy đổi nhanh ra Divine Orb.",
+    "Cập nhật thông tin sửa lỗi và buff phần thưởng Covens of Umbra để lựa chọn cơ chế farm đạt hiệu quả cao nhất."
   ],
   "sources": [
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game",
-    "https://epath.org/",
     "https://www.path.org/",
-    "https://epath.org/regions/greater-los-angeles/"
+    "https://www.path.org/where-we-work/americas/united-states/"
   ],
   "trustedSources": [
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game"
   ],
-  "model": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-01T11:11:05.327Z"
+  "model": "gemini-3.6-flash",
+  "updatedAt": "2026-12-02T17:51:42.212Z"
 }
