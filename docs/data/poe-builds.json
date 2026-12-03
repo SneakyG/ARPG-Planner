@@ -6,14 +6,15 @@
       "label": "Covens",
       "patch": "",
       "name": "Covens",
-      "updatedAt": "2026-12-02T17:50:17.297Z",
+      "updatedAt": "2026-12-03T21:47:38.352Z",
       "builds": [],
-      "notes": "Các nguồn thông tin được cung cấp thuộc về tổ chức y tế phi lợi nhuận PATH và không chứa bất kỳ thông tin nào về trò chơi Path of Exile hay các bài hướng dẫn build.",
+      "notes": "Các nguồn được cung cấp không chứa thông tin về Path of Exile, meta game, các build hoặc hướng dẫn chơi game. Do đó, không thể lập danh sách build cho mùa giải Path of Exile Covens dựa trên các nguồn này.",
       "sources": [
         "https://www.path.org/",
-        "https://www.path.org/where-we-work/americas/united-states/"
+        "https://www.path.org/where-we-work/americas/united-states/",
+        "https://pathihc.com/"
       ],
-      "model": "gemini-3.6-flash"
+      "model": "gemini-3.1-flash-lite"
     },
     {
       "key": "3-30-covens-of-umbra",
@@ -450,5 +451,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T17:50:17.297Z"
+  "updatedAt": "2026-12-03T21:47:38.352Z"
 }

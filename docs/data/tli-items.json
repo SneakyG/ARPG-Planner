@@ -1,15 +1,32 @@
 {
   "kind": "ai",
   "season": "Torchlight: Infinite Tartarus Tartarus",
-  "items": [],
-  "notes": "Các nguồn được cung cấp là về trang web nghe nhạc trực tuyến Gaana và tạp chí Glamour UK, không chứa thông tin về game Torchlight: Infinite, tên vật phẩm, giá Flame Elementium (FE) hay địa điểm farm Tartarus. Do đó không thể liệt kê vật phẩm theo yêu cầu.",
-  "sources": [
-    "https://gaana.com/",
-    "https://gaana.com/album/hindi",
-    "https://gaana.com/album/geetanjali-telugu",
-    "https://gaana.com/playlist/gaana-dj-illayaraja-top-50-tamil",
-    "https://www.glamourmagazine.co.uk/"
+  "items": [
+    {
+      "name": "Legendary Drop Pactspirit Selection Pack",
+      "category": "Legendary",
+      "price": "",
+      "trend": "unknown",
+      "source": "https://torchlight.xd.com/",
+      "where": "Log in rewards",
+      "why": "Phần thưởng đăng nhập mùa Tartarus, giá trị cao cho người chơi sưu tầm Pactspirit."
+    },
+    {
+      "name": "Caged Beasts",
+      "category": "Seasonal Mechanic",
+      "price": "",
+      "trend": "unknown",
+      "source": "https://torchlight.xd.com/",
+      "where": "Netherrealm",
+      "why": "Cơ chế chính của mùa Tartarus, cần thiết để tham gia Prison Riot nhằm nhận phần thưởng phong phú."
+    }
   ],
-  "model": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T17:54:44.618Z"
+  "notes": "Các nguồn được cung cấp không liệt kê danh sách vật phẩm cụ thể để farm hoặc giá trị Flame Elementium (FE) chi tiết. Thông tin chỉ tập trung vào cơ chế mùa giải Tartarus và phần thưởng đăng nhập.",
+  "sources": [
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlightcurriculum.com/torchlight/",
+    "https://torchlight.xd.com/"
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "updatedAt": "2026-12-03T21:56:07.519Z"
 }
