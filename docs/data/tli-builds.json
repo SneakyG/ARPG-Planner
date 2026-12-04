@@ -6,62 +6,38 @@
       "label": "Tartarus Tartarus",
       "patch": "Tartarus",
       "name": "Tartarus",
-      "updatedAt": "2026-12-03T21:49:56.421Z",
+      "updatedAt": "2026-12-04T11:34:09.340Z",
       "builds": [
         {
           "rank": 1,
-          "name": "Sing with the Tide - Howling Gale",
-          "class": "Selena 1",
+          "name": "Howling Gale",
+          "class": "Selena 1 - Sing with the Tide",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 5,
+          "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Build có khả năng clear tốt, dễ chơi cho người mới bắt đầu với cơ chế đóng băng hiệu quả.",
+          "why": "Chi phí khởi điểm rất thấp với độ khó dễ, khả năng đóng băng diện rộng giúp vượt qua Campaign và đầu Netherrealm cực kỳ an toàn.",
           "tags": [
+            "spell",
             "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Selena 1 Sing with the Tide",
+              "title": "Selena 1 Overview",
               "url": "https://tlifaq.pages.dev/hero/selena_01/"
             }
           ],
-          "id": "tartarus-tartarus-sing-with-the-tide-howling-gale",
+          "id": "tartarus-tartarus-howling-gale",
           "season": "Tartarus Tartarus"
         },
         {
           "rank": 2,
-          "name": "Spacetime Elapse DoT",
-          "class": "Youga 2",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Lối chơi đơn giản, hiệu quả cao cho giai đoạn đầu mùa với sát thương theo thời gian.",
-          "tags": [
-            "persistent"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Youga 2 Spacetime Elapse",
-              "url": "https://tlifaq.pages.dev/hero/youga_02/"
-            }
-          ],
-          "id": "tartarus-tartarus-spacetime-elapse-dot",
-          "season": "Tartarus Tartarus"
-        },
-        {
-          "rank": 3,
           "name": "Frost Core / Ice Shards",
-          "class": "Gemma 2",
+          "class": "Gemma 2 - Frostbitten Heart",
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
@@ -69,15 +45,15 @@
           "clear": 4,
           "boss": 4,
           "tank": 3,
-          "why": "Được buff ở SS14, build này rất thân thiện với người mới nhờ lối chơi đơn giản và ổn định.",
+          "why": "Được buff ở SS14 và yêu cầu budget thấp cùng lối chơi đơn giản, rất thích hợp để farm tiền ban đầu mà không cần đầu tư nhiều.",
           "tags": [
-            "cold",
-            "spell"
+            "spell",
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Gemma 2 Frostbitten Heart",
+              "title": "Gemma 2 Overview",
               "url": "https://tlifaq.pages.dev/hero/gemma_02/"
             }
           ],
@@ -85,69 +61,70 @@
           "season": "Tartarus Tartarus"
         },
         {
-          "rank": 4,
-          "name": "Ground Autowalk",
-          "class": "Selena 2",
+          "rank": 3,
+          "name": "Spacetime Elapse DoT",
+          "class": "Youga 2 - Spacetime Elapse",
           "tier": "A",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 5,
+          "clear": 4,
           "boss": 3,
           "tank": 3,
-          "why": "Lối chơi tự động hóa cực kỳ nhàn rỗi, rất mạnh trong việc dọn dẹp bản đồ.",
+          "why": "Lối chơi sát thương theo thời gian rất nhàn và dễ tiếp cận, không phụ thuộc vào trang bị đắt đỏ để bắt đầu League.",
           "tags": [
-            "fire",
-            "spell"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Selena 2 Dance of the Deep",
-              "url": "https://tlifaq.pages.dev/hero/selena_02/"
-            }
-          ],
-          "id": "tartarus-tartarus-ground-autowalk",
-          "season": "Tartarus Tartarus"
-        },
-        {
-          "rank": 5,
-          "name": "Wilting Beam",
-          "class": "Selena 1",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 5,
-          "tank": 3,
-          "why": "Sát thương Erosion DoT mạnh mẽ, có thể leo từ league start đến T8.",
-          "tags": [
-            "erosion",
+            "spell",
             "persistent"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Selena 1 Sing with the Tide",
-              "url": "https://tlifaq.pages.dev/hero/selena_01/"
+              "title": "Youga 2 Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_02/"
             }
           ],
-          "id": "tartarus-tartarus-wilting-beam",
+          "id": "tartarus-tartarus-spacetime-elapse-dot",
           "season": "Tartarus Tartarus"
         },
         {
-          "rank": 6,
-          "name": "Corrosive Throw",
-          "class": "Erika 1",
+          "rank": 4,
+          "name": "Wilting Beam: league start to T8",
+          "class": "Selena 1 - Sing with the Tide",
           "tier": "S",
           "playstyle": "All-Rounder",
-          "budget": "Trung bình",
+          "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
           "boss": 4,
           "tank": 3,
-          "why": "Build khởi đầu mạnh mẽ, cân bằng tốt giữa sát thương và tốc độ.",
+          "why": "Tận dụng sát thương Erosion DoT và cơ chế Reap mạnh mẽ, đưa người chơi thẳng tiến đến Map T8 mà vẫn giữ ngân sách ở mức tối thiểu.",
+          "tags": [
+            "spell",
+            "persistent",
+            "erosion"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Selena 1 Overview",
+              "url": "https://tlifaq.pages.dev/hero/selena_01/"
+            }
+          ],
+          "id": "tartarus-tartarus-wilting-beam-league-start-to-t8",
+          "season": "Tartarus Tartarus"
+        },
+        {
+          "rank": 5,
+          "name": "Corrosive Throw",
+          "class": "Erika 1 - Wind Stalker",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 3,
+          "tank": 3,
+          "why": "Thuộc Tier S cho League Starter với tốc độ di chuyển và dọn quái xuất sắc, chi phí vận hành ở mức thấp.",
           "tags": [
             "attack",
             "erosion"
@@ -155,7 +132,7 @@
           "pactspirits": [],
           "guides": [
             {
-              "title": "Erika 1 Wind Stalker",
+              "title": "Erika 1 Overview",
               "url": "https://tlifaq.pages.dev/hero/erika_01/"
             }
           ],
@@ -163,9 +140,112 @@
           "season": "Tartarus Tartarus"
         },
         {
+          "rank": 6,
+          "name": "Splitting Lightning Bolt",
+          "class": "Youga 3 - The Ultimate One",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 4,
+          "tank": 3,
+          "why": "Hero Trait mới được buff mạnh trong SS14, tốc độ quét map bằng tia sét vượt trội với mức chi phí đầu tư khởi điểm thấp.",
+          "tags": [
+            "spell",
+            "lightning"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "tartarus-tartarus-splitting-lightning-bolt",
+          "season": "Tartarus Tartarus"
+        },
+        {
           "rank": 7,
-          "name": "Seething Silhouette",
-          "class": "Rehan 2",
+          "name": "Campaign to T7: Stasis Vault",
+          "class": "Youga 3 - The Ultimate One",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Sử dụng Homing Frost Bolt tự tìm mục tiêu an toàn, giúp hoàn thành Campaign lên tới T7 nhanh chóng mà không cần đồ xịn.",
+          "tags": [
+            "spell",
+            "cold"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "tartarus-tartarus-campaign-to-t7-stasis-vault",
+          "season": "Tartarus Tartarus"
+        },
+        {
+          "rank": 8,
+          "name": "Dynasty",
+          "class": "Youga 3 - The Ultimate One",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 3,
+          "why": "Tận dụng Spacetime Dictator và số lượng đạn phong phú để clear quái nhanh, được hưởng lợi từ buff của mùa SS14.",
+          "tags": [
+            "spell"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "tartarus-tartarus-dynasty",
+          "season": "Tartarus Tartarus"
+        },
+        {
+          "rank": 9,
+          "name": "Ground Autowalk",
+          "class": "Selena 2 - Dance of the Deep",
+          "tier": "A",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 4,
+          "boss": 3,
+          "tank": 3,
+          "why": "Lối chơi tự động di chuyển cực kỳ thư thả và thân thiện với người mới dù bị nerf nhẹ trong bản cập nhật SS14.",
+          "tags": [
+            "spell",
+            "persistent"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Selena 2 Overview",
+              "url": "https://tlifaq.pages.dev/hero/selena_02/"
+            }
+          ],
+          "id": "tartarus-tartarus-ground-autowalk",
+          "season": "Tartarus Tartarus"
+        },
+        {
+          "rank": 10,
+          "name": "Frost Spike: level 1 to Profound",
+          "class": "Rosa 2 - Unsullied Blade",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Trung bình",
@@ -173,55 +253,30 @@
           "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Khả năng sống sót tốt và sát thương ổn định với Whirlwind hoặc Berserking Blade.",
+          "why": "Khả năng leo tiến trình từ cấp 1 thẳng đến Profound mượt mà, công thủ toàn diện dù nhận điều chỉnh giảm sức mạnh ở SS14.",
           "tags": [
-            "attack"
+            "attack",
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Rehan 2 Seething Silhouette",
-              "url": "https://tlifaq.pages.dev/hero/rehan_02/"
+              "title": "Rosa 2 Overview",
+              "url": "https://tlifaq.pages.dev/hero/rosa_02/"
             }
           ],
-          "id": "tartarus-tartarus-seething-silhouette",
-          "season": "Tartarus Tartarus"
-        },
-        {
-          "rank": 8,
-          "name": "Erosion Magus",
-          "class": "Iris 2",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Build triệu hồi ổn định, dễ dàng vượt qua các giai đoạn từ chiến dịch đến Profound.",
-          "tags": [
-            "summon",
-            "erosion"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Iris 2 Vigilant Breeze",
-              "url": "https://tlifaq.pages.dev/hero/iris_02/"
-            }
-          ],
-          "id": "tartarus-tartarus-erosion-magus",
+          "id": "tartarus-tartarus-frost-spike-level-1-to-profound",
           "season": "Tartarus Tartarus"
         }
       ],
-      "notes": "Mùa Tartarus giới thiệu cơ chế Caged Beasts trong Netherrealm. Các build hạng S thường được hưởng lợi từ buff SS14 hoặc có hiệu năng ổn định nhất cho người mới.",
+      "notes": "Mùa SS14 Tartarus đánh dấu sự ra mắt và tăng sức mạnh vượt trội cho Hero Trait mới Youga - The Ultimate One (Wield Clockwork Core), xếp vị trí Tier S cùng Erika 1 và Selena 1. Các tướng như Rosa 2, Rehan 2, Sage 1 và Selena 2 phải nhận giảm sức mạnh nhưng nhiều build starter vẫn giữ được hiệu năng tốt. Tiêu chí chọn build league starter tối ưu là hoàn thành campaign và Netherrealm sớm để hạ gục boss Sirius mà không đòi hỏi chi phí lớn.",
       "sources": [
         "https://tlifaq.pages.dev/",
         "https://torchlight.xd.com/",
         "https://store.steampowered.com/app/41500/Torchlight/",
         "https://torchlightcurriculum.com/torchlight/"
       ],
-      "model": "gemini-3.1-flash-lite"
+      "model": "gemini-3.8-flash"
     },
     {
       "key": "ss14-tartarus",
@@ -500,5 +555,5 @@
       "model": "gemini-3.6-flash"
     }
   ],
-  "updatedAt": "2026-12-03T21:49:56.421Z"
+  "updatedAt": "2026-12-04T11:34:09.340Z"
 }

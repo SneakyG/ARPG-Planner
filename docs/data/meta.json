@@ -4,60 +4,63 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-04T04:23:47.704Z",
-      "info": "767 món",
-      "ms": 1975
+      "at": "2026-12-04T11:14:51.629Z",
+      "info": "743 món",
+      "ms": 2135
     },
     "poe:season": {
-      "ok": false,
-      "at": "2026-12-03T21:47:24.352Z",
-      "error": "AI trả về mùa \" \" không khớp league \"Covens\" trên poe.ninja. Giữ dữ liệu mùa cũ."
+      "ok": true,
+      "at": "2026-12-04T11:16:39.663Z",
+      "info": "",
+      "ms": 108033
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-03T21:47:38.352Z",
-      "info": "0 build",
-      "ms": 14000
+      "at": "2026-12-04T11:17:24.668Z",
+      "info": "10 build",
+      "ms": 45005
     },
     "poe:farm": {
-      "ok": false,
-      "at": "2026-12-03T21:49:04.764Z",
-      "error": "Unexpected non-whitespace character after JSON at position 1143"
+      "ok": true,
+      "at": "2026-12-04T11:18:39.441Z",
+      "info": "",
+      "ms": 66772
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-03T21:49:12.769Z",
-      "info": "tạo 0, lỗi 0",
-      "ms": 1
+      "at": "2026-12-04T11:27:10.610Z",
+      "info": "tạo 5, lỗi 0",
+      "ms": 503165
     },
     "tli:season": {
       "ok": true,
-      "at": "2026-12-03T21:49:37.667Z",
+      "at": "2026-12-04T11:30:56.500Z",
       "info": "",
-      "ms": 16889
+      "ms": 217881
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-03T21:49:56.421Z",
-      "info": "8 build",
-      "ms": 10752
+      "at": "2026-12-04T11:34:09.340Z",
+      "info": "10 build",
+      "ms": 184836
     },
     "tli:farm": {
-      "ok": false,
-      "at": "2026-12-03T21:55:12.371Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-04T11:34:39.329Z",
+      "info": "",
+      "ms": 21985
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-03T21:56:07.519Z",
-      "info": "2 món",
-      "ms": 47145
+      "at": "2026-12-04T11:34:58.437Z",
+      "info": "0 món",
+      "ms": 11105
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-03T21:57:40.428Z",
-      "info": "tạo 3, lỗi 0",
-      "ms": 83730
+      "at": "2026-12-04T11:38:05.089Z",
+      "info": "tạo 1, lỗi 0",
+      "ms": 178119
     },
     "poe:cleanup": {
       "ok": true,
@@ -66,7 +69,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-03T21:56:16.698Z",
+      "at": "2026-12-04T11:35:06.970Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -76,5 +79,5 @@
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-04T04:23:47.704Z"
+  "updatedAt": "2026-12-04T11:38:13.093Z"
 }

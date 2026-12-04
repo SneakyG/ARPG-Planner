@@ -3,46 +3,150 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Khởi đầu (Starter)",
-      "budget": "0 Flame Elementium",
-      "content": "Chưa có thông tin trong nguồn",
+      "title": "Khởi đầu mùa giải Tartarus",
+      "budget": "0 vốn (0 FE)",
+      "content": "Netherrealm",
       "strategies": [
         {
-          "name": "Chưa có dữ liệu chiến lược",
-          "where": "Nguồn được cung cấp không chứa thông tin về Torchlight: Infinite hay cơ chế farm Flame Elementium.",
-          "setup": "Chưa có thông tin",
+          "name": "Bắt Caged Beasts & Crush Prison Riot",
+          "where": "Bảng Netherrealm (Netherrealm board)",
+          "setup": "Chưa có thông tin setup chi tiết trong nguồn",
           "steps": [
-            "Không thể lập lộ trình do nguồn cung cấp là thông tin về khóa học diễn xuất của Robert X. Modica."
+            "Đăng nhập game để nhận phần thưởng Legendary Drop Pactspirit Selection Pack.",
+            "Tiến vào Netherrealm và tìm các Caged Beasts xuất hiện trên bảng.",
+            "Bắt Caged Beasts và đánh bại cuộc nổi loạn trong tù (Crush the prison Riot) để nhận các phần thưởng giá trị."
           ],
           "maps": [
             {
-              "name": "Chưa có thông tin",
-              "note": "Nguồn không nhắc tới bản đồ nào trong game",
-              "url": "",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Ch%C6%B0a%20c%C3%B3%20th%C3%B4ng%20tin"
+              "name": "Netherrealm",
+              "note": "Khu vực xuất hiện cơ chế mùa Tartarus với các Caged Beasts và Prison Riot",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [
+            {
+              "title": "Torchlight: Infinite - The Tartarus Season",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build khởi đầu đủ khả năng chạy Netherrealm (như Youga - The Ultimate One, Gemma - Frostbitten Heart, Carino - Lethal Flash, Bing - Blast Nova)",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20B%E1%BA%AFt%20Caged%20Beasts%20%26%20Crush%20Prison%20Riot",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20B%E1%BA%AFt%20Caged%20Beasts%20%26%20Crush%20Prison%20Riot%20farming%20setup"
+        },
+        {
+          "name": "Khai thác Clockwork Core với Youga - The Ultimate One",
+          "where": "Netherrealm",
+          "setup": "Sử dụng Hero Trait Youga - The Ultimate One",
+          "steps": [
+            "Kích hoạt Hero Trait Youga - The Ultimate One.",
+            "Sử dụng Clockwork Core trong quá trình farm Netherrealm.",
+            "Săn lùng các bản thể song song (parallel selves) để tối ưu hiệu quả dọn bản đồ."
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Địa điểm thực hiện farm cùng đặc tính nhân vật Youga",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [
+            {
+              "title": "Torchlight: Infinite Official",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Sử dụng Hero Trait Youga - The Ultimate One trang bị Clockwork Core",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Khai%20th%C3%A1c%20Clockwork%20Core%20v%E1%BB%9Bi%20Youga%20-%20The%20Ultimate%20One",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Khai%20th%C3%A1c%20Clockwork%20Core%20v%E1%BB%9Bi%20Youga%20-%20The%20Ultimate%20One%20farming%20setup"
+        }
+      ]
+    },
+    {
+      "key": "mid",
+      "title": "Tối ưu hóa Netherrealm Mùa Tartarus",
+      "budget": "Chưa có số liệu",
+      "content": "Netherrealm Tiers cao hơn",
+      "strategies": [
+        {
+          "name": "Săn phần thưởng nâng cao từ Caged Beasts",
+          "where": "Netherrealm",
+          "setup": "Kết hợp Pactspirit từ Legendary Drop Pactspirit Selection Pack",
+          "steps": [
+            "Trang bị Pactspirit nhận được từ quà đăng nhập mùa giải.",
+            "Tiếp tục bắt Caged Beasts trên bảng Netherrealm ở các tier cao hơn.",
+            "Dọn dẹp các Prison Riot để thu thập phần thưởng và Flame Elementium."
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Bản đồ Netherrealm cấp độ cao hơn",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Chưa có thông tin",
-          "risk": "Thấp",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Ch%C6%B0a%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Ch%C6%B0a%20c%C3%B3%20d%E1%BB%AF%20li%E1%BB%87u%20chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20farming%20setup"
+          "requires": "Build đã nâng cấp thiết bị đủ sát thương dọn Netherrealm nhanh chóng",
+          "risk": "Trung bình",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20S%C4%83n%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20n%C3%A2ng%20cao%20t%E1%BB%AB%20Caged%20Beasts",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20S%C4%83n%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20n%C3%A2ng%20cao%20t%E1%BB%AB%20Caged%20Beasts%20farming%20setup"
+        }
+      ]
+    },
+    {
+      "key": "end",
+      "title": "Endgame Tartarus Farming",
+      "budget": "Chưa có số liệu",
+      "content": "Netherrealm Endgame",
+      "strategies": [
+        {
+          "name": "Càn quét Prison Riot Endgame",
+          "where": "Netherrealm Endgame",
+          "setup": "Chưa có thông tin setup chi tiết trong nguồn",
+          "steps": [
+            "Tối ưu hóa build với các Hero revamp (Gemma - Frostbitten Heart, Carino - Lethal Flash, Bing - Blast Nova) hoặc Youga - The Ultimate One.",
+            "Liên tục kích hoạt và dọn Prison Riot trên bảng Netherrealm để nhận phần thưởng cao nhất."
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Khu vực endgame Netherrealm",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build endgame hoàn chỉnh với DPS cao",
+          "risk": "Cao",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20C%C3%A0n%20qu%C3%A9t%20Prison%20Riot%20Endgame",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20C%C3%A0n%20qu%C3%A9t%20Prison%20Riot%20Endgame%20farming%20setup"
         }
       ]
     }
   ],
   "tips": [
-    "Các nguồn được cung cấp không chứa thông tin liên quan đến game Torchlight: Infinite hoặc Tartarus season."
+    "Nhớ đăng nhập game để nhận Legendary Drop Pactspirit Selection Pack hoàn toàn miễn phí.",
+    "Tận dụng các nhân vật được làm mới mô hình (Gemma - Frostbitten Heart, Carino - Lethal Flash, Bing - Blast Nova) hoặc Hero Trait mới Youga - The Ultimate One để tối ưu hóa trải nghiệm farm Netherrealm."
   ],
   "sources": [
-    "http://www.rxmodica.com/",
-    "http://www.rxmodica.com/training.html",
-    "http://www.rxmodica.com/More_on_Robert_X.html",
-    "http://www.rxmodica.com/contact.html"
+    "https://torchlight.xd.com/",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlightcurriculum.com/torchlight/"
   ],
-  "trustedSources": [],
+  "trustedSources": [
+    "https://torchlight.xd.com/"
+  ],
   "model": "gemini-3.6-flash",
-  "updatedAt": "2026-12-02T17:54:33.683Z"
+  "updatedAt": "2026-12-04T11:34:39.328Z"
 }
