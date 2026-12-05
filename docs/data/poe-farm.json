@@ -3,142 +3,256 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Đầu Mùa: Covens of Umbra Rites & Fates Farming",
-      "budget": "0 vốn (Khởi đầu mùa giải)",
-      "content": "Map White đến Yellow (Tier 1 - 10)",
+      "title": "Giai đoạn khởi đầu (0 vốn)",
+      "budget": "0 Chaos Orb",
+      "content": "Map cơ bản",
       "strategies": [
         {
-          "name": "Farm Covens of Umbra Rites và Empowered Bosses",
-          "where": "Thực hiện các Rite of the covens xuất hiện ngẫu nhiên trong map (tối đa 5 Rites/khu vực)",
-          "setup": "Tận dụng cơ chế Covens of Umbra có sẵn trong từng khu vực",
+          "name": "Farm cơ chế Covens of Umbra (Thread encounters)",
+          "where": "Cơ chế league Covens of Umbra xuất hiện trong các Map",
+          "setup": "Cây Atlas Tree cơ bản, tập trung tăng tỷ lệ chạm trán và tài nguyên mà không cần vốn Scarab",
           "steps": [
-            "Tiêu diệt toàn bộ servant đang thực hiện Rite để phá rối nghi lễ.",
-            "Thu thập Fate Cards giải phóng cho map boss đang bị giam giữ bởi năng lượng Umbral (dùng tối đa 3 Fate Cards).",
-            "Ghép combo hoặc sử dụng 2 Fate Card cùng loại để kích hoạt hiệu ứng nhân 3 thưởng (ví dụ: combo 3 card cho Exceptional gem, 2 card cho Dreadmaidens' Sacrament flask).",
-            "Đánh bại empowered boss lấy Viscera mang về cho The Wickerman để nhận sức mạnh."
+            "Mở các Map cơ bản và hoàn thành các Thread encounter của Covens of Umbra (đã được giảm Thread difficulty và tăng phần thưởng theo bản cập nhật)",
+            "Thu thập các currency cơ bản và vật phẩm rơi từ cơ chế league",
+            "Đổi các loại currency lẻ sang Chaos Orb rồi mua Divine Orb trên thị trường Trade (tỷ giá 1 Divine Orb ~ 182.2c)"
           ],
           "maps": [
             {
-              "name": "Map bất kỳ có layout thẳng",
-              "note": "Dễ dàng tiếp cận từ 1 đến 5 nghi lễ Rite trong zone mà không mất nhiều thời gian tìm kiếm.",
+              "name": "Map",
+              "note": "Khu vực endgame instanced ngẫu nhiên được điều chỉnh độ khó và phần thưởng bằng các orb",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20b%E1%BA%A5t%20k%E1%BB%B3%20c%C3%B3%20layout%20th%E1%BA%B3ng"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
-          "trees": [],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
           "links": [
             {
-              "title": "Covens of Umbra Farming Guide",
-              "url": "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide"
+              "title": "Thread Difficulty and League Mechanic Changes",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build starter dọn m quái diện rộng tốt và đủ sát thương tiêu diệt empowered boss.",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Covens%20of%20Umbra%20Rites%20v%C3%A0%20Empowered%20Bosses",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Covens%20of%20Umbra%20Rites%20v%C3%A0%20Empowered%20Bosses%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "requires": "Build starter hoàn thành cốt truyện, sử dụng kỹ năng kết hợp gem và support gem phù hợp",
+          "risk": "Thấp",
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20(Thread%20encounters)",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20(Thread%20encounters)%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Farm Core Item & Currency Drops từ quái vật khó",
+          "where": "Tiêu diệt quái vật trong các Map được reroll thuộc tính",
+          "setup": "Atlas Skill Tree hỗ trợ drop rate và mật độ quái vật cơ bản",
+          "steps": [
+            "Sử dụng các orb cơ bản reroll Map để gia tăng thuộc tính thử thách và phần thưởng",
+            "Tiêu diệt các nhóm quái vật mạnh hơn để tận dụng cơ chế rơi đồ mới của 3.30 (quái vật càng khó rơi đồ càng giá trị)",
+            "Thu gom currency thô và các vật phẩm giá trị đem bán lấy Chaos Orb và Divine Orb"
+          ],
+          "maps": [
+            {
+              "name": "Map",
+              "note": "Khu vực ngẫu nhiên được tạo ra phục vụ endgame",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
+            }
+          ],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
+          "links": [
+            {
+              "title": "Improvements to Core Item Drops",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Nhân vật đủ khả năng dọn quái Map cơ bản với các Keystone hỗ trợ (như Resolute Technique nếu chơi cận chiến)",
+          "risk": "Thấp",
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Core%20Item%20%26%20Currency%20Drops%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Core%20Item%20%26%20Currency%20Drops%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Giữa Mùa: Incursion & Temple of Atzoatl Farming",
-      "budget": "Thấp (1 Incursion Thread mỗi map)",
-      "content": "Map Yellow đến Red (Tier 6 - 15)",
+      "title": "Giai đoạn tích lũy vốn trung hạn",
+      "budget": "50 - 200 Chaos Orb",
+      "content": "Map trung cấp đến cao cấp",
       "strategies": [
         {
-          "name": "Farm Chronicle of Atzoatl & Valuable Rooms",
-          "where": "Tạo Đền Temple of Atzoatl thông qua Alva và bán lại dưới dạng Chronicle of Atzoatl",
-          "setup": "Atlas Passive Nodes: Power Struggle (chọn tùy chọn 1 để tăng 1 tier phòng khi tiêu diệt non-resident Architect), Artefacts of the Vaal (ghép Đền chỉ trong 3 map), Path of Worship, Syncretism.",
+          "name": "Khai thác tối ưu phần thưởng Covens of Umbra và League Mechanics",
+          "where": "Cơ chế league Covens of Umbra và các mechanic hiệu năng cao trong Map",
+          "setup": "Atlas Skill Tree chuyên sâu cho các mechanic endgame hiệu năng cao",
           "steps": [
-            "Sử dụng 1 Incursion Thread cho mỗi map để kích hoạt modifier Incursion.",
-            "Tập trung nâng cấp các phòng giá trị cao: Cradle of Creation, Locus of Corruption, và Doryani's Institute.",
-            "Tiêu diệt Architect phù hợp để nâng cấp phòng lên Tier 3 nhanh chóng nhờ node Power Struggle.",
-            "Nói chuyện với Alva lấy Chronicle of Atzoatl đem bán lấy Chaos Orb / Divine Orb (tỷ giá khoảng 178.1c / 1 Divine Orb)."
+            "Tập trung điểm Atlas Tree vào các cơ chế league có khoảng cách rớt đồ tốt nhất (tận dụng điều chỉnh khoảng cách rơi đồ giữa các mechanic)",
+            "Chạy liên tục các Thread encounter đã được giảm độ khó để farm tài nguyên nhanh hơn",
+            "Bán các Fragment có giá trị vừa như Valdo's Puzzle Box (~228.9c), Decaying Fragment (~150.6c) trên sàn Trade để quy đổi thành Divine Orb"
           ],
           "maps": [
             {
-              "name": "Strand Map",
-              "note": "Layout cực kỳ đơn giản, dễ dọn dẹp không sợ bỏ sót điểm Incursion.",
+              "name": "Map",
+              "note": "Map được rolled đầy đủ mod để tối đa hóa số lượng quái và phần thưởng",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Strand%20Map"
-            },
-            {
-              "name": "Dunes Map",
-              "note": "Địa hình rộng thoáng, chạy nhanh và dọn Incursion thuận tiện.",
-              "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
-          "trees": [],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
           "links": [
             {
-              "title": "Incursion Farming Strategy",
-              "url": "https://maxroll.gg/poe/currency/incursion-farming-strategy"
+              "title": "What We’re Working On: Endgame",
+              "url": "https://www.pathofexile.com/forum/view-thread/4015729"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build có tốc độ di chuyển cao, dọn quái Incursion trong thời gian ngắn.",
-          "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Chronicle%20of%20Atzoatl%20%26%20Valuable%20Rooms",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Chronicle%20of%20Atzoatl%20%26%20Valuable%20Rooms%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "requires": "Build có 5-6 link (1 skill gem kết hợp 4-5 support gem), lượng DPS và chống chịu ổn định",
+          "risk": "Trung bình",
+          "lookup": "https://www.poewiki.net/index.php?search=Khai%20th%C3%A1c%20t%E1%BB%91i%20%C6%B0u%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20Covens%20of%20Umbra%20v%C3%A0%20League%20Mechanics",
+          "treeSearch": "https://www.youtube.com/results?search_query=Khai%20th%C3%A1c%20t%E1%BB%91i%20%C6%B0u%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20Covens%20of%20Umbra%20v%C3%A0%20League%20Mechanics%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Săn Boss Map và thu thập Boss Fragments",
+          "where": "Đánh bại các Boss Map trong khu vực endgame",
+          "setup": "Atlas Skill Tree tập trung cường hóa boss và tỷ lệ rơi Map/Fragment",
+          "steps": [
+            "Reroll Map gia tăng độ khó quái vật để tận dụng cơ chế drop item 3.30",
+            "Hạ gục Boss Map để thu thập các Fragment như Devouring Fragment (~226.3c), Reality Fragment (~171.1c) và Voidborn Reliquary Key (~723.9c)",
+            "Bán trực tiếp các Fragment và Key này trên Trade lấy Divine Orb"
+          ],
+          "maps": [
+            {
+              "name": "Map",
+              "note": "Map endgame có Boss sở hữu các thử thách ngẫu nhiên",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
+            }
+          ],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
+          "links": [
+            {
+              "title": "Path of Exile Trade",
+              "url": "https://www.pathofexile.com/trade"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build có khả năng dồn sát thương đơn mục tiêu tốt để hạ boss nhanh chóng",
+          "risk": "Trung bình",
+          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20Boss%20Map%20v%C3%A0%20thu%20th%E1%BA%ADp%20Boss%20Fragments",
+          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20Boss%20Map%20v%C3%A0%20thu%20th%E1%BA%ADp%20Boss%20Fragments%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Endgame: Royal Visage Uber Atziri Temple & Destructive Play",
-      "budget": "Trung bình - Cao (Đầu tư Royal Visage enchant map, bổ sung Incursion Threads)",
-      "content": "Map Red Tier 14 - 16",
+      "title": "Giai đoạn Endgame quy mô lớn",
+      "budget": "5 - 20 Divine Orb",
+      "content": "Map cấp cao nhất (High-tier Maps có mod độ khó cực đại)",
       "strategies": [
         {
-          "name": "Chuyên môn hóa Uber Atziri Temple & Maven Destructive Play",
-          "where": "Farm Temples chứa Cradle of Creation kết nối với Apex of Atzoatl để mở Uber Atziri fight",
-          "setup": "Enchant 1 map bằng Royal Visage. Atlas Passives: Power Struggle, Artefacts of the Vaal, Destructive Play (thay cho Altar nodes), Eldritch Altars.",
+          "name": "Farm Boss Endgame & High-tier Currency/Fragments",
+          "where": "Các trận đấu trùm và Map độ khó tối đa",
+          "setup": "Cây Atlas Tree tối đa hóa độ khó quái vật và phần thưởng endgame",
           "steps": [
-            "Sử dụng Royal Visage ép chắc chắn resident Architect tạo ra phòng Cradle of Creation Tier 3 khi tiêu diệt.",
-            "Kết hợp Incursion Threads bổ sung (Golden Doors, Misplaced Lever) nếu giá rẻ để mở thêm cửa đền dễ dàng.",
-            "Chạy map cùng Maven Destructive Play để gọi thêm boss phụ lúc bắt đầu giao tranh, gia tăng loot.",
-            "Bán Chronicle of Atzoatl chứa Uber Atziri fight (nơi rơi Greater Spell Echo Support và Soul Cores) giá trị cao."
+            "Chinh phục các nội dung endgame khó nhất nhằm khai thác trần rơi đồ của bản 3.30",
+            "Thu thập các Fragment và Currency cao cấp như The Black Barya (~2590.0c, tăng mạnh 81.2%), Volatile Vaal Orb (~1745.0c), Fracturing Orb (~1493.0c)",
+            "Bán số lượng lớn (bulk) trên Bulk Item Exchange hoặc Trade để thu lượng lớn Divine Orb (mỗi Divine Orb tương đương ~182.2c)"
           ],
           "maps": [
             {
-              "name": "Silo Map",
-              "note": "Boss có 2 giai đoạn chuyển cảnh không thể bị hạ ngay lập tức, giúp Maven Destructive Play gọi boss phụ ra trước để kết liễu mà không làm tính là hoàn thành boss map.",
+              "name": "Map",
+              "note": "Map tier cao nhất được roll tối đa mod nguy hiểm để quái vật có độ khó cao nhất",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Silo%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
-          "trees": [],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
           "links": [
             {
-              "title": "Incursion Farming Strategy",
-              "url": "https://maxroll.gg/poe/currency/incursion-farming-strategy"
+              "title": "What We’re Working On: Endgame",
+              "url": "https://www.pathofexile.com/forum/view-thread/4015729"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build endgame DPS đơn mục tiêu cực cao và khả năng sống sót tốt trước nhiều boss cùng lúc.",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Chuy%C3%AAn%20m%C3%B4n%20h%C3%B3a%20Uber%20Atziri%20Temple%20%26%20Maven%20Destructive%20Play",
-          "treeSearch": "https://www.youtube.com/results?search_query=Chuy%C3%AAn%20m%C3%B4n%20h%C3%B3a%20Uber%20Atziri%20Temple%20%26%20Maven%20Destructive%20Play%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "requires": "Build hoàn chỉnh đầy đủ trang bị, tối ưu ngọc bổ trợ và Craftable Jewels trên Passive Skill Tree",
+          "risk": "Cao",
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Boss%20Endgame%20%26%20High-tier%20Currency%2FFragments",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Boss%20Endgame%20%26%20High-tier%20Currency%2FFragments%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Săn Divination Cards siêu hiếm giá trị cao",
+          "where": "Map độ khó tối đa tận dụng cơ chế Item Drops của 3.30",
+          "setup": "Atlas Skill Tree tối ưu hoá quái vật mạnh nhất và số lượng vật phẩm rơi",
+          "steps": [
+            "Tập trung farm các Map có quái vật độ khó cao để săn các loại thẻ Divination Card giá trị cực cao: Damnation (~87615.0c), House of Mirrors (~30405.0c), History (~15683.0c), Unrequited Love (~13973.0c), The Apothecary (~10130.0c), The Eye of Terror (~5875.0c)",
+            "Bán thẻ trực tiếp cho người chơi khác thông qua hệ thống Trade để thu về Divine Orb hoặc tích lũy hướng tới Mirror of Kalandra (~223226.0c)"
+          ],
+          "maps": [
+            {
+              "name": "Map",
+              "note": "Map có số lượng và độ khó quái vật cao nhất",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
+            }
+          ],
+          "trees": [
+            {
+              "title": "Atlas Skill Tree",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
+          "links": [
+            {
+              "title": "Improvements to Core Item Drops",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build endgame mạnh mẽ, DPS cao, tốc độ dọn quái nhanh và khả năng sống sót trong môi trường sát thương lớn",
+          "risk": "Cao",
+          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20Divination%20Cards%20si%C3%AAu%20hi%E1%BA%BFm%20gi%C3%A1%20tr%E1%BB%8B%20cao",
+          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20Divination%20Cards%20si%C3%AAu%20hi%E1%BA%BFm%20gi%C3%A1%20tr%E1%BB%8B%20cao%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
         }
       ]
     }
   ],
   "tips": [
-    "Theo dõi tỷ giá thị trường: 1 Divine Orb đổi khoảng 178.1 Chaos Orb trong mùa Covens.",
-    "Trong Covens of Umbra, chú ý sử dụng 2 Fate Card cùng loại để kích hoạt hiệu ứng nhân 3 phần thưởng của card đó cho boss.",
-    "Lựa chọn tùy chọn 1 của node Power Struggle trên Atlas giúp bạn nâng cấp phòng Incursion từ Tier 0 lên Tier 3 chỉ sau 2 lần hạ Architect thay vì 3 lần.",
-    "Khi farm Silo Map với Destructive Play, Maven sẽ triệu hồi thêm boss lúc đầu fight, cho phép bạn thu hoạch thêm loot từ nhiều boss trong một lượt chạy."
+    "Tỷ giá thị trường ghi nhận 1 Divine Orb tương đương khoảng 182.2 Chaos Orb, hãy chủ động đổi các currency nhỏ lẻ sang Divine Orb sớm.",
+    "Theo thông báo từ Grinding Gear Games, Thread difficulty trong league Covens of Umbra đã được giảm bớt đồng thời phần thưởng tăng lên, nên ưu tiên hoàn thành mechanic này trong map.",
+    "Bản 3.30 thay đổi cơ chế drop item cốt lõi: quái vật càng khó tiêu diệt sẽ rơi ra đồ càng tốt, do đó hãy roll Map có độ khó phù hợp với sức mạnh build.",
+    "Tận dụng tối đa 5 support gem liên kết với skill gem chính để đẩy sát thương lên mức tối đa.",
+    "Các mảnh Fragment như The Black Barya (2590.0c, tăng 81.2%) và Volatile Vaal Orb (1745.0c, tăng 64.47%) đang có giá trị cao, nên ưu tiên thanh khoản sang Divine Orb trên Trade."
   ],
   "sources": [
-    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
-    "https://maxroll.gg/poe/currency/incursion-farming-strategy"
+    "https://www.pathofexile.com/",
+    "https://www.pathofexile.com/game",
+    "https://www.path.org/",
+    "https://www.nyc.gov/assets/dhs/downloads/pdf/path-brochure.pdf",
+    "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page"
   ],
   "trustedSources": [
-    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
-    "https://maxroll.gg/poe/currency/incursion-farming-strategy"
+    "https://www.pathofexile.com/",
+    "https://www.pathofexile.com/game"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-12-04T11:18:39.441Z"
+  "model": "gemini-3.8-flash",
+  "updatedAt": "2026-12-05T03:50:49.664Z"
 }
