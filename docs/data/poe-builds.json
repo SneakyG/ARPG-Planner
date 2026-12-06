@@ -6,13 +6,12 @@
       "label": "3.30.0 Covens of Umbra",
       "patch": "3.30.0",
       "name": "Covens of Umbra",
-      "updatedAt": "2026-12-05T03:49:48.919Z",
+      "updatedAt": "2026-12-06T03:28:39.359Z",
       "builds": [],
-      "notes": "Các nguồn được cung cấp không chứa bất kỳ thông tin nào về trò chơi Path of Exile, phiên bản patch, hay các build League Starter (nguồn cung cấp thực tế nói về tổ chức y tế phi chính phủ PATH và chương trình hỗ trợ gia cư tạm thời Prevention Assistance and Temporary Housing của NYC DHS). Theo nguyên tắc không tự bịa đặt thông tin ngoài nguồn, không có build nào được ghi nhận.",
+      "notes": "Các nguồn được cung cấp thuộc về tổ chức phi lợi nhuận y tế toàn cầu PATH (path.org), hoàn toàn không chứa bất kỳ thông tin nào liên quan đến Path of Exile hay các league starter build cho bản cập nhật 3.30.0 Covens of Umbra.",
       "sources": [
         "https://www.path.org/",
-        "https://www.nyc.gov/assets/dhs/downloads/pdf/path-brochure.pdf",
-        "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page"
+        "https://www.path.org/where-we-work/americas/united-states/"
       ],
       "model": "gemini-3.8-flash"
     },
@@ -466,5 +465,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T03:49:48.919Z"
+  "updatedAt": "2026-12-06T03:28:39.359Z"
 }
