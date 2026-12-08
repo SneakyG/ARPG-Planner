@@ -1,32 +1,17 @@
 {
-  "name": "Covens of Umbra",
-  "patch": "3.30.0",
-  "start": "2026-11-13",
+  "name": "Covens",
+  "patch": "",
+  "start": "",
   "end": "",
-  "mechanics": [
-    {
-      "name": "Fates",
-      "desc": "Người chơi tiêu diệt các phù thủy covenite để phá vỡ nghi thức triệu hồi Queen, sau đó chọn Fate để cường hóa boss khu vực (tối đa 3 lần) nhằm gia tăng độ khó và nhận thêm phần thưởng theo combo icon."
-    },
-    {
-      "name": "Wickerman",
-      "desc": "Thu thập Viscera và các chiến lợi phẩm (trophies) từ boss được cường hóa để gắn vào 4 vị trí trên Wickerman giúp gia tăng sức mạnh cho nhân vật, đồng thời tích lũy Grim Fate để khiêu chiến các pinnacle boss và Nữ hoàng."
-    }
-  ],
-  "changes": [
-    "Loại bỏ hoàn toàn Scarabs khỏi game, thay thế bằng cơ chế Threads (có thể dùng tối đa 8 Threads trong Map Device để kích hoạt và biến đổi cơ chế league tương ứng).",
-    "Làm lại hoàn toàn hệ thống Shaped Region trên Atlas với 10 loại vùng tương ứng với các loại Thread, đồng thời Mirage được đưa vào core gameplay loop.",
-    "Các cơ chế league có thể cộng hưởng (synergy) với nhau khi xuất hiện liền kề (ví dụ: Strongbox cạnh Blight bị lây nhiễm, Mercenary cạnh Abyss xuất hiện thêm lính Abyss).",
-    "Thay đổi hệ thống rơi đồ: trang bị Magic và Rare có thể rớt theo bậc (tier) với số lượng socket/link và tier chỉ số cao hơn; Item Rarity giờ đây ảnh hưởng đến tỉ lệ rớt Currency từ boss.",
-    "Làm lại Harvest (không còn khu vực riêng mà xuất hiện dưới dạng Wild, Vivid, Primal Roots có thể craft như Strongbox); Atziri thay thế The Vaal Omnitect trong Temple of Atzoatl và rớt Soul Core.",
-    "Thêm kỹ năng mới Arcane Link, gem biến thể Fireball of Radiation, loại phôi Jewel mới Mycelium Core và 11 vật phẩm Unique mới."
-  ],
+  "mechanics": [],
+  "changes": [],
   "next": "",
   "sources": [
-    "https://www.pathofexile.com/forum/view-post/26881208",
-    "https://maxroll.gg/poe/news/3-30-covens-of-umbra-reveal-summary",
-    "https://senseos.gg/guides/path-of-exile/league-end/"
+    "https://epath.org/",
+    "https://www.path.org/",
+    "https://www.path.org/where-we-work/americas/united-states/",
+    "https://epath.org/careers/"
   ],
-  "model": "gemini-3.8-flash",
-  "updatedAt": "2026-12-04T11:16:39.662Z"
+  "model": "gemini-3.6-flash",
+  "updatedAt": "2026-12-08T07:51:46.420Z"
 }

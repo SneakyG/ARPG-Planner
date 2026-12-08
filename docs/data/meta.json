@@ -4,60 +4,60 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-08T04:26:05.477Z",
-      "info": "738 món",
-      "ms": 645
+      "at": "2026-12-08T07:51:33.640Z",
+      "info": "726 món",
+      "ms": 6558
     },
     "poe:season": {
-      "ok": false,
-      "at": "2026-12-07T03:50:39.809Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-08T07:51:46.421Z",
+      "info": "",
+      "ms": 12780
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-07T03:50:48.984Z",
+      "at": "2026-12-08T07:51:52.768Z",
       "info": "0 build",
-      "ms": 9175
+      "ms": 6347
     },
     "poe:farm": {
-      "ok": true,
-      "at": "2026-12-07T03:51:28.132Z",
-      "info": "",
-      "ms": 31146
+      "ok": false,
+      "at": "2026-12-08T07:56:02.706Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-07T03:51:36.137Z",
+      "at": "2026-12-08T07:56:10.711Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "tli:season": {
-      "ok": true,
-      "at": "2026-12-07T03:55:36.267Z",
-      "info": "",
-      "ms": 232125
+      "ok": false,
+      "at": "2026-12-08T07:56:34.068Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
-      "ok": false,
-      "at": "2026-12-07T03:59:45.125Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-08T07:57:02.398Z",
+      "info": "8 build",
+      "ms": 20329
     },
     "tli:farm": {
-      "ok": true,
-      "at": "2026-12-07T04:00:21.639Z",
-      "info": "",
-      "ms": 28512
+      "ok": false,
+      "at": "2026-12-08T08:01:12.994Z",
+      "error": "The operation was aborted due to timeout"
     },
     "tli:items": {
-      "ok": false,
-      "at": "2026-12-07T04:04:31.368Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-08T08:04:44.312Z",
+      "info": "0 món",
+      "ms": 203314
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-07T04:04:40.527Z",
+      "at": "2026-12-08T08:04:53.168Z",
       "info": "tạo 0, lỗi 0",
-      "ms": 0
+      "ms": 1
     },
     "poe:cleanup": {
       "ok": true,
@@ -66,7 +66,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-07T04:04:40.527Z",
+      "at": "2026-12-08T08:04:53.166Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -76,5 +76,5 @@
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-08T04:26:05.477Z"
+  "updatedAt": "2026-12-08T08:05:01.172Z"
 }

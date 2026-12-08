@@ -1,6 +1,22 @@
 {
-  "current": "3-30-0-covens-of-umbra",
+  "current": "covens",
   "seasons": [
+    {
+      "key": "covens",
+      "label": "Covens",
+      "patch": "",
+      "name": "Covens",
+      "updatedAt": "2026-12-08T07:51:52.767Z",
+      "builds": [],
+      "notes": "Các nguồn được cung cấp hoàn toàn không chứa thông tin liên quan đến game Path of Exile hay bất kỳ build League Starter nào.",
+      "sources": [
+        "https://epath.org/",
+        "https://www.path.org/",
+        "https://www.path.org/where-we-work/americas/united-states/",
+        "https://epath.org/careers/"
+      ],
+      "model": "gemini-3.6-flash"
+    },
     {
       "key": "3-30-0-covens-of-umbra",
       "label": "3.30.0 Covens of Umbra",
@@ -13,21 +29,6 @@
         "https://www.path.org/"
       ],
       "model": "gemini-3.6-flash"
-    },
-    {
-      "key": "covens",
-      "label": "Covens",
-      "patch": "",
-      "name": "Covens",
-      "updatedAt": "2026-12-03T21:47:38.352Z",
-      "builds": [],
-      "notes": "Các nguồn được cung cấp không chứa thông tin về Path of Exile, meta game, các build hoặc hướng dẫn chơi game. Do đó, không thể lập danh sách build cho mùa giải Path of Exile Covens dựa trên các nguồn này.",
-      "sources": [
-        "https://www.path.org/",
-        "https://www.path.org/where-we-work/americas/united-states/",
-        "https://pathihc.com/"
-      ],
-      "model": "gemini-3.1-flash-lite"
     },
     {
       "key": "3-30-covens-of-umbra",
@@ -464,5 +465,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T03:50:48.984Z"
+  "updatedAt": "2026-12-08T07:51:52.767Z"
 }
