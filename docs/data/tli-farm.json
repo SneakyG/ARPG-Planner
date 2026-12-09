@@ -3,56 +3,36 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Khởi đầu Mùa giải Tartarus trong Netherrealm",
-      "budget": "0 Flame Elementium",
-      "content": "Netherrealm",
-      "strategies": [
-        {
-          "name": "Săn Caged Beasts và dập tắt prison Riot",
-          "where": "Cơ chế mùa Tartarus trong Netherrealm: Bắt các Caged Beasts trên bảng (board) và đè bẹp cuộc bạo loạn (prison Riot) để nhận thưởng",
-          "setup": "Chưa có thông tin trong nguồn về Compass/Probe/Memory cụ thể",
-          "steps": [
-            "Tiến vào Netherrealm",
-            "Bắt các Caged Beasts trên bảng điều hướng Netherrealm",
-            "Tiêu diệt bạo loạn trong tù (prison Riot) để thu thập phần thưởng phong phú"
-          ],
-          "maps": [
-            {
-              "name": "Netherrealm",
-              "note": "Nơi diễn ra cơ chế bắt Caged Beasts và đánh bạo loạn prison Riot",
-              "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
-            }
-          ],
-          "trees": [],
-          "links": [
-            {
-              "title": "Torchlight: Infinite - The Tartarus Season",
-              "url": "https://torchlight.xd.com/"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Sức mạnh nhân vật đủ để hoàn thành các bản đồ Netherrealm và tiêu diệt prison Riot",
-          "risk": "Trung bình",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20d%E1%BA%ADp%20t%E1%BA%AFt%20prison%20Riot",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20S%C4%83n%20Caged%20Beasts%20v%C3%A0%20d%E1%BA%ADp%20t%E1%BA%AFt%20prison%20Riot%20farming%20setup"
-        }
-      ]
+      "title": "Giai đoạn khởi đầu",
+      "budget": "chưa có số liệu",
+      "content": "chưa có số liệu",
+      "strategies": []
+    },
+    {
+      "key": "mid",
+      "title": "Giai đoạn giữa",
+      "budget": "chưa có số liệu",
+      "content": "chưa có số liệu",
+      "strategies": []
+    },
+    {
+      "key": "end",
+      "title": "Giai đoạn cuối",
+      "budget": "chưa có số liệu",
+      "content": "chưa có số liệu",
+      "strategies": []
     }
   ],
   "tips": [
-    "Đăng nhập để nhận phần thưởng mùa giải: Legendary Drop Pactspirit Selection Pack giúp tối ưu hóa phần thưởng rơi",
-    "Sử dụng hero trait mới Youga - The Ultimate One cùng Clockwork Core để đi hunt các bản thể song song"
+    "Các tài liệu trong nguồn cung cấp không có thông tin chi tiết về mùa Tartarus, Netherrealm, Flame Elementium (FE) hay các thiết lập Compass/Probe/Memory để farm."
   ],
   "sources": [
-    "https://torchlight.xd.com/",
     "https://en.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/",
     "https://torchlightcurriculum.com/torchlight/"
   ],
-  "trustedSources": [
-    "https://torchlight.xd.com/"
-  ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-12-07T04:00:21.639Z"
+  "trustedSources": [],
+  "model": "gemini-3.8-flash",
+  "updatedAt": "2026-12-09T07:16:28.890Z"
 }

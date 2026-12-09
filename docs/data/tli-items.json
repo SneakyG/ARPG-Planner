@@ -2,12 +2,13 @@
   "kind": "ai",
   "season": "Torchlight: Infinite Tartarus Tartarus",
   "items": [],
-  "notes": "Các nguồn dữ liệu được cung cấp không chứa bất kỳ thông tin nào liên quan đến game Torchlight: Infinite hoặc các vật phẩm cần farm/bán.",
+  "notes": "Các nguồn được cung cấp không chứa thông tin về danh sách vật phẩm đáng farm/bán, giá cả Flame Elementium, hay dữ liệu về mùa Tartarus trong Torchlight: Infinite.",
   "sources": [
-    "http://www.chrisbergson.com/",
-    "https://www.smallslive.com/artists/1134-chris-bergson/",
-    "https://www.smallslive.com/events/34637-chris-bergson-quartet/"
+    "https://en.wikipedia.org/wiki/Torchlight",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/",
+    "https://torchlightcurriculum.com/torchlight/"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-12-08T08:04:44.312Z"
+  "model": "gemini-3.8-flash",
+  "updatedAt": "2026-12-09T07:17:59.846Z"
 }
