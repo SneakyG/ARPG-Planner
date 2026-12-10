@@ -3,36 +3,131 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn khởi đầu",
-      "budget": "chưa có số liệu",
-      "content": "chưa có số liệu",
-      "strategies": []
+      "title": "Giai đoạn Khởi đầu (0 vốn)",
+      "budget": "0 Flame Elementium",
+      "content": "Netherrealm cơ bản",
+      "strategies": [
+        {
+          "name": "Khám phá Tartarus Season Mechanic",
+          "where": "Netherrealm",
+          "setup": "Không cần Compass/Probe/Memory tốn kém",
+          "steps": [
+            "Vào Netherrealm",
+            "Capture Caged Beasts on the board",
+            "Crush the prison Riot for rich rewards"
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Trải nghiệm cơ chế mùa giải Tartarus",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [
+            {
+              "title": "Torchlight: Infinite - The Tartarus Season is available!",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build cơ bản khi mới đăng nhập nhận quà",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Kh%C3%A1m%20ph%C3%A1%20Tartarus%20Season%20Mechanic",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Kh%C3%A1m%20ph%C3%A1%20Tartarus%20Season%20Mechanic%20farming%20setup"
+        }
+      ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn giữa",
-      "budget": "chưa có số liệu",
-      "content": "chưa có số liệu",
-      "strategies": []
+      "title": "Giai đoạn Giữa game",
+      "budget": "Vốn ít",
+      "content": "Netherrealm nâng cao",
+      "strategies": [
+        {
+          "name": "Săn lùng phần thưởng Tartarus và nhận thưởng đăng nhập",
+          "where": "Netherrealm và sự kiện mùa giải",
+          "setup": "Log in to claim a Legendary Drop Pactspirit Selection Pack",
+          "steps": [
+            "Đăng nhập nhận Legendary Drop Pactspirit Selection Pack",
+            "Tiếp tục tham gia cơ chế Tartarus trong Netherrealm để kiếm tài nguyên"
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Nơi diễn ra cơ chế Tartarus",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [
+            {
+              "title": "Torchlight: Infinite - The Tartarus Season is available!",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build đã có trang bị cấp trung",
+          "risk": "Trung bình",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20S%C4%83n%20l%C3%B9ng%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20Tartarus%20v%C3%A0%20nh%E1%BA%ADn%20th%C6%B0%E1%BB%9Fng%20%C4%91%C4%83ng%20nh%E1%BA%ADp",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20S%C4%83n%20l%C3%B9ng%20ph%E1%BA%A7n%20th%C6%B0%E1%BB%9Fng%20Tartarus%20v%C3%A0%20nh%E1%BA%ADn%20th%C6%B0%E1%BB%9Fng%20%C4%91%C4%83ng%20nh%E1%BA%ADp%20farming%20setup"
+        }
+      ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn cuối",
-      "budget": "chưa có số liệu",
-      "content": "chưa có số liệu",
-      "strategies": []
+      "title": "Giai đoạn Endgame",
+      "budget": "Vốn cao",
+      "content": "Netherrealm endgame Tartarus",
+      "strategies": [
+        {
+          "name": "Farm Tartarus Riot & Caged Beasts cấp độ cao",
+          "where": "Netherrealm Tartarus endgame",
+          "setup": "Tối ưu hóa sát thương để xử lý prison Riot",
+          "steps": [
+            "Chạy các bản đồ Netherrealm cấp cao",
+            "Tập trung bắt Caged Beasts trên bảng",
+            "Tiêu diệt prison Riot để nhận phần thưởng giá trị cao"
+          ],
+          "maps": [
+            {
+              "name": "Netherrealm",
+              "note": "Khu vực endgame của cơ chế Tartarus",
+              "url": "https://torchlight.xd.com/",
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+            }
+          ],
+          "trees": [],
+          "links": [
+            {
+              "title": "Torchlight: Infinite - The Tartarus Season is available!",
+              "url": "https://torchlight.xd.com/"
+            }
+          ],
+          "profit": "chưa có số liệu",
+          "requires": "Build endgame hoàn chỉnh",
+          "risk": "Cao",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Farm%20Tartarus%20Riot%20%26%20Caged%20Beasts%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20cao",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20Tartarus%20Tartarus%20Farm%20Tartarus%20Riot%20%26%20Caged%20Beasts%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20cao%20farming%20setup"
+        }
+      ]
     }
   ],
   "tips": [
-    "Các tài liệu trong nguồn cung cấp không có thông tin chi tiết về mùa Tartarus, Netherrealm, Flame Elementium (FE) hay các thiết lập Compass/Probe/Memory để farm."
+    "Hãy đăng nhập để nhận Legendary Drop Pactspirit Selection Pack hỗ trợ cho hành trình farm.",
+    "Tận dụng tối đa cơ chế mùa giải Tartarus bằng cách capture Caged Beasts và crush prison Riot."
   ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Torchlight",
+    "https://torchlight.xd.com/",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://en.wikipedia.org/wiki/Torchlight",
+    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/"
   ],
-  "trustedSources": [],
-  "model": "gemini-3.8-flash",
-  "updatedAt": "2026-12-09T07:16:28.890Z"
+  "trustedSources": [
+    "https://torchlight.xd.com/"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-10T10:51:05.132Z"
 }
