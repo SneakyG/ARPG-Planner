@@ -1,24 +1,13 @@
 {
   "kind": "ai",
   "season": "Torchlight: Infinite Tartarus Tartarus",
-  "items": [
-    {
-      "name": "Legendary Drop Pactspirit Selection Pack",
-      "category": "Legendary",
-      "price": "",
-      "trend": "unknown",
-      "source": "https://torchlight.xd.com/",
-      "where": "Mùa Tartarus",
-      "why": "Nhận được khi đăng nhập để claim phần thưởng mùa giải."
-    }
-  ],
-  "notes": "Các nguồn cung cấp chỉ đề cập đến thông tin tổng quan về mùa Tartarus và gói quà đăng nhập Legend Drop Pactspirit Selection Pack, không liệt kê chi tiết 10-25 vật phẩm farm/bán kèm giá FE cụ thể.",
+  "items": [],
+  "notes": "Các nguồn được cung cấp không chứa thông tin chi tiết về mùa Tartarus cũng như danh sách các vật phẩm, giá cả, hoặc địa điểm farm trong Torchlight: Infinite.",
   "sources": [
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://en.wikipedia.org/wiki/Torchlight",
-    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/",
-    "https://torchlight.xd.com/"
+    "https://torchlightcurriculum.com/torchlight/",
+    "https://store.steampowered.com/app/1974050/Torchlight_Infinite/"
   ],
-  "model": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-10T10:51:17.721Z"
+  "model": "gemini-3.6-flash",
+  "updatedAt": "2026-12-11T11:53:38.550Z"
 }

@@ -4,63 +4,62 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-11T05:54:55.942Z",
-      "info": "706 món",
-      "ms": 671
+      "at": "2026-12-11T11:46:39.390Z",
+      "info": "651 món",
+      "ms": 524
     },
     "poe:season": {
       "ok": true,
-      "at": "2026-12-10T10:46:49.677Z",
+      "at": "2026-12-11T11:46:55.951Z",
       "info": "",
-      "ms": 10383
+      "ms": 16561
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-10T10:46:56.297Z",
+      "at": "2026-12-11T11:47:24.272Z",
       "info": "0 build",
-      "ms": 6620
+      "ms": 28321
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-10T10:47:35.595Z",
+      "at": "2026-12-11T11:48:22.743Z",
       "info": "",
-      "ms": 31293
+      "ms": 50467
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-10T10:47:43.600Z",
+      "at": "2026-12-11T11:48:30.747Z",
       "info": "tạo 0, lỗi 0",
-      "ms": 0
+      "ms": 1
     },
     "tli:season": {
-      "ok": true,
-      "at": "2026-12-10T10:49:56.163Z",
-      "info": "",
-      "ms": 124561
+      "ok": false,
+      "at": "2026-12-11T11:52:25.277Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-10T10:50:30.499Z",
-      "info": "9 build",
-      "ms": 26332
+      "at": "2026-12-11T11:52:57.622Z",
+      "info": "10 build",
+      "ms": 24341
     },
     "tli:farm": {
       "ok": true,
-      "at": "2026-12-10T10:51:05.132Z",
+      "at": "2026-12-11T11:53:23.196Z",
       "info": "",
-      "ms": 26629
+      "ms": 17570
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-10T10:51:17.721Z",
-      "info": "1 món",
-      "ms": 4586
+      "at": "2026-12-11T11:53:38.551Z",
+      "info": "0 món",
+      "ms": 7351
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-10T10:55:20.848Z",
-      "info": "tạo 4, lỗi 1 (tartarus-tartarus-frost-spike: Không model Gemini nào trả lời được → gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.1-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
-      "ms": 234048
+      "at": "2026-12-11T11:55:37.853Z",
+      "info": "tạo 3, lỗi 0",
+      "ms": 110367
     },
     "poe:cleanup": {
       "ok": true,
@@ -69,7 +68,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-10T10:51:26.800Z",
+      "at": "2026-12-11T11:53:47.486Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -79,5 +78,5 @@
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-11T05:54:55.942Z"
+  "updatedAt": "2026-12-11T11:55:45.860Z"
 }
