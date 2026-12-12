@@ -1,264 +1,270 @@
 {
-  "season": "Path of Exile Covens",
+  "season": "Path of Exile 3.30 Covens of Umbra",
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Khởi đầu (Starter)",
-      "budget": "0 vốn",
-      "content": "Early Map items / Map cấp thấp",
+      "title": "Khởi đầu mùa giải (League Start & Atlas Progression)",
+      "budget": "0 Divine Orb",
+      "content": "Mọi khu vực trong cốt truyện và Map sơ cấp (White đến Yellow Maps)",
       "strategies": [
         {
-          "name": "Farm cơ chế Covens of Umbra ở cấp độ khởi đầu",
-          "where": "Cơ chế league Covens of Umbra trong các Map items cấp thấp",
-          "setup": "Cộng điểm khởi đầu trên Atlas Tree để hỗ trợ cơ chế league Covens of Umbra",
+          "name": "Farm cơ chế Covens of Umbra (Rites, Fate Cards & Viscera)",
+          "where": "Gặp các nghi thức Rite of the Covens xuất hiện tự nhiên trong mỗi khu vực (tối đa 5 nghi thức mỗi map)",
+          "setup": "Không cần vốn hay Scarab. Tự động xuất hiện trong mọi khu vực",
           "steps": [
-            "Mở các Map items cơ bản khi hoàn thành cốt truyện",
-            "Tương tác với cơ chế Covens of Umbra để nhận phần thưởng league đã được tăng cường",
-            "Thu thập currency cơ bản và tích lũy Chaos Orb để quy đổi sang Divine Orb (tỷ giá 253.6c/Divine)"
+            "Tìm và phá vỡ tất cả các nghi thức Rite trong zone bằng cách tiêu diệt toàn bộ Queen's servants.",
+            "Thu thập các Fate Card nhận được sau khi phá vỡ Rite.",
+            "Tiến tới Boss Map đang bị phong ấn bởi Umbral energy, chọn tối đa 3 Fate Card để giải phóng và cường hóa boss.",
+            "Ghép combo Fate Card cùng loại biểu tượng thưởng (combo 3 card nhận Exceptional gem, 2 card nhận Dreadmaidens' Sacrament flask, hoặc tăng cực lớn item rarity) hoặc dùng 2 lá cùng tên để nhân 3 phần thưởng của lá thứ nhất.",
+            "Tiêu diệt boss đã cường hóa để nhặt Viscera, mang Viscera về cho The Wickerman để nhận sức mạnh và mở đường tiến tới boss The Coven Queen."
           ],
           "maps": [
             {
-              "name": "Map items cơ bản",
-              "note": "Khu vực end-game được tạo ngẫu nhiên, giúp farm an toàn với 0 vốn",
+              "name": "Mọi Map và Zone cốt truyện",
+              "note": "Cơ chế xuất hiện tối thiểu 1 nghi thức ở mỗi zone và tăng dần lên tối đa 5 nghi thức theo tiến trình game",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20items%20c%C6%A1%20b%E1%BA%A3n"
+              "lookup": "https://www.poewiki.net/index.php?search=M%E1%BB%8Di%20Map%20v%C3%A0%20Zone%20c%E1%BB%91t%20truy%E1%BB%87n"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree khởi đầu",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "Strategy Planner",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Thông tin điều chỉnh độ khó và phần thưởng Covens of Umbra",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
+              "title": "Covens of Umbra Farming Guide for Path of Exile 3.30 Covens of Umbra | Maxroll.gg",
+              "url": "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build starter cơ bản, đủ khả năng clear Map cấp thấp an toàn",
-          "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20%E1%BB%9F%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20kh%E1%BB%9Fi%20%C4%91%E1%BA%A7u",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20%E1%BB%9F%20c%E1%BA%A5p%20%C4%91%E1%BB%99%20kh%E1%BB%9Fi%20%C4%91%E1%BA%A7u%20atlas%20tree%20Covens"
+          "requires": "Build starter bất kỳ có khả năng dọn quái nghi thức và sống sót trước boss được buff thuộc tính nguy hiểm",
+          "risk": "Trung bình",
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20(Rites%2C%20Fate%20Cards%20%26%20Viscera)",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C6%A1%20ch%E1%BA%BF%20Covens%20of%20Umbra%20(Rites%2C%20Fate%20Cards%20%26%20Viscera)%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Săn Core Item Drops từ quái vật thường trong Map",
-          "where": "Khu vực Map items cơ bản nhằm tận dụng cơ chế rơi đồ mới của bản 3.30",
-          "setup": "Sử dụng Atlas Tree tập trung vào tăng mật độ quái vật và tỉ lệ hoàn thành Map",
+          "name": "Khởi đầu Atlas trung tâm với Unwavering Vision và Secondary Mechanics",
+          "where": "Bắt đầu mở khóa Atlas Passive Tree mới từ vị trí chính giữa",
+          "setup": "Keystone Unwavering Vision, cộng điểm bảo đảm xuất hiện Secondary Mechanics (Strongbox, Essence, Shrine, Mercenary...)",
           "steps": [
-            "Chạy các Map items có sẵn không cần đầu tư Scarab đắt đỏ",
-            "Tập trung tiêu diệt các nhóm quái vật để tối ưu hóa cơ chế tạo item và currency ở 3.30",
-            "Bán currency lẻ và Stacked Deck (khoảng 6.7c/thẻ) qua hệ thống Trade để gom Divine Orb"
+            "Bắt đầu cộng điểm từ trung tâm của cây Atlas Passive mới (tổng cộng 150 điểm thay vì 132 điểm).",
+            "Cộng các điểm lan ra ngoài để tăng tỉ lệ xuất hiện Secondary Mechanics (cơ chế không đi kèm Threads như Ore Deposit, Strongbox, Mercenary, Rogue Exile, Essence, Shrine...). Dồn đủ điểm để bảo đảm 100% xuất hiện ít nhất 1 cơ chế trong map.",
+            "Kích hoạt Keystone Unwavering Vision để nhận 2 Threads miễn phí cho map (chỉ cho phép áp dụng 1 loại Thread) và chuyển hóa 75% Threads nhặt được thành vàng (gold).",
+            "Tận dụng các multi-choice node như Unthreaded để định hướng loại Threads rơi theo mong muốn."
           ],
           "maps": [
             {
-              "name": "Map items cơ bản",
-              "note": "Nơi quái vật có các thuộc tính ma thuật ngẫu nhiên, bảo vệ kho báu",
+              "name": "Mọi Map theo tiến trình Atlas",
+              "note": "Tập trung hoàn thành mục tiêu bản đồ và Maven's Invitations để lấy thêm các điểm Atlas Passive mới",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20items%20c%C6%A1%20b%E1%BA%A3n"
+              "lookup": "https://www.poewiki.net/index.php?search=M%E1%BB%8Di%20Map%20theo%20ti%E1%BA%BFn%20tr%C3%ACnh%20Atlas"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree cơ bản",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "New 3.30 Atlas Passive Tree Planner",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Cải tiến Core Item Drops trong bản 3.30",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+              "title": "New 3.30 Atlas Passive Tree - POE Maxroll.gg",
+              "url": "https://maxroll.gg/poe/news/new-3-30-atlas-passive-tree"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build có tốc độ di chuyển và dọn quái ổn định",
+          "requires": "Build League Starter cơ bản",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20Core%20Item%20Drops%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20th%C6%B0%E1%BB%9Dng%20trong%20Map",
-          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20Core%20Item%20Drops%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20th%C6%B0%E1%BB%9Dng%20trong%20Map%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Kh%E1%BB%9Fi%20%C4%91%E1%BA%A7u%20Atlas%20trung%20t%C3%A2m%20v%E1%BB%9Bi%20Unwavering%20Vision%20v%C3%A0%20Secondary%20Mechanics",
+          "treeSearch": "https://www.youtube.com/results?search_query=Kh%E1%BB%9Fi%20%C4%91%E1%BA%A7u%20Atlas%20trung%20t%C3%A2m%20v%E1%BB%9Bi%20Unwavering%20Vision%20v%C3%A0%20Secondary%20Mechanics%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Tăng tốc (Midgame)",
-      "budget": "Trung bình (khoảng 1 - vài Divine Orb)",
-      "content": "Mid-tier Map items / Map đã roll mod",
+      "title": "Giai đoạn tích lũy Currency & Mở rộng (Midgame Farming)",
+      "budget": "Average (Trung bình)",
+      "content": "Tier 16 Jungle Valley Map",
       "strategies": [
         {
-          "name": "Khai thác Covens of Umbra nâng cao sau cập nhật Thread Difficulty",
-          "where": "Cơ chế Covens of Umbra trong các Map items cấp trung",
-          "setup": "Điểm Atlas Tree chuyên sâu cho Covens of Umbra để tận dụng Thread difficulty giảm và phần thưởng tăng",
+          "name": "Ultimatum Inscribed Currency & Duplication Farm",
+          "where": "Cơ chế Ultimatum trong Tier 16 Jungle Valley Map kết hợp Searing Exarch Influence",
+          "setup": "4 đến 6 Ultimatum Threads, Keystone Unwavering Vision (nếu dùng dưới 10 Threads để nhận thêm 2 Threads miễn phí). Điểm Atlas: Bound for Utzaal, Trialmaster's Boon: Present, Prove Yourself Worthy, Controlled Chaos: Protect the Altar",
           "steps": [
-            "Roll mod cho Map items để gia tăng độ khó và phần thưởng tương ứng",
-            "Vượt qua các thử thách Thread difficulty trong Covens of Umbra",
-            "Thu hoạch các phần thưởng currency trực tiếp hoặc Divination Card có giá trị"
+            "Mở Tier 16 Jungle Valley Map (chạy 6 modifiers hoặc scoured để giảm độ khó).",
+            "Đi theo layout thẳng của Jungle Valley để tìm gặp cơ chế Ultimatum, đồng thời tiêu diệt Mercenaries và thu thập lost shipments trên đường.",
+            "Kiểm tra phần thưởng ở vòng đầu tiên: nếu phần thưởng là Catalyst hoặc Inscribed Ultimatum thì hoàn thành toàn bộ Ultimatum. Nếu ra loại thưởng khác, lập tức rời map sang map mới để săn Thread modifier 'All rewards offered by the Ultimatum Encounter are Inscribed Ultimatums/Catalysts'.",
+            "Chọn các modifier Ultimatum dễ thở (như Hinder khi dùng Flask, quái 50% Block, quái kháng Slow/Stun, Blades...). Luôn chọn Double Down khi xuất hiện ở round 7 hoặc 8.",
+            "Tận dụng Bound for Utzaal và Trialmaster's Boon: Present để biến Catalyst thành Inscribed Ultimatum chứa Divine Orb; kết hợp Prove Yourself Worthy với 40% tỉ lệ nhân đôi toàn bộ phần thưởng rơi ra."
           ],
           "maps": [
             {
-              "name": "Mid-tier Map items",
-              "note": "Map có mod làm tăng thử thách và phần thưởng",
+              "name": "Jungle Valley Map (Tier 16)",
+              "note": "Map nhỏ với layout tuyến tính thẳng hàng, cực kỳ nhanh chóng để tìm Ultimatum, Mercenary và lost shipments",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Mid-tier%20Map%20items"
+              "lookup": "https://www.poewiki.net/index.php?search=Jungle%20Valley%20Map%20(Tier%2016)"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree tối ưu Covens of Umbra",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "Ultimatum Atlas Tree",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Chi tiết thay đổi Thread Difficulty và League Mechanic",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
+              "title": "Ultimatum Farming for Path of Exile 3.30 Covens of Umbra | Maxroll.gg",
+              "url": "https://maxroll.gg/poe/currency/ultimatum-farming"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "DPS tốt, khả năng chống chịu đủ để xử lý Thread difficulty",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Khai%20th%C3%A1c%20Covens%20of%20Umbra%20n%C3%A2ng%20cao%20sau%20c%E1%BA%ADp%20nh%E1%BA%ADt%20Thread%20Difficulty",
-          "treeSearch": "https://www.youtube.com/results?search_query=Khai%20th%C3%A1c%20Covens%20of%20Umbra%20n%C3%A2ng%20cao%20sau%20c%E1%BA%ADp%20nh%E1%BA%ADt%20Thread%20Difficulty%20atlas%20tree%20Covens"
+          "requires": "Build chuyên dụng cho Ultimatum có độ chống chịu cực cao (như Righteous Fire kết hợp Cast when Stunned Support)",
+          "risk": "Cao",
+          "lookup": "https://www.poewiki.net/index.php?search=Ultimatum%20Inscribed%20Currency%20%26%20Duplication%20Farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Ultimatum%20Inscribed%20Currency%20%26%20Duplication%20Farm%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Farm quái vật khó hơn để kích hoạt Core Item Drops",
-          "where": "Map items được gia tăng độ khó bằng mod",
-          "setup": "Đầu tư điểm Atlas Tree nhằm nâng cao độ khó của quái vật trong Map theo định hướng 3.30",
+          "name": "Tối ưu hóa Ultimatum với Mirage Duplication & Trialmaster",
+          "where": "Khu vực ảo ảnh Mirage và Boss Trialmaster trong Ultimatum",
+          "setup": "Phân bổ Mirage Chance trên Atlas Tree, điểm Ancient Machinations và các điểm Settlers/Mercenaries bổ trợ",
           "steps": [
-            "Chế tạo các Map items với các mod gia tăng độ khó đáng kể cho quái vật",
-            "Tiêu diệt các quái vật khó hơn để tận dụng cơ chế rơi đồ tốt hơn theo thiết kế của bản 3.30",
-            "Đổi các nguyên liệu quý và currency thu thập được qua sàn Bulk Item Exchange thành Divine Orb"
+            "Chạy map với các mốc Threads (ngưỡng tối ưu là 6 Threads, hoặc nâng lên 8 - 10 Threads khi build đủ khỏe).",
+            "Khi kích hoạt được cơ chế Mirage trong map, chỉ bước vào khu vực Mirage nếu Ultimatum ở map chính xuất hiện phần thưởng Catalyst hoặc Inscribed Ultimatum (do Mirage kế thừa 100% Thread modifier từ map chính).",
+            "Nếu xuất hiện Thread modifier dẫn tới Trialmaster hoặc Ancient Machinations kích hoạt, hạ gục boss để thu thập Dextral Catalyst và Sinistral Catalyst có giá trị cao.",
+            "Nhặt các Inscribed Ultimatum thưởng Divine Orb hoặc các vật phẩm Tier 0 (như Mageblood, Headhunter, Mirror of Kalandra) để bán hoặc tự hoàn thành."
           ],
           "maps": [
             {
-              "name": "Map items cấp trung",
-              "note": "Độ khó quái vật vừa đủ để farm ổn định mà không tốn quá nhiều cổng vào",
+              "name": "Jungle Valley Map (Tier 16)",
+              "note": "Dễ dàng kích hoạt và kiểm soát Mirage cùng các tương tác Ultimatum",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Map%20items%20c%E1%BA%A5p%20trung"
+              "lookup": "https://www.poewiki.net/index.php?search=Jungle%20Valley%20Map%20(Tier%2016)"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree tăng độ khó quái vật",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "Ultimatum Atlas Tree",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Cải tiến Core Item Drops",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
-            },
-            {
-              "title": "Giao dịch qua Bulk Item Exchange",
-              "url": "https://www.pathofexile.com/trade/exchange"
+              "title": "Ultimatum Farming for Path of Exile 3.30 Covens of Umbra | Maxroll.gg",
+              "url": "https://maxroll.gg/poe/currency/ultimatum-farming"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build có DPS vững vàng và hồi phục tốt",
-          "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3%20h%C6%A1n%20%C4%91%E1%BB%83%20k%C3%ADch%20ho%E1%BA%A1t%20Core%20Item%20Drops",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3%20h%C6%A1n%20%C4%91%E1%BB%83%20k%C3%ADch%20ho%E1%BA%A1t%20Core%20Item%20Drops%20atlas%20tree%20Covens"
+          "requires": "Build tanky dọn wave tốt, khả năng chịu đòn liên tục trong vòng tròn hẹp (Cast when Stunned)",
+          "risk": "Cao",
+          "lookup": "https://www.poewiki.net/index.php?search=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20Ultimatum%20v%E1%BB%9Bi%20Mirage%20Duplication%20%26%20Trialmaster",
+          "treeSearch": "https://www.youtube.com/results?search_query=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20Ultimatum%20v%E1%BB%9Bi%20Mirage%20Duplication%20%26%20Trialmaster%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Tối thượng (Endgame)",
-      "budget": "Lớn (nhiều Divine Orb)",
-      "content": "High-tier Endgame Map items / Vùng end-game tối đa độ khó",
+      "title": "Endgame Siêu Đầu Tư (Juiced T16 Farming)",
+      "budget": "High (Cao)",
+      "content": "Tier 16 Dunes Map có Originator Influence",
       "strategies": [
         {
-          "name": "Farm các cơ chế Endgame hiệu suất cao (High-performing mechanics)",
-          "where": "Các cơ chế Endgame Map hàng đầu có khoảng cách drop item vượt trội",
-          "setup": "Cấu hình toàn bộ Atlas Tree vào các cơ chế league endgame có hiệu suất rơi đồ cao nhất",
+          "name": "Rare Monster Stacking (Legion + Bestiary + Abyss)",
+          "where": "Tier 16 Dunes Map có Originator Influence, tối đa hóa số lượng quái hiếm với hệ thống Threads",
+          "setup": "Roll Tier 16 Dunes Map có Originator Influence tối thiểu 70%+ More Currency và Rarity cao; dùng Maven's Chisel of Procurement hoặc Maven's Chisel of Avarice. Dùng 8 Legion Threads, 8 Bestiary Threads và Abyss Threads. Atlas: Beasts of Prey, Anomie, Celestial Presence: Player, Eldritch Gaze, The Shadow of Hunger",
           "steps": [
-            "Chọn lọc và đầu tư mod tối đa cho các Map items cấp cao",
-            "Khai thác các cơ chế endgame đang có hiệu suất drop vượt trội theo quan sát từ GGG",
-            "Thu thập Divine Orb trực tiếp cùng các vật phẩm giá trị cao như Valdo's Puzzle Box, Voidborn Reliquary Key, Fracturing Orb"
+            "Dọn sạch toàn bộ quái trong Dunes Map nhưng KHÔNG kích hoạt bất kỳ Legion encounter nào.",
+            "Săn lùng và kích hoạt toàn bộ bàn thờ Eater of Worlds trong map nhằm mục đích tìm bàn thờ 'Currency Duplication' (được hỗ trợ bởi The Shadow of Hunger và gia tăng 50% giá trị nhờ Eldritch Gaze, bảo đảm có tùy chọn người chơi từ Celestial Presence: Player).",
+            "Sau khi đã kích hoạt hết altars, quay trở lại giải phóng toàn bộ các Legion encounters (với 8 Legion Threads bảo đảm tối thiểu 4 Legion mỗi map, có thể phá vỡ Stasis nhiều lần để nhân bội độ khó và phần thưởng).",
+            "Tiêu diệt các Bestiary Beasts (nhờ 8 Bestiary Threads đảm bảo 4 Red Beasts; điểm Beasts of Prey tăng liên tục số lượng Beast tiếp theo cho mỗi con bị hạ gục).",
+            "Kích hoạt Abyss đè lên vị trí giết Beasts để tận dụng cơ chế hồi sinh Beast, cho phép giết thêm lần nữa để nhặt thêm loot và bắt lại vào Menagerie."
           ],
           "maps": [
             {
-              "name": "Endgame Map items",
-              "note": "Khu vực end-game tối thượng với mod nguy hiểm nhưng phần thưởng tối đa",
+              "name": "Dunes Map (Tier 16)",
+              "note": "Layout cực kỳ rộng rãi và thoáng đãng, là map tốt nhất cho cả cơ chế Legion và Abyss bung tỏa tối đa quái hiếm",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Endgame%20Map%20items"
+              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map%20(Tier%2016)"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree Endgame tối ưu",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "Rare Monster Stacking Strategy Atlas Tree",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Kế hoạch xử lý chênh lệch phần thưởng Endgame",
-              "url": "https://www.pathofexile.com/forum/view-thread/4015729"
+              "title": "Rare Monster Stacking Strategy for Path of Exile 3.30 Covens of Umbra | Maxroll.gg",
+              "url": "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build endgame hoàn chỉnh, DPS cao và khả năng sống sót tối đa",
+          "requires": "Build mapping cực mạnh với tốc độ dọn quái (clear speed) vượt trội và sát thương đơn mục tiêu (single target) tốt. Khuyến nghị trang bị Headhunter",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20c%C3%A1c%20c%C6%A1%20ch%E1%BA%BF%20Endgame%20hi%E1%BB%87u%20su%E1%BA%A5t%20cao%20(High-performing%20mechanics)",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20c%C3%A1c%20c%C6%A1%20ch%E1%BA%BF%20Endgame%20hi%E1%BB%87u%20su%E1%BA%A5t%20cao%20(High-performing%20mechanics)%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Rare%20Monster%20Stacking%20(Legion%20%2B%20Bestiary%20%2B%20Abyss)",
+          "treeSearch": "https://www.youtube.com/results?search_query=Rare%20Monster%20Stacking%20(Legion%20%2B%20Bestiary%20%2B%20Abyss)%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Săn tìm Core Item Drops và Currency tối thượng từ quái vật khó nhất",
-          "where": "Endgame Map items với các mod gia tăng tối đa độ khó của quái vật",
-          "setup": "Atlas Tree tối ưu hóa việc giết quái vật khó nhất để tối đa hóa rơi currency và item theo cơ chế 3.30",
+          "name": "Tertiary Synergy Juicing (Viridian Wildwood & Delirium Rares)",
+          "where": "Cơ chế Delirium và Viridian Wildwood xuất hiện bổ trợ trong T16 Dunes Map",
+          "setup": "Cộng điểm xác suất xuất hiện Viridian Wildwood và Delirium trên Atlas Tree; kết hợp Anomie (thêm 1 modifier cho quái Rare) và Thread modifier tăng cường",
           "steps": [
-            "Tối ưu hóa các mod trên Map items để tạo ra những quái vật mạnh nhất",
-            "Clear triệt để các khu vực end-game để nhận currency giá trị cao theo cơ chế 3.30",
-            "Sử dụng thị trường Trade chính thức để bán Divination Card hiếm và mua trực tiếp Divine Orb hoặc Mirror Shard"
+            "Ngay khi bước vào map, nếu phát hiện cơ chế phụ cấp 3 (tertiary mechanics) xuất hiện như Viridian Wildwood hoặc Mirror of Delirium, hãy dọn Wildwood hoặc bật Mirror of Delirium ngay từ đầu map.",
+            "Tận dụng Wildwood Wisps để cường hóa toàn bộ Red và Yellow Beasts trong map theo Thread modifier.",
+            "Khai thác điểm Anomie để ép toàn bộ quái Rare nhận thêm 1 modifier, gia tăng độ nguy hiểm nhưng nhân mạnh số lượng loot rơi ra.",
+            "Thu thập lượng lớn raw currency rơi trực tiếp sau khi được nhân đôi từ Altar và các tầng lớp modifier của quái Rare."
           ],
           "maps": [
             {
-              "name": "Endgame Map items cực đại độ khó",
-              "note": "Nơi quái vật có độ khó cao nhất nhằm kích hoạt cơ chế core drop tốt nhất",
+              "name": "Dunes Map (Tier 16)",
+              "note": "Địa hình mở giúp gom Wisp và duy trì sương mù Delirium đi khắp map vô cùng dễ dàng",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Endgame%20Map%20items%20c%E1%BB%B1c%20%C4%91%E1%BA%A1i%20%C4%91%E1%BB%99%20kh%C3%B3"
+              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map%20(Tier%2016)"
             }
           ],
           "trees": [
             {
-              "title": "Atlas Tree Endgame độ khó cao",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "title": "Rare Monster Stacking Strategy Atlas Tree",
+              "url": "https://maxroll.gg/poe/farming-strategy-planner/"
             }
           ],
           "links": [
             {
-              "title": "Thị trường Trade chính thức",
-              "url": "https://www.pathofexile.com/trade"
-            },
-            {
-              "title": "Cải tiến Core Item Drops",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+              "title": "Rare Monster Stacking Strategy for Path of Exile 3.30 Covens of Umbra | Maxroll.gg",
+              "url": "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Build cực mạnh, trang bị hoàn thiện để đối đầu quái vật nguy hiểm nhất",
+          "requires": "Aspirational endgame build, chịu được quái Rare nhiều thuộc tính chồng chéo và được cường hóa bởi Wisps/Delirium (Headhunter gần như bắt buộc)",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=S%C4%83n%20t%C3%ACm%20Core%20Item%20Drops%20v%C3%A0%20Currency%20t%E1%BB%91i%20th%C6%B0%E1%BB%A3ng%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3%20nh%E1%BA%A5t",
-          "treeSearch": "https://www.youtube.com/results?search_query=S%C4%83n%20t%C3%ACm%20Core%20Item%20Drops%20v%C3%A0%20Currency%20t%E1%BB%91i%20th%C6%B0%E1%BB%A3ng%20t%E1%BB%AB%20qu%C3%A1i%20v%E1%BA%ADt%20kh%C3%B3%20nh%E1%BA%A5t%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Tertiary%20Synergy%20Juicing%20(Viridian%20Wildwood%20%26%20Delirium%20Rares)",
+          "treeSearch": "https://www.youtube.com/results?search_query=Tertiary%20Synergy%20Juicing%20(Viridian%20Wildwood%20%26%20Delirium%20Rares)%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     }
   ],
   "tips": [
-    "Theo dõi kỹ các thay đổi của bản vá 3.30 về Core Item Drops vì GGG liên tục điều chỉnh cách thức rơi currency từ quái vật khó.",
-    "Tận dụng đợt giảm Thread difficulty trong Covens of Umbra để farm an toàn hơn mà vẫn nhận được lượng phần thưởng đã được tăng cường.",
-    "Thường xuyên theo dõi tỷ giá Divine Orb (đạt mốc ~253.6c) trên thị trường để quy đổi Chaos Orb và các currency phụ nhanh chóng qua Bulk Item Exchange."
+    "Cây Atlas Passive mới trong bản 3.30 có 150 điểm, mở rộng bằng cách hoàn thành các boss endgame và Maven's Invitations.",
+    "Cây Atlas 3.30 bắt đầu từ trung tâm. Bạn phải nâng qua các nhánh Secondary Mechanics (cơ chế không dùng Threads) để vươn ra các cụm bên ngoài; dồn đủ điểm sẽ bảo đảm 100% ra ít nhất 1 cơ chế phụ trong map.",
+    "Keystone Unwavering Vision rất mạnh ở giai đoạn đầu và midgame: cấp 2 Threads miễn phí mỗi map (chỉ dùng được 1 loại Thread) và đổi 75% Threads nhặt được thành gold.",
+    "Khi farm Ultimatum, nếu vòng 1 không cho Catalyst hoặc Inscribed Ultimatum thì nên bỏ map ngay lập tức để tiết kiệm thời gian săn mod Thread đặc biệt.",
+    "Trong Rare Monster Stacking, luôn hoàn thành bàn thờ Eater of Worlds trước khi mở Legion để tối ưu hóa xác suất nhận bàn thờ nhân đôi Currency (Currency Duplication) nhờ Eldritch Gaze.",
+    "Với cơ chế Covens of Umbra, ghép đôi 2 lá Fate Card giống nhau sẽ triệt tiêu lá thứ hai nhưng nhân 3 toàn bộ phần thưởng của lá thứ nhất."
   ],
   "sources": [
-    "https://www.pathofexile.com/",
-    "https://www.pathofexile.com/game",
-    "https://www.path.org/",
-    "https://www.path.org/where-we-work/americas/united-states/"
+    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
+    "https://maxroll.gg/poe/news/new-3-30-atlas-passive-tree",
+    "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy",
+    "https://maxroll.gg/poe/currency/ultimatum-farming"
   ],
   "trustedSources": [
-    "https://www.pathofexile.com/",
-    "https://www.pathofexile.com/game"
+    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
+    "https://maxroll.gg/poe/news/new-3-30-atlas-passive-tree",
+    "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy",
+    "https://maxroll.gg/poe/currency/ultimatum-farming"
   ],
   "model": "gemini-3.8-flash",
-  "updatedAt": "2026-12-11T11:48:22.742Z"
+  "updatedAt": "2026-12-12T12:00:50.419Z"
 }

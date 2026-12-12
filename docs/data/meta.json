@@ -4,62 +4,63 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-11T23:37:13.543Z",
-      "info": "707 món",
-      "ms": 1002
+      "at": "2026-12-12T11:57:52.750Z",
+      "info": "644 món",
+      "ms": 1980
     },
     "poe:season": {
       "ok": true,
-      "at": "2026-12-11T11:46:55.951Z",
+      "at": "2026-12-12T11:58:25.878Z",
       "info": "",
-      "ms": 16561
+      "ms": 33128
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-11T11:47:24.272Z",
-      "info": "0 build",
-      "ms": 28321
+      "at": "2026-12-12T11:59:13.642Z",
+      "info": "10 build",
+      "ms": 47763
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-11T11:48:22.743Z",
+      "at": "2026-12-12T12:00:50.419Z",
       "info": "",
-      "ms": 50467
+      "ms": 88773
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-11T11:48:30.747Z",
-      "info": "tạo 0, lỗi 0",
-      "ms": 1
+      "at": "2026-12-12T12:05:32.788Z",
+      "info": "tạo 4, lỗi 1 (3-30-covens-of-umbra-righteous-fire: Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json).)",
+      "ms": 274364
     },
     "tli:season": {
-      "ok": false,
-      "at": "2026-12-11T11:52:25.277Z",
-      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
+      "ok": true,
+      "at": "2026-12-12T12:06:46.063Z",
+      "info": "",
+      "ms": 65269
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-11T11:52:57.622Z",
+      "at": "2026-12-12T12:08:06.128Z",
       "info": "10 build",
-      "ms": 24341
+      "ms": 72061
     },
     "tli:farm": {
       "ok": true,
-      "at": "2026-12-11T11:53:23.196Z",
+      "at": "2026-12-12T12:09:08.079Z",
       "info": "",
-      "ms": 17570
+      "ms": 53947
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-11T11:53:38.551Z",
+      "at": "2026-12-12T12:09:26.991Z",
       "info": "0 món",
-      "ms": 7351
+      "ms": 10908
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-11T11:55:37.853Z",
-      "info": "tạo 3, lỗi 0",
-      "ms": 110367
+      "at": "2026-12-12T12:10:48.541Z",
+      "info": "tạo 1, lỗi 0",
+      "ms": 72482
     },
     "poe:cleanup": {
       "ok": true,
@@ -68,7 +69,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-11T11:53:47.486Z",
+      "at": "2026-12-12T12:09:36.059Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -78,5 +79,5 @@
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-11T23:37:13.544Z"
+  "updatedAt": "2026-12-12T12:10:56.542Z"
 }

@@ -1,15 +1,31 @@
 {
-  "name": "Covens",
-  "patch": "",
-  "start": "",
+  "name": "Covens of Umbra",
+  "patch": "3.30",
+  "start": "2026-11-13",
   "end": "",
-  "mechanics": [],
-  "changes": [],
+  "mechanics": [
+    {
+      "name": "Fates",
+      "desc": "Người chơi chạm trán các hội phù thủy (covenites) và chọn các thẻ Fate để yểm lên boss của khu vực (tối đa 3 Fate), giúp tăng độ khó và nâng cao đáng kể phần thưởng khi tiêu diệt."
+    },
+    {
+      "name": "Wicker Man & Viscera",
+      "desc": "Đánh bại các boss được cường hóa bởi Fate để thu thập Viscera gắn vào 4 vị trí trên Wicker Man, mang lại các chỉ số gia tăng sức mạnh trực tiếp cho nhân vật."
+    }
+  ],
+  "changes": [
+    "Loại bỏ hoàn toàn Scarabs, thay thế bằng hệ thống Threads (Threads of Creation) sử dụng trong Map Device để kích hoạt cơ chế league.",
+    "Làm lại toàn bộ hệ thống Shaped Region trên Atlas Passive Tree, tích hợp cơ chế nhận thêm Thread miễn phí khi hoàn thành mục tiêu.",
+    "Tái cơ cấu hệ thống loot: Giảm số lượng item rơi rớt, item Magic và Rare rớt theo cấp bậc (Tier 1-5); Item Rarity tăng chất lượng drop thay vì số lượng (Quantity bị loại bỏ khỏi vai trò đòn bẩy phần thưởng).",
+    "Bỏ cơ chế giảm 80% rơi Currency, Scarab và Divination Card từ quái Rare và Unique.",
+    "Mirage được đưa vào nội dung cốt lõi (Core game); bổ sung kỹ năng mới Arcane Link và gem biến thể Fireball of Radiation."
+  ],
   "next": "",
   "sources": [
-    "https://www.path.org/",
-    "https://www.path.org/where-we-work/americas/united-states/"
+    "https://www.pathofexile.com/forum/view-post/26881208",
+    "https://github.com/kruppenb/PathOfExile/blob/main/leagues/3.30-covens-of-umbra.md",
+    "https://senseos.gg/guides/path-of-exile/league-end/"
   ],
-  "model": "gemini-3.6-flash",
-  "updatedAt": "2026-12-11T11:46:55.951Z"
+  "model": "gemini-3.8-flash",
+  "updatedAt": "2026-12-12T11:58:25.878Z"
 }
