@@ -1,31 +1,32 @@
 {
   "name": "Covens of Umbra",
-  "patch": "3.30",
+  "patch": "3.30.0",
   "start": "2026-11-13",
   "end": "",
   "mechanics": [
     {
       "name": "Fates",
-      "desc": "Người chơi chạm trán các hội phù thủy (covenites) và chọn các thẻ Fate để yểm lên boss của khu vực (tối đa 3 Fate), giúp tăng độ khó và nâng cao đáng kể phần thưởng khi tiêu diệt."
+      "desc": "Người chơi tiêu diệt các covenite để ngăn chặn nghi lễ triệu hồi Nữ hoàng, sau đó chọn Fate để cường hóa boss khu vực (tối đa 3 lần), giúp tăng độ khó và gia tăng phần thưởng tương ứng."
     },
     {
-      "name": "Wicker Man & Viscera",
-      "desc": "Đánh bại các boss được cường hóa bởi Fate để thu thập Viscera gắn vào 4 vị trí trên Wicker Man, mang lại các chỉ số gia tăng sức mạnh trực tiếp cho nhân vật."
+      "name": "Wickerman",
+      "desc": "Đánh bại các boss được cường hóa để nhặt Viscera/trophy (chia làm 4 vị trí cơ thể) gắn vào Wickerman nhằm hấp thụ sức mạnh của chúng, đồng thời mở khóa Grim Fate để cường hóa các pinnacle boss và đối đầu Queen of the Coven."
     }
   ],
   "changes": [
-    "Loại bỏ hoàn toàn Scarabs, thay thế bằng hệ thống Threads (Threads of Creation) sử dụng trong Map Device để kích hoạt cơ chế league.",
-    "Làm lại toàn bộ hệ thống Shaped Region trên Atlas Passive Tree, tích hợp cơ chế nhận thêm Thread miễn phí khi hoàn thành mục tiêu.",
-    "Tái cơ cấu hệ thống loot: Giảm số lượng item rơi rớt, item Magic và Rare rớt theo cấp bậc (Tier 1-5); Item Rarity tăng chất lượng drop thay vì số lượng (Quantity bị loại bỏ khỏi vai trò đòn bẩy phần thưởng).",
-    "Bỏ cơ chế giảm 80% rơi Currency, Scarab và Divination Card từ quái Rare và Unique.",
-    "Mirage được đưa vào nội dung cốt lõi (Core game); bổ sung kỹ năng mới Arcane Link và gem biến thể Fireball of Radiation."
+    "Xóa bỏ hoàn toàn Scarabs và thay thế bằng hệ thống Threads (tối đa 8 Threads mỗi Map để kích hoạt cơ chế league và hiệu ứng biến đổi khu vực).",
+    "Làm lại toàn bộ hệ thống Shaped Region trên Atlas tương ứng với 10 loại Thread và làm lại cơ chế hoạt động của Astrolabes.",
+    "Bổ sung Mirage vào cơ chế cốt lõi (Core League) của game.",
+    "Các cơ chế league khi xuất hiện gần nhau có thể kích hoạt hiệu ứng hiệp đồng đặc biệt (synergy).",
+    "Trang bị Magic và Rare có thể rớt theo Tier (Tier càng cao càng nhiều socket, link và modifier bậc cao; Tier 5 có thể rớt phôi hiếm như Simplex Amulet hoặc trang bị Fractured).",
+    "Thêm kỹ năng mới Arcane Link, transfigured gem Fireball of Radiation, loại ngọc Mycelium Core và 11 trang bị Unique mới."
   ],
   "next": "",
   "sources": [
     "https://www.pathofexile.com/forum/view-post/26881208",
-    "https://github.com/kruppenb/PathOfExile/blob/main/leagues/3.30-covens-of-umbra.md",
+    "https://maxroll.gg/poe/news/3-30-covens-of-umbra-reveal-summary",
     "https://senseos.gg/guides/path-of-exile/league-end/"
   ],
   "model": "gemini-3.8-flash",
-  "updatedAt": "2026-12-12T11:58:25.878Z"
+  "updatedAt": "2026-12-13T09:46:13.136Z"
 }
