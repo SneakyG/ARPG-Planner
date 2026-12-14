@@ -1,25 +1,10 @@
 {
-  "current": "covens",
+  "current": "3-30-covens-of-umbra",
   "seasons": [
     {
-      "key": "covens",
-      "label": "Covens",
-      "patch": "",
-      "name": "Covens",
-      "updatedAt": "2026-12-14T10:13:50.214Z",
-      "builds": [],
-      "notes": "Các nguồn cấp dữ liệu hoàn toàn không chứa thông tin về Path of Exile, class, build hay league starter. Do quy định chỉ sử dụng thông tin từ nguồn được cung cấp và bỏ qua mọi dữ liệu ngoài lề, danh sách build hiện không có dữ liệu để điền.",
-      "sources": [
-        "https://www.path.org/",
-        "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
-        "https://www.path.org/where-we-work/americas/united-states/"
-      ],
-      "model": "gemini-3.5-flash-lite"
-    },
-    {
-      "key": "3-30-0-covens-of-umbra",
-      "label": "3.30.0 Covens of Umbra",
-      "patch": "3.30.0",
+      "key": "3-30-covens-of-umbra",
+      "label": "3.30 Covens of Umbra",
+      "patch": "3.30",
       "name": "Covens of Umbra",
       "updatedAt": "2026-12-13T09:47:39.570Z",
       "builds": [
@@ -41,8 +26,8 @@
               "url": "https://mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-righteous-fire",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-righteous-fire",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 2,
@@ -62,8 +47,8 @@
               "url": "https://www.poe-vault.com/guides/toxic-rain-pathfinder-build-guide"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-toxic-rain",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-toxic-rain",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 3,
@@ -87,8 +72,8 @@
               "url": "https://mobalytics.gg/poe/builds/penance-brand-ignite-elementalist-league-starter"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-penance-brand-ignite",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-penance-brand-ignite",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 4,
@@ -112,8 +97,8 @@
               "url": "https://www.poe-vault.com/guides/the-spectre-summoner-build-guide"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-forged-frostbearer-spectres-raise-spectre",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-forged-frostbearer-spectres-raise-spectre",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 5,
@@ -133,8 +118,8 @@
               "url": "https://maxroll.gg/poe/build-guides/storm-burst-of-repulsion-totem-hierophant-league-starter"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-storm-burst-of-repulsion-totem",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-storm-burst-of-repulsion-totem",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 6,
@@ -158,8 +143,8 @@
               "url": "https://maxroll.gg/poe/build-guides/cyclone-shockwave-slayer-league-starter"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-cyclone-cyclone-of-tumult",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-cyclone-cyclone-of-tumult",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 7,
@@ -179,8 +164,8 @@
               "url": "https://maxroll.gg/poe/build-guides/rolling-magma-mines-saboteur-league-starter"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-rolling-magma-mines-tu-pyroclast",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-rolling-magma-mines-tu-pyroclast",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 8,
@@ -200,8 +185,8 @@
               "url": "https://maxroll.gg/poe/build-guides/ice-nova-elementalist-league-starter"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-ice-nova",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-ice-nova",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 9,
@@ -221,8 +206,8 @@
               "url": "https://www.poe-vault.com/guides/dominating-blow-guardian-buildguide"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-dominating-blow",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-dominating-blow",
+          "season": "3.30 Covens of Umbra"
         },
         {
           "rank": 10,
@@ -242,8 +227,8 @@
               "url": "https://www.poe-vault.com/guides/explosive-arrow-ballista-hierophant-build-guide"
             }
           ],
-          "id": "3-30-0-covens-of-umbra-explosive-arrow-ballista",
-          "season": "3.30.0 Covens of Umbra"
+          "id": "3-30-covens-of-umbra-explosive-arrow-ballista",
+          "season": "3.30 Covens of Umbra"
         }
       ],
       "notes": "Bản cập nhật 3.30 Covens of Umbra hầu như giữ nguyên cân bằng kỹ năng từ mùa 3.29 và tập trung vào nội dung endgame, do đó các build starter quen thuộc tiếp tục giữ vị trí thống trị. Nhóm kỹ năng Minion và Ascendancy Pathfinder được gia tăng sức mạnh, trong khi Winter Orb và các lối chơi phụ thuộc vào Luminary hoặc lính đánh thuê Mercenary bị giảm sức mạnh đáng kể.",
@@ -254,252 +239,6 @@
         "https://arpgmeta.com/poe-3-30-league-starter-builds/"
       ],
       "model": "gemini-3.8-flash"
-    },
-    {
-      "key": "3-30-covens-of-umbra",
-      "label": "3.30 Covens of Umbra",
-      "patch": "3.30",
-      "name": "Covens of Umbra",
-      "updatedAt": "2026-12-12T11:59:13.641Z",
-      "builds": [
-        {
-          "rank": 1,
-          "name": "Righteous Fire",
-          "class": "Chieftain",
-          "tier": "S",
-          "playstyle": "Tanker",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 3,
-          "tank": 5,
-          "why": "Lối chơi một nút cực kỳ trâu bò với tối đa 90% kháng nguyên tố, chi phí cực rẻ và dọn Map nhanh nhờ hiệu ứng nổ xác. Kỹ năng hoàn toàn không bị ảnh hưởng tiêu cực trong bản cập nhật 3.30.",
-          "guides": [
-            {
-              "title": "Pohx Righteous Fire Chieftain",
-              "url": "https://mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-righteous-fire",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 2,
-          "name": "Toxic Rain",
-          "class": "Pathfinder",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Được đánh giá là lựa chọn số một cho người mới bắt đầu nhờ trang bị rẻ, lối chơi an toàn từ xa và khả năng thăng tiến sức mạnh mượt mà từ Campaign lên Atlas.",
-          "guides": [
-            {
-              "title": "PathofEvening's Toxic Rain Pathfinder Build Guide (PoE Covens of Umbra 3.30)",
-              "url": "https://www.poe-vault.com/guides/toxic-rain-pathfinder-build-guide"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-toxic-rain",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 3,
-          "name": "Forged Frostbearer Spectres",
-          "class": "Necromancer",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 4,
-          "why": "Spectre phóng đạn băng cối xay shotgun cực mạnh vào bầy quái, hưởng lợi lớn từ cập nhật +1 Spectre giúp tăng một bậc sức mạnh ở 3.30. Đội quân đệ tử giúp người chơi luôn giữ khoảng cách an toàn.",
-          "guides": [
-            {
-              "title": "Forged Frostbearer Spectres Necromancer League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/forged-frostbearer-spectre-necromancer-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-forged-frostbearer-spectres",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 4,
-          "name": "Storm Burst of Repulsion Totem",
-          "class": "Hierophant",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 5,
-          "tank": 4,
-          "why": "Lối chơi Totem triệu hồi liên tục kích nổ ngọc bão giúp clear Map sạch sẽ và đánh Boss cực kỳ an toàn mà không cần đầu tư nhiều vốn ban đầu.",
-          "guides": [
-            {
-              "title": "Storm Burst of Repulsion Totem Hierophant League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/storm-burst-of-repulsion-totem-hierophant-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-storm-burst-of-repulsion-totem",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 5,
-          "name": "Cyclone",
-          "class": "Slayer",
-          "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Lối chơi Melee xoay vòng kinh điển với khả năng vừa di chuyển vừa gây sát thương, chi phí dưới 10 Divine Orb nhưng vẫn đảm bảo cả dọn Map và diệt Boss mượt mà.",
-          "guides": [
-            {
-              "title": "Cyclone Slayer Build Guide (PoE Covens of Umbra)",
-              "url": "https://www.poe-vault.com/guides/murder-on-a-budget-cyclone-slayer-build-guide"
-            },
-            {
-              "title": "Cyclone Shockwave Slayer League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/cyclone-shockwave-slayer-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-cyclone",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 6,
-          "name": "Penance Brand Ignite",
-          "class": "Elementalist",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 3,
-          "why": "Cơ chế Shaper of Flames giúp Penance Brand lan tỏa Ignite và Herald nổ dây chuyền dọn sạch màn hình. Build hoàn toàn không bị suy giảm sức mạnh ở 3.30.",
-          "guides": [
-            {
-              "title": "Penance Brand Ignite Elementalist",
-              "url": "https://maxroll.gg/poe/build-guides/penance-brand-ignite-elementalist"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-penance-brand-ignite",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 7,
-          "name": "Explosive Arrow Ballista",
-          "class": "Hierophant",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 5,
-          "tank": 3,
-          "why": "Ballista tầm xa kích nổ dồn sát thương cực khủng lên các mục tiêu đơn lẻ mà không cần trang bị đắt tiền, rất thích hợp khởi đầu từ con số không.",
-          "guides": [
-            {
-              "title": "POEGuy's Explosive Arrow Ballista Hierophant Build Guide (PoE Covens of Umbra 3.30)",
-              "url": "https://www.poe-vault.com/guides/explosive-arrow-ballista-hierophant-build-guide"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-explosive-arrow-ballista",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 8,
-          "name": "Mine/Trap Saboteur (Rolling Magma Mines)",
-          "class": "Saboteur",
-          "tier": "S",
-          "playstyle": "Boss Killer",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 5,
-          "tank": 3,
-          "why": "Không phụ thuộc vào trang bị Unique nào trong giai đoạn đầu, cho phép thăng tiến an toàn từ cốt truyện lên bản đồ Atlas với lượng sát thương nổ mìn liên hoàn cực lớn.",
-          "guides": [
-            {
-              "title": "Rolling Magma Miner Saboteur League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/rolling-magma-mines-saboteur-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-mine-trap-saboteur-rolling-magma-mines",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 9,
-          "name": "Wretched Defiler Spectre",
-          "class": "Necromancer",
-          "tier": "S",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 4,
-          "why": "Khả năng quét Map thuộc hàng top đầu trong các build Spectre mà gần như không đòi hỏi thao tác tay phức tạp. Bức tường quái vật triệu hồi hấp thụ hầu hết sai lầm của người chơi mới.",
-          "guides": [
-            {
-              "title": "Wretched Defiler Spectre Necromancer League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/wretched-defiler-spectre-necromancer-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-wretched-defiler-spectre",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 10,
-          "name": "Ice Nova",
-          "class": "Elementalist",
-          "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 3,
-          "tank": 3,
-          "why": "Phát nổ băng 360 độ làm đông cứng toàn màn hình giúp quá trình vượt Campaign vô cùng mượt mà. Tuy nhiên, build đòi hỏi bổ sung trang bị Crit để duy trì sức mạnh ở Red Maps.",
-          "guides": [
-            {
-              "title": "Ice Nova Elementalist League Starter",
-              "url": "https://maxroll.gg/poe/build-guides/ice-nova-elementalist-league-starter"
-            }
-          ],
-          "id": "3-30-covens-of-umbra-ice-nova",
-          "season": "3.30 Covens of Umbra"
-        }
-      ],
-      "notes": "Patch 3.30 Covens of Umbra tập trung chủ yếu vào nội dung endgame, làm lại Atlas tree và thay thế Scarabs bằng Threads, trong khi cân bằng kỹ năng phần lớn được giữ nguyên từ 3.29. Các build Minion và Pathfinder được hưởng lợi tăng hạng nhẹ, trong khi các build phụ thuộc vào Luminary/Mercenary bị giảm bậc và Winter Orb bị nerf trực tiếp sát thương/đạn.",
-      "sources": [
-        "https://maxroll.gg/poe/tierlists/league-starter-build-tier-list",
-        "https://www.poe-vault.com/guides/tag/cheap-budget-friendly-builds-for-path-of-exile",
-        "https://mmorpg.science/guides/path-of-exile-3-30-league-starter-build-tier-list/",
-        "https://insanebuild.gg/blog/path-of-exile/build-guide-e35d/poe-3-30-build-tier-list",
-        "https://arpgmeta.com/poe-3-30-league-starter-builds/"
-      ],
-      "model": "gemini-3.8-flash"
-    },
-    {
-      "key": "3-xx-covens",
-      "label": "3.xx Covens",
-      "patch": "3.xx",
-      "name": "Covens",
-      "updatedAt": "2026-11-29T03:18:01.269Z",
-      "builds": [],
-      "notes": "Trong các NGUỒN được cung cấp không chứa thông tin về game Path of Exile hay bất kỳ thông tin build LEAGUE STARTER nào (các nguồn cung cấp chỉ chứa thông tin về tổ chức y tế phi lợi nhuận PATH).",
-      "sources": [
-        "https://www.path.org/",
-        "https://www.path.org/where-we-work/americas/united-states/"
-      ],
-      "model": "gemini-3.6-flash"
     },
     {
       "key": "3-29-curse-of-the-allflame",
@@ -731,180 +470,6 @@
         "https://www.mtmmo.com/news/2288--poe-329-builds-tier-list-curse-of-the-allflame-league"
       ],
       "model": "gemini-3.6-flash"
-    },
-    {
-      "key": "3-29-0-curse-of-the-allflame",
-      "label": "3.29.0 Curse of the Allflame",
-      "updatedAt": "2026-11-05T13:02:03.558Z",
-      "builds": [
-        {
-          "rank": 1,
-          "name": "Poison Summon Raging Spirits",
-          "class": "Necromancer",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 5,
-          "tank": 4,
-          "why": "Build starter toàn diện nhất, sát thương tốt khi di chuyển, không phụ thuộc vào trang bị đắt tiền để hoàn thành campaign và Atlas.",
-          "guides": [
-            {
-              "title": "Poison SRS Necromancer",
-              "url": "https://maxroll.gg/poe/build-guides/poison-srs-necromancer-league-starter"
-            },
-            {
-              "title": "BalorMage's Poison Summon Raging Spirits Necromancer Build Guide",
-              "url": "https://www.poe-vault.com/guides/balormage-summon-raging-spirits-necromancer-build-guide"
-            }
-          ],
-          "id": "poison-summon-raging-spirits"
-        },
-        {
-          "rank": 2,
-          "name": "Winter Orb",
-          "class": "Elementalist",
-          "tier": "S",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 3,
-          "tank": 3,
-          "why": "Được buff mạnh trong 3.29 với thêm đạn và khả năng đóng băng, là build clear map nhanh nhất hiện nay.",
-          "guides": [
-            {
-              "title": "Winter Orb Elementalist",
-              "url": "https://maxroll.gg/poe/build-guides/winter-orb-elementalist-league-starter"
-            }
-          ],
-          "id": "winter-orb"
-        },
-        {
-          "rank": 3,
-          "name": "Righteous Fire",
-          "class": "Chieftain",
-          "tier": "S",
-          "playstyle": "Tanker",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 3,
-          "tank": 5,
-          "why": "Lựa chọn an toàn nhất cho người mới, cực kỳ trâu bò và lối chơi đơn giản, ít thao tác.",
-          "guides": [],
-          "id": "righteous-fire"
-        },
-        {
-          "rank": 4,
-          "name": "Earthshatter",
-          "class": "Berserker",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Tiến trình melee nhanh, sát thương tốt với ngân sách thấp, phù hợp cho người chơi thích phong cách cận chiến.",
-          "guides": [
-            {
-              "title": "Earthshatter",
-              "url": "https://maxroll.gg/poe/build-guides/earthshatter-slayer-league-starter"
-            }
-          ],
-          "id": "earthshatter"
-        },
-        {
-          "rank": 5,
-          "name": "Kinetic Fusillade Ballista",
-          "class": "Hierophant",
-          "tier": "S",
-          "playstyle": "Boss Killer",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 3,
-          "boss": 5,
-          "tank": 3,
-          "why": "Lối chơi đặt totem an toàn, sát thương boss cực mạnh, rất rẻ để bắt đầu mùa giải.",
-          "guides": [
-            {
-              "title": "Kinetic Fusillade Ballista",
-              "url": "https://maxroll.gg/poe/build-guides/kinetic-fusillade-ballista-hierophant-league-starter"
-            }
-          ],
-          "id": "kinetic-fusillade-ballista"
-        },
-        {
-          "rank": 6,
-          "name": "Storm Burst of Repulsion Totem",
-          "class": "Hierophant",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 3,
-          "boss": 5,
-          "tank": 4,
-          "why": "Cơ chế totem giữ aggro giúp người chơi mới học đánh boss an toàn, hiệu quả cao với chi phí thấp.",
-          "guides": [
-            {
-              "title": "Storm Burst of Repulsion Totem",
-              "url": "https://maxroll.gg/poe/build-guides/storm-burst-of-repulsion-totem-hierophant-league-starter"
-            }
-          ],
-          "id": "storm-burst-of-repulsion-totem"
-        },
-        {
-          "rank": 7,
-          "name": "Penance Brand Ignite",
-          "class": "Elementalist",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Cân bằng tốt giữa clear map và boss, cần lộ trình nâng cấp ignite chính xác.",
-          "guides": [
-            {
-              "title": "Penance Brand Ignite",
-              "url": "https://maxroll.gg/poe/build-guides/penance-brand-ignite-elementalist"
-            }
-          ],
-          "id": "penance-brand-ignite"
-        },
-        {
-          "rank": 8,
-          "name": "Lightning Arrow",
-          "class": "Deadeye",
-          "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 2,
-          "tank": 2,
-          "why": "Vua tốc độ farm map, cực tốt cho các nội dung như Legion, nhưng hơi mỏng manh.",
-          "guides": [
-            {
-              "title": "Lightning Arrow",
-              "url": "https://maxroll.gg/poe/build-guides/lightning-arrow-deadeye-league-starter"
-            }
-          ],
-          "id": "lightning-arrow"
-        }
-      ],
-      "notes": "Meta 3.29 Curse of the Allflame tập trung vào các build caster được buff và các lựa chọn minion/totem ổn định. Tránh build Luminary cho nhân vật đầu tiên do cơ chế Mercenary chưa ổn định.",
-      "sources": [
-        "https://maxroll.gg/poe/tierlists/league-starter-build-tier-list",
-        "https://expcarry.com/best-poe-3-29-allflame-builds",
-        "https://rank1gear.com/en/blog/poe-329-curse-of-the-allflame-league-start-tier-list",
-        "https://www.mtmmo.com/news/2288--poe-329-builds-tier-list-curse-of-the-allflame-league",
-        "https://www.poe-vault.com/guides/tag/cheap-budget-friendly-builds-for-path-of-exile"
-      ]
     }
   ],
   "updatedAt": "2026-12-14T10:13:50.214Z"

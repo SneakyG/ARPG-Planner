@@ -1,14 +1,16 @@
 {
   "kind": "ai",
-  "season": "Torchlight: Infinite Tartarus Tartarus",
+  "season": "Torchlight: Infinite SS14 Tartarus",
   "items": [],
-  "notes": "Các nguồn được cung cấp không đề cập đến danh sách chi tiết 10-25 vật phẩm farm/bán, giá Flame Elementium (FE) hay địa điểm farm cụ thể cho mùa Tartarus của Torchlight: Infinite.",
+  "notes": "Các nguồn được cung cấp không chứa bất kỳ thông tin nào liên quan đến game Torchlight: Infinite hay mùa SS14 Tartarus (các nguồn chỉ gồm website đại lý ô tô Tim Dahle và Google Translate). Do đó không thể liệt kê vật phẩm farm/bán theo yêu cầu.",
   "sources": [
-    "https://en.wikipedia.org/wiki/Torchlight",
-    "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlightcurriculum.com/torchlight/",
-    "https://torchlight.xd.com/"
+    "https://timdahle.com/",
+    "https://timdahlesouthtowne.com/",
+    "https://timdahle.com/cars/nissan",
+    "https://timdahlemurray.com/",
+    "https://translate.google.com/"
   ],
-  "model": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-14T10:21:12.205Z"
+  "model": "gemini-3.8-flash",
+  "game": "tli",
+  "updatedAt": "2026-12-14T18:57:35.044Z"
 }

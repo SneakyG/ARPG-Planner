@@ -1,152 +1,214 @@
 {
-  "season": "Path of Exile Covens",
+  "season": "Path of Exile 3.30 Covens of Umbra",
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn khởi đầu (0 vốn)",
-      "budget": "0 Divine Orb",
-      "content": "White/Yellow Maps (Tier 1-10)",
+      "title": "Giai đoạn khởi đầu (0 vốn - League Start)",
+      "budget": "0 - 2 Divine Orb (0 - 500 Chaos Orb)",
+      "content": "White Maps đến Yellow Maps (Tier 1 - Tier 10)",
       "strategies": [
         {
-          "name": "Farm Currency cơ bản",
-          "where": "Chạy các map thấp để tích lũy Currency cơ bản và vật phẩm giá trị thấp",
-          "setup": "Atlas Passive Tree tập trung vào tăng tỉ lệ rơi Map và Currency",
+          "name": "Farm Essence tại White Maps",
+          "search_en": "Essence farming starter",
+          "where": "White Maps (Tier 1 - Tier 5) kết hợp cơ chế Essence",
+          "setup": "Ưu tiên các node Essence trên Atlas Tree nhằm nâng cấp tier của Essence và tăng tỉ lệ gặp quái đóng băng",
           "steps": [
-            "Hoàn thành các nhiệm vụ Atlas để mở khóa điểm Passive",
-            "Sử dụng Item Filter để lọc các vật phẩm có giá trị",
-            "Tích lũy các loại Orb cơ bản để đổi lấy Divine Orb"
+            "Mở các Map trắng từ Tier 1 đến Tier 5 để tối ưu tốc độ hoàn thành.",
+            "Di chuyển nhanh quét map, tìm quái Essence và dùng Remnant of Corruption lên các quái sở hữu tinh chất MEDS (Misery, Envy, Dread, Scorn).",
+            "Nâng cấp các Essence bậc thấp lên Deafening và bán sỉ đổi sang Chaos Orb hoặc Divine Orb."
           ],
           "maps": [
             {
               "name": "Strand",
-              "note": "Map thẳng, dễ chạy, phù hợp để farm nhanh",
+              "note": "Địa hình đường thẳng, dễ dàng quét toàn bộ quái Essence mà không lo bỏ sót",
               "url": "",
               "lookup": "https://www.poewiki.net/index.php?search=Strand"
-            }
-          ],
-          "trees": [
+            },
             {
-              "title": "Atlas Tree cơ bản",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "name": "Dunes",
+              "note": "Khu vực bằng phẳng, tầm nhìn thoáng, tối ưu hóa tốc độ di chuyển",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Dunes"
             }
           ],
-          "links": [
-            {
-              "title": "Patch Notes",
-              "url": "https://www.pathofexile.com/forum/view-forum/patch-notes"
-            }
-          ],
+          "trees": [],
+          "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build cơ bản, không yêu cầu gear đắt tiền",
+          "requires": "Build starter cơ bản, tập trung sát thương đơn mục tiêu để diệt nhanh quái Essence tích lũy nhiều mod",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Currency%20c%C6%A1%20b%E1%BA%A3n",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Currency%20c%C6%A1%20b%E1%BA%A3n%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Essence%20farming%20starter",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Essence%20farming%20starter%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Farm Expedition đổi Currency với Tujen & Rog",
+          "search_en": "Expedition Tujen Rog starter",
+          "where": "Yellow Maps (Tier 6 - Tier 10) có xuất hiện sự kiện Expedition",
+          "setup": "Atlas Tree tập trung vào Expedition: tăng tỉ lệ xuất hiện Tujen (Black Scythe) và Rog (Knights of the Sun), tăng số lượng vị trí bom nổ Runic Monster",
+          "steps": [
+            "Kích hoạt sự kiện Expedition trong map, tính toán chuỗi nổ bom qua các cọc di tích (Remnants) gia tăng Runic Monster và số lượng Artifact/Logbook.",
+            "Giao dịch với Tujen bằng Artifact nhặt được để lấy trực tiếp Chaos Orb, Divine Orb và các currency thông dụng.",
+            "Tích lũy Expedition Logbook để chạy hoặc bán sỉ số lượng lớn.",
+            "Dùng Rog để chế tạo trang bị cơ bản đầu mùa phục vụ nâng cấp nhân vật."
+          ],
+          "maps": [
+            {
+              "name": "City Square",
+              "note": "Bố cục thoáng đãng xung quanh khu trung tâm, rất thuận lợi cho việc đặt chuỗi bom nổ Expedition",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=City%20Square"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build có khả năng dọn quái diện rộng và cần chú ý không kích hoạt các mod cọc di tích gây miễn nhiễm sát thương đối với build",
+          "risk": "Trung bình",
+          "lookup": "https://www.poewiki.net/index.php?search=Expedition%20Tujen%20Rog%20starter",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Expedition%20Tujen%20Rog%20starter%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn giữa (Mid-game)",
-      "budget": "10-50 Divine Orb",
-      "content": "Red Maps (Tier 11-16)",
+      "title": "Giai đoạn tích lũy vốn (Midgame)",
+      "budget": "5 - 20 Divine Orb",
+      "content": "Red Maps (Tier 14 - Tier 16)",
       "strategies": [
         {
-          "name": "Tối ưu hóa lợi nhuận từ League Mechanic",
-          "where": "Tham gia các cơ chế league hiện tại (Covens of Umbra) để nhận thưởng",
-          "setup": "Sử dụng Scarab để tăng độ khó và phần thưởng của quái vật",
+          "name": "Farm Harvest Lifeforce",
+          "search_en": "Harvest Lifeforce farming",
+          "where": "Red Maps Tier 16 sở hữu lượng Item Quantity cao",
+          "setup": "Phân bổ điểm Atlas Tree vào cụm Harvest: tăng tỉ lệ xuất hiện Sacred Grove, tăng tỉ lệ ra plot Tier 3/Tier 4 và tăng lượng Lifeforce thu thập",
           "steps": [
-            "Tập trung vào các quái vật khó trong Covens of Umbra",
-            "Sử dụng các loại Scarab để tối ưu hóa drop",
-            "Bán các vật phẩm giá trị cao trên Trade"
+            "Roll các Map Tier 16 đạt Item Quantity cao trước khi mở trên Map Device.",
+            "Vào Sacred Grove, ưu tiên chọn các plot hạt giống bậc cao để tối đa lượng Vivid, Wild và Primal Lifeforce rớt ra.",
+            "Thu gom Lifeforce với số lượng lớn và bán sỉ đổi sang Divine Orb trên thị trường giao dịch."
           ],
           "maps": [
             {
-              "name": "City Square",
-              "note": "Map nhỏ, boss dễ tiếp cận, phù hợp farm nhanh",
+              "name": "Jungle Valley",
+              "note": "Boss map không xuất hiện ngay khi vào, giúp các tế đàn Altar chỉ sinh ra mod tăng drop cho quái thường",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=City%20Square"
+              "lookup": "https://www.poewiki.net/index.php?search=Jungle%20Valley"
             }
           ],
-          "trees": [
-            {
-              "title": "Atlas Tree tối ưu hóa",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
-            }
-          ],
-          "links": [
-            {
-              "title": "Thread Difficulty and League Mechanic Changes",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
-            }
-          ],
+          "trees": [],
+          "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có khả năng dọn map nhanh và chịu đựng được quái vật khó",
+          "requires": "Build cần DPS diện rộng khỏe và khả năng chống sốc sát thương từ các cụm quái Harvest Tier 3 và Tier 4",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20l%E1%BB%A3i%20nhu%E1%BA%ADn%20t%E1%BB%AB%20League%20Mechanic",
-          "treeSearch": "https://www.youtube.com/results?search_query=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20l%E1%BB%A3i%20nhu%E1%BA%ADn%20t%E1%BB%AB%20League%20Mechanic%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=Harvest%20Lifeforce%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Harvest%20Lifeforce%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Farm Eldritch Altars kết hợp Boss Rush",
+          "search_en": "Eldritch Altar Boss Rush",
+          "where": "Red Maps (Tier 14 - Tier 16) chịu ảnh hưởng của The Searing Exarch hoặc Eater of Worlds",
+          "setup": "Atlas Tree tối đa hóa các node liên quan đến Eldritch Altar, tăng tỉ lệ rơi vé mời (Invitation) và các node tăng drop Guardian/Conqueror Maps",
+          "steps": [
+            "Bật ảnh hưởng của The Searing Exarch hoặc Eater of Worlds trên Map Device.",
+            "Chạy nhanh qua map, ưu tiên kích hoạt các Altar cung cấp eldritch currency (Ember/Ichor) hoặc currency rớt từ quái.",
+            "Hạ gục boss map để hoàn thành thanh tiến trình vé mời (Incandescent/Screaming Invitation) sau mỗi 28 map để bán kiếm Divine Orb."
+          ],
+          "maps": [
+            {
+              "name": "Mesa",
+              "note": "Khu vực boss nằm ngay sát trung tâm, cực kỳ phù hợp cho phong cách chạy nhanh diệt boss",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Mesa"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Tốc độ di chuyển cao, DPS đơn mục tiêu nhanh gọn để dứt điểm boss map trong vài giây",
+          "risk": "Thấp",
+          "lookup": "https://www.poewiki.net/index.php?search=Eldritch%20Altar%20Boss%20Rush",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Eldritch%20Altar%20Boss%20Rush%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn cuối (Endgame)",
-      "budget": "100+ Divine Orb",
-      "content": "Tier 16+ Maps, Endgame Bosses",
+      "title": "Giai đoạn tối đa hóa lợi nhuận (Endgame)",
+      "budget": "50+ Divine Orb",
+      "content": "Tier 16 8-Mod Corrupted Maps hoặc Tier 17 Maps",
       "strategies": [
         {
-          "name": "Farm vật phẩm giá trị cao (Mirror/Divination Cards)",
-          "where": "Chạy các map cấp cao nhất với độ khó tối đa",
-          "setup": "Sử dụng Atlas Passive Tree chuyên sâu cho Boss và Divination Cards",
+          "name": "Farm thẻ bài cao cấp và Valdo's Puzzle Box tại Tier 17 Maps",
+          "search_en": "T17 Divination Card farming",
+          "where": "Tier 17 Maps hoặc Tier 16 8-mod có mật độ quái dày đặc",
+          "setup": "Tối ưu hóa các node tăng hiệu ứng modifier của map trên Atlas Tree, kết hợp các loại Scarab tăng quái Divination Card và tăng Item Quantity",
           "steps": [
-            "Tập trung vào các map có tỉ lệ rơi Divination Card giá trị như The Apothecary",
-            "Sử dụng các vật phẩm hỗ trợ để tăng tỉ lệ rơi đồ hiếm",
-            "Giao dịch các vật phẩm giá trị cao như Mirror Shard hoặc Divine Orb"
+            "Lựa chọn và reroll cẩn thận các Map Tier 17 để tránh các mod gây chết người cho build.",
+            "Trang bị Scarab cao cấp bổ trợ cho số lượng quái và tỉ lệ rớt vật phẩm.",
+            "Dọn sạch toàn bộ map nhằm thu thập các phần thưởng có giá trị lớn như Valdo's Puzzle Box và các thẻ bài Divination Card đắt đỏ.",
+            "Quy đổi các drop giá trị cao sang Divine Orb hoặc Mirror Shard trên sàn giao dịch."
           ],
           "maps": [
             {
-              "name": "Lost Charts zone",
-              "note": "Khu vực endgame để farm các vật phẩm hiếm",
+              "name": "Abomination",
+              "note": "Map Tier 17 với mật độ quái dày và tỉ lệ rơi rớt vật phẩm giá trị cao vượt trội",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Lost%20Charts%20zone"
-            }
-          ],
-          "trees": [
+              "lookup": "https://www.poewiki.net/index.php?search=Abomination"
+            },
             {
-              "title": "Atlas Tree Endgame",
-              "url": "https://www.pathofexile.com/atlas-skill-tree"
+              "name": "Defiled Cathedral",
+              "note": "Map Tier 16 có cơ hội rớt các thẻ bài giá trị đặc biệt cao",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Defiled%20Cathedral"
             }
           ],
-          "links": [
-            {
-              "title": "Improvements to Core Item Drops",
-              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
-            }
-          ],
+          "trees": [],
+          "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build hoàn thiện, DPS cao, khả năng sống sót tốt",
+          "requires": "Build endgame hoàn chỉnh, DPS hàng chục triệu cùng khả năng sinh tồn toàn diện trước các mod map khắc nghiệt",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=Farm%20v%E1%BA%ADt%20ph%E1%BA%A9m%20gi%C3%A1%20tr%E1%BB%8B%20cao%20(Mirror%2FDivination%20Cards)",
-          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20v%E1%BA%ADt%20ph%E1%BA%A9m%20gi%C3%A1%20tr%E1%BB%8B%20cao%20(Mirror%2FDivination%20Cards)%20atlas%20tree%20Covens"
+          "lookup": "https://www.poewiki.net/index.php?search=T17%20Divination%20Card%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20T17%20Divination%20Card%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+        },
+        {
+          "name": "Chạy vé Boss T17 và săn Fragment độc quyền",
+          "search_en": "Uber Boss Fragment farming",
+          "where": "Các đấu trường Boss Tier 17 và Uber Pinnacle Bosses",
+          "setup": "Sử dụng các loại Fragment chuyên biệt như Devouring Fragment, The Black Barya, Voidborn Reliquary Key hoặc các mảnh vé Uber Boss",
+          "steps": [
+            "Thu thập hoặc mua số lượng lớn các Fragment bossing từ thị trường.",
+            "Thực hiện chuỗi đánh boss liên tục để tìm kiếm các vật phẩm Unique độc quyền, Awakened Gem, Fracturing Orb và Volatile Vaal Orb.",
+            "Bán các chiến lợi phẩm hoặc cung cấp dịch vụ tiêu diệt boss lấy phần thưởng để thu về lượng lớn Divine Orb."
+          ],
+          "maps": [
+            {
+              "name": "Citadel",
+              "note": "Khu vực chiến đấu với boss Tier 17 để săn mảnh Fragment quý hiếm",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Citadel"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build chuyên biệt cho bossing với lượng single-target DPS cực lớn và khả năng xử lý chuẩn xác các cơ chế của boss",
+          "risk": "Cao",
+          "lookup": "https://www.poewiki.net/index.php?search=Uber%20Boss%20Fragment%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Uber%20Boss%20Fragment%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     }
   ],
   "tips": [
-    "Luôn kiểm tra giá trị vật phẩm trên trang Trade trước khi bán.",
-    "Sử dụng Item Filter để không bỏ lỡ các vật phẩm có giá trị.",
-    "Tận dụng các thay đổi trong patch mới nhất về độ khó và phần thưởng để tối ưu hóa thời gian farm."
+    "Theo dõi sát biến động tỷ giá (Divine Orb đang giao dịch quanh mức 250.1 Chaos Orb) để thực hiện quy đổi currency hợp lý.",
+    "Bán sỉ các loại tài nguyên tích lũy (Essence, Lifeforce, Fragment, Valdo's Puzzle Box) qua các kênh trade bulk để thu về lợi nhuận cao hơn so với bán lẻ.",
+    "Luôn kiểm tra kỹ các mod nguy hiểm trên map (như phản đòn sát thương Reflect, không thể hồi máu/mana) trước khi kích hoạt để hạn chế tối đa nguy cơ mất điểm kinh nghiệm và tốn portal."
   ],
   "sources": [
-    "https://www.pathofexile.com/",
-    "https://www.pathofexile.com/game",
     "https://www.path.org/",
-    "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
-    "https://www.path.org/where-we-work/americas/united-states/"
+    "https://www.path.org/where-we-work/americas/united-states/",
+    "https://www.calculator.net/fraction-calculator.html",
+    "https://www.symbolab.com/"
   ],
-  "trustedSources": [
-    "https://www.pathofexile.com/",
-    "https://www.pathofexile.com/game"
-  ],
-  "model": "gemini-3.1-flash-lite",
-  "updatedAt": "2026-12-14T10:14:17.612Z"
+  "trustedSources": [],
+  "model": "gemini-3.8-flash",
+  "game": "poe",
+  "updatedAt": "2026-12-14T18:48:29.412Z"
 }

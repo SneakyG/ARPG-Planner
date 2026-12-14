@@ -10,72 +10,69 @@
     },
     "poe:season": {
       "ok": true,
-      "at": "2026-12-14T10:13:27.335Z",
-      "info": "",
-      "ms": 83268
+      "at": "2026-12-14T18:45:43.075Z",
+      "info": "3.30 Covens of Umbra",
+      "ms": 54465
     },
     "poe:builds": {
-      "ok": true,
-      "at": "2026-12-14T10:13:50.215Z",
-      "info": "0 build",
-      "ms": 22879
+      "ok": false,
+      "at": "2026-12-14T18:45:53.381Z",
+      "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-14T10:14:17.613Z",
+      "at": "2026-12-14T18:48:29.413Z",
       "info": "",
-      "ms": 19395
+      "ms": 148029
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-14T10:14:25.616Z",
-      "info": "tạo 0, lỗi 0",
-      "ms": 0
-    },
-    "tli:season": {
-      "ok": true,
-      "at": "2026-12-14T10:15:59.712Z",
-      "info": "",
-      "ms": 86087
-    },
-    "tli:builds": {
-      "ok": true,
-      "at": "2026-12-14T10:19:00.073Z",
-      "info": "10 build",
-      "ms": 172360
-    },
-    "tli:farm": {
-      "ok": true,
-      "at": "2026-12-14T10:20:33.503Z",
-      "info": "",
-      "ms": 85427
-    },
-    "tli:items": {
-      "ok": true,
-      "at": "2026-12-14T10:21:12.206Z",
-      "info": "0 món",
-      "ms": 30698
-    },
-    "tli:guides": {
-      "ok": true,
-      "at": "2026-12-14T10:21:20.701Z",
+      "at": "2026-12-14T18:48:37.418Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
+    "tli:season": {
+      "ok": false,
+      "at": "2026-12-14T18:53:20.803Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
+    },
+    "tli:builds": {
+      "ok": true,
+      "at": "2026-12-14T18:55:12.270Z",
+      "info": "10 build",
+      "ms": 103464
+    },
+    "tli:farm": {
+      "ok": false,
+      "at": "2026-12-14T18:57:20.746Z",
+      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
+    },
+    "tli:items": {
+      "ok": true,
+      "at": "2026-12-14T18:57:35.044Z",
+      "info": "0 món",
+      "ms": 6293
+    },
+    "tli:guides": {
+      "ok": true,
+      "at": "2026-12-14T19:04:03.931Z",
+      "info": "tạo 4, lỗi 1 (ss14-tartarus-selena-1-wilting-beam: Không model Gemini nào trả lời được → gemini-3.8-flash: hết quota (429) · gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.1-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+      "ms": 379994
+    },
     "poe:cleanup": {
       "ok": true,
-      "at": "2026-11-24T13:49:02.329Z",
-      "info": "Đã sửa nhãn mùa: build \"covens\" → \"3.xx Covens\""
+      "at": "2026-12-14T18:44:48.601Z",
+      "info": "mùa → \"3.30 Covens of Umbra\", build \"covens\" → \"3.30 Covens of Umbra\", build \"3-30-0-covens-of-umbra\" → \"3.30 Covens of Umbra\", build \"3-xx-covens\" → \"3.30 Covens of Umbra\", build \"3-29-0-curse-of-the-allflame\" → \"3.29 Curse of the Allflame\", gộp 4 mùa build trùng/rỗng, nhãn mùa trang Farm"
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-14T10:21:20.700Z",
+      "at": "2026-12-14T18:57:43.937Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
       "ok": true,
-      "at": "2026-11-06T16:48:41.577Z",
-      "info": "Đã sửa nhãn mùa: mùa → \"SS14 Tartarus\", build \"tartarus-season-tartarus\" → \"SS14 Tartarus\", build \"khong-ro-trong-nguon-tartarus\" → \"SS14 Tartarus\""
+      "at": "2026-12-14T18:44:48.609Z",
+      "info": "mùa → \"SS14 Tartarus\", build \"tartarus-tartarus\" → \"SS14 Tartarus\", gộp 1 mùa build trùng/rỗng"
     },
     "poe2:items": {
       "ok": true,
@@ -85,34 +82,40 @@
     },
     "poe2:season": {
       "ok": true,
-      "at": "2026-12-14T18:08:46.999Z",
+      "at": "2026-12-14T18:50:19.875Z",
       "info": "1.0 Conquerors of Wraeclast",
-      "ms": 23230
+      "ms": 94448
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-14T18:10:18.922Z",
+      "at": "2026-12-14T18:50:39.857Z",
       "info": "8 build",
-      "ms": 91923
+      "ms": 19982
     },
     "poe2:farm": {
       "ok": true,
-      "at": "2026-12-14T18:12:50.186Z",
+      "at": "2026-12-14T18:52:04.752Z",
       "info": "",
-      "ms": 143260
+      "ms": 76891
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-14T18:19:49.666Z",
-      "info": "tạo 5, lỗi 0",
-      "ms": 411476
+      "at": "2026-12-14T18:52:12.757Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-14T18:19:57.675Z",
+  "updatedAt": "2026-12-14T19:04:11.933Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-14T18:19:57.675Z"
+      "updatedAt": "2026-12-14T19:04:11.933Z"
+    },
+    "poe": {
+      "updatedAt": "2026-12-14T19:04:11.933Z"
+    },
+    "tli": {
+      "updatedAt": "2026-12-14T19:04:11.933Z"
     }
   }
 }

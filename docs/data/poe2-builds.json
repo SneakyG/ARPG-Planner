@@ -6,20 +6,21 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-14T18:10:18.922Z",
+      "updatedAt": "2026-12-14T18:50:39.856Z",
       "builds": [
         {
           "rank": 1,
           "name": "Minion Army Spirit Walker",
+          "search_en": "Minion Army Spirit Walker",
           "class": "Spirit Walker",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Dễ",
           "clear": 5,
-          "boss": 5,
+          "boss": 4,
           "tank": 4,
-          "why": "Build ổn định nhất với khả năng dọn dẹp và đánh boss xuất sắc, rất thân thiện cho người mới bắt đầu không có vốn.",
+          "why": "Build S-tier ổn định nhất cho người mới, khả năng triệu hồi quân đoàn giúp dọn dẹp map nhanh và an toàn khi đánh boss.",
           "guides": [
             {
               "title": "Minion Army Spirit Walker Open Guide",
@@ -32,6 +33,7 @@
         {
           "rank": 2,
           "name": "Shield Wall Warbringer",
+          "search_en": "Shield Wall Warbringer",
           "class": "Warbringer",
           "tier": "S",
           "playstyle": "Tanker",
@@ -40,7 +42,7 @@
           "clear": 4,
           "boss": 4,
           "tank": 5,
-          "why": "Khả năng chống chịu cực tốt giúp người chơi sống sót qua các nội dung khó mà không cần trang bị đắt tiền.",
+          "why": "Độ chống chịu cực cao, phù hợp cho người chơi muốn trải nghiệm lối chơi cận chiến bền bỉ mà không cần đầu tư nhiều.",
           "guides": [
             {
               "title": "Shield Wall Warbringer Open Guide",
@@ -53,15 +55,16 @@
         {
           "rank": 3,
           "name": "Permafrost Bolt Witchhunter",
+          "search_en": "Permafrost Bolt Witchhunter",
           "class": "Witchhunter",
           "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 5,
-          "boss": 4,
+          "boss": 3,
           "tank": 3,
-          "why": "Tốc độ clear map vượt trội nhờ khả năng đóng băng và kiểm soát đám đông hiệu quả.",
+          "why": "Khả năng đóng băng kẻ địch tuyệt vời giúp kiểm soát đám đông tốt, rất mạnh trong việc dọn dẹp map nhanh.",
           "guides": [
             {
               "title": "Permafrost Bolt Witchhunter Open Guide",
@@ -74,15 +77,16 @@
         {
           "rank": 4,
           "name": "Lightning Spear Amazon",
+          "search_en": "Lightning Spear Amazon",
           "class": "Amazon",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Sát thương diện rộng tốt và khả năng tiếp cận boss an toàn từ xa.",
+          "clear": 5,
+          "boss": 3,
+          "tank": 2,
+          "why": "Tốc độ clear map vượt trội nhờ sát thương sét diện rộng, là lựa chọn hàng đầu để farm tài nguyên đầu league.",
           "guides": [
             {
               "title": "Lightning Spear Amazon Open Guide",
@@ -95,6 +99,7 @@
         {
           "rank": 5,
           "name": "Thorns Ritualist",
+          "search_en": "Thorns Ritualist",
           "class": "Ritualist",
           "tier": "A",
           "playstyle": "All-Rounder",
@@ -103,7 +108,7 @@
           "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Cơ chế phản sát thương và khả năng sinh tồn ổn định, dễ xây dựng cho người mới.",
+          "why": "Cân bằng tốt giữa sát thương và khả năng sinh tồn, cơ chế phản sát thương giúp build này rất hiệu quả khi đi map.",
           "guides": [
             {
               "title": "Thorns Ritualist Open Guide",
@@ -116,15 +121,16 @@
         {
           "rank": 6,
           "name": "Essence Drain Lich",
+          "search_en": "Essence Drain Lich",
           "class": "Lich",
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
-          "boss": 3,
+          "boss": 4,
           "tank": 3,
-          "why": "Khả năng hồi phục tốt và sát thương theo thời gian giúp việc dọn map trở nên đơn giản.",
+          "why": "Khả năng hồi phục mạnh mẽ từ Essence Drain giúp build này duy trì sự an toàn trong các trận đánh boss kéo dài.",
           "guides": [
             {
               "title": "Essence Drain Lich Build Guide",
@@ -137,6 +143,7 @@
         {
           "rank": 7,
           "name": "Ice Shot Deadeye",
+          "search_en": "Ice Shot Deadeye",
           "class": "Deadeye",
           "tier": "A",
           "playstyle": "Speed Mapper",
@@ -145,7 +152,7 @@
           "clear": 5,
           "boss": 3,
           "tank": 2,
-          "why": "Tốc độ dọn map cực nhanh, phù hợp để farm tài nguyên đầu game, dù cần chú ý về độ mỏng manh.",
+          "why": "Lối chơi bắn cung cổ điển với tốc độ dọn map cực nhanh, phù hợp cho người chơi ưu tiên hiệu suất farm.",
           "guides": [
             {
               "title": "Ice Shot Deadeye Open Guide",
@@ -158,15 +165,16 @@
         {
           "rank": 8,
           "name": "Whirling Assault Martial Artist",
+          "search_en": "Whirling Assault Martial Artist",
           "class": "Martial Artist",
           "tier": "A",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Trung bình",
-          "clear": 4,
+          "clear": 5,
           "boss": 3,
           "tank": 3,
-          "why": "Lối chơi cơ động, phù hợp với những người thích phong cách cận chiến tốc độ cao.",
+          "why": "Lối chơi cơ động cao, cho phép di chuyển và tấn công liên tục, rất thú vị cho người chơi thích phong cách võ thuật.",
           "guides": [
             {
               "title": "Whirling Assault Martial Artist Open Guide",
@@ -177,7 +185,7 @@
           "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Meta mùa Conquerors of Wraeclast 1.0 rất đa dạng. Các build Minion hiện đang được ưu tiên do khả năng giữ khoảng cách an toàn. Hãy chú ý cập nhật vì meta có thể thay đổi nhanh chóng trong league.",
+      "notes": "Meta mùa Conquerors of Wraeclast 1.0 rất đa dạng. Các build Minion và các build có khả năng clear map nhanh đang chiếm ưu thế. Hãy chú ý rằng meta có thể thay đổi dựa trên các bản cập nhật nhỏ trong league.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
         "https://www.path.org/",
@@ -187,5 +195,5 @@
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-14T18:10:18.922Z"
+  "updatedAt": "2026-12-14T18:50:39.856Z"
 }
