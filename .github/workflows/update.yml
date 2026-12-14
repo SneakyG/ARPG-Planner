@@ -2,7 +2,7 @@ name: Update data
 
 on:
   schedule:
-    - cron: '17 */3 * * *'   # giá item PoE, mỗi 3 giờ
+    - cron: '17 */3 * * *'   # giá item PoE 1 + PoE 2 (poe.ninja), mỗi 3 giờ
     - cron: '41 22 * * *'    # toàn bộ nội dung, 05:41 sáng giờ Việt Nam
     - cron: '7,37 * * * *'   # danh sách livestream Twitch, mỗi 30 phút (chỉ deploy, không commit)
   workflow_dispatch:
@@ -11,6 +11,11 @@ on:
         description: 'Phạm vi cập nhật'
         type: choice
         options: [all, prices, meta, live]
+        default: all
+      game:
+        description: 'Game cần cập nhật (chỉ làm mới dữ liệu của game này)'
+        type: choice
+        options: [all, poe, poe2, tli]
         default: all
   push:
     branches: [main]
@@ -30,9 +35,10 @@ jobs:
     # Skip for pushes and for the 30-minute live refresh (and a manual "live" run): those only redeploy.
     if: github.event_name != 'push' && github.event.schedule != '7,37 * * * *' && inputs.scope != 'live'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 80
     env:
       SCOPE: ${{ (github.event_name == 'schedule' && github.event.schedule == '17 */3 * * *') && 'prices' || inputs.scope || 'all' }}
+      GAME: ${{ inputs.game || 'all' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,7 +51,7 @@ jobs:
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: node scripts/update.js --scope "$SCOPE"
+        run: node scripts/update.js --scope "$SCOPE" --game "$GAME"
       - name: Cài trình duyệt để chụp ảnh cây Atlas
         if: env.SCOPE != 'prices'
         continue-on-error: true
