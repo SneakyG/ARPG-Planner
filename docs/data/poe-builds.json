@@ -1,6 +1,21 @@
 {
-  "current": "3-30-0-covens-of-umbra",
+  "current": "covens",
   "seasons": [
+    {
+      "key": "covens",
+      "label": "Covens",
+      "patch": "",
+      "name": "Covens",
+      "updatedAt": "2026-12-14T10:13:50.214Z",
+      "builds": [],
+      "notes": "Các nguồn cấp dữ liệu hoàn toàn không chứa thông tin về Path of Exile, class, build hay league starter. Do quy định chỉ sử dụng thông tin từ nguồn được cung cấp và bỏ qua mọi dữ liệu ngoài lề, danh sách build hiện không có dữ liệu để điền.",
+      "sources": [
+        "https://www.path.org/",
+        "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
+        "https://www.path.org/where-we-work/americas/united-states/"
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
     {
       "key": "3-30-0-covens-of-umbra",
       "label": "3.30.0 Covens of Umbra",
@@ -473,20 +488,6 @@
       "model": "gemini-3.8-flash"
     },
     {
-      "key": "covens",
-      "label": "Covens",
-      "patch": "",
-      "name": "Covens",
-      "updatedAt": "2026-12-11T11:47:24.272Z",
-      "builds": [],
-      "notes": "Các nguồn được cung cấp thuộc về tổ chức y tế phi lợi nhuận PATH (path.org) và không chứa bất kỳ thông tin nào về Path of Exile hay các build league starter. Theo quy định chỉ sử dụng thông tin trong nguồn và không bịa đặt, không thể lập danh sách build.",
-      "sources": [
-        "https://www.path.org/",
-        "https://www.path.org/where-we-work/americas/united-states/"
-      ],
-      "model": "gemini-3.8-flash"
-    },
-    {
       "key": "3-xx-covens",
       "label": "3.xx Covens",
       "patch": "3.xx",
@@ -906,5 +907,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T09:47:39.570Z"
+  "updatedAt": "2026-12-14T10:13:50.214Z"
 }

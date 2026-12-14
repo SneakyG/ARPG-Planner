@@ -1,155 +1,152 @@
 {
-  "season": "Path of Exile 3.30.0 Covens of Umbra",
+  "season": "Path of Exile Covens",
   "stages": [
     {
       "key": "starter",
       "title": "Giai đoạn khởi đầu (0 vốn)",
       "budget": "0 Divine Orb",
-      "content": "Tier 1-5 Maps",
+      "content": "White/Yellow Maps (Tier 1-10)",
       "strategies": [
         {
-          "name": "Covens of Umbra Rites",
-          "where": "Thực hiện các Rite of the covens trong mỗi zone để thu thập Fate Cards.",
-          "setup": "Không yêu cầu đầu tư, tập trung vào việc tiêu diệt Queen's servants.",
+          "name": "Farm Currency cơ bản",
+          "where": "Chạy các map thấp để tích lũy Currency cơ bản và vật phẩm giá trị thấp",
+          "setup": "Atlas Passive Tree tập trung vào tăng tỉ lệ rơi Map và Currency",
           "steps": [
-            "Tìm ít nhất một Rite of the covens trong mỗi zone.",
-            "Tiêu diệt toàn bộ Queen's servants để kết thúc encounter.",
-            "Sử dụng Fate Cards để cường hóa boss map.",
-            "Tiêu diệt boss đã được cường hóa để lấy Viscera và các phần thưởng combo."
+            "Hoàn thành các nhiệm vụ Atlas để mở khóa điểm Passive",
+            "Sử dụng Item Filter để lọc các vật phẩm có giá trị",
+            "Tích lũy các loại Orb cơ bản để đổi lấy Divine Orb"
           ],
           "maps": [
             {
-              "name": "Mọi map trong quá trình thăng tiến",
-              "note": "Cơ chế xuất hiện trong mọi zone, số lượng tăng dần theo tiến trình game.",
-              "url": "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
-              "lookup": "https://www.poewiki.net/index.php?search=M%E1%BB%8Di%20map%20trong%20qu%C3%A1%20tr%C3%ACnh%20th%C4%83ng%20ti%E1%BA%BFn"
+              "name": "Strand",
+              "note": "Map thẳng, dễ chạy, phù hợp để farm nhanh",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Strand"
             }
           ],
-          "trees": [],
+          "trees": [
+            {
+              "title": "Atlas Tree cơ bản",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
+            }
+          ],
           "links": [
             {
-              "title": "Covens of Umbra Farming Guide",
-              "url": "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide"
+              "title": "Patch Notes",
+              "url": "https://www.pathofexile.com/forum/view-forum/patch-notes"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Thấp",
+          "requires": "Build cơ bản, không yêu cầu gear đắt tiền",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=Covens%20of%20Umbra%20Rites",
-          "treeSearch": "https://www.youtube.com/results?search_query=Covens%20of%20Umbra%20Rites%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20Currency%20c%C6%A1%20b%E1%BA%A3n",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20Currency%20c%C6%A1%20b%E1%BA%A3n%20atlas%20tree%20Covens"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn giữa (Tích lũy vốn)",
+      "title": "Giai đoạn giữa (Mid-game)",
       "budget": "10-50 Divine Orb",
-      "content": "Tier 16 Maps",
+      "content": "Red Maps (Tier 11-16)",
       "strategies": [
         {
-          "name": "Harvest & Ritual Farming",
-          "where": "Sử dụng Sacred Fauna để farm Lifeforce và Ritual để lấy vật phẩm giá trị.",
-          "setup": "Sử dụng Orb of Alchemy/Scouring để roll Sacred Flora, dùng Ritual Vessel.",
+          "name": "Tối ưu hóa lợi nhuận từ League Mechanic",
+          "where": "Tham gia các cơ chế league hiện tại (Covens of Umbra) để nhận thưởng",
+          "setup": "Sử dụng Scarab để tăng độ khó và phần thưởng của quái vật",
           "steps": [
-            "Roll map Tier 16 với ít nhất 30% Pack Size.",
-            "Sử dụng 3 Threads (Breach, Abyss, Bestiary) để tối ưu hóa.",
-            "Roll Sacred Flora để lấy các modifier tăng số lượng Lifeforce hoặc Tier 3 Fauna.",
-            "Sử dụng Ritual Vessel trên các Ritual có Unique Monsters."
+            "Tập trung vào các quái vật khó trong Covens of Umbra",
+            "Sử dụng các loại Scarab để tối ưu hóa drop",
+            "Bán các vật phẩm giá trị cao trên Trade"
           ],
           "maps": [
             {
-              "name": "City Square Map",
-              "note": "Map tốt nhất ở góc dưới bên trái, có khả năng spawn Mayor's Manor.",
-              "url": "https://maxroll.gg/poe/currency/harvest-strategy",
-              "lookup": "https://www.poewiki.net/index.php?search=City%20Square%20Map"
-            },
-            {
-              "name": "Dunes Map",
-              "note": "Lựa chọn thay thế tốt ở góc trên bên phải.",
-              "url": "https://maxroll.gg/poe/currency/harvest-strategy",
-              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map"
+              "name": "City Square",
+              "note": "Map nhỏ, boss dễ tiếp cận, phù hợp farm nhanh",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=City%20Square"
             }
           ],
           "trees": [
             {
-              "title": "Harvest Atlas Tree",
-              "url": "https://maxroll.gg/poe/currency/harvest-strategy"
+              "title": "Atlas Tree tối ưu hóa",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Harvest for Path of Exile 3.30 Covens of Umbra",
-              "url": "https://maxroll.gg/poe/currency/harvest-strategy"
+              "title": "Thread Difficulty and League Mechanic Changes",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016267"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Trung bình",
+          "requires": "Build có khả năng dọn map nhanh và chịu đựng được quái vật khó",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Harvest%20%26%20Ritual%20Farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Harvest%20%26%20Ritual%20Farming%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20l%E1%BB%A3i%20nhu%E1%BA%ADn%20t%E1%BB%AB%20League%20Mechanic",
+          "treeSearch": "https://www.youtube.com/results?search_query=T%E1%BB%91i%20%C6%B0u%20h%C3%B3a%20l%E1%BB%A3i%20nhu%E1%BA%ADn%20t%E1%BB%AB%20League%20Mechanic%20atlas%20tree%20Covens"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Endgame (Tối ưu lợi nhuận)",
+      "title": "Giai đoạn cuối (Endgame)",
       "budget": "100+ Divine Orb",
-      "content": "Tier 16 Dunes Maps",
+      "content": "Tier 16+ Maps, Endgame Bosses",
       "strategies": [
         {
-          "name": "Rare Monster Stacking",
-          "where": "Tối ưu hóa số lượng Rare Monsters thông qua Legion, Abyss và Beasts.",
-          "setup": "Sử dụng 8 Legion Threads, 8 Bestiary Threads, Maven's Chisel of Procurement/Avarice.",
+          "name": "Farm vật phẩm giá trị cao (Mirror/Divination Cards)",
+          "where": "Chạy các map cấp cao nhất với độ khó tối đa",
+          "setup": "Sử dụng Atlas Passive Tree chuyên sâu cho Boss và Divination Cards",
           "steps": [
-            "Roll map với 70%+ More Currency.",
-            "Clear map và kích hoạt Eater of Worlds altars để tìm Currency Duplication.",
-            "Kích hoạt Legion encounters sau khi đã chọn xong altars.",
-            "Sử dụng Abyss để revive Beasts nhằm tối đa hóa loot từ Beasts of Prey."
+            "Tập trung vào các map có tỉ lệ rơi Divination Card giá trị như The Apothecary",
+            "Sử dụng các vật phẩm hỗ trợ để tăng tỉ lệ rơi đồ hiếm",
+            "Giao dịch các vật phẩm giá trị cao như Mirror Shard hoặc Divine Orb"
           ],
           "maps": [
             {
-              "name": "Dunes Map",
-              "note": "Layout mở, phù hợp nhất cho Legion và Abyss.",
-              "url": "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy",
-              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map"
+              "name": "Lost Charts zone",
+              "note": "Khu vực endgame để farm các vật phẩm hiếm",
+              "url": "",
+              "lookup": "https://www.poewiki.net/index.php?search=Lost%20Charts%20zone"
             }
           ],
           "trees": [
             {
-              "title": "Rare Monster Stacking Strategy Atlas Tree",
-              "url": "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
+              "title": "Atlas Tree Endgame",
+              "url": "https://www.pathofexile.com/atlas-skill-tree"
             }
           ],
           "links": [
             {
-              "title": "Rare Monster Stacking Strategy",
-              "url": "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
+              "title": "Improvements to Core Item Drops",
+              "url": "https://www.pathofexile.com/forum/view-thread/4016748"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Cao (Khuyên dùng Headhunter)",
+          "requires": "Build hoàn thiện, DPS cao, khả năng sống sót tốt",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=Rare%20Monster%20Stacking",
-          "treeSearch": "https://www.youtube.com/results?search_query=Rare%20Monster%20Stacking%20atlas%20tree%203.30.0%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Farm%20v%E1%BA%ADt%20ph%E1%BA%A9m%20gi%C3%A1%20tr%E1%BB%8B%20cao%20(Mirror%2FDivination%20Cards)",
+          "treeSearch": "https://www.youtube.com/results?search_query=Farm%20v%E1%BA%ADt%20ph%E1%BA%A9m%20gi%C3%A1%20tr%E1%BB%8B%20cao%20(Mirror%2FDivination%20Cards)%20atlas%20tree%20Covens"
         }
       ]
     }
   ],
   "tips": [
-    "Luôn kiểm tra giá trị của các loại Lifeforce để chọn node Arboriculture phù hợp.",
-    "Sử dụng Eater of Worlds influence với Eldritch Gaze để tăng giá trị Currency Duplication altars.",
-    "Không kích hoạt Legion encounters trước khi lấy được Currency Duplication altar từ Eater of Worlds."
+    "Luôn kiểm tra giá trị vật phẩm trên trang Trade trước khi bán.",
+    "Sử dụng Item Filter để không bỏ lỡ các vật phẩm có giá trị.",
+    "Tận dụng các thay đổi trong patch mới nhất về độ khó và phần thưởng để tối ưu hóa thời gian farm."
   ],
   "sources": [
-    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
-    "https://maxroll.gg/poe/currency/harvest-strategy",
-    "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
+    "https://www.pathofexile.com/",
+    "https://www.pathofexile.com/game",
+    "https://www.path.org/",
+    "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
+    "https://www.path.org/where-we-work/americas/united-states/"
   ],
   "trustedSources": [
-    "https://maxroll.gg/poe/currency/covens-of-umbra-farming-guide",
-    "https://maxroll.gg/poe/currency/harvest-strategy",
-    "https://maxroll.gg/poe/currency/endgame-strategies/rare-monster-stacking-strategy"
+    "https://www.pathofexile.com/",
+    "https://www.pathofexile.com/game"
   ],
   "model": "gemini-3.1-flash-lite",
-  "updatedAt": "2026-12-13T09:48:31.451Z"
+  "updatedAt": "2026-12-14T10:14:17.612Z"
 }
