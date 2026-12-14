@@ -6,11 +6,11 @@
   // Front-end game registry (mirror of lib/games.js). Every file, cache and UI state is keyed by these ids.
   // URL aliases: #/poe1/... → poe, #/torchlight/... → tli.
   const GAMES = {
-    poe: { name: 'Path of Exile', short: 'PoE 1', alias: 'poe1', currency: 'Divine Orb', yt: 'Path of Exile', market: true, units: ['chaos', 'divine'], minValue: 5, ninjaEvery: '15 phút', wiki: 'poewiki.net', tree: 'atlas',
+    poe: { name: 'Path of Exile', short: 'PoE 1', alias: 'poe1', currency: 'Divine Orb', yt: 'Path of Exile', market: true, units: ['chaos', 'divine'], minValue: 5, ninjaEvery: '15 phút', wiki: 'poewiki.net', tree: 'atlas', wikiSearch: (q) => `https://www.poewiki.net/index.php?search=${encodeURIComponent(q)}`,
       guideSearch: (q) => [['Maxroll', `https://maxroll.gg/poe/build-guides?search=${encodeURIComponent(q)}`], ['Mobalytics', `https://mobalytics.gg/poe/builds?search=${encodeURIComponent(q)}`]] },
-    poe2: { name: 'Path of Exile 2', short: 'PoE 2', alias: 'poe2', currency: 'Divine Orb / Exalted Orb', yt: 'Path of Exile 2', market: true, units: ['exalted', 'divine'], minValue: 2, ninjaEvery: '1 giờ', wiki: 'poe2wiki.net', tree: 'atlas',
+    poe2: { name: 'Path of Exile 2', short: 'PoE 2', alias: 'poe2', currency: 'Divine Orb / Exalted Orb', yt: 'Path of Exile 2', market: true, units: ['exalted', 'divine'], minValue: 2, ninjaEvery: '1 giờ', wiki: 'poe2wiki.net', tree: 'atlas', wikiSearch: (q) => `https://www.poe2wiki.net/index.php?search=${encodeURIComponent(q)}`,
       guideSearch: (q) => [['Maxroll', `https://www.google.com/search?q=${encodeURIComponent('site:maxroll.gg/poe2/build-guides ' + q)}`], ['Mobalytics', `https://www.google.com/search?q=${encodeURIComponent('site:mobalytics.gg/poe-2 ' + q)}`]] },
-    tli: { name: 'Torchlight: Infinite', short: 'TLI', alias: 'torchlight', currency: 'Flame Elementium', yt: 'Torchlight Infinite', market: false, units: [], minValue: 0, wiki: 'Maxroll', tree: 'setup', pets: true,
+    tli: { name: 'Torchlight: Infinite', short: 'TLI', alias: 'torchlight', currency: 'Flame Elementium', yt: 'Torchlight Infinite', market: false, units: [], minValue: 0, wiki: 'Maxroll', tree: 'setup', pets: true, wikiSearch: (q) => `https://www.google.com/search?q=${encodeURIComponent('site:maxroll.gg/torchlight-infinite ' + q)}`,
       guideSearch: (q) => [['Google', `https://www.google.com/search?q=${encodeURIComponent('Torchlight Infinite ' + q + ' build')}`]] },
   };
   const GAME = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.name]));
@@ -20,6 +20,11 @@
   const PAGES = ['season', 'builds', 'farm', 'items', 'pets'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeSrc = (u) => (/^(https?:\/\/|data\/img\/)/.test(u || '') ? esc(u) : '');
+  // Search links always use English keywords (guides and videos for these games are in English); see en.js.
+  const enq = (a, ...b) => (window.EnQ ? window.EnQ.q(a, ...b) : String(a || ''));
+  const enOnly = (t) => (window.EnQ && !window.EnQ.isEnglish(t) ? '' : String(t || ''));
+  const ytSearch = (q) => `https://www.youtube.com/results?search_query=${encodeURIComponent(q.replace(/\s+/g, ' ').trim())}`;
+  const gSearch = (q) => `https://www.google.com/search?q=${encodeURIComponent(q.replace(/\s+/g, ' ').trim())}`;
   const safeUrl = (u) => (/^https?:\/\//.test(u || '') ? esc(u) : '#');
   let meta = null;
   let imgIndex = {};
@@ -183,10 +188,10 @@
 
   // ---------- Builds ----------
   function searchLinks(game, b) {
-    const q = encodeURIComponent(`${b.name} ${b.class || ''} build guide`);
-    const ss = b._season || b.season || '';
-    const yt = `https://www.youtube.com/results?search_query=${encodeURIComponent(GAME[game] + ' ' + ss + ' ' + b.name + ' build guide')}`;
-    return [['YouTube', yt], ...GAMES[game].guideSearch(game === 'tli' ? `${ss} ${b.name}` : b.name)];
+    const ss = enOnly(b._season || b.season || '');
+    const name = b.search_en || enq(b.name, b.class);
+    const yt = ytSearch(`${GAME[game]} ${ss} ${name} build guide`);
+    return [['YouTube', yt], ...GAMES[game].guideSearch(game === 'tli' ? `${ss} ${name}` : name)];
   }
   // Builds are stored per season: { current, seasons: [{ key, label, builds, notes, sources, updatedAt }] }
   function archive(d) {
@@ -268,8 +273,11 @@
     if (v.remote && /^https?:\/\//.test(v.remote)) return v.remote;
     return '';
   }
-  function treeCards(game, x) {
+  // English query for one farm strategy: the AI's own English keywords if present, else derived from its label.
+  const stratEn = (x) => x.search_en || enq(x.name, x.where, x.setup);
+  function treeCards(game, x, season) {
     const atlas = GAMES[game].tree === 'atlas';
+    const treeYt = ytSearch(`${GAME[game]} ${stratEn(x)} ${atlas ? 'atlas tree' : 'farming setup'} ${enOnly(season)}`);
     const label = atlas ? 'Cây Atlas Passive cho kiểu farm này' : 'Setup cho kiểu farm này';
     const trees = x.trees || [];
     const cards = trees.map((t) => {
@@ -279,7 +287,7 @@
         <span class="cap"><span class="dom">${esc(host(t.url))}</span>${esc(t.title || 'Atlas tree')} ↗</span></a>`;
     }).join('');
     return `<div class="trees"><b>${label}</b>${trees.length ? `<div class="tgrid">${cards}</div>` : `<p class="muted small">Nguồn chưa có cây riêng cho kiểu farm này.</p>`}
-      ${x.treeSearch ? `<a class="lk small" href="${safeUrl(x.treeSearch)}" target="_blank" rel="noopener">Xem thêm video ${atlas ? 'atlas tree' : 'setup'} trên YouTube ↗</a>` : ''}</div>`;
+      ${`<a class="lk small" href="${safeUrl(treeYt)}" target="_blank" rel="noopener">Xem thêm video ${atlas ? 'atlas tree' : 'setup'} trên YouTube ↗</a>`}</div>`;
   }
   const riskCls = (r) => (/thấp|low/i.test(r) ? 'low' : /cao|high/i.test(r) ? 'high' : 'mid');
   function farm(r, d) {
@@ -293,12 +301,12 @@
             ${x.where ? `<div class="kv"><b>Nội dung:</b> ${esc(x.where)}</div>` : ''}
             ${x.setup ? `<div class="kv"><b>Setup:</b> ${esc(x.setup)}</div>` : ''}
             ${(x.steps || []).length ? `<ol>${x.steps.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}
-            ${treeCards(r.game, x)}
-            ${(x.maps || []).length ? `<div class="spots"><b>Điểm farm</b><ul>${x.maps.map((m) => `<li><a href="${safeUrl(m.url || m.lookup)}" target="_blank" rel="noopener">${esc(m.name)} ↗</a>${m.url ? '<span class="src ok">nguồn</span>' : '<span class="src">tra wiki</span>'}${m.note ? `<span class="muted"> · ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}
+            ${treeCards(r.game, x, d?.season)}
+            ${(x.maps || []).length ? `<div class="spots"><b>Điểm farm</b><ul>${x.maps.map((m) => `<li><a href="${safeUrl(m.url || GAMES[r.game].wikiSearch(m.search_en || enq(m.name)))}" target="_blank" rel="noopener">${esc(m.name)} ↗</a>${m.url ? '<span class="src ok">nguồn</span>' : '<span class="src">tra wiki</span>'}${m.note ? `<span class="muted"> · ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}
             ${x.requires ? `<div class="kv"><b>Yêu cầu build:</b> ${esc(x.requires)}</div>` : ''}
             ${x.profit ? `<div class="kv"><b>Lợi nhuận:</b> ${esc(x.profit)}</div>` : ''}
             <div class="reflinks">${(x.links || []).map((l) => { const im = preview(l.url); return `<a href="${safeUrl(l.url)}" target="_blank" rel="noopener" title="${esc(l.url)}" class="${im ? 'withimg' : ''}">${im ? `<img onerror="this.style.display='none'" src="${safeSrc(im)}" alt="" loading="lazy">` : ''}<span><span class="dom">${esc(host(l.url))}</span>${esc(l.title || 'Guide')} ↗</span></a>`; }).join('')}
-              ${x.lookup ? `<a class="lk" href="${safeUrl(x.lookup)}" target="_blank" rel="noopener">Tra cứu “${esc(x.name)}” ↗</a>` : ''}</div>
+              <a class="lk" href="${safeUrl(gSearch(`${GAME[r.game]} ${stratEn(x)} guide ${enOnly(d?.season)}`))}" target="_blank" rel="noopener">Tra cứu “${esc(x.name)}” ↗</a></div>
           </div>`).join('')}</div>
       </section>`).join('')}</div>` : `<div class="empty">Chưa có dữ liệu farm.</div>`) +
       ((d?.tips || []).length ? `<h2 class="sec">Mẹo</h2><ul>${d.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '') +
@@ -452,7 +460,7 @@
       const profile = {};
       chosen.forEach((p) => { profile[CAT_VI[p.category] || 'Không rõ'] = (profile[CAT_VI[p.category] || 'Không rõ'] || 0) + 1; });
       const ss = seasonsUsed.map((s) => s.label).join(', ');
-      const qy = encodeURIComponent(`Torchlight Infinite ${arc.seasons.find((s) => s.key === arc.current)?.label || ''} ${chosen.map((p) => p.name).join(' ')} build`);
+      const qy = encodeURIComponent(`Torchlight Infinite ${enOnly(arc.seasons.find((s) => s.key === arc.current)?.label || '')} ${chosen.map((p) => p.name).join(' ')} build`);
       results = `<div class="pres">
         <div class="phint">Bộ pet thiên về: ${Object.entries(profile).map(([k, v]) => `<b>${esc(k)} ×${v}</b>`).join(', ')} · tìm trong ${esc(ss || 'mùa hiện tại')}</div>
         ${scored.length ? scored.map((x, i) => `
