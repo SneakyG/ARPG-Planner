@@ -8,6 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { getText } = require('../lib/http');
+const { IDS } = require('../lib/games');
 
 const ROOT = path.join(__dirname, '..');
 const DATA = process.env.ARPG_DATA_DIR || path.join(ROOT, 'docs', 'data');
@@ -23,7 +24,7 @@ function farmFor(game) {
 
 function targets() {
   const out = [];
-  for (const g of ['poe', 'tli']) {
+  for (const g of IDS) {
     for (const s of farmFor(g).stages || []) {
       for (const x of s.strategies || []) {
         for (const t of x.trees || []) out.push(t.url);

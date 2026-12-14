@@ -20,7 +20,7 @@
     }
   },
   "poe": {
-    "minChaos": 5,
+    "minValue": 5,
     "categories": [
       "Currency",
       "Fragment",
@@ -36,6 +36,26 @@
       "Beast"
     ]
   },
+  "poe2": {
+    "minValue": 2,
+    "categories": [
+      "Currency",
+      "Fragments",
+      "Abyss",
+      "Essences",
+      "SoulCores",
+      "Runes",
+      "Ritual",
+      "Expedition",
+      "Delirium",
+      "Breach",
+      "Verisium",
+      "Forgemarks",
+      "UncutGems",
+      "UniqueTablets",
+      "PrecursorTablets"
+    ]
+  },
   "sources": {
     "poe": {
       "season": [
@@ -44,6 +64,18 @@
       "builds": [],
       "farm": [
         "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
+      ],
+      "items": []
+    },
+    "poe2": {
+      "season": [
+        "https://www.arpg-timeline.com/game/path-of-exile2"
+      ],
+      "builds": [
+        "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+      ],
+      "farm": [
+        "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy"
       ],
       "items": []
     },

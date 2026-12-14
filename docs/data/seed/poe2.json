@@ -1,0 +1,487 @@
+{
+  "season": {
+    "name": "Conquerors of Wraeclast",
+    "patch": "1.0",
+    "start": "2026-12-11",
+    "end": "",
+    "next": "Chưa công bố. Theo nhịp trung bình ~5 tháng/league (aRPG Timeline), ước tính khoảng đầu tháng 5/2027.",
+    "mechanics": [
+      {
+        "name": "Full Release 1.0 – Free to play",
+        "desc": "Path of Exile 2 ra mắt bản chính thức 1.0 ngày 11/12/2026 và chuyển sang miễn phí."
+      },
+      {
+        "name": "Class Duelist",
+        "desc": "Duelist cùng loại vũ khí mới được thêm vào bản 1.0 (GGG công bố trong buổi GGG Live 27/08/2026)."
+      },
+      {
+        "name": "Precursor Tower & Tablet",
+        "desc": "Atlas tiếp tục dùng Tablet đặt vào Precursor Tower để thêm cơ chế (Abyss, Breach, Ritual, Delirium, Map Boss) cho các map xung quanh."
+      },
+      {
+        "name": "Currency mới trên Exchange",
+        "desc": "poe.ninja có thêm nhóm giá Forgemarks & Bloodmarks và Verisium cho bản này."
+      }
+    ],
+    "changes": [
+      "Maxroll (10/12/2026): bản 1.0 làm mất nhiều build meta cũ; tier list đã cập nhật lại và thêm nhóm \"RIP\".",
+      "Maxroll (13/12/2026): build Lightning Minion được nâng 1 tier."
+    ],
+    "sources": [
+      "https://www.arpg-timeline.com/game/path-of-exile2",
+      "https://pathofexile2.com/",
+      "https://www.pathofexile.com/forum/view-thread/3999858",
+      "https://poe.ninja/docs/api",
+      "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+    ],
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  "builds": {
+    "current": "1-0-conquerors-of-wraeclast",
+    "seasons": [
+      {
+        "key": "1-0-conquerors-of-wraeclast",
+        "label": "1.0 Conquerors of Wraeclast",
+        "patch": "1.0",
+        "name": "Conquerors of Wraeclast",
+        "updatedAt": "2026-12-15T00:00:00.000Z",
+        "builds": [
+          {
+            "rank": 1,
+            "id": "1-0-conquerors-of-wraeclast-minion-army-spirit-walker",
+            "name": "Minion Army Spirit Walker",
+            "class": "Spirit Walker",
+            "tier": "S",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp S-Tier league starter cho 1.0 (cập nhật 13/12/2026).",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Minion Army Spirit Walker",
+                "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "1-0-conquerors-of-wraeclast-shield-wall-warbringer",
+            "name": "Shield Wall Warbringer",
+            "class": "Warbringer (Warrior)",
+            "tier": "S",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp S-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Shield Wall Warbringer",
+                "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "1-0-conquerors-of-wraeclast-permafrost-bolt-witchhunter",
+            "name": "Permafrost Bolt Witchhunter",
+            "class": "Witchhunter (Mercenary)",
+            "tier": "S",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp S-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Permafrost Bolt Witchhunter",
+                "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "1-0-conquerors-of-wraeclast-disciple-of-varashta-minion",
+            "name": "Disciple of Varashta Minion",
+            "class": "Disciple of Varashta",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Disciple of Varashta Minion",
+                "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "1-0-conquerors-of-wraeclast-lightning-spear-amazon",
+            "name": "Lightning Spear Amazon",
+            "class": "Amazon (Huntress)",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Lightning Spear Amazon",
+                "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon"
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
+            "name": "Thorns Ritualist",
+            "class": "Ritualist (Huntress)",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Thorns Ritualist",
+                "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
+              }
+            ]
+          },
+          {
+            "rank": 7,
+            "id": "1-0-conquerors-of-wraeclast-whirling-assault-martial-artist",
+            "name": "Whirling Assault Martial Artist",
+            "class": "Martial Artist",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Whirling Assault Martial Artist",
+                "url": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 8,
+            "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-acolyte-of-chayula",
+            "name": "Poisonburst Arrow Acolyte of Chayula",
+            "class": "Acolyte of Chayula (Monk)",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Poisonburst Arrow Acolyte of Chayula",
+                "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide"
+              }
+            ]
+          },
+          {
+            "rank": 9,
+            "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-pathfinder",
+            "name": "Poisonburst Arrow Pathfinder",
+            "class": "Pathfinder (Ranger)",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Poisonburst Arrow Pathfinder",
+                "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder"
+              }
+            ]
+          },
+          {
+            "rank": 10,
+            "id": "1-0-conquerors-of-wraeclast-essence-drain-lich",
+            "name": "Essence Drain Lich",
+            "class": "Lich",
+            "tier": "A",
+            "playstyle": "",
+            "budget": "",
+            "difficulty": "",
+            "why": "Maxroll xếp A-Tier league starter cho 1.0.",
+            "season": "1.0 Conquerors of Wraeclast",
+            "guides": [
+              {
+                "title": "Maxroll – Essence Drain Lich",
+                "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
+              }
+            ]
+          }
+        ],
+        "notes": "Dữ liệu mẫu từ League Starter Tier List của Maxroll (cập nhật 13/12/2026): 3 build S-Tier và 7 build A-Tier đầu tiên. Maxroll không ghi playstyle/ngân sách nên các ô đó để trống. Lần cập nhật tự động sẽ thay bằng tổng hợp từ nhiều nguồn.",
+        "sources": [
+          "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+        ]
+      }
+    ]
+  },
+  "farm": {
+    "season": "Path of Exile 2 1.0 Conquerors of Wraeclast",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "stages": [
+      {
+        "key": "starter",
+        "title": "Starter – vào endgame",
+        "budget": "0 Divine",
+        "content": "Waystone tier thấp",
+        "strategies": [
+          {
+            "name": "Mở Atlas & giữ Waystone",
+            "where": "Atlas endgame, Precursor Tower",
+            "setup": "Atlas Passive: ưu tiên sustain Waystone/Tablet",
+            "steps": [
+              "Chạy map liên tục để giữ Waystone",
+              "Hoàn thành Precursor Tower để mở các map xung quanh",
+              "Lấy các node Atlas giúp thêm modifier cho Tablet và thêm quái Rare (vd Reverse Transcription, Rising Danger, Twin Threats theo Mobalytics bản 0.5.5)"
+            ],
+            "maps": [
+              {
+                "name": "Precursor Tower",
+                "note": "Hoàn thành tower giúp mở các map lân cận",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Precursor%20Tower"
+              },
+              {
+                "name": "Waystone",
+                "note": "Vật phẩm để chạy map endgame",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Waystone"
+              }
+            ],
+            "trees": [
+              {
+                "title": "Mobalytics – All Mechanics Farming Strategy (bản 0.5.5, đối chiếu lại với 1.0)",
+                "url": "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy"
+              }
+            ],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "Clear map ổn định",
+            "risk": "Thấp",
+            "lookup": "https://www.poe2wiki.net/index.php?search=M%E1%BB%9F%20Atlas%20%26%20gi%E1%BB%AF%20Waystone",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20M%E1%BB%9F%20Atlas%20%26%20gi%E1%BB%AF%20Waystone%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          },
+          {
+            "name": "Grand Expedition",
+            "where": "Expedition",
+            "setup": "Atlas Passive Expedition",
+            "steps": [
+              "Chạy map có Expedition",
+              "Kích nổ để mở chest và remnant",
+              "Bán Artifact/currency nhận được"
+            ],
+            "maps": [
+              {
+                "name": "Grand Expedition",
+                "note": "Được Conquest Capped xếp top farm đầu mùa 1.0",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Grand%20Expedition"
+              },
+              {
+                "name": "Expedition",
+                "note": "Cơ chế Expedition",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Expedition"
+              }
+            ],
+            "trees": [],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "Clear + sống sót khi nổ remnant",
+            "risk": "Thấp",
+            "lookup": "https://www.poe2wiki.net/index.php?search=Grand%20Expedition",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Grand%20Expedition%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          }
+        ]
+      },
+      {
+        "key": "mid",
+        "title": "Mid – Atlas theo cơ chế",
+        "budget": "5 – 30 Divine",
+        "content": "Waystone tier cao",
+        "strategies": [
+          {
+            "name": "Abyss",
+            "where": "Abyss",
+            "setup": "Atlas Passive Abyss + Tablet Abyss",
+            "steps": [
+              "Cộng Atlas vào cụm Abyss",
+              "Dùng Tablet Abyss để thêm Abyss vào map",
+              "Bán Abyssal Bones trên Currency Exchange"
+            ],
+            "maps": [
+              {
+                "name": "Abyss",
+                "note": "Được Conquest Capped xếp top farm đầu mùa 1.0",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Abyss"
+              },
+              {
+                "name": "Abyss Tablet",
+                "note": "Tablet thêm Abyss vào map",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Abyss%20Tablet"
+              }
+            ],
+            "trees": [],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "Clear tốt",
+            "risk": "Trung bình",
+            "lookup": "https://www.poe2wiki.net/index.php?search=Abyss",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Abyss%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          },
+          {
+            "name": "Ritual",
+            "where": "Ritual",
+            "setup": "Atlas Passive Ritual + Tablet Ritual",
+            "steps": [
+              "Chạy Ritual Altar trong map",
+              "Dùng Tribute để mua/đặt trước phần thưởng",
+              "Bán Omen và splinter"
+            ],
+            "maps": [
+              {
+                "name": "Ritual Altar",
+                "note": "Nguồn Omen",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
+              },
+              {
+                "name": "Ritual Tablet",
+                "note": "Tablet thêm Ritual Altar vào map",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Tablet"
+              }
+            ],
+            "trees": [],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "Đứng được giữa vòng Ritual",
+            "risk": "Trung bình",
+            "lookup": "https://www.poe2wiki.net/index.php?search=Ritual",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Ritual%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "Endgame – Tablet & boss",
+        "budget": "30+ Divine",
+        "content": "Waystone tier cao nhất",
+        "strategies": [
+          {
+            "name": "Breach (Tablet)",
+            "where": "Breach, Breach Hive",
+            "setup": "Atlas Passive Breach + Tablet Breach",
+            "steps": [
+              "Cộng Atlas vào cụm Breach",
+              "Chồng Tablet Breach lên các map quanh Tower",
+              "Bán Catalyst, splinter và Breachstone"
+            ],
+            "maps": [
+              {
+                "name": "Breach",
+                "note": "Unstable Breach và Breach Hive",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Breach"
+              },
+              {
+                "name": "Breachstone",
+                "note": "Vào Breach Stronghold",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Breachstone"
+              }
+            ],
+            "trees": [
+              {
+                "title": "Mobalytics – All Mechanics Farming Strategy (bản 0.5.5, đối chiếu lại với 1.0)",
+                "url": "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy"
+              }
+            ],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "DPS + sống sót trước Hiveborn",
+            "risk": "Cao",
+            "lookup": "https://www.poe2wiki.net/index.php?search=Breach%20(Tablet)",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Breach%20(Tablet)%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          },
+          {
+            "name": "Boss rush",
+            "where": "Map Boss, Pinnacle Boss",
+            "setup": "Atlas Passive Map Boss + Overseer Tablet",
+            "steps": [
+              "Dùng Overseer Tablet để tăng sức mạnh/phần thưởng Map Boss",
+              "Chỉ giết boss rồi qua map khác",
+              "Bán fragment boss nếu build yếu boss"
+            ],
+            "maps": [
+              {
+                "name": "Map Boss",
+                "note": "Boss cuối map",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Map%20Boss"
+              },
+              {
+                "name": "Overseer Tablet",
+                "note": "Tablet tác động lên Map Boss",
+                "url": "",
+                "lookup": "https://www.poe2wiki.net/index.php?search=Overseer%20Tablet"
+              }
+            ],
+            "trees": [],
+            "links": [],
+            "profit": "chưa có số liệu",
+            "requires": "DPS đơn mục tiêu cao",
+            "risk": "Cao",
+            "lookup": "https://www.poe2wiki.net/index.php?search=Boss%20rush",
+            "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Boss%20rush%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Dữ liệu mẫu: thứ tự ưu tiên Expedition/Abyss/Ritual/Boss rush theo tier list farm 1.0 của Conquest Capped; node Atlas lấy từ Mobalytics bản 0.5.5. Lần cập nhật tự động sẽ thay bằng chiến lược 1.0 mới nhất.",
+      "Giá Tablet, Catalyst, Omen… xem ở trang Item Trend (poe.ninja PoE 2)."
+    ],
+    "sources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/farming-tier-list/",
+      "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy",
+      "https://www.poe2wiki.net/wiki/Breach"
+    ],
+    "trustedSources": [
+      "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy",
+      "https://www.poe2wiki.net/wiki/Breach"
+    ]
+  },
+  "items": {
+    "kind": "market",
+    "units": [
+      "exalted",
+      "divine"
+    ],
+    "minValue": 2,
+    "rows": [],
+    "note": "Chưa có dữ liệu giá. Giá PoE 2 được lấy tự động từ poe.ninja (league Conquerors of Wraeclast) sau lần chạy workflow kế tiếp."
+  },
+  "guides": {}
+}

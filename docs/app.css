@@ -1,7 +1,7 @@
 /* Layout: sticky header (game switch + page tabs), one reading column up to 1040px; lists and tables scroll inside their own frame */
 :root{
   --bg:#f3f1ee; --surface:#ffffff; --sunk:#ebe7e2; --fg:#1d1b1a; --muted:#625c57; --line:#d9d2ca;
-  --poe:#b4441a; --tli:#1f6f8b; --accent:var(--poe); --accent-ink:#ffffff;
+  --poe:#b4441a; --poe2:#a3263f; --tli:#1f6f8b; --accent:var(--poe); --accent-ink:#ffffff;
   --good:#2f7d4f; --warn:#a86a10; --bad:#b0302a;
   --tS:#b4441a; --tA:#9a6a12; --tB:#3d6f8f; --tC:#6f6a66;
   --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
@@ -11,13 +11,14 @@
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#13151b; --surface:#1b1e26; --sunk:#232733; --fg:#ece8e3; --muted:#a29b94; --line:#323745;
-  --poe:#f08a4b; --tli:#5cc3e0; --accent-ink:#13151b; --good:#6fcf97; --warn:#f2b45a; --bad:#f07a72;
+  --poe:#f08a4b; --poe2:#ef7a8f; --tli:#5cc3e0; --accent-ink:#13151b; --good:#6fcf97; --warn:#f2b45a; --bad:#f07a72;
   --tS:#f08a4b; --tA:#e8b85c; --tB:#7fb6da; --tC:#a29b94; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#13151b; --surface:#1b1e26; --sunk:#232733; --fg:#ece8e3; --muted:#a29b94; --line:#323745;
-  --poe:#f08a4b; --tli:#5cc3e0; --accent-ink:#13151b; --good:#6fcf97; --warn:#f2b45a; --bad:#f07a72;
+  --poe:#f08a4b; --poe2:#ef7a8f; --tli:#5cc3e0; --accent-ink:#13151b; --good:#6fcf97; --warn:#f2b45a; --bad:#f07a72;
   --tS:#f08a4b; --tA:#e8b85c; --tB:#7fb6da; --tC:#a29b94; color-scheme:dark}
 body[data-game="tli"]{--accent:var(--tli)}
+body[data-game="poe2"]{--accent:var(--poe2)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.6}
 a{color:var(--accent)}
@@ -245,7 +246,7 @@ ul.trusted{font-size:14px;overflow-wrap:anywhere}
 .player-fallback{position:relative;display:block;width:100%;border-radius:10px;overflow:hidden;text-decoration:none}
 .player-fallback img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--sunk)}
 .player-fallback span{position:absolute;inset:auto 0 0 0;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-weight:700}
-.now{width:100%;max-width:960px;display:flex;flex-direction:column;gap:2px;font-size:14px}
+.stage .now{width:100%;max-width:960px;display:flex;flex-direction:column;gap:2px;font-size:14px}
 .ltitle{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ltitle.big{font-size:14px;color:var(--fg)}
 .lbadge{position:absolute;left:6px;bottom:6px;font:700 11px var(--mono);background:#d6262c;color:#fff;border-radius:4px;padding:1px 6px}
@@ -309,3 +310,9 @@ ul.trusted{font-size:14px;overflow-wrap:anywhere}
 .pband.r-Legendary{border-color:var(--tS);color:var(--tS)} .pband.r-Rare{border-color:var(--tB);color:var(--tB)} .pband.r-Magic{border-color:var(--line)}
 .pband[class*="c-"]{color:var(--pc)}
 .pet .pm{display:flex;align-items:center}
+
+/* Game switch: full names on wide screens, short names (PoE 1 / PoE 2 / TLI) on phones */
+.switch .sm{display:none}
+@media (max-width:640px){.switch .lg{display:none}.switch .sm{display:inline}.switch button{padding:7px 12px}}
+.hint{font-size:12px;color:var(--muted)}
+.hint code{font-family:var(--mono);background:var(--sunk);padding:0 5px;border-radius:4px;color:var(--fg)}

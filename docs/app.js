@@ -3,8 +3,20 @@
 (function () {
   const $ = (s, el = document) => el.querySelector(s);
   const view = $('#view');
-  const GAME = { poe: 'Path of Exile', tli: 'Torchlight: Infinite' };
-  const CUR = { poe: 'Divine Orb', tli: 'Flame Elementium' };
+  // Front-end game registry (mirror of lib/games.js). Every file, cache and UI state is keyed by these ids.
+  // URL aliases: #/poe1/... → poe, #/torchlight/... → tli.
+  const GAMES = {
+    poe: { name: 'Path of Exile', short: 'PoE 1', alias: 'poe1', currency: 'Divine Orb', yt: 'Path of Exile', market: true, units: ['chaos', 'divine'], minValue: 5, ninjaEvery: '15 phút', wiki: 'poewiki.net', tree: 'atlas',
+      guideSearch: (q) => [['Maxroll', `https://maxroll.gg/poe/build-guides?search=${encodeURIComponent(q)}`], ['Mobalytics', `https://mobalytics.gg/poe/builds?search=${encodeURIComponent(q)}`]] },
+    poe2: { name: 'Path of Exile 2', short: 'PoE 2', alias: 'poe2', currency: 'Divine Orb / Exalted Orb', yt: 'Path of Exile 2', market: true, units: ['exalted', 'divine'], minValue: 2, ninjaEvery: '1 giờ', wiki: 'poe2wiki.net', tree: 'atlas',
+      guideSearch: (q) => [['Maxroll', `https://www.google.com/search?q=${encodeURIComponent('site:maxroll.gg/poe2/build-guides ' + q)}`], ['Mobalytics', `https://www.google.com/search?q=${encodeURIComponent('site:mobalytics.gg/poe-2 ' + q)}`]] },
+    tli: { name: 'Torchlight: Infinite', short: 'TLI', alias: 'torchlight', currency: 'Flame Elementium', yt: 'Torchlight Infinite', market: false, units: [], minValue: 0, wiki: 'Maxroll', tree: 'setup', pets: true,
+      guideSearch: (q) => [['Google', `https://www.google.com/search?q=${encodeURIComponent('Torchlight Infinite ' + q + ' build')}`]] },
+  };
+  const GAME = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.name]));
+  const CUR = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.currency]));
+  const UNIT_VI = { chaos: 'Chaos', divine: 'Divine', exalted: 'Exalted' };
+  const gameId = (x) => { const k = String(x || '').toLowerCase(); return GAMES[k] ? k : Object.keys(GAMES).find((id) => GAMES[id].alias === k) || null; };
   const PAGES = ['season', 'builds', 'farm', 'items', 'pets'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeSrc = (u) => (/^(https?:\/\/|data\/img\/)/.test(u || '') ? esc(u) : '');
@@ -12,7 +24,7 @@
   let meta = null;
   let imgIndex = {};
   let live = null;
-  const liveUI = { channel: { poe: '', tli: '' } };
+  const liveUI = { channel: {} }; // selected Twitch channel, per game
   let itemsUI = { mode: 'hot', cat: '', q: '' };
   let buildsUI = { play: '', budget: '', season: '', q: '' };
 
@@ -50,12 +62,12 @@
   function route() {
     const p = location.hash.replace(/^#\/?/, '').split('/');
     if (p[0] === 'status') return { page: 'status', game: localGame() };
-    const game = p[0] === 'tli' ? 'tli' : p[0] === 'poe' ? 'poe' : localGame();
+    const game = gameId(p[0]) || localGame();
     let page = p[1] === 'build' ? 'build' : PAGES.includes(p[1]) ? p[1] : 'builds';
-    if (page === 'pets' && game !== 'tli') page = 'builds';
+    if (page === 'pets' && !GAMES[game].pets) page = 'builds';
     return { game, page, id: p[2] ? decodeURIComponent(p[2]) : '' };
   }
-  function localGame() { try { return localStorage.getItem('arpg-game') || 'poe'; } catch { return 'poe'; } }
+  function localGame() { try { return gameId(localStorage.getItem('arpg-game')) || 'poe'; } catch { return 'poe'; } }
 
   function chrome(r) {
     document.body.dataset.game = r.game;
@@ -69,30 +81,38 @@
     });
     document.title = `ARPG Planner · ${GAME[r.game]}`;
     const banner = $('#banner');
-    const failed = meta ? Object.entries(meta.status || {}).filter(([k, v]) => !v.ok && k.startsWith(r.game + ':')) : [];
-    if (!meta) {
-      banner.hidden = false;
-      banner.innerHTML = `<div class="banner">Chưa chạy cập nhật lần nào, trang đang hiển thị dữ liệu mẫu. Chạy workflow <b>Update data</b> trong tab Actions của repo để lấy dữ liệu mới. <a href="#/status">Xem trạng thái</a></div>`;
-    } else if (meta.ai === 'none') {
-      banner.hidden = false;
-      banner.innerHTML = `<div class="banner">Repo chưa có AI key, nên chỉ giá item PoE được cập nhật. Thêm secret <code>GEMINI_API_KEY</code> để cập nhật Mùa giải, Build và Farm. <a href="#/status">Xem trạng thái</a></div>`;
-    } else if (failed.length) {
-      banner.hidden = false;
-      banner.innerHTML = `<div class="banner">Lần cập nhật gần nhất có ${failed.length} mục lỗi. <a href="#/status">Xem chi tiết</a></div>`;
-    } else banner.hidden = true;
+    const msg = gameBanner(r);
+    banner.hidden = !msg;
+    banner.innerHTML = msg ? `<div class="banner">${msg}</div>` : '';
+  }
+  // Banner for the selected game only: never mention another game's errors or freshness.
+  function gameBanner(r) {
+    if (r.page === 'status') return '';
+    const g = GAMES[r.game];
+    const mine = meta ? Object.entries(meta.status || {}).filter(([k]) => k.startsWith(r.game + ':') && !k.endsWith(':cleanup')) : [];
+    const failed = mine.filter(([, v]) => !v.ok);
+    const hint = `bấm <b>Cập nhật ngay</b> rồi chọn game <code>${r.game}</code> trong mục Run workflow`;
+    if (!meta) return `Chưa chạy cập nhật lần nào, trang đang hiển thị dữ liệu mẫu của ${esc(g.name)}. Để lấy dữ liệu mới, ${hint}. <a href="#/status">Xem trạng thái</a>`;
+    if (!mine.length) return `${esc(g.name)} chưa được cập nhật lần nào, trang đang hiển thị dữ liệu mẫu. Lịch tự động hằng ngày sẽ cập nhật; muốn có ngay thì ${hint}.`;
+    if (meta.ai === 'none') return `Repo chưa có AI key, nên với ${esc(g.name)} chỉ ${g.market ? 'giá item (poe.ninja)' : 'danh sách Pactspirit'} được cập nhật. Thêm secret <code>GEMINI_API_KEY</code> để cập nhật Mùa giải, Build và Farm. <a href="#/status">Xem trạng thái</a>`;
+    const last = meta.games?.[r.game]?.updatedAt;
+    if (last && Date.now() - Date.parse(last) > 48 * 3600e3) return `Dữ liệu ${esc(g.name)} đã ${Math.round((Date.now() - Date.parse(last)) / 3600e3)} giờ chưa được làm mới. Muốn có ngay thì ${hint}.`;
+    if (failed.length) return `Lần cập nhật gần nhất của ${esc(g.name)} có ${failed.length} mục lỗi. <a href="#/status">Xem chi tiết</a>`;
+    return '';
   }
 
   const when = (iso) => (iso ? new Date(iso).toLocaleString('vi-VN', { dateStyle: 'short', timeStyle: 'short' }) : '');
-  function updateLink(label = 'Cập nhật ngay') {
+  function updateLink(label = 'Cập nhật ngay', game = '') {
     const info = repoInfo();
-    return info ? `<a class="btn" href="${safeUrl(info.actions)}" target="_blank" rel="noopener" title="Mở GitHub Actions, bấm Run workflow">${label} ↗</a>` : '';
+    const tip = game ? `Mở GitHub Actions → Run workflow → chọn game = ${game}` : 'Mở GitHub Actions, bấm Run workflow';
+    return info ? `<a class="btn" href="${safeUrl(info.actions)}" target="_blank" rel="noopener" title="${esc(tip)}">${label} ↗</a>` : '';
   }
   function head(r, eyebrow, title, data, kind, extra = '') {
     const origin = data?.origin === 'seed' ? '<span class="badge seed">Dữ liệu mẫu</span>' : data?.updatedAt ? '<span class="badge live">Đã cập nhật</span>' : '';
-    const cadence = kind === 'items' && r.game === 'poe' ? 'Tự cập nhật mỗi 3 giờ' : 'Tự cập nhật mỗi ngày';
+    const cadence = kind === 'items' && GAMES[r.game].market ? 'Tự cập nhật mỗi 3 giờ' : 'Tự cập nhật mỗi ngày';
     return `<div class="phead"><div class="grow"><div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(title)}</h1>
       <div class="meta">${origin}${data?.updatedAt ? `<span>${when(data.updatedAt)}</span>` : ''}${data?.model ? `<span>· AI: ${esc(data.model)}</span>` : ''}<span>· ${cadence}</span></div></div>
-      ${extra}<button class="btn ghost" data-reload="1">Tải lại</button>${updateLink()}</div><div id="msg"></div>`;
+      ${extra}<button class="btn ghost" data-reload="1" title="Tải lại dữ liệu ${esc(GAMES[r.game].name)}">Tải lại</button>${updateLink('Cập nhật ngay', r.game)}</div>${repoInfo() ? `<p class="hint">Cập nhật ngay chỉ làm mới game đang chọn: trong Run workflow chọn <b>game</b> = <code>${r.game}</code>.</p>` : ''}<div id="msg"></div>`;
   }
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   const sources = (list) => (list && list.length ? `<div class="sources">Nguồn: ${list.map((u) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70))}</a>`).join(' · ')}</div>` : '');
@@ -119,7 +139,7 @@
   // Rules followed: video only through Twitch's official player (min 400×300, not covered, HTTPS, parent=domain);
   // API data shown only while it is less than 24 hours old; thumbnails load from Twitch's CDN.
   const LIVE_MAX_AGE = 24 * 3600 * 1000;
-  const YT_LIVE = { poe: 'Path of Exile', tli: 'Torchlight Infinite' };
+  const YT_LIVE = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.yt]));
   const ago = (iso) => { const m = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000)); return m < 60 ? `${m} phút` : `${Math.floor(m / 60)} giờ ${m % 60} phút`; };
   const fmtView = (n) => (n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', ',') + 'K' : String(n));
   function liveSection(r) {
@@ -166,14 +186,12 @@
     const q = encodeURIComponent(`${b.name} ${b.class || ''} build guide`);
     const ss = b._season || b.season || '';
     const yt = `https://www.youtube.com/results?search_query=${encodeURIComponent(GAME[game] + ' ' + ss + ' ' + b.name + ' build guide')}`;
-    return game === 'poe'
-      ? [['YouTube', yt], ['Maxroll', `https://maxroll.gg/poe/build-guides?search=${encodeURIComponent(b.name)}`], ['Mobalytics', `https://mobalytics.gg/poe/builds?search=${encodeURIComponent(b.name)}`]]
-      : [['YouTube', yt], ['Google', `https://www.google.com/search?q=${encodeURIComponent('Torchlight Infinite ' + ss + ' ' + b.name + ' build')}`]];
+    return [['YouTube', yt], ...GAMES[game].guideSearch(game === 'tli' ? `${ss} ${b.name}` : b.name)];
   }
   // Builds are stored per season: { current, seasons: [{ key, label, builds, notes, sources, updatedAt }] }
   function archive(d) {
     if (Array.isArray(d?.seasons)) return d;
-    const label = (d?.season || '').replace(/^(Path of Exile|Torchlight: Infinite)\s*/, '') || 'Mùa hiện tại';
+    const label = (d?.season || '').replace(/^(Path of Exile 2|Path of Exile|Torchlight: Infinite)\s*/, '') || 'Mùa hiện tại';
     return { current: 'cur', origin: d?.origin, seasons: [{ key: 'cur', label, builds: d?.builds || [], notes: d?.notes, sources: d?.sources, updatedAt: d?.updatedAt }] };
   }
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
@@ -251,16 +269,17 @@
     return '';
   }
   function treeCards(game, x) {
-    const label = game === 'poe' ? 'Cây Atlas Passive cho kiểu farm này' : 'Setup cho kiểu farm này';
+    const atlas = GAMES[game].tree === 'atlas';
+    const label = atlas ? 'Cây Atlas Passive cho kiểu farm này' : 'Setup cho kiểu farm này';
     const trees = x.trees || [];
     const cards = trees.map((t) => {
       const img = preview(t.url);
       return `<a class="tree" href="${safeUrl(t.url)}" target="_blank" rel="noopener">
-        ${img ? `<img onerror="this.style.display='none'" src="${safeSrc(img)}" alt="Ảnh xem trước: ${esc(t.title || 'cây atlas')}" loading="lazy">` : `<span class="noimg">${game === 'poe' ? 'Mở cây Atlas' : 'Mở setup'}<small>Ảnh xem trước có sau lần cập nhật kế tiếp</small></span>`}
+        ${img ? `<img onerror="this.style.display='none'" src="${safeSrc(img)}" alt="Ảnh xem trước: ${esc(t.title || 'cây atlas')}" loading="lazy">` : `<span class="noimg">${atlas ? 'Mở cây Atlas' : 'Mở setup'}<small>Ảnh xem trước có sau lần cập nhật kế tiếp</small></span>`}
         <span class="cap"><span class="dom">${esc(host(t.url))}</span>${esc(t.title || 'Atlas tree')} ↗</span></a>`;
     }).join('');
     return `<div class="trees"><b>${label}</b>${trees.length ? `<div class="tgrid">${cards}</div>` : `<p class="muted small">Nguồn chưa có cây riêng cho kiểu farm này.</p>`}
-      ${x.treeSearch ? `<a class="lk small" href="${safeUrl(x.treeSearch)}" target="_blank" rel="noopener">Xem thêm video ${game === 'poe' ? 'atlas tree' : 'setup'} trên YouTube ↗</a>` : ''}</div>`;
+      ${x.treeSearch ? `<a class="lk small" href="${safeUrl(x.treeSearch)}" target="_blank" rel="noopener">Xem thêm video ${atlas ? 'atlas tree' : 'setup'} trên YouTube ↗</a>` : ''}</div>`;
   }
   const riskCls = (r) => (/thấp|low/i.test(r) ? 'low' : /cao|high/i.test(r) ? 'high' : 'mid');
   function farm(r, d) {
@@ -284,7 +303,7 @@
       </section>`).join('')}</div>` : `<div class="empty">Chưa có dữ liệu farm.</div>`) +
       ((d?.tips || []).length ? `<h2 class="sec">Mẹo</h2><ul>${d.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '') +
       ((d?.trustedSources || []).length ? `<h2 class="sec">Nguồn uy tín đã dùng</h2><ul class="trusted">${d.trustedSources.map((u) => `<li><a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, ''))}</a></li>`).join('')}</ul>` : '') +
-      `<p class="muted small">Link "nguồn" lấy từ trang uy tín (wiki, trang chính thức, Maxroll, Mobalytics, PoE Vault…). Link "tra wiki" mở trang tra cứu ${r.game === 'poe' ? 'poewiki.net' : 'Maxroll'} cho điểm farm đó. Trang bán currency/boost bị loại.</p>` + sources(d?.sources);
+      `<p class="muted small">Link "nguồn" lấy từ trang uy tín (wiki, trang chính thức, Maxroll, Mobalytics, PoE Vault…). Link "tra wiki" mở trang tra cứu ${esc(GAMES[r.game].wiki)} cho điểm farm đó. Trang bán currency/boost bị loại.</p>` + sources(d?.sources);
   }
 
   // ---------- Items ----------
@@ -298,41 +317,46 @@
   }
   const fmt = (n, d = 1) => (n == null || isNaN(n) ? '—' : Number(n).toLocaleString('vi-VN', { maximumFractionDigits: n < 10 ? d + 1 : d }));
   function items(r, d) {
-    if (r.game === 'tli') {
+    const G = GAMES[r.game];
+    if (!G.market || d?.kind === 'ai') {
       const it = d?.items || [];
       const tr = { up: '<span class="up">▲ Tăng</span>', down: '<span class="down">▼ Giảm</span>', flat: 'Ổn định' };
-      return head(r, `${d?.season || 'Torchlight: Infinite'} · tổng hợp từ web bằng AI`, 'Item farm đang hot', d, 'items') +
-        `<p class="note">TLI không có API giá công khai. Danh sách này do AI tổng hợp từ các trang web; giá chỉ để tham khảo, hãy kiểm tra lại trên Trade Market trong game.</p>` +
+      return head(r, `${d?.season || G.name} · tổng hợp từ web bằng AI`, 'Item farm đang hot', d, 'items') +
+        `<p class="note">${esc(G.name)} không có API giá công khai. Danh sách này do AI tổng hợp từ các trang web; giá chỉ để tham khảo, hãy kiểm tra lại trên Trade Market trong game.</p>` +
         (it.length ? `<div class="tbl"><table><thead><tr><th>Vật phẩm</th><th>Loại</th><th class="n">Giá (FE)</th><th>Xu hướng</th><th>Farm ở đâu</th><th>Vì sao</th></tr></thead><tbody>${it.map((x) => `
           <tr><td><b>${esc(x.name)}</b>${x.source ? ` <a href="${safeUrl(x.source)}" target="_blank" rel="noopener">↗</a>` : ''}</td><td>${esc(x.category)}</td><td class="n">${esc(x.price || '—')}</td><td>${tr[x.trend] || 'Chưa rõ'}</td><td>${esc(x.where || '')}</td><td>${esc(x.why || '')}</td></tr>`).join('')}</tbody></table></div>` : `<div class="empty">${esc(d?.notes || 'Chưa có dữ liệu.')}</div>`) + sources(d?.sources);
     }
+    // poe.ninja market (PoE 1: Chaos/Divine, PoE 2: Exalted/Divine). Units come from the data file, then the game config.
+    const units = (d?.units && d.units.length ? d.units : G.units);
+    const base = units[0];
+    const val = (x, u) => x.prices?.[u] ?? (u === 'chaos' ? x.chaos : u === 'divine' ? x.divine : null);
+    const min = d?.minValue ?? G.minValue;
     const rows = d?.rows || [];
-    const min = 5;
     let list = rows.filter((x) => (!itemsUI.cat || x.category === itemsUI.cat) && (!itemsUI.q || x.name.toLowerCase().includes(itemsUI.q.toLowerCase())));
-    if (itemsUI.mode === 'hot') list = list.filter((x) => x.chaos >= min && x.change != null && (x.volume == null || x.volume > 50) && (x.listings == null || x.listings >= 10)).sort((a, b) => b.change - a.change);
-    if (itemsUI.mode === 'drop') list = list.filter((x) => x.chaos >= min && x.change != null).sort((a, b) => a.change - b.change);
-    if (itemsUI.mode === 'volume') list = list.filter((x) => x.volume != null || x.listings != null).sort((a, b) => (b.volume ?? b.listings * b.chaos) - (a.volume ?? a.listings * a.chaos));
-    if (itemsUI.mode === 'value') list = list.slice().sort((a, b) => (b.chaos || 0) - (a.chaos || 0));
+    if (itemsUI.mode === 'hot') list = list.filter((x) => (val(x, base) ?? 0) >= min && x.change != null && (x.volume == null || x.volume > 50) && (x.listings == null || x.listings >= 10)).sort((a, b) => b.change - a.change);
+    if (itemsUI.mode === 'drop') list = list.filter((x) => (val(x, base) ?? 0) >= min && x.change != null).sort((a, b) => a.change - b.change);
+    if (itemsUI.mode === 'volume') list = list.filter((x) => x.volume != null || x.listings != null).sort((a, b) => (b.volume ?? b.listings * (val(b, base) || 0)) - (a.volume ?? a.listings * (val(a, base) || 0)));
+    if (itemsUI.mode === 'value') list = list.slice().sort((a, b) => (val(b, base) || 0) - (val(a, base) || 0));
     list = list.slice(0, 100);
     const cats = [...new Set(rows.map((x) => x.category))];
+    if (itemsUI.cat && !cats.includes(itemsUI.cat)) itemsUI.cat = '';
     const seg = [['hot', 'Đang tăng giá'], ['volume', 'Giao dịch nhiều'], ['value', 'Giá trị cao'], ['drop', 'Đang giảm']];
-    return head(r, `poe.ninja · league ${d?.league?.name || '?'}`, 'Item farm trend', d, 'items') + `
+    return head(r, `poe.ninja · ${G.short} · league ${d?.league?.name || '?'}`, 'Item farm trend', d, 'items') + `
       <div class="filters">
         <div class="seg" role="group" aria-label="Sắp xếp">${seg.map(([k, t]) => `<button data-mode="${k}" class="${itemsUI.mode === k ? 'on' : ''}">${t}</button>`).join('')}</div>
         <select id="f-cat" aria-label="Loại vật phẩm"><option value="">Mọi loại</option>${cats.map((c) => `<option ${c === itemsUI.cat ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
         <input id="f-q" type="search" placeholder="Tìm vật phẩm…" value="${esc(itemsUI.q)}" aria-label="Tìm vật phẩm">
       </div>
       ${(d?.errors || []).length ? `<p class="err">Không tải được: ${esc(d.errors.join('; '))}</p>` : ''}
-      ${rows.length ? `<div class="tbl"><table><thead><tr><th>Vật phẩm</th><th>Loại</th><th class="n">Chaos</th><th class="n">Divine</th><th class="n">7 ngày</th><th></th><th class="n">${itemsUI.mode === 'volume' ? 'Khối lượng (c)' : 'Volume / Listing'}</th></tr></thead><tbody>${list.map((x) => `
+      ${rows.length ? `<div class="tbl"><table><thead><tr><th>Vật phẩm</th><th>Loại</th>${units.map((u) => `<th class="n">${UNIT_VI[u] || u}</th>`).join('')}<th class="n">7 ngày</th><th></th><th class="n">${itemsUI.mode === 'volume' ? `Khối lượng (${UNIT_VI[base] || base})` : 'Volume / Listing'}</th></tr></thead><tbody>${list.map((x) => `
         <tr><td><div class="it">${x.icon ? `<img src="${safeUrl(x.icon)}" alt="" loading="lazy">` : ''}<b>${esc(x.name)}</b></div></td><td>${esc(x.category)}</td>
-        <td class="n">${fmt(x.chaos)}</td><td class="n">${fmt(x.divine, 2)}</td>
+        ${units.map((u, i) => `<td class="n">${fmt(val(x, u), i ? 2 : 1)}</td>`).join('')}
         <td class="n ${x.change > 0 ? 'up' : x.change < 0 ? 'down' : ''}">${x.change == null ? '—' : (x.change > 0 ? '+' : '') + fmt(x.change) + '%'}</td><td>${spark(x.spark)}</td>
         <td class="n">${x.volume != null ? fmt(x.volume, 0) : x.listings != null ? fmt(x.listings, 0) + ' listing' : '—'}</td></tr>`).join('')}</tbody></table></div>
-        <p class="muted" style="font-size:13px">"Đang tăng giá" chỉ tính món ≥ ${min} chaos và có đủ giao dịch, để lọc nhiễu. Giá cập nhật khoảng 15 phút/lần từ poe.ninja.</p>`
+        <p class="muted" style="font-size:13px">"Đang tăng giá" chỉ tính món ≥ ${min} ${UNIT_VI[base] || base} và có đủ giao dịch, để lọc nhiễu. poe.ninja làm mới giá ${G.short} khoảng ${G.ninjaEvery}/lần; trang lấy lại mỗi 3 giờ.</p>`
       : `<div class="empty">${esc(d?.note || 'Chưa có dữ liệu giá.')} </div>`}
       ${sources(d?.sources)}`;
   }
-
 
   // ---------- Pet → Build (TLI): pick 3 Battle Pactspirits, rank builds that fit ----------
   const PET_CATS = ['Attack', 'Spell', 'Persistent', 'Summon', 'Survival', 'Fire', 'Cold', 'Lightning', 'Erosion', 'Elixir'];
@@ -486,13 +510,14 @@
       <button class="btn ghost" data-reload="1">Tải lại</button>${updateLink('Chạy cập nhật')}</div>
       ${rows.length ? `<div class="tbl"><table><thead><tr><th>Game</th><th>Mục</th><th>Kết quả</th><th>Lúc</th><th>Chi tiết</th></tr></thead><tbody>${rows.map(([k, v]) => {
         const [g, kind] = k.split(':');
-        return `<tr><td>${g === 'poe' ? 'PoE' : 'TLI'}</td><td>${esc(LABEL[kind] || kind)}</td><td class="${v.ok ? 'up' : 'down'}">${v.ok ? 'Thành công' : 'Lỗi'}</td><td>${when(v.at)}</td><td>${esc(v.ok ? v.info || '' : v.error || '')}</td></tr>`;
+        return `<tr><td>${esc(GAMES[g]?.short || g)}</td><td>${esc(LABEL[kind] || kind)}</td><td class="${v.ok ? 'up' : 'down'}">${v.ok ? 'Thành công' : 'Lỗi'}</td><td>${when(v.at)}</td><td>${esc(v.ok ? v.info || '' : v.error || '')}</td></tr>`;
       }).join('')}</tbody></table></div>` : `<div class="empty">Chưa có lịch sử cập nhật.</div>`}
       <h2 class="sec">Lịch tự động</h2>
       <ul>
-        <li>Giá item PoE (poe.ninja): mỗi 3 giờ.</li>
-        <li>Mùa giải, Build, Farm, item TLI và hướng dẫn top build: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
-        <li>Muốn cập nhật ngay: ${info ? `mở <a href="${safeUrl(info.actions)}" target="_blank" rel="noopener">workflow Update data</a>` : 'mở tab Actions của repo, chọn workflow Update data'}, bấm <b>Run workflow</b>. Trang có dữ liệu mới sau khoảng 2–5 phút.</li>
+        <li>Giá item PoE 1 và PoE 2 (poe.ninja): mỗi 3 giờ.</li>
+        <li>Mùa giải, Build, Farm, item TLI và hướng dẫn top build của cả 3 game: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
+        <li>Livestream Twitch: mỗi 30 phút.</li>
+        <li>Muốn cập nhật ngay: ${info ? `mở <a href="${safeUrl(info.actions)}" target="_blank" rel="noopener">workflow Update data</a>` : 'mở tab Actions của repo, chọn workflow Update data'}, bấm <b>Run workflow</b>, chọn <b>game</b> (<code>poe</code>, <code>poe2</code>, <code>tli</code> hoặc <code>all</code>). Chỉ game được chọn bị làm mới. Trang có dữ liệu mới sau khoảng 3–15 phút.</li>
       </ul>`;
   }
 
@@ -511,19 +536,27 @@
       view.innerHTML = `<p class="err">Không tải được dữ liệu: ${esc(e.message)}</p>`;
     }
   }
-  async function reloadAll() {
+  // "Tải lại" refreshes the selected game only: its sample-data cache is dropped and its files are re-read.
+  // Shared files (meta, live list, image index) are re-read too, but other games' caches and UI state are kept.
+  async function reloadGame(game) {
     meta = await getJSON('data/meta.json');
     imgIndex = (await getJSON('data/img/index.json')) || {};
     live = await getJSON('data/live.json');
-    for (const k in seeds) delete seeds[k];
+    if (game) delete seeds[game];
     await render();
   }
+  const reloadAll = () => reloadGame(null);
 
   document.addEventListener('click', async (e) => {
     const t = e.target.closest('button, a');
     if (!t) return;
-    if (t.dataset.g) { const r = route(); location.hash = `#/${t.dataset.g}/${r.page === 'status' || r.page === 'build' ? 'builds' : r.page}`; return; }
-    if (t.dataset.reload) { t.disabled = true; await reloadAll(); return; }
+    if (t.dataset.g) {
+      const r = route();
+      if (t.dataset.g !== r.game) { buildsUI.season = ''; buildsUI.play = ''; buildsUI.budget = ''; itemsUI.cat = ''; }
+      const page = r.page === 'status' || r.page === 'build' || (r.page === 'pets' && !GAMES[t.dataset.g].pets) ? 'builds' : r.page;
+      location.hash = `#/${t.dataset.g}/${page}`; return;
+    }
+    if (t.dataset.reload) { t.disabled = true; const r0 = route(); await reloadGame(r0.page === 'status' ? null : r0.game); return; }
     if (t.dataset.live) { const r0 = route(); liveUI.channel[r0.game] = t.dataset.live; const y = window.scrollY; await render(); window.scrollTo(0, y); document.querySelector('.stage')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     if (t.dataset.mode) { itemsUI.mode = t.dataset.mode; render(); return; }
     if (t.dataset.jump) { e.preventDefault(); document.getElementById('pres')?.scrollIntoView({ behavior: 'smooth' }); return; }

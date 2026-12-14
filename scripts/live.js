@@ -6,9 +6,12 @@ const fs = require('fs');
 const path = require('path');
 const twitch = require('../lib/twitch');
 const { loadConfig } = require('../lib/config');
+const { GAMES: REGISTRY } = require('../lib/games');
 
 const OUT = path.join(__dirname, '..', 'docs', 'data', 'live.json');
-const GAMES = { poe: ['Path of Exile'], tli: ['Torchlight: Infinite', 'Torchlight Infinite'] };
+// Twitch category names per game come from lib/games.js (poe → "Path of Exile", poe2 → "Path of Exile 2"…).
+// Each game is looked up separately and stored under its own key, so streams never mix between games.
+const GAMES = Object.fromEntries(Object.values(REGISTRY).map((g) => [g.id, g.twitch]));
 
 async function main() {
   const config = loadConfig();
@@ -21,7 +24,7 @@ async function main() {
   } else {
     try {
       const tok = await twitch.token(id, secret);
-      for (const [g, names] of Object.entries(config.twitch?.categories || GAMES)) {
+      for (const [g, names] of Object.entries({ ...GAMES, ...(config.twitch?.categories || {}) })) {
         try { out.games[g] = await twitch.liveFor(names, id, tok, 24, languages); }
         catch (e) { out.games[g] = { game: null, streams: [], error: e.message }; }
       }

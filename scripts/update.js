@@ -1,23 +1,42 @@
 #!/usr/bin/env node
 // Refresh the site's data. Used by GitHub Actions, and can be run locally.
-//   node scripts/update.js                 -> everything
-//   node scripts/update.js --scope prices  -> PoE prices only (fast, no AI)
-//   node scripts/update.js --scope meta    -> season, builds, farm, TLI items, guides
-//   node scripts/update.js --game tli
+//   node scripts/update.js                    -> every game, everything
+//   node scripts/update.js --scope prices     -> poe.ninja prices only (PoE 1 + PoE 2, fast, no AI)
+//   node scripts/update.js --scope meta       -> season, builds, farm, TLI items/pacts, guides
+//   node scripts/update.js --game poe2        -> one game only (poe | poe1 | poe2 | tli | torchlight | all)
+// Each game writes only its own files (docs/data/<game>-*.json) and its own status lines in meta.json.
 const fs = require('fs');
 const path = require('path');
 const { loadConfig, ROOT } = require('../lib/config');
 const { hasAI } = require('../lib/ai');
+const { IDS, game: gameOf } = require('../lib/games');
 const tasks = require('../lib/tasks');
 
 const arg = (name, def) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : def; };
 const scope = (arg('scope', process.env.SCOPE || 'all') || 'all').toLowerCase();
-const games = (arg('game', 'all') === 'all' ? ['poe', 'tli'] : [arg('game')]);
+const gameArg = (arg('game', process.env.GAME || 'all') || 'all').toLowerCase();
+const games = gameArg === 'all' ? IDS : gameArg.split(',').map((g) => gameOf(g.trim()).id);
 const config = loadConfig();
 const DATA = process.env.ARPG_DATA_DIR || path.join(ROOT, 'docs', 'data');
 const META = path.join(DATA, 'meta.json');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const aiPause = () => sleep(+(config.ai?.pauseMs ?? 4000)); // stay under free-tier requests/minute
+
+// Steps for one game, from what the game supports (see lib/games.js).
+function planFor(id) {
+  const g = gameOf(id);
+  const steps = [];
+  if ((scope === 'all' || scope === 'prices') && g.ninja) steps.push('items');
+  if (scope === 'all' || scope === 'meta') {
+    steps.push('season', 'builds', 'farm');
+    if (!g.ninja) steps.push('items');
+    if (g.pacts) steps.push('pacts');
+    steps.push('guides');
+  }
+  return steps.map((k) => [id, k]);
+}
+// poe.ninja games get their league name and prices without AI.
+const usesAI = (id, kind) => !((gameOf(id).ninja && (kind === 'items' || kind === 'season')) || kind === 'pacts');
 
 async function main() {
   fs.mkdirSync(DATA, { recursive: true });
@@ -26,34 +45,23 @@ async function main() {
   meta.repo = process.env.GITHUB_REPOSITORY || meta.repo || '';
   meta.ai = hasAI(config) ? (config.ai.provider === 'openai' ? 'openai-compatible' : 'gemini') : 'none';
   meta.status = meta.status || {};
+  meta.games = meta.games || {};
   meta.guidesTopN = config.guidesTopN || 5;
-  const plan = [];
+
   for (const g of games) {
-    if (scope === 'all' || scope === 'prices') if (g === 'poe') plan.push([g, 'items']);
-    if (scope === 'all' || scope === 'meta') {
-      plan.push([g, 'season'], [g, 'builds'], [g, 'farm']);
-      if (g === 'tli') plan.push([g, 'items'], [g, 'pacts']);
-      plan.push([g, 'guides']);
-    }
-  }
-  for (const g of ['poe', 'tli']) {
-    const fixed = tasks.repairSeasons(g);
+    const fixed = [...tasks.cleanupWrongGame(g), ...tasks.repairSeasons(g)];
     if (fixed.length) {
-      console.log(`Đã sửa nhãn mùa ${g}: ${fixed.join(', ')}`);
-      meta.status[`${g}:cleanup`] = { ok: true, at: new Date().toISOString(), info: 'Đã sửa nhãn mùa: ' + fixed.join(', ') };
+      console.log(`Dọn dữ liệu ${g}: ${fixed.join(', ')}`);
+      meta.status[`${g}:cleanup`] = { ok: true, at: new Date().toISOString(), info: fixed.join(', ') };
     }
   }
-  const removed = tasks.cleanupPoe2();
-  if (removed.length) {
-    console.log('Đã xoá dữ liệu Path of Exile 2 lưu nhầm: ' + removed.join(', '));
-    meta.status['poe:cleanup'] = { ok: true, at: new Date().toISOString(), info: 'Đã xoá dữ liệu PoE 2 lưu nhầm: ' + removed.join(', ') };
-  }
-  console.log(`Phạm vi: ${scope} · AI: ${meta.ai} · ${plan.length} bước`);
+
+  const plan = games.flatMap(planFor);
+  console.log(`Game: ${games.join(', ')} · Phạm vi: ${scope} · AI: ${meta.ai} · ${plan.length} bước`);
   for (const [g, kind] of plan) {
     const key = `${g}:${kind}`;
     const t0 = Date.now();
-    const usesAI = !((g === 'poe' && (kind === 'items' || kind === 'season')) || kind === 'pacts');
-    if (usesAI && !hasAI(config)) {
+    if (usesAI(g, kind) && !hasAI(config)) {
       meta.status[key] = { ok: false, at: new Date().toISOString(), error: 'Bỏ qua: chưa có AI key (thêm secret GEMINI_API_KEY).' };
       console.log(`- ${key}: bỏ qua (chưa có AI key)`);
       continue;
@@ -66,7 +74,7 @@ async function main() {
         if (r.failed.length) info += ` (${r.failed.join('; ')})`;
       } else {
         const r = await tasks.refresh[kind](config, g);
-        info = kind === 'builds' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : kind === 'pacts' ? `${r.items.length} Pactspirit` : '';
+        info = kind === 'builds' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : kind === 'pacts' ? `${r.items.length} Pactspirit` : kind === 'season' ? [r.patch, r.name].filter(Boolean).join(' ') : '';
         if (r.errors?.length) info += ` · lỗi: ${r.errors.join('; ')}`;
       }
       meta.status[key] = { ok: true, at: new Date().toISOString(), info, ms: Date.now() - t0 };
@@ -75,8 +83,10 @@ async function main() {
       meta.status[key] = { ok: false, at: new Date().toISOString(), error: e.message };
       console.log(`✗ ${key}: ${e.message}`);
     }
-    if (usesAI) await aiPause();
+    if (usesAI(g, kind)) await aiPause();
   }
+  // Per-game "last run" so the site can tell, for the selected game only, how fresh its data is.
+  for (const g of games) meta.games[g] = { ...(meta.games[g] || {}), [scope === 'prices' ? 'pricesAt' : 'updatedAt']: new Date().toISOString() };
   meta.updatedAt = new Date().toISOString();
   fs.writeFileSync(META, JSON.stringify(meta, null, 2));
 }

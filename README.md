@@ -1,13 +1,13 @@
 # ARPG Planner
 
-Trang tra cứu meta cho **Path of Exile** và **Torchlight: Infinite**, chạy miễn phí trên **GitHub Pages**. Dữ liệu được **GitHub Actions** cập nhật tự động.
+Trang tra cứu meta cho **Path of Exile**, **Path of Exile 2** và **Torchlight: Infinite**, chạy miễn phí trên **GitHub Pages**. Dữ liệu được **GitHub Actions** cập nhật tự động.
 
 | Trang | Nội dung | Nguồn | Tần suất |
 |---|---|---|---|
-| Mùa giải | Tên mùa, patch, ngày, cơ chế mới, buff/nerf | PoE: poe.ninja + web · TLI: web, AI tóm tắt | Mỗi ngày |
+| Mùa giải | Tên mùa, patch, ngày, cơ chế mới, buff/nerf, livestream Twitch | PoE 1/PoE 2: poe.ninja + web · TLI: web, AI tóm tắt | Mỗi ngày (live: 30 phút) |
 | Build Starter | Build xếp hạng, link guide, hướng dẫn chi tiết cho top 5 | Web (tier list) + AI | Mỗi ngày |
-| Farm | Lộ trình farm Starter → Mid → Endgame | Web + AI (PoE kèm giá poe.ninja) | Mỗi ngày |
-| Item Trend | Món tăng giá / giao dịch nhiều / giá trị cao | PoE: poe.ninja, không cần AI · TLI: web + AI | PoE 3 giờ · TLI mỗi ngày |
+| Farm | Lộ trình farm Starter → Mid → Endgame | Web + AI (PoE 1/PoE 2 kèm giá poe.ninja) | Mỗi ngày |
+| Item Trend | Món tăng giá / giao dịch nhiều / giá trị cao | PoE 1 (Chaos/Divine) và PoE 2 (Exalted/Divine): poe.ninja, không cần AI · TLI: web + AI | PoE 3 giờ · TLI mỗi ngày |
 | Trạng thái | Lần chạy gần nhất, mục nào lỗi | `docs/data/meta.json` | — |
 
 ## Đưa lên GitHub (làm 1 lần)
@@ -65,8 +65,48 @@ Nếu Actions hỏi bật workflow, bấm **I understand… enable them**.
 ## Cập nhật
 
 - **Tự động:** giá PoE mỗi 3 giờ; nội dung còn lại mỗi ngày lúc ~05:40 sáng giờ Việt Nam.
-- **Ngay lập tức:** bấm **Cập nhật ngay** trên trang, GitHub mở workflow, bấm **Run workflow**. Chọn `prices` để chỉ lấy giá (nhanh), `meta` để chỉ cập nhật nội dung AI, `all` cho tất cả.
+- **Ngay lập tức:** bấm **Cập nhật ngay** trên trang, GitHub mở workflow, bấm **Run workflow**, rồi chọn:
+  - **scope**: `prices` chỉ lấy giá (nhanh), `meta` chỉ cập nhật nội dung AI, `live` chỉ làm mới livestream, `all` tất cả.
+  - **game**: `poe` (PoE 1), `poe2` (PoE 2), `tli` (Torchlight) hoặc `all`. Chọn một game thì chỉ file của game đó bị ghi lại; dữ liệu game khác giữ nguyên.
+- Nút **Tải lại** trên trang chỉ đọc lại dữ liệu của game đang chọn.
 - GitHub tự tắt lịch chạy nếu repo không có hoạt động trong 60 ngày. Khi đó vào Actions bấm bật lại.
+
+## Ba game và cách dữ liệu được tách riêng
+
+| Game | Mã (`gameId`) | Đường dẫn trên trang | File dữ liệu |
+|---|---|---|---|
+| Path of Exile 1 | `poe` (bí danh `poe1`) | `#/poe/...` hoặc `#/poe1/...` | `docs/data/poe-*.json`, `docs/data/seed/poe.json` |
+| Path of Exile 2 | `poe2` | `#/poe2/...` | `docs/data/poe2-*.json`, `docs/data/seed/poe2.json` |
+| Torchlight: Infinite | `tli` (bí danh `torchlight`) | `#/tli/...` hoặc `#/torchlight/...` | `docs/data/tli-*.json`, `docs/data/seed/tli.json` |
+
+- Mã lưu trữ của PoE 1 và TLI vẫn là `poe` / `tli` như cũ để không mất dữ liệu và link đã có; `poe1` / `torchlight` là bí danh dùng được trong URL và lệnh `--game`.
+- Mỗi lần cập nhật một game chỉ ghi file `<gameId>-*.json` và dòng trạng thái `<gameId>:*` trong `meta.json`. Livestream lưu theo từng game trong `live.json` (`games.poe`, `games.poe2`, `games.tli`).
+- Chưa có dữ liệu cập nhật thì trang dùng `docs/data/seed/<gameId>.json` (dữ liệu mẫu) và hiện banner nhắc chạy cập nhật cho đúng game đó.
+
+### Mọi khác biệt giữa các game nằm ở `lib/games.js`
+
+Mỗi game có một mục, gồm: tên hiển thị, `ninja` (realm `poe1`/`poe2`, danh sách category, đơn vị giá, ngưỡng lọc), quy tắc patch hợp lệ (`patchOk` / `patchWrong`), bộ lọc URL của game khác (`otherGameUrl`), câu lệnh nhận diện cho AI (`identity`), câu tìm kiếm (`queries`), từ ngữ trang Farm (`farm`), danh sách trang uy tín (`trusted`), link tra wiki, tên danh mục Twitch (`twitch`). Phía giao diện có bản tương ứng ngắn gọn ở đầu `docs/app.js` (`const GAMES`).
+
+### Khi PoE 2 có league / patch mới
+
+Thường **không cần sửa gì**: workflow hằng ngày tự lấy tên league từ poe.ninja (`/poe2/api/economy/leagues`), AI tra patch notes, tier list và chiến lược farm mới, rồi lưu thành mùa mới (mùa cũ vẫn giữ trong ô chọn mùa ở Build Starter). Chỉ cần sửa khi:
+
+| Tình huống | Sửa ở đâu |
+|---|---|
+| poe.ninja thêm/đổi category giá PoE 2 (xem https://poe.ninja/docs/api) | `lib/games.js` → `poe2.ninja.exchange` (category dạng exchange) và `config.json` → `poe2.categories` (category muốn hiện) |
+| Muốn AI luôn đọc một tier list / guide cụ thể | `config.json` → `sources.poe2.builds` / `farm` / `season` |
+| GGG đổi cách đánh số (ví dụ 2.x) | `lib/games.js` → `poe2.patchOk` / `patchWrong` (hiện tại: PoE 2 = 0.x–2.x, PoE 1 = 3.x) |
+| Twitch đổi tên danh mục | `lib/games.js` → `poe2.twitch` |
+| Muốn dữ liệu mẫu mới khi đổi mùa | sửa `docs/data/seed/poe2.json` (không bắt buộc) |
+
+Chạy riêng PoE 2 trên máy: `node scripts/update.js --game poe2` (thêm `--scope prices` để chỉ lấy giá).
+
+### Thêm một game thứ 4
+
+1. Thêm một mục vào `GAMES` trong `lib/games.js`.
+2. Thêm mục tương ứng vào `const GAMES` đầu `docs/app.js`, và một nút `data-g="<id>"` trong `docs/index.html`.
+3. Tạo `docs/data/seed/<id>.json` (có thể chỉ gồm `season`, `builds`, `farm`, `items` rỗng).
+4. Thêm `<id>` vào lựa chọn `game` trong `.github/workflows/update.yml`.
 
 ## Chạy trên máy (tuỳ chọn)
 
@@ -89,7 +129,7 @@ Hoặc tạo `config.local.json` (đã nằm trong `.gitignore`, không bị pus
 
 ## Tuỳ chỉnh (`config.json`)
 
-- `poe.categories`: loại item lấy từ poe.ninja (Currency, Fragment, Scarab, Essence, DivinationCard, Omen, AllflameEmber, …).
+- `poe.categories` / `poe2.categories`: loại item lấy từ poe.ninja cho từng game; `poe.minValue` / `poe2.minValue`: ngưỡng lọc "Đang tăng giá" (Chaos cho PoE 1, Exalted cho PoE 2). Loại item PoE 1 (Currency, Fragment, Scarab, Essence, DivinationCard, Omen, AllflameEmber, …).
 - `sources`: URL tier list/guide bạn tin tưởng cho từng game, AI sẽ luôn đọc các trang này.
 - `guidesTopN`, `guidesMaxAgeDays`: số build được viết hướng dẫn chi tiết và bao lâu thì viết lại.
 - `prompts/system-prompt.txt`: prompt dùng để viết hướng dẫn build. Sửa file này để đổi cấu trúc.
