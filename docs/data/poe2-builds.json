@@ -6,7 +6,7 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-14T18:50:39.856Z",
+      "updatedAt": "2026-12-15T16:26:57.497Z",
       "builds": [
         {
           "rank": 1,
@@ -17,13 +17,13 @@
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 5,
+          "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Build S-tier ổn định nhất cho người mới, khả năng triệu hồi quân đoàn giúp dọn dẹp map nhanh và an toàn khi đánh boss.",
+          "why": "Build S Tier hàng đầu tận dụng đàn minion để tanker và gây sát thương an toàn, cực kỳ phù hợp xuất phát điểm 0 vốn.",
           "guides": [
             {
-              "title": "Minion Army Spirit Walker Open Guide",
+              "title": "Minion Army Spirit Walker Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
             }
           ],
@@ -39,13 +39,13 @@
           "playstyle": "Tanker",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 4,
+          "clear": 3,
           "boss": 4,
           "tank": 5,
-          "why": "Độ chống chịu cực cao, phù hợp cho người chơi muốn trải nghiệm lối chơi cận chiến bền bỉ mà không cần đầu tư nhiều.",
+          "why": "Khả năng phòng thủ vững chắc từ Shield Wall giúp sống sót tuyệt vời trước mọi boss đầu game mà không cần trang bị đắt tiền.",
           "guides": [
             {
-              "title": "Shield Wall Warbringer Open Guide",
+              "title": "Shield Wall Warbringer Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
             }
           ],
@@ -62,12 +62,12 @@
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 5,
-          "boss": 3,
+          "boss": 4,
           "tank": 3,
-          "why": "Khả năng đóng băng kẻ địch tuyệt vời giúp kiểm soát đám đông tốt, rất mạnh trong việc dọn dẹp map nhanh.",
+          "why": "Tốc độ dọn quái vượt trội cùng hiệu ứng đóng băng diện rộng giúp khống chế bản đồ an toàn khi cày cuốc đầu mùa.",
           "guides": [
             {
-              "title": "Permafrost Bolt Witchhunter Open Guide",
+              "title": "Permafrost Bolt Witchhunter Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
             }
           ],
@@ -84,12 +84,12 @@
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 5,
-          "boss": 3,
-          "tank": 2,
-          "why": "Tốc độ clear map vượt trội nhờ sát thương sét diện rộng, là lựa chọn hàng đầu để farm tài nguyên đầu league.",
+          "boss": 4,
+          "tank": 3,
+          "why": "Khả năng phóng tia sét diện rộng giúp dọn Map cực nhanh và kiểm soát đám đông tốt ngay cả với đồ nhặt được.",
           "guides": [
             {
-              "title": "Lightning Spear Amazon Open Guide",
+              "title": "Lightning Spear Amazon Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon"
             }
           ],
@@ -98,9 +98,9 @@
         },
         {
           "rank": 5,
-          "name": "Thorns Ritualist",
-          "search_en": "Thorns Ritualist",
-          "class": "Ritualist",
+          "name": "Poisonburst Arrow Pathfinder",
+          "search_en": "Poisonburst Arrow Pathfinder",
+          "class": "Pathfinder",
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
@@ -108,14 +108,14 @@
           "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Cân bằng tốt giữa sát thương và khả năng sinh tồn, cơ chế phản sát thương giúp build này rất hiệu quả khi đi map.",
+          "why": "Sát thương độc lan truyền hiệu quả kết hợp độ hồi phục bình thuốc ổn định đặc trưng của Pathfinder.",
           "guides": [
             {
-              "title": "Thorns Ritualist Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
+              "title": "Poisonburst Arrow Pathfinder Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
+          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-pathfinder",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -129,8 +129,8 @@
           "difficulty": "Trung bình",
           "clear": 4,
           "boss": 4,
-          "tank": 3,
-          "why": "Khả năng hồi phục mạnh mẽ từ Essence Drain giúp build này duy trì sự an toàn trong các trận đánh boss kéo dài.",
+          "tank": 4,
+          "why": "Lối chơi sát thương theo thời gian an toàn, cho phép liên tục vừa di chuyển né chiêu vừa hồi máu hiệu quả.",
           "guides": [
             {
               "title": "Essence Drain Lich Build Guide",
@@ -142,58 +142,103 @@
         },
         {
           "rank": 7,
-          "name": "Ice Shot Deadeye",
-          "search_en": "Ice Shot Deadeye",
-          "class": "Deadeye",
+          "name": "Thorns Ritualist",
+          "search_en": "Thorns Ritualist",
+          "class": "Ritualist",
           "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 3,
-          "tank": 2,
-          "why": "Lối chơi bắn cung cổ điển với tốc độ dọn map cực nhanh, phù hợp cho người chơi ưu tiên hiệu suất farm.",
+          "playstyle": "Tanker",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 3,
+          "boss": 4,
+          "tank": 5,
+          "why": "Cơ chế phản đòn (Thorns) mang lại độ lì lợm cao, không kén chọn chỉ số vũ khí phức tạp.",
           "guides": [
             {
-              "title": "Ice Shot Deadeye Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
+              "title": "Thorns Ritualist Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-ice-shot-deadeye",
+          "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
           "rank": 8,
+          "name": "Disciple of Varashta Minion",
+          "search_en": "Disciple of Varashta Minion",
+          "class": "Disciple of Varashta",
+          "tier": "A",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Đội hình minion đông đảo thu hút đòn đánh thay người chơi, giúp vượt nội dung cốt truyện và giai đoạn đầu game thuận lợi.",
+          "guides": [
+            {
+              "title": "Disciple of Varashta Minion Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-disciple-of-varashta-minion",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 9,
           "name": "Whirling Assault Martial Artist",
           "search_en": "Whirling Assault Martial Artist",
           "class": "Martial Artist",
           "tier": "A",
           "playstyle": "Speed Mapper",
-          "budget": "Thấp",
+          "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "clear": 5,
+          "clear": 4,
           "boss": 3,
-          "tank": 3,
-          "why": "Lối chơi cơ động cao, cho phép di chuyển và tấn công liên tục, rất thú vị cho người chơi thích phong cách võ thuật.",
+          "tank": 4,
+          "why": "Tính cơ động cao giúp tiếp cận mục tiêu và né tránh đòn đánh nguy hiểm linh hoạt trong lúc dọn bãi quái.",
           "guides": [
             {
-              "title": "Whirling Assault Martial Artist Open Guide",
+              "title": "Whirling Assault Martial Artist Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide"
             }
           ],
           "id": "1-0-conquerors-of-wraeclast-whirling-assault-martial-artist",
           "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 10,
+          "name": "Minion Army Acolyte of Chayula",
+          "search_en": "Minion Army Acolyte of Chayula",
+          "class": "Acolyte of Chayula",
+          "tier": "A",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Phù hợp để khởi đầu nhờ minion hỗ trợ hút sát thương và kiểm soát quái mà không yêu cầu vốn lớn.",
+          "guides": [
+            {
+              "title": "Minion Army Acolyte of Chayula Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-minion-army-acolyte-of-chayula",
+          "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Meta mùa Conquerors of Wraeclast 1.0 rất đa dạng. Các build Minion và các build có khả năng clear map nhanh đang chiếm ưu thế. Hãy chú ý rằng meta có thể thay đổi dựa trên các bản cập nhật nhỏ trong league.",
+      "notes": "Trong Path of Exile 2 phiên bản 1.0 Conquerors of Wraeclast, meta đầu league đánh dấu sự áp đảo của các dạng build Minion (Spirit Walker, Acolyte of Chayula, Disciple of Varashta) và các build thiên về phòng thủ, khống chế diện rộng (Shield Wall Warbringer, Permafrost Bolt Witchhunter) nhờ tính an toàn cao và không phụ thuộc nhiều vào trang bị đắt tiền.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
         "https://www.path.org/",
+        "https://epath.org/",
         "https://www.path.org/where-we-work/americas/united-states/"
       ],
-      "model": "gemini-3.1-flash-lite"
+      "model": "gemini-3.8-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-14T18:50:39.856Z"
+  "updatedAt": "2026-12-15T16:26:57.497Z"
 }
