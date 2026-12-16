@@ -6,13 +6,13 @@
       "label": "SS14 Tartarus",
       "patch": "SS14",
       "name": "Tartarus",
-      "updatedAt": "2026-12-15T16:35:26.001Z",
+      "updatedAt": "2026-12-16T10:21:53.332Z",
       "builds": [
         {
           "rank": 1,
-          "name": "Selena 1 - Howling Gale",
-          "search_en": "Selena 1 Sing with the Tide Howling Gale",
-          "class": "Selena 1 - Sing with the Tide",
+          "name": "Selena 1 Howling Gale",
+          "search_en": "Selena 1 Howling Gale",
+          "class": "Selena 1 — Sing with the Tide",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
@@ -20,16 +20,16 @@
           "clear": 5,
           "boss": 4,
           "tank": 4,
-          "why": "Build có khả năng đóng băng tốt, dễ chơi và hiệu quả cao ngay từ giai đoạn đầu mùa mà không cần đầu tư nhiều.",
+          "why": "Build thuộc bậc S với chi phí thấp và độ khó dễ, tận dụng cơ chế đóng băng an toàn tuyệt đối khi clear map và đánh boss đầu mùa.",
           "tags": [
-            "cold",
-            "spell"
+            "spell",
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
+              "title": "Selena 1 Sing with the Tide Overview",
+              "url": "https://tlifaq.pages.dev/hero/selena_01/"
             }
           ],
           "id": "ss14-tartarus-selena-1-howling-gale",
@@ -37,9 +37,9 @@
         },
         {
           "rank": 2,
-          "name": "Gemma 2 - Frost Core / Ice Shards",
-          "search_en": "Gemma 2 Frostbitten Heart Frost Core Ice Shards",
-          "class": "Gemma 2 - Frostbitten Heart",
+          "name": "Gemma 2 Frost Core / Ice Shards",
+          "search_en": "Gemma 2 Frost Core Ice Shards",
+          "class": "Gemma 2 — Frostbitten Heart",
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
@@ -47,16 +47,16 @@
           "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Độ khó thấp, khả năng dọn dẹp và đánh boss ổn định, là lựa chọn tuyệt vời cho người mới bắt đầu.",
+          "why": "Được buff trong SS14, lối chơi đơn giản, vận hành tốt từ campaign tới endgame với ngân sách khởi điểm rất rẻ.",
           "tags": [
-            "cold",
-            "spell"
+            "spell",
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
+              "title": "Gemma 2 Frostbitten Heart Overview",
+              "url": "https://tlifaq.pages.dev/hero/gemma_02/"
             }
           ],
           "id": "ss14-tartarus-gemma-2-frost-core-ice-shards",
@@ -64,177 +64,229 @@
         },
         {
           "rank": 3,
-          "name": "Selena 1 - Wilting Beam",
-          "search_en": "Selena 1 Sing with the Tide Wilting Beam",
-          "class": "Selena 1 - Sing with the Tide",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 5,
-          "tank": 3,
-          "why": "Sử dụng Erosion DoT và Reap, build này rất mạnh mẽ trong việc tiêu diệt boss từ giai đoạn đầu đến T8.",
-          "tags": [
-            "erosion",
-            "spell"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
-            }
-          ],
-          "id": "ss14-tartarus-selena-1-wilting-beam",
-          "season": "SS14 Tartarus"
-        },
-        {
-          "rank": 4,
-          "name": "Youga 3 - Splitting Lightning Bolt",
-          "search_en": "Youga 3 The Ultimate One Splitting Lightning Bolt",
-          "class": "Youga 3 - The Ultimate One",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 4,
-          "tank": 3,
-          "why": "Được hưởng lợi từ buff SS14, build này có tốc độ dọn map cực nhanh với Splitting Lightning Bolt.",
-          "tags": [
-            "lightning",
-            "spell"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
-            }
-          ],
-          "id": "ss14-tartarus-youga-3-splitting-lightning-bolt",
-          "season": "SS14 Tartarus"
-        },
-        {
-          "rank": 5,
-          "name": "Rehan 2 - Frost Spike",
-          "search_en": "Rehan 2 Seething Silhouette Frost Spike",
-          "class": "Rehan 2 - Seething Silhouette",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Build cận chiến ổn định, chuyển đổi từ Groundshaker sang Frost Spike giúp vượt qua campaign đến Profound dễ dàng.",
-          "tags": [
-            "cold",
-            "attack"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
-            }
-          ],
-          "id": "ss14-tartarus-rehan-2-frost-spike",
-          "season": "SS14 Tartarus"
-        },
-        {
-          "rank": 6,
-          "name": "Erika 1 - Corrosive Throw",
-          "search_en": "Erika 1 Wind Stalker Corrosive Throw",
-          "class": "Erika 1 - Wind Stalker",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 3,
-          "tank": 3,
-          "why": "Tốc độ di chuyển và dọn map ấn tượng, phù hợp để farm currency giai đoạn đầu.",
-          "tags": [
-            "erosion",
-            "attack"
-          ],
-          "pactspirits": [],
-          "guides": [
-            {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
-            }
-          ],
-          "id": "ss14-tartarus-erika-1-corrosive-throw",
-          "season": "SS14 Tartarus"
-        },
-        {
-          "rank": 7,
-          "name": "Youga 2 - Spacetime Elapse DoT",
+          "name": "Youga 2 Spacetime Elapse DoT",
           "search_en": "Youga 2 Spacetime Elapse DoT",
-          "class": "Youga 2 - Spacetime Elapse",
+          "class": "Youga 2 — Spacetime Elapse",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Dễ",
           "clear": 4,
           "boss": 3,
           "tank": 3,
-          "why": "Cơ chế DoT dễ tiếp cận, không đòi hỏi trang bị đắt tiền để bắt đầu farm.",
+          "why": "Chi phí đầu tư thấp và độ khó dễ, kỹ năng DoT giúp dọn quái Netherrealm đầu mùa mượt mà mà không đòi hỏi đồ đắt tiền.",
           "tags": [
-            "persistent",
-            "spell"
+            "spell",
+            "persistent"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
+              "title": "Youga 2 Spacetime Elapse Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_02/"
             }
           ],
           "id": "ss14-tartarus-youga-2-spacetime-elapse-dot",
           "season": "SS14 Tartarus"
         },
         {
-          "rank": 8,
-          "name": "Selena 2 - Ground Autowalk",
-          "search_en": "Selena 2 Dance of the Deep Ground Autowalk",
-          "class": "Selena 2 - Dance of the Deep",
-          "tier": "A",
+          "rank": 4,
+          "name": "Erika 1 Corrosive Throw",
+          "search_en": "Erika 1 Corrosive Throw",
+          "class": "Erika 1 — Wind Stalker",
+          "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
-          "difficulty": "Dễ",
+          "difficulty": "Trung bình",
           "clear": 5,
-          "boss": 2,
+          "boss": 4,
           "tank": 3,
-          "why": "Lối chơi nhàn nhã, tự động dọn map, rất phù hợp cho người chơi thích sự đơn giản.",
+          "why": "Xếp hạng S ở giai đoạn League Start nhờ tốc độ di chuyển cao, khả năng clear Netherrealm nhanh với ngân sách thấp.",
           "tags": [
-            "fire",
+            "attack",
+            "erosion"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Erika 1 Wind Stalker Overview",
+              "url": "https://tlifaq.pages.dev/hero/erika_01/"
+            }
+          ],
+          "id": "ss14-tartarus-erika-1-corrosive-throw",
+          "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 5,
+          "name": "Selena 1 Wilting Beam",
+          "search_en": "Selena 1 Wilting Beam",
+          "class": "Selena 1 — Sing with the Tide",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Build tier S chuyên dụng cho cày cuốc từ league start lên thẳng T8 với sát thương Erosion DoT và cơ chế Reap ổn định.",
+          "tags": [
+            "spell",
+            "erosion",
+            "persistent"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Selena 1 Sing with the Tide Overview",
+              "url": "https://tlifaq.pages.dev/hero/selena_01/"
+            }
+          ],
+          "id": "ss14-tartarus-selena-1-wilting-beam",
+          "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 6,
+          "name": "Youga 3 Splitting Lightning Bolt",
+          "search_en": "Youga 3 Splitting Lightning Bolt",
+          "class": "Youga 3 — The Ultimate One",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 4,
+          "tank": 3,
+          "why": "Youga 3 được buff mạnh trong SS14, kỹ năng dọn sàn diện rộng tốt với ngân sách khởi điểm khiêm tốn.",
+          "tags": [
+            "spell",
+            "lightning"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 The Ultimate One Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "ss14-tartarus-youga-3-splitting-lightning-bolt",
+          "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 7,
+          "name": "Youga 3 Dynasty",
+          "search_en": "Youga 3 Dynasty",
+          "class": "Youga 3 — The Ultimate One",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 3,
+          "why": "Được hưởng lợi từ đợt buff SS14, sử dụng Spacetime Dictator và projectile cho lượng DPS đầu ra vững chắc ở chi phí thấp.",
+          "tags": [
             "spell"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Torchlight: Infinite SS14 Tartarus Tier List",
-              "url": "https://tlifaq.pages.dev/"
+              "title": "Youga 3 The Ultimate One Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "ss14-tartarus-youga-3-dynasty",
+          "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 8,
+          "name": "Youga 3 Campaign to T7: Stasis Vault",
+          "search_en": "Youga 3 Stasis Vault",
+          "class": "Youga 3 — The Ultimate One",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 3,
+          "why": "Lộ trình hoàn hảo cho người chơi xuất phát điểm từ số 0 để hoàn thành campaign và farm nhanh lên map T7.",
+          "tags": [
+            "spell",
+            "cold"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 The Ultimate One Overview",
+              "url": "https://tlifaq.pages.dev/hero/youga_03/"
+            }
+          ],
+          "id": "ss14-tartarus-youga-3-campaign-to-t7-stasis-vault",
+          "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 9,
+          "name": "Selena 2 Ground Autowalk",
+          "search_en": "Selena 2 Ground Autowalk",
+          "class": "Selena 2 — Dance of the Deep",
+          "tier": "A",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 4,
+          "boss": 3,
+          "tank": 3,
+          "why": "Dù bị nerf nhẹ ở SS14, phong cách autowalk vẫn cực kỳ dễ chơi và thoải mái cho người chơi mới bắt đầu với vốn 0 đồng.",
+          "tags": [
+            "spell",
+            "fire"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Selena 2 Dance of the Deep Overview",
+              "url": "https://tlifaq.pages.dev/hero/selena_02/"
             }
           ],
           "id": "ss14-tartarus-selena-2-ground-autowalk",
           "season": "SS14 Tartarus"
+        },
+        {
+          "rank": 10,
+          "name": "Rosa 2 Frost Spike",
+          "search_en": "Rosa 2 Frost Spike",
+          "class": "Rosa 2 — Unsullied Blade",
+          "tier": "S",
+          "playstyle": "Tanker",
+          "budget": "Trung bình",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 5,
+          "why": "Sở hữu độ cứng cáp và khả năng đi từ level 1 đến Profound ổn định, dù tốn budget hơn một chút so với các build rẻ nhất.",
+          "tags": [
+            "spell",
+            "cold"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Rosa 2 Unsullied Blade Overview",
+              "url": "https://tlifaq.pages.dev/hero/rosa_02/"
+            }
+          ],
+          "id": "ss14-tartarus-rosa-2-frost-spike",
+          "season": "SS14 Tartarus"
         }
       ],
-      "notes": "Mùa SS14 Tartarus tập trung vào cơ chế bắt giữ quái vật trong Netherrealm. Các build có khả năng dọn map nhanh và sống sót tốt được ưu tiên. Youga 3 nhận được buff đáng kể trong mùa này.",
+      "notes": "Trong mùa SS14 Tartarus, Youga 3 (The Ultimate One) và Gemma 2 (Frostbitten Heart) nhận được đợt buff đáng kể, đưa Youga 3 lên top đầu meta league starter dù độ khó và chi phí gear endgame có thể đắt đỏ. Ngược lại, Rosa 2, Rehan 2, Sage 1 và Selena 2 chịu các đợt nerf nhưng vẫn giữ được vị thế thi đấu tốt ở giai đoạn đầu game.",
       "sources": [
         "https://tlifaq.pages.dev/",
-        "https://torchlight.xd.com/",
-        "https://store.steampowered.com/app/41500/Torchlight/",
-        "https://torchlightcurriculum.com/torchlight/"
+        "https://www.litcharts.com/lit/till-we-have-faces/summary"
       ],
-      "model": "gemini-3.1-flash-lite"
+      "model": "gemini-3.8-flash"
     }
   ],
   "game": "tli",
-  "updatedAt": "2026-12-15T16:35:26.001Z"
+  "updatedAt": "2026-12-16T10:21:53.332Z"
 }

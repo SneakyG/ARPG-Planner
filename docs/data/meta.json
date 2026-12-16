@@ -4,62 +4,59 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-16T05:58:24.914Z",
-      "info": "598 món",
-      "ms": 1864
+      "at": "2026-12-16T09:57:34.842Z",
+      "info": "602 món",
+      "ms": 751
     },
     "poe:season": {
-      "ok": true,
-      "at": "2026-12-15T16:14:26.535Z",
-      "info": "3.30 Covens of Umbra",
-      "ms": 81515
+      "ok": false,
+      "at": "2026-12-16T09:58:10.550Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-15T16:15:52.021Z",
-      "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
+      "at": "2026-12-16T10:02:11.136Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-15T16:18:01.430Z",
+      "at": "2026-12-16T10:05:55.118Z",
       "info": "",
-      "ms": 121405
+      "ms": 215977
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-15T16:18:09.435Z",
+      "at": "2026-12-16T10:06:03.123Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "tli:season": {
-      "ok": true,
-      "at": "2026-12-15T16:35:04.464Z",
-      "info": "SS14 Tartarus",
-      "ms": 183910
+      "ok": false,
+      "at": "2026-12-16T10:18:28.471Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-15T16:35:26.002Z",
-      "info": "8 build",
-      "ms": 13534
+      "at": "2026-12-16T10:21:53.332Z",
+      "info": "10 build",
+      "ms": 196857
     },
     "tli:farm": {
-      "ok": true,
-      "at": "2026-12-15T16:36:31.242Z",
-      "info": "",
-      "ms": 57240
+      "ok": false,
+      "at": "2026-12-16T10:22:17.316Z",
+      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-15T16:38:16.929Z",
-      "info": "3 món",
-      "ms": 97683
+      "at": "2026-12-16T10:22:39.756Z",
+      "info": "0 món",
+      "ms": 14437
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-15T16:45:21.319Z",
-      "info": "tạo 1, lỗi 1 (ss14-tartarus-rehan-2-frost-spike: The operation was aborted due to timeout)",
-      "ms": 415990
+      "at": "2026-12-16T10:23:21.794Z",
+      "info": "tạo 1, lỗi 0",
+      "ms": 33179
     },
     "poe:cleanup": {
       "ok": true,
@@ -68,7 +65,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-15T16:38:25.330Z",
+      "at": "2026-12-16T10:22:48.615Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -78,47 +75,47 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-16T05:58:27.372Z",
+      "at": "2026-12-16T10:06:14.758Z",
       "info": "596 món",
-      "ms": 2459
+      "ms": 3631
     },
     "poe2:season": {
       "ok": true,
-      "at": "2026-12-15T16:23:10.551Z",
+      "at": "2026-12-16T10:07:38.800Z",
       "info": "1.0 Conquerors of Wraeclast",
-      "ms": 289456
+      "ms": 84042
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-15T16:26:57.497Z",
+      "at": "2026-12-16T10:09:42.216Z",
       "info": "10 build",
-      "ms": 226946
+      "ms": 123416
     },
     "poe2:farm": {
-      "ok": false,
-      "at": "2026-12-15T16:29:19.860Z",
-      "error": "Không model Gemini nào trả lời được → gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.1-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "ok": true,
+      "at": "2026-12-16T10:10:40.247Z",
+      "info": "",
+      "ms": 50027
     },
     "poe2:guides": {
-      "ok": true,
-      "at": "2026-12-15T16:31:52.545Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 144681
+      "ok": false,
+      "at": "2026-12-16T10:14:56.804Z",
+      "error": "1-0-conquerors-of-wraeclast-disciple-of-varashta-minion: The operation was aborted due to timeout"
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-16T05:58:27.373Z",
+  "updatedAt": "2026-12-16T10:23:29.802Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-15T16:45:29.328Z",
+      "updatedAt": "2026-12-16T10:23:29.802Z",
       "pricesAt": "2026-12-16T05:58:27.373Z"
     },
     "poe": {
-      "updatedAt": "2026-12-15T16:45:29.328Z",
+      "updatedAt": "2026-12-16T10:23:29.802Z",
       "pricesAt": "2026-12-16T05:58:27.373Z"
     },
     "tli": {
-      "updatedAt": "2026-12-15T16:45:29.328Z",
+      "updatedAt": "2026-12-16T10:23:29.802Z",
       "pricesAt": "2026-12-16T05:58:27.373Z"
     }
   }
