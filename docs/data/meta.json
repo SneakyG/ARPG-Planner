@@ -4,59 +4,61 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-17T00:09:44.102Z",
-      "info": "662 món",
-      "ms": 1432
+      "at": "2026-12-17T02:45:42.066Z",
+      "info": "647 món",
+      "ms": 569
     },
     "poe:season": {
       "ok": false,
-      "at": "2026-12-16T09:58:10.550Z",
+      "at": "2026-12-17T02:46:52.718Z",
       "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-16T10:02:11.136Z",
-      "error": "The operation was aborted due to timeout"
+      "at": "2026-12-17T02:49:18.390Z",
+      "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-16T10:05:55.118Z",
+      "at": "2026-12-17T02:49:35.912Z",
       "info": "",
-      "ms": 215977
+      "ms": 9518
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-16T10:06:03.123Z",
+      "at": "2026-12-17T02:49:43.916Z",
       "info": "tạo 0, lỗi 0",
-      "ms": 1
+      "ms": 2
     },
     "tli:season": {
-      "ok": false,
-      "at": "2026-12-16T10:18:28.471Z",
-      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
+      "ok": true,
+      "at": "2026-12-17T02:54:50.231Z",
+      "info": "SS14 Tartarus",
+      "ms": 43320
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-16T10:21:53.332Z",
+      "at": "2026-12-17T02:55:34.158Z",
       "info": "10 build",
-      "ms": 196857
+      "ms": 35923
     },
     "tli:farm": {
-      "ok": false,
-      "at": "2026-12-16T10:22:17.316Z",
-      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
+      "ok": true,
+      "at": "2026-12-17T02:56:50.916Z",
+      "info": "",
+      "ms": 68754
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-16T10:22:39.756Z",
+      "at": "2026-12-17T02:57:30.550Z",
       "info": "0 món",
-      "ms": 14437
+      "ms": 31630
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-16T10:23:21.794Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 33179
+      "at": "2026-12-17T02:57:39.567Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     },
     "poe:cleanup": {
       "ok": true,
@@ -65,7 +67,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-16T10:22:48.615Z",
+      "at": "2026-12-17T02:57:39.566Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -75,47 +77,48 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-17T00:09:46.328Z",
-      "info": "598 món",
-      "ms": 2226
+      "at": "2026-12-17T02:49:52.956Z",
+      "info": "596 món",
+      "ms": 1038
     },
     "poe2:season": {
       "ok": true,
-      "at": "2026-12-16T10:07:38.800Z",
+      "at": "2026-12-17T02:52:50.505Z",
       "info": "1.0 Conquerors of Wraeclast",
-      "ms": 84042
+      "ms": 177549
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-16T10:09:42.216Z",
+      "at": "2026-12-17T02:53:10.960Z",
       "info": "10 build",
-      "ms": 123416
+      "ms": 20455
     },
     "poe2:farm": {
       "ok": true,
-      "at": "2026-12-16T10:10:40.247Z",
+      "at": "2026-12-17T02:53:50.898Z",
       "info": "",
-      "ms": 50027
+      "ms": 31934
     },
     "poe2:guides": {
-      "ok": false,
-      "at": "2026-12-16T10:14:56.804Z",
-      "error": "1-0-conquerors-of-wraeclast-disciple-of-varashta-minion: The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-17T02:53:58.902Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 0
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-17T00:09:46.328Z",
+  "updatedAt": "2026-12-17T02:57:47.571Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-16T10:23:29.802Z",
+      "updatedAt": "2026-12-17T02:57:47.571Z",
       "pricesAt": "2026-12-17T00:09:46.328Z"
     },
     "poe": {
-      "updatedAt": "2026-12-16T10:23:29.802Z",
+      "updatedAt": "2026-12-17T02:57:47.571Z",
       "pricesAt": "2026-12-17T00:09:46.328Z"
     },
     "tli": {
-      "updatedAt": "2026-12-16T10:23:29.802Z",
+      "updatedAt": "2026-12-17T02:57:47.571Z",
       "pricesAt": "2026-12-17T00:09:46.328Z"
     }
   }
