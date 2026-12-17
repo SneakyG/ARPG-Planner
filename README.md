@@ -108,6 +108,56 @@ Chạy riêng PoE 2 trên máy: `node scripts/update.js --game poe2` (thêm `--s
 3. Tạo `docs/data/seed/<id>.json` (có thể chỉ gồm `season`, `builds`, `farm`, `items` rỗng).
 4. Thêm `<id>` vào lựa chọn `game` trong `.github/workflows/update.yml`.
 
+## Cẩm nang (Path of Exile 2)
+
+Tab **Cẩm nang** chỉ hiện khi chọn Path of Exile 2. Nội dung nằm ở `docs/data/handbook/poe2.json` và do bạn tự sửa. Workflow cập nhật không ghi đè file này. Phần hiển thị nằm ở `docs/handbook.js`, không chứa nội dung.
+
+### Cấu trúc file
+
+```json
+{
+  "meta": { "version": "1.0", "leagueName": "…", "lastUpdated": "YYYY-MM-DD", "title": "…", "intro": "…",
+            "disclaimer": "…", "mapperStart": "p5", "footer": "…" },
+  "sections": [
+    { "id": "p3", "num": "3", "title": "Campaign Act 1–4", "icon": "🗺", "audience": ["Newbie"],
+      "status": "partial | pending (bỏ trống nếu đã đủ)", "blocks": [ … ] }
+  ]
+}
+```
+
+Các loại `blocks` (chữ trong `text` hỗ trợ `**đậm**` và `` `code` ``):
+
+| type | Trường | Hiển thị |
+|---|---|---|
+| `p` | `text` | Đoạn văn |
+| `heading` | `text` | Tiêu đề nhỏ trong một phần |
+| `list` | `items`, `ordered` (tuỳ chọn) | Danh sách |
+| `table` | `columns`, `rows` | Bảng; trên điện thoại tự chuyển thành thẻ |
+| `callout` | `text`, `tone`: `info`/`tip`/`warn`, `title` (tuỳ chọn) | Khung lưu ý |
+| `patch-note` | `version`, `text` | Khung màu cam có nhãn "Bản x.y". Dùng cho mọi dòng kiểu "1.0: …" |
+| `steps` | `title`, `steps` | Các bước đánh số (ví dụ craft) |
+| `checklist` | `id`, `title`, `items: [{id, text}]` | Ô tick, lưu trên trình duyệt |
+| `streamers` | `items: [{name, focus, classes, pros, cons}]` | Thẻ streamer |
+| `accordion` | `title`, `summary`, `open`, `blocks` | Mục thu gọn chứa các block khác (Act 1, Act 2, Nhóm farm…) |
+
+### Thêm hoặc sửa một mục
+
+1. Mở `docs/data/handbook/poe2.json`, tìm phần theo `id` (`p1`…`p8`, `setup`, `summary`).
+2. Thêm block vào `blocks`. Khi phần đã đủ nội dung, xoá dòng `"status"`.
+3. Chạy `node scripts/check-handbook.js poe2` để kiểm tra lỗi (thiếu trường, trùng id, bảng lệch cột).
+4. Upload file lên GitHub. Trang đổi sau lần deploy kế tiếp (commit vào `docs/` sẽ tự deploy).
+
+### Khi ra bản hoặc league mới (ví dụ 1.1)
+
+1. Chạy `node scripts/check-handbook.js poe2`: script liệt kê mọi `patch-note` kèm phần chứa nó.
+2. Với từng lưu ý: sửa nội dung, đổi `version` thành `1.1`, hoặc xoá nếu không còn đúng.
+3. Đổi `meta.version`, `meta.leagueName`, `meta.lastUpdated`.
+4. Checklist của người đọc lưu theo game + version + league, nên đổi version là mọi checklist tự bắt đầu lại từ đầu. Mỗi checklist cũng có nút "Đặt lại".
+
+Muốn giữ tiến độ checklist qua bản mới: đừng đổi `id` của checklist và item, và giữ nguyên `meta.version` (chỉ sửa nội dung).
+
+Thêm cẩm nang cho game khác: tạo `docs/data/handbook/<gameId>.json` cùng cấu trúc, rồi thêm `handbook: 'data/handbook/<gameId>.json'` vào game đó trong `const GAMES` ở đầu `docs/app.js`.
+
 ## Chạy trên máy (tuỳ chọn)
 
 Cần Node.js 18+.

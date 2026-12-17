@@ -1,0 +1,1387 @@
+{
+ "meta": {
+  "game": "poe2",
+  "version": "1.0",
+  "leagueName": "Conquerors of Wraeclast",
+  "lastUpdated": "2026-12-17",
+  "title": "Cẩm nang PoE 2: từ lúc tạo nhân vật đến End-game",
+  "intro": "Tổng hợp các bài guide: Beginner, Leveling, Crafting, Bossing, Currency Farming, Endgame Strat — sắp xếp theo đúng thứ tự một người chơi sẽ đi qua. Newbie nên đọc từ đầu, còn ai đã đi map thì kéo thẳng xuống phần 5.",
+  "disclaimer": "Kinh nghiệm chủ yếu từ các mùa Early Access. Bản 1.0 có chỉnh Atlas, drop, campaign… chỗ nào đã biết thay đổi đều có ghi chú.",
+  "mapperStart": "p5",
+  "footer": "Cẩm nang do cộng đồng tổng hợp, có thể chưa khớp hoàn toàn với bản đang chạy. Thấy chỗ sai hoặc đã lỗi thời, hãy báo để cập nhật."
+ },
+ "sections": [
+  {
+   "id": "p1",
+   "num": "1",
+   "title": "Chọn class & build",
+   "icon": "⚔",
+   "audience": [
+    "Newbie"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "POE2 cơ chế rất rộng, tự mò không định hướng là đuối giữa đường. Chọn class theo gu trước (thích pháp hệ Băng, thích cung nỏ…), rồi kiếm build rõ ràng để đi theo."
+    },
+    {
+     "type": "checklist",
+     "id": "prep",
+     "title": "Luôn chuẩn bị trước khi vào league",
+     "items": [
+      {
+       "id": "endgame-build",
+       "text": "**Build end-game:** xem streamer, chọn build hợp tay."
+      },
+      {
+       "id": "leveling-build",
+       "text": "**Build leveling:** search \"[tên build] leveling\". Link dưới video thường có hướng dẫn lắp skill theo từng level/Act, skill nào clear, combo nào đánh boss."
+      },
+      {
+       "id": "scaling",
+       "text": "Tìm hiểu trước build cần item/mod gì để scale."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "text": "Patch notes thường ra khoảng 1 tuần trước league, streamer sẽ dựa vào đó chốt build."
+    },
+    {
+     "type": "heading",
+     "text": "Streamer nên theo"
+    },
+    {
+     "type": "streamers",
+     "items": [
+      {
+       "name": "Fubgun",
+       "classes": [
+        "Ranger",
+        "Huntress",
+        "Mercenary"
+       ],
+       "pros": "View top đầu, guide kỹ, build vừa nhanh vừa to dame.",
+       "cons": "Đồ bị đẩy giá ngay khi lên video, build thiên speed nên thiếu đồ là mỏng."
+      },
+      {
+       "name": "Zizaran",
+       "classes": [
+        "Witch",
+        "Warrior",
+        "Druid"
+       ],
+       "pros": "Guide cực chi tiết, trâu, ít phụ thuộc đồ.",
+       "cons": "Dame vừa đủ, clear chậm."
+      },
+      {
+       "name": "Alkaizer & Carn",
+       "focus": "Melee",
+       "classes": [
+        "Warrior",
+        "Druid"
+       ],
+       "pros": "Thực dụng, đồ dễ kiếm, công thủ cân bằng.",
+       "cons": "Guide ít chi tiết, update chậm, melee phải né tốt, clear chậm hơn range."
+      },
+      {
+       "name": "GhazzyTV",
+       "focus": "Minion",
+       "classes": [
+        "Witch",
+        "Sorceress"
+       ],
+       "pros": "Lộ trình nâng cấp rõ, map hay boss đều nhàn.",
+       "cons": "Đồ minion xịn cuối game đắt, khó craft, bản thân nhân vật không trâu."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Build league start nên"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Dễ scale sớm, không cần đồ đắt.",
+      "Hạn chế build crit đầu mùa.",
+      "Thủ ưu tiên Evasion hơn Energy Shield."
+     ]
+    },
+    {
+     "type": "checklist",
+     "id": "setup",
+     "title": "Setup trước khi chơi",
+     "items": [
+      {
+       "id": "kbm",
+       "text": "Chơi phím + chuột, né skill boss dễ hơn hẳn chỉ dùng chuột."
+      },
+      {
+       "id": "tree-open",
+       "text": "Mở sẵn passive tree của build trên web, lên level là cộng luôn. Vừa chơi vừa mò điểm là chậm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "num": "2",
+   "title": "Kiến thức nền phải nắm",
+   "icon": "📘",
+   "audience": [
+    "Newbie"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Gem & Spirit"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Đầu Act 1 Skill Gem và Support Gem rất ít. Thấy gì cũng học, gì cũng gắn thì lúc đổi hướng sẽ bí.",
+      "Support Gem ưu tiên cho skill chính. Skill dùng Spirit (aura, buff…) chỉ gắn support khi dư."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Passive tree"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Level thấp respec rất rẻ gold.",
+      "Đi campaign cứ lấy nốt dame gần nhất, sau respec lại cho chuẩn."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Quản lý Orb & Gold"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Loại",
+      "Cách dùng"
+     ],
+     "rows": [
+      [
+       "Transmutation, Augmentation, Regal",
+       "Xài nhẹ để vá vũ khí khi kẹt."
+      ],
+      [
+       "Alchemy, Exalted, Vaal, Chaos, Divine",
+       "**CẤT KỸ** để trade, đừng đốt sớm."
+      ],
+      [
+       "Gold",
+       "Dùng để respec, gamble NPC, trả phí Currency Exchange/trade. Đừng gamble quá tay."
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "text": "Xong campaign, số Ex/Chaos/Div để dành chính là vốn mua đồ để trụ map. Lúc nào cũng cạn sạch là khổ."
+    },
+    {
+     "type": "heading",
+     "text": "So đồ nhanh"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bấm **G** xem DPS skill, đeo thử đồ mới, DPS lên thì xài.",
+      "**Vũ khí phép:** ưu tiên + level spell đúng hệ (all spell, hoặc + spell Lửa nếu chơi Lửa…), thêm cast speed. Physical spell là dạng riêng, không ăn chung dòng + phép nguyên tố.",
+      "**Vũ khí vật lý:** dòng add physical/lightning/cold… + attack speed, cái nào to hơn thì đeo.",
+      "**Giáp:** càng nhiều kháng càng tốt, kèm life hoặc ES."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "num": "3",
+   "title": "Leveling qua Act 1–4",
+   "icon": "🧭",
+   "audience": [
+    "Newbie"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Tham khảo từ các booster: ngày đầu league xong campaign khoảng 6h, những ngày sau dễ mua đồ leveling thì còn khoảng 4h. Newbie không cần đua, nhưng nên áp dụng mấy nguyên tắc dưới."
+    },
+    {
+     "type": "heading",
+     "text": "5 nguyên tắc cày cấp"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Bỏ qua quái trắng không cản đường, chỉ dừng clear pack magic/rare.",
+      "Giữ level không lệch quá 5 cấp so với level map để ăn EXP tối đa. Thọt level thì dừng ở map đông quái cày thêm.",
+      "Nhặt đồ bán lấy gold. Mỗi lần lên level về check shop NPC vì shop refresh theo level, có món ngon là mua.",
+      "Đừng lao vào boss Act khi chưa chuẩn bị. Giữ sẵn ít currency/gold để craft hoặc gamble đồ trước khi đánh, đỡ mất cả tiếng chết đi chết lại.",
+      "Làm đủ quest có thưởng vĩnh viễn. Quest leveling cho tổng cộng khoảng 24 điểm passive cùng nhiều chỉ số khác."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "DPS hay phòng thủ?"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Act 1–3:** DPS là vua. Build ổn, dame đủ thì đồ tạm bợ vẫn đi nhẹ.",
+      "**Từ Act 4:** kháng nguyên tố là ưu tiên số 1. Kháng bị trừ dần theo tiến độ campaign, thiếu là nằm sàn.",
+      "Act 4 quái trâu lên rõ. Dame yếu mà shop NPC không cứu được thì đi trade, đừng cố."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Điểm không được bỏ theo từng Act"
+    },
+    {
+     "type": "accordion",
+     "title": "Act 1",
+     "blocks": [
+      {
+       "type": "checklist",
+       "id": "act1",
+       "title": "Act 1 – điểm không được bỏ",
+       "items": [
+        {
+         "id": "clearfell",
+         "text": "**Clearfell:** trại nhỏ có 1 support gem; mini boss cho +10% cold res, rất cần cho boss cuối Act."
+        },
+        {
+         "id": "grelwood",
+         "text": "**Grelwood:** đánh phù thủy trong nhà lấy support gem."
+        },
+        {
+         "id": "red-vale",
+         "text": "**Red Vale:** kích 3 Obelisk rồi đánh Rust King."
+        },
+        {
+         "id": "cemetery",
+         "text": "**Cemetery of the Eternals:** đi vòng quanh nhặt chiếc nhẫn rất ngon cho đầu game. Giao 2 mảnh chìa cho Lachlann, bảo ông mở cổng xong thì ESC về checkpoint để skip thoại. Lachlann chơi hệ Băng, có charm thì chọn cái chống Băng."
+        },
+        {
+         "id": "hunting",
+         "text": "**Hunting Grounds:** Unmatched cho support gem (skip được), The Crowbell cho 2 điểm passive (đừng skip)."
+        },
+        {
+         "id": "freythorn",
+         "text": "**Freythorn:** phá các trụ Ritual, phá xong sẽ có cột khói chỉ đường tới trụ tiếp theo. Thưởng 30 Spirit, về làng gặp Finn nhận quà."
+        },
+        {
+         "id": "ogham-village",
+         "text": "**Ogham Village:** cứu Leitis, NPC mở skill quan trọng trước boss cuối."
+        },
+        {
+         "id": "ramparts",
+         "text": "**Manor Ramparts:** giàn treo cổ cho thêm 1 support gem."
+        },
+        {
+         "id": "ogham-manor",
+         "text": "**Ogham Manor:** tầng đầu có bức tượng, nói chuyện rồi đập nó lấy +20 max life."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Content gặp ở Act 1: Expedition, Ritual, Azmeri Spirit, Essence."
+      }
+     ],
+     "summary": "Clearfell → Ogham Manor · 9 điểm"
+    },
+    {
+     "type": "accordion",
+     "title": "Act 2",
+     "blocks": [
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Từ Act 2 nhiệm vụ bắt đầu rẽ nhánh, mỗi mùa có thể đổi chút ít."
+      },
+      {
+       "type": "checklist",
+       "id": "act2",
+       "title": "Act 2 – điểm không được bỏ",
+       "items": [
+        {
+         "id": "djinn",
+         "text": "Gặp Djinn Balbala nhận Djinn Coin để vào Trail of the Sekhemas, nên đi khi gần cuối Act 2."
+        },
+        {
+         "id": "keth",
+         "text": "**Keth:** đánh Kabala, Constrictor Queen lấy 2 điểm passive. Tầng 2 có lựa chọn 1 trong 3 kháng: chọn theo boss Act, Act 2 là LIGHTNING."
+        },
+        {
+         "id": "relic",
+         "text": "Keth và Mastodon Badlands đi nơi nào trước cũng được. Quái hai nơi này rơi Relic để nhận thưởng ở Valley of the Titans."
+        },
+        {
+         "id": "deshar",
+         "text": "**Deshar:** gần Path of Mourning có cái xác mang lá thư, nhặt về cho Risu (quest quan trọng). Path of Mourning thì chạy nhanh qua."
+        },
+        {
+         "id": "spires",
+         "text": "**Spires of Deshar:** đi chậm, chỗ này cày level tốt và cũng dễ chết nếu chạy ẩu."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Content Act 2: Abyss."
+      }
+     ],
+     "summary": "Djinn Coin, Keth, Deshar · 5 điểm"
+    },
+    {
+     "type": "accordion",
+     "title": "Act 3",
+     "blocks": [
+      {
+       "type": "checklist",
+       "id": "act3",
+       "title": "Act 3 – điểm không được bỏ",
+       "items": [
+        {
+         "id": "swamp",
+         "text": "**Đầm lầy đầu Act:** 2 mini boss đi cặp rơi Lesser Jeweller's Orb."
+        },
+        {
+         "id": "jungle",
+         "text": "**Jungle Ruins:** lấy waypoint có bệ Soul Core (chỗ gọi Alva)."
+        },
+        {
+         "id": "chimeral",
+         "text": "**Chimeral Wetlands:** tìm Trail of Chaos, đánh Chimera."
+        },
+        {
+         "id": "machinarium",
+         "text": "**Jiquani's Machinarium:** cần 2 mảnh Soul Core, đánh Blackjaw lấy +10% fire res."
+        },
+        {
+         "id": "sanctum",
+         "text": "**Jiquani's Sanctum:** cần 2 Soul Core lớn. Tìm mãi không thấy thì về checkpoint liên tục cho map refresh, dễ tìm hơn."
+        },
+        {
+         "id": "molten",
+         "text": "**Molten Vault:** boss rơi item quest quan trọng cho mapping. Melee đánh rất căng, để sau quay lại cũng được."
+        },
+        {
+         "id": "azak",
+         "text": "**Azak Bog:** map rẽ nhánh, tự tìm, rất quan trọng."
+        },
+        {
+         "id": "trail2",
+         "text": "**Trail of Chaos:** đi lần 2 trước khi đánh boss cuối."
+        }
+       ]
+      }
+     ],
+     "summary": "Soul Core, Molten Vault, Azak Bog · 8 điểm"
+    },
+    {
+     "type": "accordion",
+     "title": "Act 4",
+     "blocks": [
+      {
+       "type": "checklist",
+       "id": "act4",
+       "title": "Act 4 – điểm không được bỏ",
+       "items": [
+        {
+         "id": "map-pieces",
+         "text": "Nhặt mảnh bản đồ rải khắp map, liên quan Expedition."
+        },
+        {
+         "id": "matiki",
+         "text": "Bật tiếng game to: trưởng lão Matiki có thể bị nhốt ngẫu nhiên ở một phòng boss, ông là key dẫn tới thử thách Eye of Hinekora."
+        },
+        {
+         "id": "tavakai",
+         "text": "NPC thủy thủ của Tavakai để trả quest hay nằm khuất màn hình."
+        },
+        {
+         "id": "sin",
+         "text": "Đánh boss xong **ĐỪNG** về làng vội, chờ Sin tới thu mảnh vũ khí cổ rồi tương tác."
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Mẹo sinh tồn Act 4"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Mỗi lần về làng mua sẵn mỗi loại kháng 1 cặp nhẫn để trong túi, gặp boss hệ nào đeo cặp đó.",
+        "**Build vật lý:** vũ khí nên tầm 115–130 DPS.",
+        "**Build phép:** ưu tiên + level skill và mana regen để cast liên tục, không cho boss hồi ES."
+       ]
+      }
+     ],
+     "summary": "Matiki, Sin, mẹo sinh tồn · 4 điểm"
+    },
+    {
+     "type": "patch-note",
+     "version": "1.0",
+     "text": "Bản 1.0 có thể thay đổi cấu trúc campaign, cần đối chiếu thêm patch notes."
+    },
+    {
+     "type": "p",
+     "text": "Xong hết quest leveling bạn sẽ về Hideout, từ đây nhiệm vụ dẫn dắt vào end-game rất chi tiết."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "num": "4",
+   "title": "Crafting cơ bản & cách vá đồ",
+   "icon": "⚗",
+   "audience": [
+    "Newbie",
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "POE 2 chưa có nhiều mod influ như POE 1 nên craft khá dễ tiếp cận. Tra mod và iLvl trên poe2db."
+    },
+    {
+     "type": "heading",
+     "text": "Độ hiếm"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Độ hiếm",
+      "Số mod"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "Không mod."
+      ],
+      [
+       "Magic",
+       "Tối đa 1 prefix + 1 suffix."
+      ],
+      [
+       "Rare",
+       "Tối đa 3 prefix + 3 suffix."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Dòng cần có theo ô đồ"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ô đồ",
+      "Prefix",
+      "Suffix"
+     ],
+     "rows": [
+      [
+       "Vũ khí",
+       "Physical/Elemental/Spell dame",
+       "Attack/Cast speed, Crit chance/dame, + level skill"
+      ],
+      [
+       "Áo/Mũ/Giày",
+       "ES/Armour/Evasion, Spirit",
+       "Kháng. Mũ có thêm + minion skill và crit cho attack/spell, giày có thêm tốc chạy"
+      ],
+      [
+       "Tay",
+       "Flat dame, ES/Armour/Evasion, mana/life tùy build",
+       "Crit dame, attack speed, kháng tùy build"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "text": "Tay: gắn rune để roll được mod Marksman/Soul/Destruction."
+    },
+    {
+     "type": "heading",
+     "text": "Orb & Omen"
+    },
+    {
+     "type": "accordion",
+     "title": "Orb nâng cấp",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Đều có bản Thường/Greater/Perfect, cấp càng cao thì mod ra càng cao."
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Orb",
+        "Tác dụng"
+       ],
+       "rows": [
+        [
+         "Transmutation",
+         "Normal → Magic + 1 mod."
+        ],
+        [
+         "Augmentation",
+         "Thêm 1 mod vào đồ Magic còn trống."
+        ],
+        [
+         "Regal",
+         "Magic → Rare + 1 mod."
+        ],
+        [
+         "Exalted",
+         "Thêm 1 mod vào đồ Rare."
+        ]
+       ]
+      }
+     ],
+     "summary": "Transmutation, Augmentation, Regal, Exalted"
+    },
+    {
+     "type": "accordion",
+     "title": "Orb chỉnh sửa & đồ đặc biệt",
+     "blocks": [
+      {
+       "type": "table",
+       "columns": [
+        "Orb / vật phẩm",
+        "Tác dụng"
+       ],
+       "rows": [
+        [
+         "Alchemy",
+         "Normal/Magic → Rare 4 mod."
+        ],
+        [
+         "Chaos",
+         "Xóa 1 mod ngẫu nhiên trên Rare, thêm 1 mod mới."
+        ],
+        [
+         "Vaal",
+         "Corrupt, kết quả hên xui."
+        ],
+        [
+         "Annulment",
+         "Xóa 1 mod ngẫu nhiên."
+        ],
+        [
+         "Fracturing",
+         "Khóa 1 dòng ngẫu nhiên trên Rare có ít nhất 4 mod (bản 1.0 có thay đổi, xem phần 8)."
+        ],
+        [
+         "Hinekora's Lock",
+         "Xem trước kết quả lần dùng currency tiếp theo."
+        ],
+        [
+         "Alloy",
+         "Xóa 1 mod trên Rare, thêm mod của Alloy."
+        ],
+        [
+         "Lesser/Greater Essence",
+         "Magic → Rare kèm mod của essence."
+        ],
+        [
+         "Perfect/Deli/Horror/Abyss/Breach Essence",
+         "Xóa 1 mod trên Rare, thêm mod của essence."
+        ],
+        [
+         "Preserved Rib / Jawbone / Collarbone",
+         "Thêm dòng Desecration cho giáp-tay-mũ-giày / vũ khí / nhẫn-amulet."
+        ],
+        [
+         "Rune Kolr's Hunt (tay), Medved's Tending (áo), Thrud's Might (vũ khí)",
+         "Mở roll mod Marksman / Soul / Destruction."
+        ]
+       ]
+      }
+     ],
+     "summary": "Alchemy, Chaos, Annul, Essence, Desecration…"
+    },
+    {
+     "type": "accordion",
+     "title": "Omen",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Bỏ Omen trong inventory → nó tự active → dùng đúng loại currency thì Omen bị ăn và đổi hiệu ứng lần đó."
+      },
+      {
+       "type": "callout",
+       "tone": "tip",
+       "text": "**Sinistral** = prefix, **Dextral** = suffix.",
+       "title": "Mẹo nhớ"
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Omen",
+        "Tác dụng"
+       ],
+       "rows": [
+        [
+         "Sinistral/Dextral Annulment",
+         "Annul xóa 1 prefix/suffix."
+        ],
+        [
+         "Omen of Light",
+         "Annul tiếp theo xóa dòng Desecrated."
+        ],
+        [
+         "Sinistral/Dextral Erasure",
+         "Chaos chỉ đổi 1 prefix/suffix."
+        ],
+        [
+         "Whittling",
+         "Chaos roll lại dòng level thấp nhất."
+        ],
+        [
+         "Greater Exaltation",
+         "Exalted thêm 2 mod."
+        ],
+        [
+         "Sinistral/Dextral Exaltation",
+         "Exalted chỉ thêm prefix/suffix."
+        ],
+        [
+         "Sinistral/Dextral Crystallisation",
+         "Perfect/Corrupt Essence hoặc Alloy chỉ xóa prefix/suffix."
+        ],
+        [
+         "Sinistral/Dextral Necromancy",
+         "Chỉ tạo Desecrated prefix/suffix."
+        ],
+        [
+         "Abyssal Echoes",
+         "Desecration tiếp theo được thêm 1 lượt reroll."
+        ],
+        [
+         "The Liege / Sovereign / Blackblooded",
+         "Dòng Desecration ra mod nhóm Amanamu / Ulaman / Kurgal."
+        ],
+        [
+         "Putrefaction",
+         "Thay toàn bộ bằng 6 dòng Desecrated và corrupt món đồ."
+        ]
+       ]
+      }
+     ],
+     "summary": "Sinistral = prefix, Dextral = suffix · 11 loại"
+    },
+    {
+     "type": "heading",
+     "text": "Ví dụ craft"
+    },
+    {
+     "type": "accordion",
+     "title": "Ví dụ 1: Sửa staff/wand đem bán",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Staff và wand dòng gần giống nhau."
+      },
+      {
+       "type": "steps",
+       "title": "Ca A: Prefix Spell dame + Extra dame + rác | Suffix Cast speed + Crit + rác",
+       "steps": [
+        "Đập Perfect Essence of Sorcery (+3 all spell skill), chắc chắn xóa 1 suffix. Đỏ vào rác thì ngon, đen thì mua cái khác.",
+        "Đỏ thì đập tiếp Preserved Jawbone + Omen of Sinistral Necromancy + Omen of the Liege để đổi 1 prefix thành dòng Desecration.",
+        "Nhảy giếng. Liege cho mod Amanamu có elemental dame, không ra lại extra/spell dame thì lấy elemental cũng ổn."
+       ]
+      },
+      {
+       "type": "steps",
+       "title": "Ca B: Prefix Spell dame + Extra dame + rác | Suffix Lv spell + Crit + trống",
+       "steps": [
+        "Transcendent Alloy (cast speed + extra cold dame) + Omen of Sinistral Crystallisation để Alloy chỉ xóa prefix.",
+        "Xóa trúng rác: Preserved Jawbone + Omen of the Liege lấp prefix trống bằng extra hoặc elemental dame.",
+        "Mất extra/spell dame: đập Exalted, vì dòng rác hay là mana nên tỉ lệ ra extra dame cao hơn. Dòng rác còn lại xử như ca A."
+       ]
+      }
+     ],
+     "summary": "2 trường hợp, mỗi ca 3 bước"
+    },
+    {
+     "type": "accordion",
+     "title": "Ví dụ 2: Craft áo ES từ base trắng",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Base hay dùng: Vile Robe (ES), Sleek Jacket (ES/Evasion), Slipstrike Vest (Evasion). iLvl 71 cho rẻ, hoặc 79 nếu giá không chênh nhiều."
+      },
+      {
+       "type": "steps",
+       "title": "Các bước",
+       "steps": [
+        "Mua Vile Robe trắng.",
+        "Greater Transmutation + Greater Augmentation, mong ra Spirit, %ES hoặc ES T2 + 1 kháng T2–T3. (Mua thẳng base magic cũng được nếu giá không quá khoảng 3 lần base trắng.)",
+        "Greater Regal mong thêm 1 dòng ES, hoặc Greater Essence of Enhancement để chắc %ES T3. Lúc này: ES + %ES + trống | Kháng + trống + trống.",
+        "Greater Exalted + Omen of Greater Exaltation + Omen of Dextral Exaltation để thêm 2 suffix, mong ra 1–2 kháng T2–T3.",
+        "Đúng tiến trình thì đập Preserved Rib lấy dòng Desecration rồi nhảy giếng Abyss."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "tip",
+       "text": "Tìm áo có %ES + ES + rác | Kháng + Kháng + trống/rác, dùng Omen of Sinistral Necromancy + Preserved Rib đổi 1 prefix thành Desecration. Đỏ vào rác thì nhảy giếng, hỏng thì vứt.",
+       "title": "Sửa áo để bán"
+      }
+     ],
+     "summary": "Vile Robe → áo ES 5 bước"
+    },
+    {
+     "type": "heading",
+     "text": "Mẹo kinh doanh đầu mùa"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Mua base để sửa max khoảng 20 ex vào ngày 2, chọn con ngon nhất trong tầm giá.",
+      "Làm số lượng, hạn chế currency/omen đắt, có lời là bán.",
+      "Cách này ra đồ loại 2, bán vài đến vài chục div. Quen tay rồi thì lên đồ tier cao bán vài trăm div.",
+      "Đồ mirror-tier đầu mùa rất tốn và dựa vào vận, newbie đừng vội.",
+      "Cách nhanh nhất để nhớ tên currency là vào craft thử cho quen mặt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "num": "5",
+   "title": "Lên Atlas",
+   "icon": "🗺",
+   "audience": [
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "checklist",
+     "id": "premap",
+     "title": "Checklist trước khi chạy map",
+     "items": [
+      {
+       "id": "res",
+       "text": "Max 75% cả 4 kháng: Fire, Cold, Lightning, Chaos."
+      },
+      {
+       "id": "dps",
+       "text": "Dame ổn để đánh nhanh boss map."
+      },
+      {
+       "id": "trade",
+       "text": "Lên trade site mua đồ tăng công/thủ rẻ nhất có thể. Đừng tiếc, chạy map sẽ nhặt lại đồ và currency."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Mở full Atlas passive nhanh",
+     "steps": [
+      "Lắp Waystone trắng, chạy thẳng boss map, bỏ quái.",
+      "Mở đường vào Tháp Trung Tâm. Tùy khu sẽ đòi Waystone tối thiểu T1, T6 hoặc T11.",
+      "Đánh boss Tháp Trung Tâm lần đầu xong quest.",
+      "Lắp Origin Core đánh thêm lần nữa để mở full điểm."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Atlas Master Jado"
+    },
+    {
+     "type": "p",
+     "text": "Theo quest để có Jado, lấy 4 điểm Master Jado. Vừa làm quest vừa chạy map mở đường bằng Waystone trắng. Jado sẽ xài lại ở strat farm phía sau."
+    },
+    {
+     "type": "patch-note",
+     "version": "1.0",
+     "text": "1.0 có chỉnh Atlas và các nốt, cần check lại trong game trước khi làm theo."
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "num": "6",
+   "title": "Bossing kiếm div cho người mới lên map",
+   "icon": "👑",
+   "audience": [
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Đây là cách kiếm currency dễ thở nhất khi vừa lên end-game, không cần setup gì phức tạp."
+    },
+    {
+     "type": "heading",
+     "text": "Map boss Powerful (map có cột sáng)"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Map:** The Patriarch Halls, The Matriarch Halls, The Iron/Stone/Copper Citadel.",
+      "**Drop:** fragment Origin Spark, Origin Cradle, Ancient/Faded/Weathered Crisis, mang về đổi div.",
+      "Gặp đâu đánh đó, hoặc gom tầm 10 map đánh 1 lượt cho sướng."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Map boss ẩn (map có vòng xoáy)"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Map",
+      "Gem rơi"
+     ],
+     "rows": [
+      [
+       "The Jade Isles",
+       "Rakiata's Flow"
+      ],
+      [
+       "Sacred Reservoir",
+       "Garukhan's Resolve"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hai gem này từng giá cao nhưng khó rơi. Muốn farm thì build trâu chút và xem guide trên YouTube trước."
+    },
+    {
+     "type": "patch-note",
+     "version": "1.0",
+     "text": "Garukhan, Rakiata bị nerf thảm hại nên map anomaly có thể không còn ngon như trước. Map Boss Fragment/Anomaly giờ có thể bị tính \"Failed\" nếu chết, vào phải chắc tay."
+    },
+    {
+     "type": "steps",
+     "title": "Temple + Vaal Ruins (1 công 2 việc)",
+     "steps": [
+      "Lắp tablet Temple vào map đang mở đường.",
+      "Tích đủ 60 Crystal.",
+      "Vào Vaal Ruins đánh boss kiếm Atziri's Communion: xài cho build low life hoặc bán div."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "The Crux of Nothingness",
+     "steps": [
+      "Bỏ fragment An Audience with the King trong túi.",
+      "Mở bản đồ tìm map Crux of Nothingness.",
+      "Đánh boss, hên thì ra Diamond From Nothing, cực giá trị."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "num": "7",
+   "title": "Tư duy kinh tế & chuyện RMT",
+   "icon": "📈",
+   "audience": [
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Trải nghiệm content trước, kiếm tiền sau"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Rào cản lớn nhất của newbie: chơi được 1–2 tuần đã nhảy hết strat này sang strat kia, không drop là bỏ rồi hỏi \"sao mình không rơi gì?\". Chơi thử từng content để hiểu nó chạy ra sao, rơi gì, juice từ thấp lên cao thế nào.",
+      "Ví dụ Breach: người chưa hiểu chạy 2–3 tiếng thấy lỗ là bỏ. Người đã hiểu chỉ cần đọc lướt strat mới là biết juice kiểu gì, drop cái gì để đổi ra tiền."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Theo dõi thị trường"
+    },
+    {
+     "type": "p",
+     "text": "Thị trường POE y như ngoài đời: có trend, có FOMO, có lướt sóng. Biết sớm hơn số đông là đã lời."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Check giá trên poe.ninja (tab **Item Trend** của trang này lấy giá từ poe.ninja).",
+      "Ví dụ kinh điển: Omen và Abyssal Bones rẻ bèo ngày 1-3 vì ai cũng đang leveling, sang tuần 2-3 nhu cầu craft tăng là giá bay. Ai lên map sớm, setup farm Abyss trước cuối tuần 1 là có sẵn hàng đúng lúc."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Xác định mình chơi để làm gì"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Kiểu chơi",
+      "Nên làm"
+     ],
+     "rows": [
+      [
+       "Chơi cho vui",
+       "Có việc riêng, mỗi ngày vào một lúc. Theo vài kênh YouTube Việt hoặc Anh là đủ chơi phà phà."
+      ],
+      [
+       "Farm chuyên / RMT",
+       "Nhóm biến động nhất. Phải check tin mỗi ngày: streamer nào ra strat mới, có bug mới không, số đông đang farm gì."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Góc nhìn thật về RMT"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tuần đầu league có thể kiếm rất đẫm, nhưng div xuống giá dần về cuối mùa, ngồi càng lâu mà càng ít.",
+      "Vì vậy người farm chuyên thường dồn 200% công lực vào 3 tuần đầu để bù cho mấy tháng cuối.",
+      "Đòi hỏi kiến thức cao, siêng và ngồi máy rất lâu."
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warn",
+     "text": "Ai đang tính bỏ việc đi RMT thì suy nghĩ thật kỹ. Người lâu năm thường giữ thêm 1-2 game khác để bù lúc league \"chết\" chờ mùa mới."
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "num": "8",
+   "title": "Các strat farm currency",
+   "icon": "💰",
+   "audience": [
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dành cho người đã xong campaign, vào Atlas từ T1, LV65+, nắm cơ bản economy/trading và biết vận hành build."
+    },
+    {
+     "type": "callout",
+     "tone": "warn",
+     "text": "Nhiều strat bán map, bán gold, service được giao dịch qua TFT (The Forbidden Trove), một trong những Discord trade lớn nhất của POE. Vào đọc kỹ luật, làm đúng quy trình để không dính rắc rối.",
+     "title": "TFT"
+    },
+    {
+     "type": "heading",
+     "text": "Nhóm 1: Làm được ngay từ ngày 1 league"
+    },
+    {
+     "type": "accordion",
+     "title": "1) Bán map Castaway / Untainted Paradise / Anomaly Map Boss",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Map T1 đầu league dễ kiếm, rush thật nhanh, chạy Normal hay Rare tùy sức build.",
+        "Map này hot vì cho gold, EXP và cơ hội Lineage Support sớm, nhiều người lười tự farm nên mua.",
+        "Rao ở `gold-rotas-wts` hoặc `map-hosting-wts`.",
+        "**Mẹo tìm map:** chạy khu giữa Abyss và Expedition, hướng ra biển ở góc 3h Atlas, ưu tiên biome Water/Swamp."
+       ]
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Anomaly Map Boss có thể mất giá vì Lineage Gem như Garukhan, Rakiata bị nerf."
+      }
+     ],
+     "summary": "LV65+"
+    },
+    {
+     "type": "accordion",
+     "title": "2) Bán Rare Items – farm Gold",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "24–48h đầu ai cũng thiếu gold (flip, craft, gamble, respec).",
+        "Làm filter riêng lọc rare theo tier, vừa rush map vừa nhặt.",
+        "Không cần Quad Stash, 1 stash thường đầy là rao ở `bulk-gold-wts` được rồi.",
+        "Nói vui là bộ môn ve chai, nhưng ve chai đúng lúc vẫn ra tiền."
+       ]
+      }
+     ],
+     "summary": "LV65+"
+    },
+    {
+     "type": "accordion",
+     "title": "3) Trial farm currency",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Nguồn thu:** Chaos, The Adorned Jewel, unique, relic và đồ giá trị trong Sekhemas. Big drop có thể từ farm áo Temporalis.",
+        "Đủ nuôi build cả league nếu giữ được tốc độ và đánh ổn."
+       ]
+      }
+     ],
+     "summary": "LV80+"
+    },
+    {
+     "type": "accordion",
+     "title": "4) Flip currency",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Mua rẻ bán cao trên Currency Exchange, lời 10–20% hoặc vài trăm % tùy mặt hàng, thời điểm.",
+        "**Cần:** vốn, gold trả phí, biết đọc cung cầu, biết quản lý vốn. Định giá sai là kẹt hàng."
+       ]
+      }
+     ],
+     "summary": "Từ Act 4"
+    },
+    {
+     "type": "accordion",
+     "title": "5) Bán đồ Magic/Rare/Unique phục vụ leveling",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Đồ hỗ trợ leveling, nhất là LV30+, bán tốt trong 24h đầu. Ưu tiên đồ cho build mình chơi hoặc build meta.",
+        "Đừng nghĩ đồ leveling không ai mua. Ném vào Merchant Stash ăn thu nhập thụ động, cuối buổi hoặc đầy stash thì đẩy lên TFT."
+       ]
+      }
+     ],
+     "summary": "24h đầu"
+    },
+    {
+     "type": "accordion",
+     "title": "6) Boss Act carry service",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Carry boss campaign cho người khác qua room `boss-carry-wts`. Đầu league tầm 0.2–0.3 div/boss tùy boss và thời điểm.",
+        "Build tầm trung, đánh boss ổn là làm được. Vừa rush map vừa rao service."
+       ]
+      }
+     ],
+     "summary": "Build tầm trung"
+    },
+    {
+     "type": "accordion",
+     "title": "7) Hideout Warrior – craft/flip nâng cao",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Craft, flip, snipe item, bán đồ cho build meta. Hợp người ít thời gian vì phần lớn làm trong hideout.",
+        "**Kênh tham khảo:** XFarmer, Belton, Spicysushi, Fubgun. Theo dõi đồ của streamer top build vì build lên video là unique/base liên quan tăng giá.",
+        "Profit có thể vượt xa farm map, nhưng đòi kiến thức, vốn và kiểm soát rủi ro cao nhất."
+       ]
+      }
+     ],
+     "summary": "Ít thời gian, nhiều vốn"
+    },
+    {
+     "type": "heading",
+     "text": "Nhóm 2: Cần quest Atlas / Fortress Arbiter"
+    },
+    {
+     "type": "p",
+     "text": "Đều có guide chi tiết trên YouTube, ở đây chỉ nói hướng và profit."
+    },
+    {
+     "type": "accordion",
+     "title": "1) Boss Rush",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Fragment Arbiter, Ascend Arbiter, Head King Ritual, Temple Boss Rush. Profit ổn nhờ unique và đồ từ boss, kết hợp được nhiều kiểu. Temple Boss Rush thì thêm tablet Temple farm crystal, trong Temple nối đường thẳng tới boss."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Map Boss Fragment/Anomaly có thể bị \"Failed\" khi chết."
+      }
+     ],
+     "summary": "Arbiter, Head King Ritual, Temple"
+    },
+    {
+     "type": "accordion",
+     "title": "2) Delirium Simulacrum Splinter",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Profit ổn, raw currency tốt, hợp build clear nhanh."
+      }
+     ],
+     "summary": "Build clear nhanh"
+    },
+    {
+     "type": "accordion",
+     "title": "3) Abyss",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Abyss Bones, Heart of the Well, Jewellery/Unique Rogue Exile, Omen, Overrun: profit cao, từng là strat chủ lực của nhiều streamer. Mỗi hướng đòi build và Atlas riêng, tìm hiểu kỹ trước khi đổ tiền."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Amanamu's Void Omen không còn rơi 100%. Abyssal Omen scale theo quantity (waystone, tablet, atlas, wisp…) nhưng tỉ lệ thấp hơn trước."
+      }
+     ],
+     "summary": "Profit cao"
+    },
+    {
+     "type": "accordion",
+     "title": "4) Breach raw currency / farm base Ring-Amulet-Belt",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ngon từ khoảng ngày 3 khi nhu cầu quality currency và đồ min-max T16+ tăng."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Base Breach Amulet chia 3 mốc Lament → Portent → Absent, rác nhiều hơn, hàng ngon hiếm hơn."
+      }
+     ],
+     "summary": "Từ ngày 3"
+    },
+    {
+     "type": "accordion",
+     "title": "5) Ritual",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Strat solo được chuộng, không cần stack rarity quá cao. Nguồn thu: omen, unique, big drop (Mageblood, Headhunter). Chi tiết setup ở mục **Setup chi tiết** cuối bài."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Omen craft waystone đã bị xóa, mất một nguồn thu ổn định."
+      }
+     ],
+     "summary": "Solo, big drop"
+    },
+    {
+     "type": "accordion",
+     "title": "6) Expedition / Grand Expedition",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Profit ổn xuyên league, hợp người thích farm theo cơ chế và biết tối ưu Atlas."
+      }
+     ],
+     "summary": "Ổn định xuyên league"
+    },
+    {
+     "type": "accordion",
+     "title": "7) Strongbox Wisp",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Profit cao, solo hay group đều được, nhưng khó và cần build mạnh. Đừng nhảy vào sớm."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Rite of Passage Gold Unique Charm bị nerf, nhu cầu giảm; giá có giảm không thì chưa chắc."
+      }
+     ],
+     "summary": "Build mạnh"
+    },
+    {
+     "type": "accordion",
+     "title": "8) Simulacrum Megaloniac / Voices",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Hợp từ tuần 2. Tuần 1 vẫn làm được nhưng cost cao, phải trông big drop. Thu raw currency và item ilvl82+."
+      }
+     ],
+     "summary": "Từ tuần 2"
+    },
+    {
+     "type": "accordion",
+     "title": "9) T16 Fracturing Orb Snipe + base ilvl82 Negative Rarity",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Profit rất cao, có thể đủ mua HH/MB tầm ngày 3 nếu chơi tốt. Hơi P2W vì cần nhiều Merchant Stash. Tham khảo kênh Aeroplane."
+      },
+      {
+       "type": "patch-note",
+       "version": "1.0",
+       "text": "Fracturing Orb chỉ dùng được trên item 4 mod, nhu cầu ra sao phải chờ tuần đầu xem meta craft."
+      }
+     ],
+     "summary": "Profit rất cao"
+    },
+    {
+     "type": "accordion",
+     "title": "10) Essence Rush",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Profit ổn, hợp vượt giai đoạn đầu và tích vốn. Tốc độ là yếu tố số 1."
+      }
+     ],
+     "summary": "Tích vốn"
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "num": "",
+   "title": "Setup chi tiết: rush boss đầu mùa → juiced Ritual giữa/cuối mùa",
+   "icon": "🛠",
+   "audience": [
+    "Đã đi map"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Đầu mùa: rush map tìm point of interest"
+    },
+    {
+     "type": "p",
+     "text": "Citadel, Hall, Crux of Nothingness, Breach Hive, map boss anomaly."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Loại map",
+      "Cách chạy"
+     ],
+     "rows": [
+      [
+       "Map đường vòng (kiểu Hidden Grotto)",
+       "Vào thẳng boss rồi out."
+      ],
+      [
+       "Map thẳng 1 đường (kiểu Ravine)",
+       "Đánh luôn trụ Ritual trên đường, mỗi trụ 20–30s nhưng có thể ra omen tím hoặc unique giá cao đầu mùa."
+      ],
+      [
+       "Map rơi fragment (Hall, Citadel, Crux, Breach Hive)",
+       "Scale waystone drop chance tối đa cả trên map lẫn tablet."
+      ],
+      [
+       "Map anomaly",
+       "Chỉ cần scale waystone drop chance trên map, kết hợp Jado để tăng tỉ lệ rơi Lineage gem (nốt cụ thể tự check vì Atlas đã chỉnh)."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Giữa/cuối mùa: juiced Ritual"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Dùng các map vùng City (đã chừa lại lúc rush) để lắp đủ 4 tablet.",
+      "Dùng Head of the King buff 6 map City: cả 6 map trong, hoặc 2 ngoài + 4 trong.",
+      "**Atlas Master:** Jado."
+     ]
+    },
+    {
+     "type": "accordion",
+     "title": "Setup tablet: 3 tiêu chí",
+     "blocks": [
+      {
+       "type": "table",
+       "columns": [
+        "Tiêu chí",
+        "Chi tiết"
+       ],
+       "rows": [
+        [
+         "Lượt roll",
+         "Tầm 14–20+ lượt mỗi map."
+        ],
+        [
+         "Hiệu quả tribute",
+         "Tính theo số lượt roll chứ không phải tổng điểm. 10.000 tribute mà 1 roll tốn 1.000 thì được 10 lần; 8.000 mà 1 roll tốn 400 thì được 20 lần."
+        ],
+        [
+         "Bảo hiểm",
+         "Chỉ săn MB/HH thì dễ lỗ, omen tím giữ div/h ổn định dù không ra big drop."
+        ]
+       ]
+      }
+     ],
+     "summary": "Lượt roll, tribute, bảo hiểm"
+    },
+    {
+     "type": "accordion",
+     "title": "Bộ 4 tablet gợi ý",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "1 tablet Ritual unique",
+        "2 tablet 3 additional roll + 1 dòng buff (increased tribute / reduced reroll cost / defer cost / omen chance)",
+        "1 tablet increased omen chance + 1 dòng buff (increased tribute / reduced reroll cost / defer)"
+       ]
+      }
+     ],
+     "summary": "1 unique + 2 roll + 1 omen"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "text": "Đừng ngồi chờ big drop. Omen và unique rẻ nhưng bán được mới là thứ nuôi strat, nâng build và góp vốn."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "text": "Đầu mùa rush map, tiện thì đánh vài trụ Ritual; giữa và cuối mùa dồn vào juiced Ritual săn big drop/omen.",
+     "title": "Chốt"
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "num": "",
+   "title": "Tóm lại",
+   "icon": "✓",
+   "audience": [
+    "Tất cả"
+   ],
+   "blocks": [
+    {
+     "type": "steps",
+     "title": "Lộ trình",
+     "steps": [
+      "Chọn đúng build.",
+      "Giữ currency trong campaign.",
+      "Lo kháng từ Act 4.",
+      "Làm quen craft.",
+      "Mở Atlas thật nhanh.",
+      "Chọn strat hợp build và thời gian của mình."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "POE 2 sâu nhưng không khó, đi từng bước là lên."
+    }
+   ]
+  }
+ ]
+}

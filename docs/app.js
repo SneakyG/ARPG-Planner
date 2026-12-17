@@ -8,7 +8,7 @@
   const GAMES = {
     poe: { name: 'Path of Exile', short: 'PoE 1', alias: 'poe1', currency: 'Divine Orb', yt: 'Path of Exile', market: true, units: ['chaos', 'divine'], minValue: 5, ninjaEvery: '15 phút', wiki: 'poewiki.net', tree: 'atlas', wikiSearch: (q) => `https://www.poewiki.net/index.php?search=${encodeURIComponent(q)}`,
       guideSearch: (q) => [['Maxroll', `https://maxroll.gg/poe/build-guides?search=${encodeURIComponent(q)}`], ['Mobalytics', `https://mobalytics.gg/poe/builds?search=${encodeURIComponent(q)}`]] },
-    poe2: { name: 'Path of Exile 2', short: 'PoE 2', alias: 'poe2', currency: 'Divine Orb / Exalted Orb', yt: 'Path of Exile 2', market: true, units: ['exalted', 'divine'], minValue: 2, ninjaEvery: '1 giờ', wiki: 'poe2wiki.net', tree: 'atlas', wikiSearch: (q) => `https://www.poe2wiki.net/index.php?search=${encodeURIComponent(q)}`,
+    poe2: { name: 'Path of Exile 2', short: 'PoE 2', alias: 'poe2', currency: 'Divine Orb / Exalted Orb', yt: 'Path of Exile 2', market: true, units: ['exalted', 'divine'], minValue: 2, ninjaEvery: '1 giờ', wiki: 'poe2wiki.net', tree: 'atlas', handbook: 'data/handbook/poe2.json', wikiSearch: (q) => `https://www.poe2wiki.net/index.php?search=${encodeURIComponent(q)}`,
       guideSearch: (q) => [['Maxroll', `https://www.google.com/search?q=${encodeURIComponent('site:maxroll.gg/poe2/build-guides ' + q)}`], ['Mobalytics', `https://www.google.com/search?q=${encodeURIComponent('site:mobalytics.gg/poe-2 ' + q)}`]] },
     tli: { name: 'Torchlight: Infinite', short: 'TLI', alias: 'torchlight', currency: 'Flame Elementium', yt: 'Torchlight Infinite', market: false, units: [], minValue: 0, wiki: 'Maxroll', tree: 'setup', pets: true, wikiSearch: (q) => `https://www.google.com/search?q=${encodeURIComponent('site:maxroll.gg/torchlight-infinite ' + q)}`,
       guideSearch: (q) => [['Google', `https://www.google.com/search?q=${encodeURIComponent('Torchlight Infinite ' + q + ' build')}`]] },
@@ -17,7 +17,7 @@
   const CUR = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.currency]));
   const UNIT_VI = { chaos: 'Chaos', divine: 'Divine', exalted: 'Exalted' };
   const gameId = (x) => { const k = String(x || '').toLowerCase(); return GAMES[k] ? k : Object.keys(GAMES).find((id) => GAMES[id].alias === k) || null; };
-  const PAGES = ['season', 'builds', 'farm', 'items', 'pets'];
+  const PAGES = ['season', 'builds', 'farm', 'items', 'pets', 'handbook'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeSrc = (u) => (/^(https?:\/\/|data\/img\/)/.test(u || '') ? esc(u) : '');
   // Search links always use English keywords (guides and videos for these games are in English); see en.js.
@@ -70,6 +70,7 @@
     const game = gameId(p[0]) || localGame();
     let page = p[1] === 'build' ? 'build' : PAGES.includes(p[1]) ? p[1] : 'builds';
     if (page === 'pets' && !GAMES[game].pets) page = 'builds';
+    if (page === 'handbook' && !GAMES[game].handbook) page = 'builds';
     return { game, page, id: p[2] ? decodeURIComponent(p[2]) : '' };
   }
   function localGame() { try { return gameId(localStorage.getItem('arpg-game')) || 'poe'; } catch { return 'poe'; } }
@@ -80,10 +81,13 @@
     document.querySelectorAll('.switch button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.g === r.game)));
     document.querySelectorAll('.tabs a[data-p]').forEach((a) => {
       if (a.dataset.p !== 'status') a.href = `#/${r.game}/${a.dataset.p}`;
-      a.hidden = !!a.dataset.only && a.dataset.only !== r.game;
+      a.hidden = a.dataset.p === 'handbook' ? !GAMES[r.game].handbook : !!a.dataset.only && a.dataset.only !== r.game;
       const on = a.dataset.p === r.page || (r.page === 'build' && a.dataset.p === 'builds');
       a.classList.toggle('on', on);
     });
+    // Keep the active tab visible when the tab row scrolls sideways (narrow screens).
+    const tabs = $('.tabs'), onTab = $('.tabs a.on');
+    if (tabs && onTab && tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = Math.max(0, onTab.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - onTab.offsetWidth) / 2);
     document.title = `ARPG Planner · ${GAME[r.game]}`;
     const banner = $('#banner');
     const msg = gameBanner(r);
@@ -538,6 +542,13 @@
       if (r.page === 'status') { view.innerHTML = status(); return; }
       if (r.page === 'build') { view.innerHTML = await buildDetail(r); return; }
       if (r.page === 'pets') { view.innerHTML = await pets(r); return; }
+      if (r.page === 'handbook') {
+        const hb = await getJSON(GAMES[r.game].handbook);
+        if (!hb || !window.Handbook) { view.innerHTML = '<div class="empty">Chưa tải được cẩm nang.</div>'; return; }
+        view.innerHTML = window.Handbook.render(r.game, hb);
+        window.Handbook.mount(r.id);
+        return;
+      }
       const d = await data(r.game, r.page);
       view.innerHTML = { season, builds, farm, items }[r.page](r, d);
     } catch (e) {
@@ -561,7 +572,7 @@
     if (t.dataset.g) {
       const r = route();
       if (t.dataset.g !== r.game) { buildsUI.season = ''; buildsUI.play = ''; buildsUI.budget = ''; itemsUI.cat = ''; }
-      const page = r.page === 'status' || r.page === 'build' || (r.page === 'pets' && !GAMES[t.dataset.g].pets) ? 'builds' : r.page;
+      const page = r.page === 'status' || r.page === 'build' || (r.page === 'pets' && !GAMES[t.dataset.g].pets) || (r.page === 'handbook' && !GAMES[t.dataset.g].handbook) ? 'builds' : r.page;
       location.hash = `#/${t.dataset.g}/${page}`; return;
     }
     if (t.dataset.reload) { t.disabled = true; const r0 = route(); await reloadGame(r0.page === 'status' ? null : r0.game); return; }
