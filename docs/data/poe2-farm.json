@@ -3,84 +3,24 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn khởi đầu",
-      "budget": "0 vốn",
-      "content": "Waystone Tier thấp",
+      "title": "Giai đoạn khởi đầu (0 vốn)",
+      "budget": "0 Exalted Orb",
+      "content": "Waystone Tier 1-5",
       "strategies": [
         {
-          "name": "Farm Forgemarks và Currency cơ bản",
-          "search_en": "Forgemarks farming PoE2",
-          "where": "Waystone cấp thấp",
-          "setup": "Chưa có số liệu",
-          "steps": [
-            "Hoàn thành các Waystone cơ bản để nhặt Forgemarks",
-            "Thu thập Incurable Hide (106.4 exalted) và Sanguine Iron (202.6 exalted)",
-            "Tích lũy Chaos Orb và Orb of Chance đổi sang Exalted Orb"
-          ],
-          "maps": [
-            {
-              "name": "Waystone",
-              "note": "Nơi cày các nguyên liệu Forgemarks và tiền tệ khởi đầu",
-              "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Waystone"
-            }
-          ],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Build khởi đầu cơ bản, đủ dọn quái thường",
-          "risk": "Thấp",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Forgemarks%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Forgemarks%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
-        },
-        {
-          "name": "Farm Abyss săn Ancient Jawbone",
-          "search_en": "Abyss farming PoE2",
-          "where": "Abyss",
-          "setup": "Chưa có số liệu",
-          "steps": [
-            "Mở các vết nứt Abyss xuất hiện trong khu vực",
-            "Tiêu diệt quái vật Abyss để tìm Ancient Jawbone (602.9 exalted)",
-            "Bán lại nguyên liệu Abyss lấy Divine Orb hoặc Exalted Orb"
-          ],
-          "maps": [
-            {
-              "name": "Abyss",
-              "note": "Cơ chế Abyss mang lại Ancient Jawbone giá trị cao",
-              "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Abyss"
-            }
-          ],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Build dọn quái diện rộng",
-          "risk": "Thấp",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Abyss%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Abyss%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
-        }
-      ]
-    },
-    {
-      "key": "mid",
-      "title": "Giai đoạn tích lũy trung cấp",
-      "budget": "Trung bình",
-      "content": "Waystone Tier trung bình",
-      "strategies": [
-        {
-          "name": "Farm Ritual Altar săn Omen",
-          "search_en": "Ritual Omen farming PoE2",
+          "name": "Farm Ritual Omen cơ bản",
+          "search_en": "Ritual Omen farming",
           "where": "Ritual Altar",
-          "setup": "Chưa có số liệu",
+          "setup": "Tập trung điểm Atlas Passive vào cơ chế Ritual để gia tăng tần suất xuất hiện Ritual Altar",
           "steps": [
-            "Kích hoạt và dọn sạch các Ritual Altar trong bản đồ",
-            "Tích điểm cống nạp để đổi Omen of Light (1964.5 exalted) và Omen of Abyssal Echoes (582.6 exalted)",
-            "Theo dõi giá Omen of Whittling (512.6 exalted) để tối ưu hóa lợi nhuận"
+            "Chạy các Waystone cấp thấp tier 1-5 để tìm Ritual Altar",
+            "Hoàn thành các vòng Ritual Altar để tích lũy điểm thưởng",
+            "Đổi điểm mua Omen of Whittling (660.1 Exalted Orb) hoặc các Omen khởi điểm để bán lấy Chaos Orb và Exalted Orb"
           ],
           "maps": [
             {
               "name": "Ritual Altar",
-              "note": "Khu vực cung cấp các loại Omen có giá trị cao",
+              "note": "Khu vực xuất hiện cơ chế Ritual Altar để thu thập các loại Omen",
               "url": "",
               "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
             }
@@ -88,25 +28,59 @@
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có khả năng sinh tồn và dọn quái tốt trong không gian hẹp",
-          "risk": "Trung bình",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Omen%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Ritual%20Omen%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          "requires": "Build starter có khả năng dọn quái diện rộng tốt ở Waystone tier thấp",
+          "risk": "Thấp",
+          "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Omen%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Ritual%20Omen%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
         },
         {
-          "name": "Farm Delirium săn Liquid Isolation",
-          "search_en": "Delirium farming PoE2",
-          "where": "Delirium",
-          "setup": "Chưa có số liệu",
+          "name": "Farm Abyss săn Ancient Jawbone",
+          "search_en": "Abyss Jawbone farming",
+          "where": "Abyss",
+          "setup": "Đầu tư Atlas Passive gia tăng tỷ lệ gặp mỏ quái Abyss trên Waystone",
           "steps": [
-            "Kích hoạt sương mù Delirium trong Waystone",
-            "Tiêu diệt tối đa quái Delirium để săn Concentrated Liquid Isolation (2095.4 exalted)",
-            "Chuyển đổi các giọt Delirium thu hoạch được thành Divine Orb (225.8 exalted)"
+            "Mở các Waystone tier thấp có chứa cơ chế Abyss",
+            "Kích hoạt mỏ Abyss và tiêu diệt làn sóng quái vật tràn ra",
+            "Thu thập Ancient Jawbone (849.4 Exalted Orb) bán tích lũy vốn"
+          ],
+          "maps": [
+            {
+              "name": "Abyss",
+              "note": "Cơ chế Abyss rớt vật phẩm Ancient Jawbone có giá trị cao",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Abyss"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Sức mạnh nhân vật đủ tiêu diệt quái Abyss nhanh chóng",
+          "risk": "Thấp",
+          "lookup": "https://www.poe2wiki.net/index.php?search=Abyss%20Jawbone%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Abyss%20Jawbone%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        }
+      ]
+    },
+    {
+      "key": "mid",
+      "title": "Giai đoạn trung cấp",
+      "budget": "10 - 50 Exalted Orb",
+      "content": "Waystone Tier 6-12",
+      "strategies": [
+        {
+          "name": "Farm Delirium Liquid Isolation",
+          "search_en": "Delirium Liquid Isolation farming",
+          "where": "Delirium",
+          "setup": "Cấu hình Atlas Passive gia tăng độ sâu màn sương Delirium và tỷ lệ rớt Delirium reward",
+          "steps": [
+            "Kích hoạt Waystone tier 6-12 có hiệu ứng màn sương Delirium",
+            "Dọn quái nhanh chóng trong màn sương để gia tăng thanh thưởng",
+            "Thu thập Concentrated Liquid Isolation (1997.8 Exalted Orb) để bán quy đổi sang Divine Orb"
           ],
           "maps": [
             {
               "name": "Delirium",
-              "note": "Cơ chế mang lại Concentrated Liquid Isolation giá trị lớn",
+              "note": "Khu vực màn sương Delirium rớt Concentrated Liquid Isolation",
               "url": "",
               "lookup": "https://www.poe2wiki.net/index.php?search=Delirium"
             }
@@ -114,87 +88,114 @@
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có DPS ổn định và tốc độ di chuyển cao",
+          "requires": "Build có DPS cao và tốc độ di chuyển nhanh để giữ màn sương Delirium",
           "risk": "Trung bình",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Delirium%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Delirium%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          "lookup": "https://www.poe2wiki.net/index.php?search=Delirium%20Liquid%20Isolation%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Delirium%20Liquid%20Isolation%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        },
+        {
+          "name": "Farm Omen cao cấp từ Ritual",
+          "search_en": "High tier Ritual Omen farming",
+          "where": "Ritual Altar",
+          "setup": "Tối ưu Atlas Passive gia tăng xuất hiện Ritual Altar và tỷ lệ xuất hiện Omen hiếm",
+          "steps": [
+            "Chạy Waystone cấp trung, hoàn thành tối đa số lượng Ritual Altar trong bản đồ",
+            "Dành điểm thưởng để đổi các Omen giá trị cực cao: Omen of Light (2359.0 Exalted Orb) và Omen of Abyssal Echoes (709.9 Exalted Orb)",
+            "Giao dịch các Omen này trên thị trường để thu hồi Exalted Orb và Divine Orb"
+          ],
+          "maps": [
+            {
+              "name": "Ritual Altar",
+              "note": "Ritual Altar nâng cấp chứa các loại Omen cao cấp",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build có khả năng chống chịu tốt để sống sót trong không gian hẹp của Ritual Altar",
+          "risk": "Trung bình",
+          "lookup": "https://www.poe2wiki.net/index.php?search=High%20tier%20Ritual%20Omen%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20High%20tier%20Ritual%20Omen%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn endgame cao cấp",
-      "budget": "Cao",
-      "content": "Waystone Tier cao",
+      "title": "Giai đoạn Endgame",
+      "budget": "100+ Exalted Orb",
+      "content": "Waystone Tier 13-16 / Netherrealm",
       "strategies": [
         {
-          "name": "Săn Runes hiếm và High Currency",
-          "search_en": "Endgame Runes farming PoE2",
-          "where": "Waystone cấp cao",
-          "setup": "Chưa có số liệu",
+          "name": "Farm Uncut Gem Level 20 & Endgame Currency",
+          "search_en": "Endgame Uncut Gem farming",
+          "where": "Netherrealm",
+          "setup": "Tối đa hóa Atlas Passive vào tăng độ khó, gia tăng lượng đồ rớt (Quantity/Rarity) ở Waystone tier 15-16",
           "steps": [
-            "Chạy các Waystone cấp tối đa với độ khó cao",
-            "Mục tiêu rơi đồ siêu hiếm như Aldur's Legacy (10429.7 exalted) và Hinekora's Lock (58053.2 exalted)",
-            "Săn tìm Mirror of Kalandra (204890.9 exalted)"
+            "Chạy các Waystone tier 15-16 và khu vực Endgame Netherrealm",
+            "Tiêu diệt Boss và quái hiếm để săn Uncut Skill Gem (Level 20) (734.8 Exalted Orb)",
+            "Thu thập các đơn vị Currency đắt giá như Perfect Exalted Orb (396.1 Exalted Orb), Fracturing Orb (433.4 Exalted Orb) và Hinekora's Lock"
           ],
           "maps": [
             {
-              "name": "Waystone",
-              "note": "Nơi thử thách tối thượng cho các vật phẩm giá trị kỷ lục",
+              "name": "Netherrealm",
+              "note": "Khu vực endgame độ khó cao rơi Uncut Skill Gem Level 20 và Currency đắt giá",
               "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Waystone"
+              "lookup": "https://www.poe2wiki.net/index.php?search=Netherrealm"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build endgame hoàn chỉnh với DPS và chống chịu tối đa",
+          "requires": "Build endgame hoàn chỉnh với DPS cực lớn và khả năng sinh tồn tối đa",
           "risk": "Cao",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Endgame%20Runes%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Endgame%20Runes%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          "lookup": "https://www.poe2wiki.net/index.php?search=Endgame%20Uncut%20Gem%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Endgame%20Uncut%20Gem%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
         },
         {
-          "name": "Farm Currency cao cấp và Auric Gold",
-          "search_en": "Fracturing Orb farming PoE2",
-          "where": "Waystone cấp cao",
-          "setup": "Chưa có số liệu",
+          "name": "Farm Forgemarks cao cấp",
+          "search_en": "Forgemarks farming endgame",
+          "where": "Forgemarks",
+          "setup": "Cấu hình Atlas Passive đẩy mạnh phần thưởng Forgemarks trong Waystone endgame",
           "steps": [
-            "Đẩy mạnh các bản đồ endgame để tối ưu rơi Perfect Exalted Orb (295.8 exalted) và Fracturing Orb (490.0 exalted)",
-            "Thu hoạch Auric Gold (354.5 exalted) từ các quái vật Forgemark cấp cao",
-            "Quy đổi tiền tệ sang Divine Orb (225.8 exalted)"
+            "Chạy nội dung endgame để săn tìm các nguyên liệu Forgemarks",
+            "Thu thập Auric Gold (433.4 Exalted Orb), Sanguine Iron (231.7 Exalted Orb) và Incurable Hide (130.0 Exalted Orb)",
+            "Bán nguyên liệu Forgemarks cho người chơi chế tạo đồ để thu về lượng lớn Exalted Orb và Divine Orb"
           ],
           "maps": [
             {
-              "name": "Waystone",
-              "note": "Vùng cày cấy các loại Orb hoàn hảo và vật liệu tinh chế giá cao",
+              "name": "Forgemarks",
+              "note": "Nơi cày các loại Forgemarks có giá trị cao trong mùa giải",
               "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Waystone"
+              "lookup": "https://www.poe2wiki.net/index.php?search=Forgemarks"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build hoàn chỉnh, tốc độ dọn map nhanh",
-          "risk": "Trung bình",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Fracturing%20Orb%20farming%20PoE2",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Fracturing%20Orb%20farming%20PoE2%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          "requires": "Build endgame mạnh mẽ, dọn bản đồ nhanh",
+          "risk": "Cao",
+          "lookup": "https://www.poe2wiki.net/index.php?search=Forgemarks%20farming%20endgame",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Forgemarks%20farming%20endgame%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
         }
       ]
     }
   ],
   "tips": [
-    "Omen of Light và Concentrated Liquid Isolation hiện có giá trị rất cao (đều trên 1900 exalted), hãy ưu tiên các cơ chế Ritual và Delirium.",
-    "Divine Orb đang có xu hướng tăng giá mạnh (+96.83%), nên tích trữ Divine Orb khi có thể.",
-    "Tận dụng thu gom các Forgemarks như Auric Gold và Sanguine Iron vì nhu cầu thị trường đang tăng vọt."
+    "Theo dõi biến động thị trường poe.ninja thường xuyên, ưu tiên farm các mặt hàng có xu hướng tăng giá mạnh như Omen of Light (+297.3%) và Concentrated Liquid Isolation (+381.3%).",
+    "Đổi các loại Currency nhỏ lẻ như Chaos Orb sang Divine Orb (249.1 Exalted Orb) để tránh mất giá khi Chaos Orb có xu hướng giảm (-27.19%).",
+    "Tối ưu hóa thời gian hoàn thành Waystone để gia tăng số lượt farm Ritual Altar và Abyss mỗi giờ."
   ],
   "sources": [
+    "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
     "https://www.path.org/",
-    "https://www.path.org/where-we-work/americas/united-states/",
-    "https://atlas.ai.umich.edu/",
+    "https://www.pa.gov/agencies/revenue/resources/mypath",
+    "https://www.atlasfin.com/",
     "https://www.worldatlas.com/"
   ],
   "trustedSources": [],
-  "model": "gemini-3.8-flash",
+  "model": "gemini-3.6-flash",
   "game": "poe2",
-  "updatedAt": "2026-12-17T02:53:50.897Z"
+  "updatedAt": "2026-12-18T01:57:01.142Z"
 }
