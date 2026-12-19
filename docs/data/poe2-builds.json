@@ -6,7 +6,7 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-18T01:54:22.837Z",
+      "updatedAt": "2026-12-19T01:45:02.942Z",
       "builds": [
         {
           "rank": 1,
@@ -17,13 +17,13 @@
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 4,
-          "why": "Build đệ cực kỳ an toàn và mạnh mẽ ở đầu mùa giải, cho phép người chơi cày map và hạ boss hiệu quả mà không cần nhiều vốn.",
+          "clear": 4,
+          "boss": 5,
+          "tank": 5,
+          "why": "Lựa chọn starter hoàn hảo với độ an toàn cực cao nhờ đội quân minion đỡ đòn và lượng sát thương đầu ra ổn định không đòi hỏi gear đắt tiền.",
           "guides": [
             {
-              "title": "Minion Army Spirit Walker Open Guide",
+              "title": "Minion Army Spirit Walker Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
             }
           ],
@@ -42,10 +42,10 @@
           "clear": 5,
           "boss": 4,
           "tank": 4,
-          "why": "Sở hữu khả năng dọn bản đồ thần tốc nhờ sát thương độc diện rộng cùng độ an toàn cao, rất thích hợp khởi đầu mùa giải.",
+          "why": "Build bắn cung sát thương Chaos/Poison hàng đầu giải đấu với tốc độ dọn quái diện rộng tuyệt vời và scale tốt vào giai đoạn endgame.",
           "guides": [
             {
-              "title": "Poisonburst Arrow Acolyte of Chayula Open Guide",
+              "title": "Poisonburst Arrow Acolyte of Chayula Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide"
             }
           ],
@@ -64,10 +64,10 @@
           "clear": 4,
           "boss": 4,
           "tank": 5,
-          "why": "Khả năng chống chịu cực cao từ kỹ năng Shield Wall giúp người chơi mới yên tâm vượt qua nội dung khó mà không lo bị sốc sát thương.",
+          "why": "Độ chống chịu cực cao giúp người chơi dễ dàng vượt qua các nội dung nguy hiểm của league mới từ con số 0.",
           "guides": [
             {
-              "title": "Shield Wall Warbringer Open Guide",
+              "title": "Shield Wall Warbringer Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
             }
           ],
@@ -76,50 +76,28 @@
         },
         {
           "rank": 4,
-          "name": "Eviscerate Master at Arms",
-          "search_en": "Eviscerate Master at Arms",
-          "class": "Master at Arms",
+          "name": "Lightning Spear Amazon",
+          "search_en": "Lightning Spear Amazon",
+          "class": "Amazon",
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
           "boss": 4,
-          "tank": 4,
-          "why": "Build cận chiến cân bằng tốt giữa sát thương dọn quái và đánh boss, không đòi hỏi nhiều vật phẩm đắt tiền.",
+          "tank": 3,
+          "why": "Lối chơi phóng lao linh hoạt kết hợp sốc điện, rất mạnh trong cả clear quái chùm lẫn dồn DPS đơn mục tiêu khi bắt đầu league.",
           "guides": [
             {
-              "title": "Eviscerate Master at Arms Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
+              "title": "Lightning Spear Amazon Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
+          "id": "1-0-conquerors-of-wraeclast-lightning-spear-amazon",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
           "rank": 5,
-          "name": "Thorns Ritualist",
-          "search_en": "Thorns Ritualist",
-          "class": "Ritualist",
-          "tier": "A",
-          "playstyle": "Tanker",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 3,
-          "tank": 5,
-          "why": "Tận dụng cơ chế phản sát thương giúp tăng độ an toàn, lối chơi nhàn nhã thích hợp cho người chơi 0 vốn.",
-          "guides": [
-            {
-              "title": "Thorns Ritualist Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 6,
           "name": "Shrapnel and Dart Trap Infiltrator",
           "search_en": "Shrapnel and Dart Trap Infiltrator",
           "class": "Infiltrator",
@@ -130,10 +108,10 @@
           "clear": 4,
           "boss": 5,
           "tank": 3,
-          "why": "Lối chơi đặt bẫy tầm xa an toàn, cho lượng sát thương đơn mục tiêu rất cao để tiêu diệt boss sớm.",
+          "why": "Lối đánh đặt trap từ khoảng cách an toàn, burst DPS boss cực mạnh mà không cần phụ thuộc vào trang bị cao cấp.",
           "guides": [
             {
-              "title": "Shrapnel and Dart Trap Infiltrator Open Guide",
+              "title": "Shrapnel and Dart Trap Infiltrator Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide"
             }
           ],
@@ -141,25 +119,47 @@
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
-          "rank": 7,
-          "name": "Lightning Spear Amazon",
-          "search_en": "Lightning Spear Amazon",
-          "class": "Amazon",
+          "rank": 6,
+          "name": "Eviscerate Master at Arms",
+          "search_en": "Eviscerate Master at Arms",
+          "class": "Master at Arms",
           "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Trung bình",
-          "difficulty": "Dễ",
-          "clear": 5,
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 4,
           "boss": 4,
-          "tank": 3,
-          "why": "Tốc độ dọn quái ấn tượng với sát thương nguyên tố sét tầm xa rộng lớn, giúp cày map kiếm tài nguyên cực hiệu quả.",
+          "tank": 4,
+          "why": "Kỹ năng cận chiến dứt khoát kết hợp khả năng phòng thủ cân bằng của Ascendancy Master at Arms.",
           "guides": [
             {
-              "title": "Lightning Spear Amazon Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon"
+              "title": "Eviscerate Master at Arms Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-lightning-spear-amazon",
+          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 7,
+          "name": "Thorns Ritualist",
+          "search_en": "Thorns Ritualist",
+          "class": "Ritualist",
+          "tier": "A",
+          "playstyle": "Tanker",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 3,
+          "boss": 4,
+          "tank": 5,
+          "why": "Tận dụng phản sát thương và độ trâu bò bẩm sinh, rất thích hợp cho người chơi muốn cách chơi an toàn, ít bấm nút.",
+          "guides": [
+            {
+              "title": "Thorns Ritualist Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -168,16 +168,16 @@
           "search_en": "Essence Drain Lich",
           "class": "Lich",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Speed Mapper",
           "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 3,
           "tank": 4,
-          "why": "Gây sát thương theo thời gian (DoT) ổn định kèm khả năng hồi phục mạnh mẽ, rất phù hợp cho league starter.",
+          "why": "Sát thương DoT Chaos lan truyền diện rộng giúp dọn Map cực nhanh và khả năng hồi phục liên tục duy trì độ sinh tồn.",
           "guides": [
             {
-              "title": "Essence Drain Lich Open Guide",
+              "title": "Essence Drain Lich Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
             }
           ],
@@ -186,6 +186,28 @@
         },
         {
           "rank": 9,
+          "name": "Poisonburst Arrow Pathfinder",
+          "search_en": "Poisonburst Arrow Pathfinder",
+          "class": "Pathfinder",
+          "tier": "A",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 5,
+          "boss": 4,
+          "tank": 3,
+          "why": "Tận dụng tối đa khả năng hồi phục bình flask và tốc độ di chuyển cao để cày cuốc tài nguyên đầu league.",
+          "guides": [
+            {
+              "title": "Poisonburst Arrow Pathfinder Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-pathfinder",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 10,
           "name": "Ice Shot Deadeye",
           "search_en": "Ice Shot Deadeye",
           "class": "Deadeye",
@@ -195,50 +217,28 @@
           "difficulty": "Trung bình",
           "clear": 5,
           "boss": 3,
-          "tank": 3,
-          "why": "Kỹ năng Ice Shot giúp đóng băng kẻ địch từ xa và dọn dẹp các bãi quái đông đúc một cách nhanh chóng.",
+          "tank": 2,
+          "why": "Tốc độ dọn quái tầm xa vượt trội với khả năng làm chậm và đóng băng kẻ thù, rất phù hợp với người chơi thích phong cách bắn tỉa cơ động.",
           "guides": [
             {
-              "title": "Ice Shot Deadeye Open Guide",
+              "title": "Ice Shot Deadeye Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
             }
           ],
           "id": "1-0-conquerors-of-wraeclast-ice-shot-deadeye",
           "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 10,
-          "name": "Permafrost Bolt Witchhunter",
-          "search_en": "Permafrost Bolt Witchhunter",
-          "class": "Witchhunter",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Khả năng khống chế diện rộng bằng hiệu ứng đóng băng giúp giảm áp lực khi di chuyển và farm trang bị đầu mùa.",
-          "guides": [
-            {
-              "title": "Permafrost Bolt Witchhunter Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-permafrost-bolt-witchhunter",
-          "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Trong mùa giải Path of Exile 2 1.0 Conquerors of Wraeclast, các lớp nhân vật Minion (Spirit Walker) và các build có khả năng chống chịu cao (Shield Wall Warbringer) hoặc gây sát thương diện rộng an toàn (Poisonburst Arrow Acolyte of Chayula) đang chiếm ưu thế vượt trội ở Tier S cho League Starter.",
+      "notes": "Trong bản cập nhật Path of Exile 2 Conquerors of Wraeclast 1.0 (cập nhật ngày 17/12/2026 bởi Crouching_Tuna trên Maxroll), các archetype Minion (Spirit Walker, Acolyte of Chayula), DoT/Chaos Bow (Poisonburst Arrow), và Tank/Shield (Warbringer) đang chiếm lĩnh Tier S nhờ độ an toàn cao và chi phí đầu tư ban đầu thấp. Ngược lại, nhiều biến thể Twister hay kỹ năng trigger như Cast On Crit đang rơi vào Tier thấp hoặc RIP Tier ở giai đoạn starter.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
-        "https://www.nyc.gov/site/dhs/shelter/families/families-with-children-applying.page",
         "https://www.path.org/",
-        "https://www.pa.gov/agencies/revenue/resources/mypath"
+        "https://www.path.org/where-we-work/americas/united-states/",
+        "https://en.wikipedia.org/wiki/PATH_(rail_system)"
       ],
-      "model": "gemini-3.6-flash"
+      "model": "gemini-3.8-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-18T01:54:22.837Z"
+  "updatedAt": "2026-12-19T01:45:02.942Z"
 }

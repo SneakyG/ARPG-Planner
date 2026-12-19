@@ -4,61 +4,59 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-18T22:02:56.248Z",
-      "info": "641 món",
-      "ms": 847
+      "at": "2026-12-19T01:38:42.246Z",
+      "info": "617 món",
+      "ms": 681
     },
     "poe:season": {
-      "ok": false,
-      "at": "2026-12-18T01:47:02.349Z",
-      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
+      "ok": true,
+      "at": "2026-12-19T01:40:03.819Z",
+      "info": "3.30 Covens of Umbra",
+      "ms": 81573
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-18T01:48:29.181Z",
+      "at": "2026-12-19T01:42:21.641Z",
       "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-18T01:50:42.118Z",
+      "at": "2026-12-19T01:44:13.865Z",
       "info": "",
-      "ms": 124933
+      "ms": 104220
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-18T01:50:50.120Z",
+      "at": "2026-12-19T01:44:21.869Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "tli:season": {
-      "ok": true,
-      "at": "2026-12-18T02:03:30.710Z",
-      "info": "SS14 Tartarus",
-      "ms": 145674
+      "ok": false,
+      "at": "2026-12-19T01:47:08.076Z",
+      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-18T02:07:12.842Z",
+      "at": "2026-12-19T01:48:03.686Z",
       "info": "12 build",
-      "ms": 214128
+      "ms": 47606
     },
     "tli:farm": {
-      "ok": true,
-      "at": "2026-12-18T02:08:30.511Z",
-      "info": "",
-      "ms": 69664
+      "ok": false,
+      "at": "2026-12-19T01:48:12.632Z",
+      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "tli:items": {
-      "ok": true,
-      "at": "2026-12-18T02:09:57.225Z",
-      "info": "0 món",
-      "ms": 78710
+      "ok": false,
+      "at": "2026-12-19T01:48:20.948Z",
+      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-18T02:12:21.425Z",
-      "info": "tạo 2, lỗi 0",
-      "ms": 135006
+      "at": "2026-12-19T01:48:29.477Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     },
     "poe:cleanup": {
       "ok": true,
@@ -67,7 +65,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-18T02:10:06.419Z",
+      "at": "2026-12-19T01:48:29.476Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -77,47 +75,47 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-18T22:02:56.621Z",
+      "at": "2026-12-19T01:44:30.821Z",
       "info": "595 món",
-      "ms": 373
+      "ms": 951
     },
     "poe2:season": {
       "ok": false,
-      "at": "2026-12-18T01:52:22.622Z",
+      "at": "2026-12-19T01:44:43.206Z",
       "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-18T01:54:22.838Z",
+      "at": "2026-12-19T01:45:02.942Z",
       "info": "10 build",
-      "ms": 120216
+      "ms": 19737
     },
     "poe2:farm": {
       "ok": true,
-      "at": "2026-12-18T01:57:01.142Z",
+      "at": "2026-12-19T01:45:38.244Z",
       "info": "",
-      "ms": 150304
+      "ms": 27297
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-18T02:00:57.028Z",
-      "info": "tạo 2, lỗi 0",
-      "ms": 227882
+      "at": "2026-12-19T01:46:59.534Z",
+      "info": "tạo 1, lỗi 0",
+      "ms": 73286
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-18T22:02:56.621Z",
+  "updatedAt": "2026-12-19T01:48:37.480Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-18T02:12:29.433Z",
+      "updatedAt": "2026-12-19T01:48:37.480Z",
       "pricesAt": "2026-12-18T22:02:56.621Z"
     },
     "poe": {
-      "updatedAt": "2026-12-18T02:12:29.433Z",
+      "updatedAt": "2026-12-19T01:48:37.480Z",
       "pricesAt": "2026-12-18T22:02:56.621Z"
     },
     "tli": {
-      "updatedAt": "2026-12-18T02:12:29.433Z",
+      "updatedAt": "2026-12-19T01:48:37.480Z",
       "pricesAt": "2026-12-18T22:02:56.621Z"
     }
   }
