@@ -4,59 +4,61 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-19T21:23:49.168Z",
-      "info": "631 món",
-      "ms": 2261
+      "at": "2026-12-20T01:24:20.451Z",
+      "info": "616 món",
+      "ms": 1224
     },
     "poe:season": {
       "ok": true,
-      "at": "2026-12-19T01:40:03.819Z",
+      "at": "2026-12-20T01:24:35.332Z",
       "info": "3.30 Covens of Umbra",
-      "ms": 81573
+      "ms": 14881
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-19T01:42:21.641Z",
+      "at": "2026-12-20T01:24:43.294Z",
       "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "poe:farm": {
-      "ok": true,
-      "at": "2026-12-19T01:44:13.865Z",
-      "info": "",
-      "ms": 104220
+      "ok": false,
+      "at": "2026-12-20T01:25:22.097Z",
+      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-19T01:44:21.869Z",
+      "at": "2026-12-20T01:25:30.103Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "tli:season": {
-      "ok": false,
-      "at": "2026-12-19T01:47:08.076Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "ok": true,
+      "at": "2026-12-20T01:27:49.223Z",
+      "info": "SS14 Tartarus",
+      "ms": 9695
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-19T01:48:03.686Z",
+      "at": "2026-12-20T01:28:14.095Z",
       "info": "12 build",
-      "ms": 47606
+      "ms": 16870
     },
     "tli:farm": {
-      "ok": false,
-      "at": "2026-12-19T01:48:12.632Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "ok": true,
+      "at": "2026-12-20T01:29:54.152Z",
+      "info": "",
+      "ms": 92053
     },
     "tli:items": {
-      "ok": false,
-      "at": "2026-12-19T01:48:20.948Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "ok": true,
+      "at": "2026-12-20T01:32:56.764Z",
+      "info": "0 món",
+      "ms": 174609
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-19T01:48:29.477Z",
-      "info": "tạo 0, lỗi 0",
-      "ms": 1
+      "at": "2026-12-20T01:36:17.950Z",
+      "info": "tạo 2, lỗi 0",
+      "ms": 192088
     },
     "poe:cleanup": {
       "ok": true,
@@ -65,7 +67,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-19T01:48:29.476Z",
+      "at": "2026-12-20T01:33:05.862Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -75,47 +77,48 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-19T21:23:50.479Z",
-      "info": "597 món",
-      "ms": 1311
+      "at": "2026-12-20T01:25:38.542Z",
+      "info": "596 món",
+      "ms": 430
     },
     "poe2:season": {
-      "ok": false,
-      "at": "2026-12-19T01:44:43.206Z",
-      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
+      "ok": true,
+      "at": "2026-12-20T01:25:57.950Z",
+      "info": "1.0 Conquerors of Wraeclast",
+      "ms": 19407
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-19T01:45:02.942Z",
+      "at": "2026-12-20T01:26:38.754Z",
       "info": "10 build",
-      "ms": 19737
+      "ms": 40804
     },
     "poe2:farm": {
       "ok": true,
-      "at": "2026-12-19T01:45:38.244Z",
+      "at": "2026-12-20T01:27:23.520Z",
       "info": "",
-      "ms": 27297
+      "ms": 36762
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-19T01:46:59.534Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 73286
+      "at": "2026-12-20T01:27:31.525Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-19T21:23:50.479Z",
+  "updatedAt": "2026-12-20T01:36:25.958Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-19T01:48:37.480Z",
+      "updatedAt": "2026-12-20T01:36:25.958Z",
       "pricesAt": "2026-12-19T21:23:50.479Z"
     },
     "poe": {
-      "updatedAt": "2026-12-19T01:48:37.480Z",
+      "updatedAt": "2026-12-20T01:36:25.958Z",
       "pricesAt": "2026-12-19T21:23:50.479Z"
     },
     "tli": {
-      "updatedAt": "2026-12-19T01:48:37.480Z",
+      "updatedAt": "2026-12-20T01:36:25.958Z",
       "pricesAt": "2026-12-19T21:23:50.479Z"
     }
   }
