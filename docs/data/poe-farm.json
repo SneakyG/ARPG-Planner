@@ -3,201 +3,192 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Khởi đầu (Starter - 0 vốn)",
-      "budget": "0 Divine Orb",
-      "content": "Tier 1 - Tier 10 Map (White và Yellow Maps)",
+      "title": "Khởi đầu - Tích lũy vốn ban đầu",
+      "budget": "0 vốn",
+      "content": "Tier 1 - 10 Map",
       "strategies": [
         {
-          "name": "Farm Chaos Recipe và gom nhặt Stacked Deck",
-          "search_en": "chaos recipe stacked deck farming",
-          "where": "Khu vực White và Yellow Maps cơ bản",
-          "setup": "Atlas Passive tập trung vào việc hoàn thành bản đồ và tăng tỷ lệ drop Map kết nối",
+          "name": "Farm Currency cơ bản đổi Divine Orb",
+          "search_en": "Chaos recipe Ancient Orb farm",
+          "where": "Map cấp thấp",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Chạy nhanh các Map cấp thấp để mở khóa điểm Atlas.",
-            "Thu thập bộ trang bị hiếm chưa giám định từ item level 60 đến 74 để bán theo công thức Chaos Recipe nhận Chaos Orb.",
-            "Nhặt toàn bộ Stacked Deck rơi ra (giá thị trường khoảng 5.2 chaos mỗi thẻ) để gom bán số lượng lớn.",
-            "Tích lũy Chaos Orb để quy đổi sang Divine Orb (khoảng 234.8 chaos đổi 1 Divine Orb)."
+            "Chạy map cấp thấp để tích lũy Chaos Orb và nhặt Ancient Orb (16.5 chaos)",
+            "Tích đủ 228.6 chaos để quy đổi sang 1 Divine Orb theo tỷ giá thị trường"
           ],
           "maps": [
             {
-              "name": "Strand Map",
-              "note": "Layout đường thẳng, dễ định hướng và dọn quái nhanh mà không tốn thời gian quay đầu",
+              "name": "Map",
+              "note": "Map tier thấp phù hợp 0 vốn",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Strand%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build khởi đầu chi phí 0 vốn, đủ sát thương dọn quái White và Yellow Maps nhanh gọn",
+          "requires": "Build starter cơ bản",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=chaos%20recipe%20stacked%20deck%20farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20chaos%20recipe%20stacked%20deck%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Chaos%20recipe%20Ancient%20Orb%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Chaos%20recipe%20Ancient%20Orb%20farm%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Alch and Go Map Progression",
-          "search_en": "alch and go map sustain",
-          "where": "Tier 1 - Tier 10 Map",
-          "setup": "Atlas Passive ưu tiên cơ chế drop Currency và tăng hiệu ứng modifier của bản đồ",
+          "name": "Thu thập Valdo's Puzzle Box & Reality Fragment",
+          "search_en": "Valdos Puzzle Box Reality Fragment farm",
+          "where": "Map",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Sử dụng Orb of Alchemy trực tiếp lên Map và hoàn thành nhanh mục tiêu tiêu diệt boss bản đồ.",
-            "Bỏ qua các cơ chế tốn thời gian, tập trung tối ưu số lượng Map hoàn thành mỗi giờ.",
-            "Bán các loại tiền tệ phụ trợ gom được để đổi lấy Chaos Orb và Divine Orb."
+            "Hoàn thành các Map nhanh để tìm Valdo's Puzzle Box (233.6 chaos) và Reality Fragment (230.5 chaos)",
+            "Bán trực tiếp các mảnh/hộp này (mỗi món tương đương ~1 Divine Orb) để lấy vốn"
           ],
           "maps": [
             {
-              "name": "Dunes Map",
-              "note": "Địa hình mở rộng rãi, mật độ quái dày đặc và dễ di chuyển với tốc độ cao",
+              "name": "Map",
+              "note": "Khu vực map cơ bản",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Dunes%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có tốc độ di chuyển tốt và khả năng clear quái nhóm ổn định",
+          "requires": "Tốc độ di chuyển và dọn quái ổn định",
           "risk": "Thấp",
-          "lookup": "https://www.poewiki.net/index.php?search=alch%20and%20go%20map%20sustain",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20alch%20and%20go%20map%20sustain%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Valdos%20Puzzle%20Box%20Reality%20Fragment%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Valdos%20Puzzle%20Box%20Reality%20Fragment%20farm%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn tích lũy (Midgame)",
-      "budget": "5 - 15 Divine Orb",
-      "content": "Tier 14 - Tier 16 Map (Red Maps)",
+      "title": "Trung hạn - Khai thác vật phẩm giá trị trung bình",
+      "budget": "2 - 5 Divine Orb",
+      "content": "Tier 14 - 16 Map",
       "strategies": [
         {
-          "name": "Farm Harbinger săn Fracturing Orb",
-          "search_en": "Harbinger farming strategy",
-          "where": "Tier 16 Red Maps",
-          "setup": "Atlas Passive lấy toàn bộ cụm điểm Harbinger kết hợp Harbinger Scarab",
+          "name": "Farm vé Simulacrum",
+          "search_en": "Simulacrum splinter Delirium farm",
+          "where": "Map Tier cao",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Kích hoạt các node tăng số lượng Harbinger và khả năng xuất hiện Harbinger Boss trên Atlas Tree.",
-            "Chèn thêm Harbinger Scarab vào Map Device để gia tăng số lượng thực thể xuất hiện trong Map.",
-            "Tiêu diệt các bầy quái triệu hồi để thu thập mảnh Fracturing Shard và tích lũy Fracturing Orb (thị trường định giá khoảng 2048.0 chaos).",
-            "Bán sỉ các mảnh tiền tệ giá trị cao để chuyển hóa thành Divine Orb."
+            "Chạy map T14-T16 để thu thập các mảnh ghép Simulacrum",
+            "Bán nguyên vé Simulacrum với giá 410.3 chaos (~1.8 Divine Orb mỗi vé) tận dụng đà tăng giá 37.84%"
           ],
           "maps": [
             {
-              "name": "City Square Map",
-              "note": "Khu vực nhỏ gọn, 3 boss tập trung ở giữa giúp hoàn thành và thu gom vật phẩm nhanh chóng",
+              "name": "Map",
+              "note": "Map cấp cao T14-T16",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=City%20Square%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có sát thương diện rộng và khả năng chống chịu tốt trước lượng lớn đòn đánh từ quái triệu hồi",
+          "requires": "Đủ DPS dọn sạch quái T16 và sống sót tốt",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Harbinger%20farming%20strategy",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Harbinger%20farming%20strategy%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Simulacrum%20splinter%20Delirium%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Simulacrum%20splinter%20Delirium%20farm%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Farm Eldritch Altars và Boss Fragments",
-          "search_en": "Eldritch Altar farming",
-          "where": "Tier 14 - Tier 16 Map có ảnh hưởng Eldritch",
-          "setup": "Atlas Passive tối ưu hóa tỷ lệ xuất hiện Altar của Eater of Worlds hoặc Searing Exarch",
+          "name": "Săn Fracturing Orb & Mirror Shard",
+          "search_en": "Harbinger Fracturing Orb Mirror Shard",
+          "where": "Map Tier 16",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Mở Map T14+ có ảnh hưởng của Eater of Worlds hoặc Searing Exarch trên Map Device.",
-            "Ưu tiên chọn các Altar tăng khả năng rơi Divine Orb, Chaos Orb hoặc Scarab từ quái thường (Eldritch Minions).",
-            "Tích lũy tiến trình giết quái để nhận vé boss rơi ra Devouring Fragment (khoảng 223.2 chaos) hoặc Reality Fragment (khoảng 229.7 chaos) rồi bán ra thị trường."
+            "Chạy map T16 tập trung vào các cơ chế rơi currency hiếm",
+            "Thu thập Fracturing Orb (1834.0 chaos, ~8 Divine Orb) hoặc Mirror Shard (15585.0 chaos, ~68 Divine Orb)"
           ],
           "maps": [
             {
-              "name": "Jungle Valley Map",
-              "note": "Boss bản đồ không xuất hiện ngay từ đầu giúp các Altar ban đầu chỉ áp dụng cho quái thường, tối ưu hiệu quả nhặt đồ",
+              "name": "Map",
+              "note": "Map T16 hoàn chỉnh",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Jungle%20Valley%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có lượng kháng và chỉ số phòng thủ vững chắc để chịu được các debuff cộng dồn từ Altar",
+          "requires": "Khả năng xử lý quái đông và sát thương dồn lớn",
           "risk": "Trung bình",
-          "lookup": "https://www.poewiki.net/index.php?search=Eldritch%20Altar%20farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Eldritch%20Altar%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Harbinger%20Fracturing%20Orb%20Mirror%20Shard",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Harbinger%20Fracturing%20Orb%20Mirror%20Shard%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn nâng cao (Endgame)",
-      "budget": "50+ Divine Orb",
-      "content": "Tier 17 Map và Juiced Maps",
+      "title": "Endgame - Săn Divination Card và Currency tối thượng",
+      "budget": "20+ Divine Orb",
+      "content": "Tier 16 - 17 / Boss Endgame",
       "strategies": [
         {
-          "name": "Farm Tier 17 Map săn Valdo's Puzzle Box và Reliquary Key",
-          "search_en": "T17 map farming strategy",
-          "where": "Tier 17 Maps",
-          "setup": "Atlas Passive tối ưu hóa hiệu ứng mod bản đồ, tăng pack size và tỷ lệ rớt Scarab/Fragment",
+          "name": "Săn Divination Card giá trị cực cao",
+          "search_en": "House of Mirrors Apothecary farming",
+          "where": "Endgame Map",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Dùng Chaos Orb roll modifier của Map T17 tránh các dòng phản đòn hoặc cấm hồi phục gây nguy hiểm.",
-            "Sử dụng kết hợp các Scarab cao cấp để tăng độ đậm đặc quái vật và hệ số rơi đồ.",
-            "Thu thập các vật phẩm endgame độc quyền như Valdo's Puzzle Box (khoảng 257.9 chaos) và Voidborn Reliquary Key (khoảng 701.2 chaos)."
+            "Đầu tư tối đa vào map modifier để gia tăng số lượng vật phẩm rơi",
+            "Mục tiêu tìm các thẻ bài siêu giá trị: House of Mirrors (59947.0 chaos), History (22089.0 chaos), Unrequited Love (20749.0 chaos), The Apothecary (11180.0 chaos), The Eye of Terror (6461.0 chaos), The Immortal (5926.0 chaos)",
+            "Bán thẻ bài đổi lấy Divine Orb hoặc Mirror of Kalandra (300089.0 chaos)"
           ],
           "maps": [
             {
-              "name": "Abomination Map",
-              "note": "Bản đồ T17 có mật độ quái dày đặc, cho lượng tài nguyên và drop rate cao vượt trội",
+              "name": "Map",
+              "note": "Map endgame có tỷ lệ rớt thẻ bài đặc thù",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Abomination%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build endgame hoàn chỉnh với DPS đơn mục tiêu cực cao và khả năng chống sốc sát thương toàn diện",
+          "requires": "Build endgame hoàn chỉnh, DPS hàng chục triệu, chống chịu cao",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=T17%20map%20farming%20strategy",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20T17%20map%20farming%20strategy%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=House%20of%20Mirrors%20Apothecary%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20House%20of%20Mirrors%20Apothecary%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         },
         {
-          "name": "Farm Divination Card giá trị cực cao",
-          "search_en": "high value divination card farming",
-          "where": "Tier 16 hoặc Tier 17 Map chỉ định",
-          "setup": "Atlas Passive tập trung vào Divination Scarab, gia tăng số lượng quái hiếm và kích cỡ nhóm quái",
+          "name": "Săn Hinekora's Lock & Core hiếm",
+          "search_en": "Hinekoras Lock Soul Core farm",
+          "where": "Nội dung Endgame chuyên biệt",
+          "setup": "Chưa có thông tin Scarab và Atlas trong nguồn",
           "steps": [
-            "Lựa chọn các bản đồ có danh sách drop các thẻ bài giá trị lớn như The Apothecary (khoảng 14431.0 chaos) hay The Immortal (khoảng 6236.0 chaos).",
-            "Đầu tư Scarab nhân bản thẻ bài và Scarab tăng thêm bầy quái hiếm vào Map.",
-            "Chạy liên tục chuỗi bản đồ số lượng lớn để triệt tiêu độ lệch may rủi và thu về các thẻ bài giá trị cực cao."
+            "Chinh phục nội dung endgame độ khó cao",
+            "Tìm kiếm các drop độc quyền: Hinekora's Lock (52834.0 chaos, ~231 Divine Orb), Soul Core of Might (3962.0 chaos), Soul Core of Intellect (3834.0 chaos)"
           ],
           "maps": [
             {
-              "name": "Defiled Cathedral Map",
-              "note": "Bản đồ nổi tiếng có tỷ lệ rớt các Divination Card đắt giá như The Apothecary",
+              "name": "Map",
+              "note": "Khu vực boss hoặc nội dung endgame tối thượng",
               "url": "",
-              "lookup": "https://www.poewiki.net/index.php?search=Defiled%20Cathedral%20Map"
+              "lookup": "https://www.poewiki.net/index.php?search=Map"
             }
           ],
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Build có tốc độ dọn quái cực nhanh và khả năng clear mượt mà các bản đồ được gia tăng độ khó tối đa",
+          "requires": "Trang bị tối thượng, sống sót tuyệt đối trước boss endgame",
           "risk": "Cao",
-          "lookup": "https://www.poewiki.net/index.php?search=high%20value%20divination%20card%20farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20high%20value%20divination%20card%20farming%20atlas%20tree%203.30%20Covens%20of%20Umbra"
+          "lookup": "https://www.poewiki.net/index.php?search=Hinekoras%20Lock%20Soul%20Core%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%20Hinekoras%20Lock%20Soul%20Core%20farm%20atlas%20tree%203.30%20Covens%20of%20Umbra"
         }
       ]
     }
   ],
   "tips": [
-    "Theo dõi sát biến động thị trường giữa Chaos Orb và Divine Orb (hiện ở mức khoảng 234.8 chaos / Divine Orb) để quy đổi tiền tệ đúng thời điểm.",
-    "Bán sỉ các loại vật phẩm nhỏ như Stacked Deck (khoảng 5.2 chaos mỗi thẻ) để tiết kiệm thời gian giao dịch.",
-    "Không nên vội vã đầu tư vào các bản đồ T17 hoặc cơ chế tốn kém khi build nhân vật chưa đạt ngưỡng phòng thủ và DPS cần thiết."
+    "Tỷ giá Divine Orb hiện tại là 228.6 chaos (-10.31%), nên cân nhắc thời điểm thích hợp để chuyển đổi giữa chaos và Divine Orb.",
+    "Simulacrum đang có mức tăng giá mạnh nhất (+37.84% lên 410.3 chaos), rất thích hợp để farm bán lấy Divine Orb ở giai đoạn mid-game.",
+    "Thẻ bài House of Mirrors tăng mạnh 31% lên 59947.0 chaos, trong khi The Apothecary giảm 24.43% xuống 11180.0 chaos; hãy ưu tiên nội dung rớt thẻ House of Mirrors hoặc History (22089.0 chaos)."
   ],
   "sources": [
     "https://www.path.org/",
     "https://www.path.org/where-we-work/americas/united-states/",
-    "https://en.wikipedia.org/wiki/PATH_(rail_system)",
-    "https://en.wikipedia.org/wiki/3",
-    "https://www.wikihow.com/What-Does-Heart-Mean-on-Social-Media"
+    "https://en.m.wikipedia.org/wiki/3"
   ],
   "trustedSources": [],
   "model": "gemini-3.8-flash",
   "game": "poe",
-  "updatedAt": "2026-12-19T01:44:13.865Z"
+  "updatedAt": "2026-12-21T01:35:55.390Z"
 }

@@ -6,7 +6,7 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-20T01:26:38.754Z",
+      "updatedAt": "2026-12-21T01:48:27.303Z",
       "builds": [
         {
           "rank": 1,
@@ -19,8 +19,8 @@
           "difficulty": "Dễ",
           "clear": 4,
           "boss": 5,
-          "tank": 4,
-          "why": "Lựa chọn khởi đầu cực kỳ an toàn cho tân thủ với đội quân đệ thu hút sát thương và hạ gục boss ổn định mà không đòi hỏi trang bị đắt tiền.",
+          "tank": 5,
+          "why": "Lối chơi minion cực kỳ an toàn cho khởi đầu từ 0 vốn, đệ gánh sát thương và che chắn tốt khi đi cốt truyện và map đầu game.",
           "guides": [
             {
               "title": "Minion Army Spirit Walker Build Guide",
@@ -32,28 +32,6 @@
         },
         {
           "rank": 2,
-          "name": "Poisonburst Arrow Acolyte of Chayula",
-          "search_en": "Poisonburst Arrow Acolyte of Chayula",
-          "class": "Acolyte of Chayula",
-          "tier": "S",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 3,
-          "why": "Tốc độ dọn dẹp quái vượt trội nhờ cơ chế nổ độc diện rộng và khả năng thả diều từ xa an toàn.",
-          "guides": [
-            {
-              "title": "Poisonburst Arrow Acolyte of Chayula Build Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-acolyte-of-chayula",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 3,
           "name": "Shield Wall Warbringer",
           "search_en": "Shield Wall Warbringer",
           "class": "Warbringer",
@@ -61,10 +39,10 @@
           "playstyle": "Tanker",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 3,
+          "clear": 4,
           "boss": 4,
           "tank": 5,
-          "why": "Độ trâu bò hàng đầu giải đấu giúp hạn chế tối đa số lần ngã xuống khi đi Map và đánh Boss giai đoạn đầu game.",
+          "why": "Độ chống chịu cơ bản vượt trội nhờ khiên và thăng hoa Warbringer, rất khó chết khi bước vào bản đồ endgame giai đoạn đầu.",
           "guides": [
             {
               "title": "Shield Wall Warbringer Build Guide",
@@ -75,6 +53,28 @@
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
+          "rank": 3,
+          "name": "Poisonburst Arrow Acolyte of Chayula",
+          "search_en": "Poisonburst Arrow Acolyte of Chayula",
+          "class": "Acolyte of Chayula",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 4,
+          "tank": 4,
+          "why": "Tốc độ dọn quái diện rộng hàng đầu meta với sát thương độc tố lan truyền mạnh, phù hợp cày cuốc tài nguyên nhanh.",
+          "guides": [
+            {
+              "title": "Poisonburst Arrow Acolyte of Chayula Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-acolyte-of-chayula",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
           "rank": 4,
           "name": "Lightning Spear Amazon",
           "search_en": "Lightning Spear Amazon",
@@ -82,14 +82,14 @@
           "tier": "A",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
-          "difficulty": "Trung bình",
+          "difficulty": "Dễ",
           "clear": 4,
           "boss": 4,
-          "tank": 3,
-          "why": "Sát thương Lightning tầm xa mạnh mẽ với tầm phủ sóng rộng, lên cấp nhanh chóng mà không phụ thuộc đồ đặc thù.",
+          "tank": 4,
+          "why": "Kỹ năng tầm xa cơ động cao, clear bầy quái mượt mà và gây sát thương đơn mục tiêu ổn định mà không cần đồ xịn.",
           "guides": [
             {
-              "title": "Lightning Spear Amazon Guide",
+              "title": "Lightning Spear Amazon Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon"
             }
           ],
@@ -104,11 +104,11 @@
           "tier": "A",
           "playstyle": "Boss Killer",
           "budget": "Thấp",
-          "difficulty": "Dễ",
+          "difficulty": "Trung bình",
           "clear": 4,
-          "boss": 4,
+          "boss": 5,
           "tank": 3,
-          "why": "Lối chơi đặt bẫy an toàn từ xa với burst DPS cực tốt lên boss nhiệm vụ mà không cần đầu tư nhiều vốn.",
+          "why": "Cơ chế bẫy cho phép xả dồn sát thương cực lớn lên boss từ khoảng cách an toàn, rất kinh tế cho người mới.",
           "guides": [
             {
               "title": "Shrapnel and Dart Trap Infiltrator Build Guide",
@@ -120,28 +120,6 @@
         },
         {
           "rank": 6,
-          "name": "Eviscerate Master at Arms",
-          "search_en": "Eviscerate Master at Arms",
-          "class": "Master at Arms",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Sở hữu khả năng công thủ toàn diện với DPS cận chiến lớn và bộ chỉ số phòng thủ vững chắc từ Ascendancy.",
-          "guides": [
-            {
-              "title": "Eviscerate Master at Arms Build Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 7,
           "name": "Thorns Ritualist",
           "search_en": "Thorns Ritualist",
           "class": "Ritualist",
@@ -152,14 +130,36 @@
           "clear": 3,
           "boss": 4,
           "tank": 5,
-          "why": "Lối đánh phản đòn cực kỳ lì lợm, thích hợp cho người chơi muốn cày kéo bền bỉ ít rủi ro tử vong.",
+          "why": "Lối chơi phản đòn trâu bò, giảm thiểu áp lực né chiêu và vận hành cực kỳ an toàn khi chưa có trang bị hoàn thiện.",
           "guides": [
             {
-              "title": "Thorns Ritualist Guide",
+              "title": "Thorns Ritualist Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist"
             }
           ],
           "id": "1-0-conquerors-of-wraeclast-thorns-ritualist",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 7,
+          "name": "Eviscerate Master at Arms",
+          "search_en": "Eviscerate Master at Arms",
+          "class": "Master at Arms",
+          "tier": "A",
+          "playstyle": "All-Rounder",
+          "budget": "Trung bình",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Build cận chiến công thủ toàn diện với kỹ năng Eviscerate bùng nổ, tiến độ thăng tiến sức mạnh đều đặn.",
+          "guides": [
+            {
+              "title": "Eviscerate Master at Arms Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -173,8 +173,8 @@
           "difficulty": "Dễ",
           "clear": 4,
           "boss": 4,
-          "tank": 3,
-          "why": "Tận dụng sức mạnh đội quân minion kết hợp các hiệu ứng Chaos đặc trưng giúp đi Map mượt mà từ con số 0.",
+          "tank": 4,
+          "why": "Phiên bản minion tận dụng các bùa lợi bóng tối của Acolyte of Chayula, an toàn và dễ điều khiển.",
           "guides": [
             {
               "title": "Minion Army Acolyte of Chayula Build Guide",
@@ -186,39 +186,17 @@
         },
         {
           "rank": 9,
-          "name": "Poisonburst Arrow Pathfinder",
-          "search_en": "Poisonburst Arrow Pathfinder",
-          "class": "Pathfinder",
-          "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 3,
-          "why": "Phiên bản Pathfinder tối ưu hóa độ cơ động và thời gian dùng bình thuốc, dọn Map rất trơn tru.",
-          "guides": [
-            {
-              "title": "Poisonburst Arrow Pathfinder Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-pathfinder",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 10,
           "name": "Essence Drain Lich",
           "search_en": "Essence Drain Lich",
           "class": "Lich",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Speed Mapper",
           "budget": "Thấp",
-          "difficulty": "Trung bình",
+          "difficulty": "Dễ",
           "clear": 4,
-          "boss": 3,
+          "boss": 4,
           "tank": 4,
-          "why": "Cung cấp khả năng hồi phục sinh lực đều đặn nhờ hiệu ứng DoT Chaos, giúp giữ vị trí an toàn trước đám đông.",
+          "why": "Khả năng hồi phục sinh lực và dọn quái qua hiệu ứng DoT lan truyền, rất thân thiện khi khởi đầu league.",
           "guides": [
             {
               "title": "Essence Drain Lich Build Guide",
@@ -227,18 +205,39 @@
           ],
           "id": "1-0-conquerors-of-wraeclast-essence-drain-lich",
           "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 10,
+          "name": "Poisonburst Arrow Pathfinder",
+          "search_en": "Poisonburst Arrow Pathfinder",
+          "class": "Pathfinder",
+          "tier": "A",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Trung bình",
+          "clear": 5,
+          "boss": 3,
+          "tank": 3,
+          "why": "Lợi thế duy trì flask liên tục giúp chạy map siêu tốc và duy trì hiệu ứng độc bùng nổ hiệu quả.",
+          "guides": [
+            {
+              "title": "Poisonburst Arrow Pathfinder Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-poisonburst-arrow-pathfinder",
+          "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Trong mùa Conquerors of Wraeclast 1.0 của Path of Exile 2, các archetype Minion (Spirit Walker, Acolyte of Chayula), DoT/Chaos (Poisonburst Arrow) và Shield/Tank (Warbringer) đang chiếm ưu thế vượt trội ở đầu game nhờ độ an toàn cao và không phụ thuộc gear đắt tiền.",
+      "notes": "Trong Path of Exile 2 bản 1.0 Conquerors of Wraeclast, các phong cách chơi gọi đệ (Minion Army) và đánh tầm xa/bẫy có lợi thế lớn về độ an toàn đầu giải đấu. Người chơi khởi đầu với kinh phí thấp nên ưu tiên các thăng hoa có sẵn độ trâu tự nhiên hoặc thả kỹ năng gián tiếp để tránh rủi ro sốc sát thương.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
         "https://www.path.org/",
-        "https://www.pathhelps.org/",
         "https://www.path.org/where-we-work/americas/united-states/"
       ],
       "model": "gemini-3.8-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-20T01:26:38.754Z"
+  "updatedAt": "2026-12-21T01:48:27.303Z"
 }
