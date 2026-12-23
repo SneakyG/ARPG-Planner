@@ -6,10 +6,32 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-22T03:39:50.476Z",
+      "updatedAt": "2026-12-23T03:02:31.694Z",
       "builds": [
         {
           "rank": 1,
+          "name": "Eviscerate Master at Arms",
+          "search_en": "Eviscerate Master at Arms",
+          "class": "Master at Arms",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 5,
+          "boss": 4,
+          "tank": 4,
+          "why": "Thuộc S-Tier với tốc độ dọn bản đồ tuyệt vời cùng sự cân bằng tốt giữa khả năng chống chịu và sát thương, rất thích hợp khởi đầu mùa giải.",
+          "guides": [
+            {
+              "title": "Eviscerate Master at Arms Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 2,
           "name": "Minion Army Spirit Walker",
           "search_en": "Minion Army Spirit Walker",
           "class": "Spirit Walker",
@@ -19,37 +41,15 @@
           "difficulty": "Dễ",
           "clear": 4,
           "boss": 4,
-          "tank": 5,
-          "why": "Lựa chọn khởi đầu cực kỳ an toàn cho mùa giải mới nhờ dàn đệ hỗ trợ chống chịu và dọn quái từ xa mà không cần nhiều trang bị đắt tiền.",
+          "tank": 4,
+          "why": "Lối chơi triệu hồi đệ cực kỳ an toàn cho người mới khởi đầu từ 0 vốn, duy trì sức mạnh vượt trội đạt bậc S-Tier.",
           "guides": [
             {
-              "title": "Minion Army Spirit Walker Open Guide",
+              "title": "Minion Army Spirit Walker Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
             }
           ],
           "id": "1-0-conquerors-of-wraeclast-minion-army-spirit-walker",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 2,
-          "name": "Eviscerate Master at Arms",
-          "search_en": "Eviscerate Master at Arms",
-          "class": "Master at Arms",
-          "tier": "S",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 5,
-          "tank": 4,
-          "why": "Được xếp hạng S Tier hàng đầu trên Maxroll với khả năng gây sát thương diện rộng tốt và sát thương đơn mục tiêu vượt trội khi khởi đầu giải đấu.",
-          "guides": [
-            {
-              "title": "Eviscerate Master at Arms Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-eviscerate-master-at-arms",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -60,14 +60,14 @@
           "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
-          "difficulty": "Trung bình",
+          "difficulty": "Dễ",
           "clear": 5,
           "boss": 4,
           "tank": 3,
-          "why": "Tốc độ clear map xuất sắc nhờ cơ chế phát nổ độc và khả năng giữ khoảng cách an toàn, rất phù hợp cày tài nguyên ngày đầu mùa.",
+          "why": "Khả năng phát tán sát thương độc diện rộng tốt, tốc độ dọn map hàng đầu trong danh sách S-Tier.",
           "guides": [
             {
-              "title": "Poisonburst Arrow Acolyte of Chayula Open Guide",
+              "title": "Poisonburst Arrow Acolyte of Chayula Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide"
             }
           ],
@@ -86,10 +86,10 @@
           "clear": 3,
           "boss": 4,
           "tank": 5,
-          "why": "Độ chống chịu cực cao giúp người chơi dễ dàng vượt qua các nội dung nguy hiểm đầu league mà không lo đột tử.",
+          "why": "Cực kỳ trâu bò và an toàn, giúp người chơi dễ dàng vượt qua nội dung đầu mùa mà không lo bị ngã gục.",
           "guides": [
             {
-              "title": "Shield Wall Warbringer Open Guide",
+              "title": "Shield Wall Warbringer Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
             }
           ],
@@ -98,28 +98,6 @@
         },
         {
           "rank": 5,
-          "name": "Shrapnel and Dart Trap Infiltrator",
-          "search_en": "Shrapnel and Dart Trap Infiltrator",
-          "class": "Infiltrator",
-          "tier": "S",
-          "playstyle": "Boss Killer",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 5,
-          "tank": 3,
-          "why": "Lối chơi đặt bẫy an toàn từ xa với lượng DPS đơn mục tiêu cực khủng, hạ gục các boss chiến dịch và đầu bản đồ dễ dàng.",
-          "guides": [
-            {
-              "title": "Shrapnel and Dart Trap Infiltrator Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-shrapnel-and-dart-trap-infiltrator",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 6,
           "name": "Boneshatter Titan",
           "search_en": "Boneshatter Titan",
           "class": "Titan",
@@ -128,12 +106,12 @@
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
-          "boss": 4,
+          "boss": 5,
           "tank": 4,
-          "why": "Lối đánh cận chiến dũng mãnh, mạnh mẽ ngay từ giai đoạn leveling và không phụ thuộc vào trang bị hiếm.",
+          "why": "Sát thương cận chiến va chạm mạnh mẽ, cho khả năng diệt boss ấn tượng ở phân khúc S-Tier.",
           "guides": [
             {
-              "title": "Boneshatter Titan Open Guide",
+              "title": "Boneshatter Titan Leveling Guide",
               "url": "https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide"
             }
           ],
@@ -141,25 +119,47 @@
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Charged Slash Eviscerate Knight",
           "search_en": "Charged Slash Eviscerate Knight",
           "class": "Knight",
           "tier": "S",
           "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
           "clear": 4,
           "boss": 4,
           "tank": 4,
-          "why": "Build kết hợp giữa phòng thủ vững chắc của Knight và sức mạnh càn quét từ kỹ năng Eviscerate.",
+          "why": "Build cận chiến có tính ổn định cao, kết hợp giữa Charged Slash và Eviscerate mang lại lối chơi mượt mà.",
           "guides": [
             {
-              "title": "Charged Slash Eviscerate Knight Open Guide",
+              "title": "Charged Slash Eviscerate Knight Build Guide",
               "url": "https://maxroll.gg/poe2/build-guides/charged-slash-eviscerate-knight-build-guide"
             }
           ],
           "id": "1-0-conquerors-of-wraeclast-charged-slash-eviscerate-knight",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
+          "rank": 7,
+          "name": "Shrapnel and Dart Trap Infiltrator",
+          "search_en": "Shrapnel and Dart Trap Infiltrator",
+          "class": "Infiltrator",
+          "tier": "S",
+          "playstyle": "Boss Killer",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 4,
+          "boss": 5,
+          "tank": 3,
+          "why": "Chuyên gia đặt bẫy với dồn sát thương đơn mục tiêu mạnh, tiêu diệt boss nhanh chóng không cần trang bị đắt tiền.",
+          "guides": [
+            {
+              "title": "Shrapnel and Dart Trap Infiltrator Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-shrapnel-and-dart-trap-infiltrator",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -171,10 +171,10 @@
           "playstyle": "Tanker",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 3,
-          "boss": 4,
+          "clear": 4,
+          "boss": 3,
           "tank": 5,
-          "why": "Phong cách phản sát thương nhàn nhã, dọn quái ổn định và độ trâu bò giúp farm cấp ban đầu cực kỳ vững vàng.",
+          "why": "Lối chơi phản sát thương nhàn nhã và an toàn, nằm ở phân khúc A-Tier rất thích hợp khởi đầu.",
           "guides": [
             {
               "title": "Thorns Ritualist Open Guide",
@@ -193,10 +193,10 @@
           "playstyle": "Speed Mapper",
           "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "clear": 4,
+          "clear": 5,
           "boss": 4,
           "tank": 3,
-          "why": "Bộ kỹ năng phóng lao điện giật lan rộng, tốc độ lướt map nhanh và rất linh hoạt trong giao tranh.",
+          "why": "Khả năng quét sạch quái map nhanh chóng nhờ các luồng phóng giáo sét diện rộng cực kỳ hiệu quả.",
           "guides": [
             {
               "title": "Lightning Spear Amazon Open Guide",
@@ -208,38 +208,38 @@
         },
         {
           "rank": 10,
-          "name": "Essence Drain Lich",
-          "search_en": "Essence Drain Lich",
-          "class": "Lich",
+          "name": "Ice Shot Deadeye",
+          "search_en": "Ice Shot Deadeye",
+          "class": "Deadeye",
           "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
+          "playstyle": "Speed Mapper",
+          "budget": "Trung bình",
           "difficulty": "Dễ",
-          "clear": 4,
+          "clear": 5,
           "boss": 3,
-          "tank": 4,
-          "why": "Sát thương DoT duy trì liên tục và khả năng hồi phục cao, là lựa chọn league starter truyền thống đáng tin cậy.",
+          "tank": 2,
+          "why": "Tầm đánh xa kết hợp đóng băng kẻ địch giúp dọn quái bản đồ nhanh chóng và giữ khoảng cách an toàn.",
           "guides": [
             {
-              "title": "Essence Drain Lich Open Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
+              "title": "Ice Shot Deadeye Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-essence-drain-lich",
+          "id": "1-0-conquerors-of-wraeclast-ice-shot-deadeye",
           "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Trong mùa giải Conquerors of Wraeclast 1.0 của Path of Exile 2, meta khởi đầu ưu tiên cao các Ascendancy có khả năng sinh tồn tự nhiên và clear diện rộng tốt như Spirit Walker, Master at Arms và Infiltrator. Meta endgame có thể tiếp tục biến động dựa trên các đợt cân bằng kỹ năng trong suốt mùa giải.",
+      "notes": "Các build xếp hạng S-Tier và A-Tier trong phiên bản 1.0 Conquerors of Wraeclast tập trung vào tốc độ dọn map tốt cùng chất lượng cuộc sống cao. Meta Endgame luôn biến động liên tục trong suốt mùa giải.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
-        "https://www.canvasondemand.com/anniversary-canvas-prints/",
-        "https://www.canvasondemand.com/",
-        "https://www.canvasondemand.com/image-quality/file-size-troubleshooting/",
-        "https://www.canvasondemand.com/photo-enlargements/"
+        "https://bursar.temple.edu/financial-literacy/resources",
+        "https://bursar.temple.edu/payments/tuition-remission",
+        "https://bursar.temple.edu/student-account/financial-responsibility-agreement",
+        "https://bursar.temple.edu/about/our-team"
       ],
-      "model": "gemini-3.8-flash"
+      "model": "gemini-3.6-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-22T03:39:50.476Z"
+  "updatedAt": "2026-12-23T03:02:31.694Z"
 }

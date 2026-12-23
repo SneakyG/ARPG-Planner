@@ -3,89 +3,24 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn khởi đầu (0 vốn)",
-      "budget": "0 exalted",
-      "content": "Waystone tier thấp",
+      "title": "Giai đoạn Khởi tạo (Starter)",
+      "budget": "0 Divine Orb / 0 Exalted Orb",
+      "content": "Waystone Tier 1 - 5",
       "strategies": [
         {
-          "name": "Khởi đầu và từ thiện sức khỏe cộng đồng",
-          "search_en": "health research strategy",
-          "where": "Cơ chế hỗ trợ cộng đồng và y tế toàn cầu",
-          "setup": "Tablet cơ bản",
+          "name": "Farm Expedition & Perfect Flux",
+          "search_en": "PoE2 Expedition starter farm",
+          "where": "Grand Expedition cơ bản",
+          "setup": "Tập trung Atlas Passives gia tăng tỷ lệ xuất hiện Expedition và nâng xác suất rớt Perfect Flux.",
           "steps": [
-            "Truy cập trang thông tin y tế",
-            "Tìm hiểu chiến lược hỗ trợ"
-          ],
-          "maps": [
-            {
-              "name": "Precursor Tower",
-              "note": "Khu vực khởi đầu",
-              "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Precursor%20Tower"
-            }
-          ],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Thấp",
-          "risk": "Thấp",
-          "lookup": "https://www.poe2wiki.net/index.php?search=health%20research%20strategy",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20health%20research%20strategy%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
-        }
-      ]
-    },
-    {
-      "key": "mid",
-      "title": "Giai đoạn giữa (Mid-game)",
-      "budget": "Vài trăm exalted",
-      "content": "Waystone tier trung bình",
-      "strategies": [
-        {
-          "name": "Săn Omen và vật phẩm Ritual giá trị",
-          "search_en": "Ritual Omen farming",
-          "where": "Cơ chế Ritual và Omen",
-          "setup": "Ritual Tablet",
-          "steps": [
-            "Hoàn thành các Ritual Altar",
-            "Tích lũy Omen of Light và Omen of Whittling"
-          ],
-          "maps": [
-            {
-              "name": "Ritual Altar",
-              "note": "Điểm farm quái đông và quăng vật phẩm",
-              "url": "",
-              "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
-            }
-          ],
-          "trees": [],
-          "links": [],
-          "profit": "chưa có số liệu",
-          "requires": "Trung bình",
-          "risk": "Trung bình",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Omen%20farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Ritual%20Omen%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
-        }
-      ]
-    },
-    {
-      "key": "end",
-      "title": "Giai đoạn cuối (Endgame)",
-      "budget": "Hàng nghìn exalted",
-      "content": "Waystone tier cao / Netherrealm",
-      "strategies": [
-        {
-          "name": "Farm Mirror và Perfect Currency cao cấp",
-          "search_en": "Mirror currency farming",
-          "where": "Netherrealm cấp độ cao",
-          "setup": "Max Atlas Passive cho Currency",
-          "steps": [
-            "Chạy map cấp độ cao",
-            "Săn Mirror of Kalandra và Hinekora's Lock"
+            "Chạy các Waystone Map Tiers 1-5 có cơ chế Expedition",
+            "Kích hoạt nổ chôn Expedition tập trung vào rương chứa Logbook và Currency",
+            "Thu thập Perfect Flux và các loại Currency như Chaos Orb, Perfect Orb of Augmentation"
           ],
           "maps": [
             {
               "name": "Grand Expedition",
-              "note": "Khu vực farm tiền tệ và nguyên liệu hiếm",
+              "note": "Nơi cày các vật phẩm Expedition giá trị cao như Perfect Flux (7232.3 exalted)",
               "url": "",
               "lookup": "https://www.poe2wiki.net/index.php?search=Grand%20Expedition"
             }
@@ -93,25 +28,171 @@
           "trees": [],
           "links": [],
           "profit": "chưa có số liệu",
-          "requires": "Cao",
+          "requires": "Build cơ bản clearing Waystone Tier thấp",
+          "risk": "Thấp",
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20Expedition%20starter%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20Expedition%20starter%20farm%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        },
+        {
+          "name": "Farm Abyss & Ancient Jawbone",
+          "search_en": "PoE2 Abyss starter farm",
+          "where": "Abyss content",
+          "setup": "Cộng điểm Atlas tăng số lượng vết nứt Abyss trong Map Waystone Tier thấp.",
+          "steps": [
+            "Theo vết nứt Abyss đến khi mở rương hoặc spawn quái Pit Boss",
+            "Nhặt các món đồ rớt giá trị như Ancient Jawbone (1943.7 exalted) và Chaos Orb"
+          ],
+          "maps": [
+            {
+              "name": "Abyss",
+              "note": "Nơi xuất hiện quái Abyss rớt Ancient Jawbone",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Abyss"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build dọn quái diện rộng cơ bản",
+          "risk": "Thấp",
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20Abyss%20starter%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20Abyss%20starter%20farm%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        }
+      ]
+    },
+    {
+      "key": "mid",
+      "title": "Giai đoạn Tầm trung (Midgame)",
+      "budget": "10 - 50 Exalted Orb",
+      "content": "Waystone Tier 6 - 12",
+      "strategies": [
+        {
+          "name": "Farm Ritual & Omen",
+          "search_en": "PoE2 Ritual Omen farming",
+          "where": "Ritual Altar",
+          "setup": "Tập trung Atlas Passives gia tăng Tribute thu được từ Ritual Altar và tần suất Omen.",
+          "steps": [
+            "Hoàn thành toàn bộ Ritual Altar trong Map Waystone mid-tier",
+            "Dùng điểm Tribute để đổi Omen of Light (3422.4 exalted) và Omen of Whittling (1100.5 exalted)",
+            "Tích lũy các Omen hiếm để đổi ra Divine Orb hoặc Exalted Orb"
+          ],
+          "maps": [
+            {
+              "name": "Ritual Altar",
+              "note": "Khu vực cày các loại Omen có nhu cầu thị trường cao",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build sống sót tốt trong phạm vi hẹp của Ritual",
+          "risk": "Trung bình",
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20Ritual%20Omen%20farming",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20Ritual%20Omen%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        },
+        {
+          "name": "Farm SoulCores & Raven-Touched Shard",
+          "search_en": "PoE2 SoulCores Runes farm",
+          "where": "Precursor Tower / Map cơ chế SoulCores",
+          "setup": "Đầu tư các điểm Atlas tăng Rarity và tỷ lệ quái rơi SoulCores.",
+          "steps": [
+            "Chạy Waystone Map kết hợp cơ chế SoulCores",
+            "Tiêu diệt quái hiếm để săn Raven-Touched Shard (39401.0 exalted) và Aldur's Legacy (32922.0 exalted)"
+          ],
+          "maps": [
+            {
+              "name": "Precursor Tower",
+              "note": "Khu vực thu hoạch Runes và SoulCores giá trị lớn",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Precursor%20Tower"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "DPS khá và kháng nguyên tố tối đa",
+          "risk": "Trung bình",
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20SoulCores%20Runes%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20SoulCores%20Runes%20farm%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        }
+      ]
+    },
+    {
+      "key": "end",
+      "title": "Giai đoạn Endgame High-Tier",
+      "budget": "100+ Exalted Orb",
+      "content": "Waystone Tier 13 - 16+",
+      "strategies": [
+        {
+          "name": "Endgame High Currency & Hinekora's Lock",
+          "search_en": "PoE2 endgame high currency farm",
+          "where": "Waystone Map Tiers cao nhất & Netherrealm",
+          "setup": "Tối ưu hóa Atlas Tree cho Rarity/Quantity và tối đa số modifier của Waystone.",
+          "steps": [
+            "Chạy Waystone T13-T16+ được ép modifier khó nhất",
+            "Săn tìm các cực phẩm như Hinekora's Lock (158689.0 exalted) và Mirror of Kalandra (663090.0 exalted)",
+            "Nhặt các Currency mấu chốt như Perfect Exalted Orb (846.3 exalted) và Fracturing Orb (778.1 exalted)"
+          ],
+          "maps": [
+            {
+              "name": "Precursor Tower",
+              "note": "Địa điểm endgame cho lợi nhuận cực cao từ Currency hiếm",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Precursor%20Tower"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build endgame chuẩn với DPS lớn và khả năng chống chịu cực mạnh",
           "risk": "Cao",
-          "lookup": "https://www.poe2wiki.net/index.php?search=Mirror%20currency%20farming",
-          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20Mirror%20currency%20farming%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20endgame%20high%20currency%20farm",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20endgame%20high%20currency%20farm%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
+        },
+        {
+          "name": "Endgame Ritual Erasure & Annulment",
+          "search_en": "PoE2 endgame Ritual Omen strategy",
+          "where": "Ritual Altar Tier cao",
+          "setup": "Max điểm Ritual Passives kết hợp Waystone Modifier cao để tối đa điểm Tribute.",
+          "steps": [
+            "Kích hoạt Ritual tại Waystone T15-T16",
+            "Đổi các Omen đắt tiền như Omen of Sinistral Erasure (1345.4 exalted), Omen of Sinistral Annulment (1364.0 exalted) và Omen of Dextral Erasure (1224.5 exalted)"
+          ],
+          "maps": [
+            {
+              "name": "Ritual Altar",
+              "note": "Nơi đổi các loại Omen chế tạo trang bị endgame đắt đỏ",
+              "url": "",
+              "lookup": "https://www.poe2wiki.net/index.php?search=Ritual%20Altar"
+            }
+          ],
+          "trees": [],
+          "links": [],
+          "profit": "chưa có số liệu",
+          "requires": "Build clearing siêu tốc và dọn boss Ritual nhanh",
+          "risk": "Cao",
+          "lookup": "https://www.poe2wiki.net/index.php?search=PoE2%20endgame%20Ritual%20Omen%20strategy",
+          "treeSearch": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202%20PoE2%20endgame%20Ritual%20Omen%20strategy%20atlas%20tree%201.0%20Conquerors%20of%20Wraeclast"
         }
       ]
     }
   ],
   "tips": [
-    "Theo dõi giá Divine Orb và Exalted Orb thường xuyên trên poe.ninja.",
-    "Tận dụng tối đa các Omen từ Ritual để gia tăng lợi nhuận."
+    "Theo dõi liên tục tỷ giá trên poe.ninja để xả hàng Omen và Currency đúng đỉnh giá.",
+    "Bắt đầu từ cơ chế dễ nổ hũ như Expedition và Abyss trước khi tích đủ vốn sang Ritual và SoulCores.",
+    "Không nâng tier Waystone vượt quá sức chịu đựng của build để tránh tốn thời gian và điểm kinh nghiệm."
   ],
   "sources": [
-    "https://www.path.org/",
-    "https://www.path.org/who-we-are/careers/",
-    "https://www.worldatlas.com/"
+    "https://bursar.temple.edu/financial-literacy/resources",
+    "https://bursar.temple.edu/payments/tuition-remission",
+    "https://bursar.temple.edu/student-account/financial-responsibility-agreement",
+    "https://bursar.temple.edu/about/our-team",
+    "https://www.atlasfin.com/"
   ],
   "trustedSources": [],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.6-flash",
   "game": "poe2",
-  "updatedAt": "2026-12-22T03:40:17.372Z"
+  "updatedAt": "2026-12-23T03:03:20.934Z"
 }
