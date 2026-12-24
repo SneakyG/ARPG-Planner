@@ -107,14 +107,20 @@
       "ok": false,
       "at": "2026-12-24T04:39:30.600Z",
       "error": "AI chỉ trả về 7 công thức craft hợp lệ, thiếu giai đoạn early. Giữ dữ liệu craft cũ."
+    },
+    "poe2:craft": {
+      "ok": false,
+      "at": "2026-12-24T09:35:57.625Z",
+      "error": "The operation was aborted due to timeout"
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-24T04:39:38.604Z",
+  "updatedAt": "2026-12-24T09:36:05.629Z",
   "games": {
     "poe2": {
       "updatedAt": "2026-12-24T03:33:09.439Z",
-      "pricesAt": "2026-12-24T01:30:17.452Z"
+      "pricesAt": "2026-12-24T01:30:17.452Z",
+      "craftAt": "2026-12-24T09:36:05.629Z"
     },
     "poe": {
       "updatedAt": "2026-12-24T03:33:09.439Z",
