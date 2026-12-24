@@ -4,61 +4,60 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-24T01:30:17.124Z",
-      "info": "601 món",
-      "ms": 986
+      "at": "2026-12-24T02:54:57.385Z",
+      "info": "599 món",
+      "ms": 1304
     },
     "poe:season": {
-      "ok": true,
-      "at": "2026-12-23T02:54:29.337Z",
-      "info": "3.30 Covens of Umbra",
-      "ms": 96027
+      "ok": false,
+      "at": "2026-12-24T02:58:58.653Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-23T02:54:59.740Z",
-      "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
+      "at": "2026-12-24T03:02:59.189Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-23T02:57:35.269Z",
+      "at": "2026-12-24T03:04:01.139Z",
       "info": "",
-      "ms": 147525
+      "ms": 53945
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-23T02:57:43.271Z",
+      "at": "2026-12-24T03:04:09.145Z",
       "info": "tạo 0, lỗi 0",
-      "ms": 1
+      "ms": 2
     },
     "tli:season": {
-      "ok": true,
-      "at": "2026-12-23T03:10:13.977Z",
-      "info": "SS14 Tartarus",
-      "ms": 148293
+      "ok": false,
+      "at": "2026-12-24T03:16:58.122Z",
+      "error": "The operation was aborted due to timeout"
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-23T03:13:28.612Z",
+      "at": "2026-12-24T03:17:54.697Z",
       "info": "10 build",
-      "ms": 186631
+      "ms": 48572
     },
     "tli:farm": {
       "ok": true,
-      "at": "2026-12-23T03:14:51.968Z",
+      "at": "2026-12-24T03:21:48.211Z",
       "info": "",
-      "ms": 75352
+      "ms": 225510
     },
     "tli:items": {
-      "ok": false,
-      "at": "2026-12-23T03:19:03.468Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-24T03:25:05.340Z",
+      "info": "0 món",
+      "ms": 189125
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-23T03:31:49.557Z",
-      "info": "tạo 3, lỗi 2 (ss14-tartarus-selena-1-howling-gale: The operation was aborted due to timeout; ss14-tartarus-youga-3-dynasty: The operation was aborted due to timeout)",
-      "ms": 757574
+      "at": "2026-12-24T03:33:01.433Z",
+      "info": "tạo 4, lỗi 0",
+      "ms": 467571
     },
     "poe:cleanup": {
       "ok": true,
@@ -67,7 +66,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-23T03:19:11.983Z",
+      "at": "2026-12-24T03:25:13.862Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -77,46 +76,47 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-24T01:30:17.452Z",
+      "at": "2026-12-24T03:04:17.667Z",
       "info": "599 món",
-      "ms": 328
+      "ms": 515
     },
     "poe2:season": {
-      "ok": false,
-      "at": "2026-12-23T03:01:52.202Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-24T03:05:00.710Z",
+      "info": "1.0 Conquerors of Wraeclast",
+      "ms": 43043
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-23T03:02:31.694Z",
-      "info": "10 build",
-      "ms": 39492
+      "at": "2026-12-24T03:05:19.785Z",
+      "info": "8 build",
+      "ms": 19075
     },
     "poe2:farm": {
       "ok": true,
-      "at": "2026-12-23T03:03:20.934Z",
+      "at": "2026-12-24T03:08:31.994Z",
       "info": "",
-      "ms": 41236
+      "ms": 184206
     },
     "poe2:guides": {
       "ok": false,
-      "at": "2026-12-23T03:07:37.676Z",
+      "at": "2026-12-24T03:12:48.432Z",
       "error": "1-0-conquerors-of-wraeclast-boneshatter-titan: The operation was aborted due to timeout"
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-24T01:30:17.452Z",
+  "updatedAt": "2026-12-24T03:33:09.439Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-23T03:31:57.564Z",
+      "updatedAt": "2026-12-24T03:33:09.439Z",
       "pricesAt": "2026-12-24T01:30:17.452Z"
     },
     "poe": {
-      "updatedAt": "2026-12-23T03:31:57.564Z",
+      "updatedAt": "2026-12-24T03:33:09.439Z",
       "pricesAt": "2026-12-24T01:30:17.452Z"
     },
     "tli": {
-      "updatedAt": "2026-12-23T03:31:57.564Z",
+      "updatedAt": "2026-12-24T03:33:09.439Z",
       "pricesAt": "2026-12-24T01:30:17.452Z"
     }
   }
