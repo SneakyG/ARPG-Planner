@@ -703,5 +703,622 @@
       ],
       "markdown": "## PHẦN 1: TỔNG QUAN BUILD & TIER RATING\n\n- **Build:** Righteous Fire Chieftain (tham chiếu Pohx)\n- **Xếp hạng:** S-Tier — đồng hạng build được chơi nhiều nhất 3.29, vốn ~0\n- **Playstyle:** All-Rounder thiên Tanker\n- **Ưu điểm:** 0 vốn thật sự · rất trâu (90% max fire res, regen 1.5k+/s) · chơi nhàn\n- **Nhược điểm:** single-target thấp (≈2–4M) · không hợp Uber · sợ map *No Regen* / *-Max Res*\n\n## PHẦN 2: LỘ TRÌNH PHÁT TRIỂN BUILD\n\n### Starter (Lv 1–80)\n\n| Mốc | Kỹ năng | Links |\n|---|---|---|\n| Lv 1–12 | Rolling Magma | Elemental Proliferation → Combustion |\n| Lv 4+ | Holy Flame Totem | Added Fire Damage + Summon Phantasm |\n| Act 3 | Flammability | Lifetap |\n| Lv ~31+ | **Righteous Fire** | Bật khi Life Regen > lượng đốt |\n\n- Ascendancy: Ramako, Sun's Light → Hinekora, Death's Fury → còn lại theo PoB\n- Bandit: Kill all hoặc Kraityn · Pantheon: Brine King + Ralakesh\n- Đồ: Life mọi slot › Fire Res › All Res › Movement Speed › Life Regen\n\n### Mid-Game (Red Maps)\n\n| Setup | Links |\n|---|---|\n| RF 6L | Elemental Focus · Burning Damage · Efficacy · Lifetap · Swift Affliction |\n| Fire Trap 4L | Swift Affliction · Lifetap · Trap and Mine Damage |\n| Aura | Determination · Vitality · Purity of Elements |\n\n- Unique rẻ: Rise of the Phoenix / Dawnbreaker, Cloak of Flame, Immortal Flesh\n- Mốc: 90% max Fire Res, Chaos Res ≥ 0, Life Regen 1,500+/s, 5+ Endurance Charges\n\n### End-Game (T17)\n\n- Annihilation's Approach, Stygian Vise (chỉ rơi từ Abyss ở 3.29), Archdemon Crown, ring craft Essence of Delirium\n\n```text\nhttps://pobb.in/PVpmRbFdxceP\n```\n\n> PoB của Pohx xuất bản cho 3.26 — đối chiếu lại với 3.29 trong PoB Community.\n\n## PHẦN 3: CHIẾN LƯỢC FARM\n\nXem trang **Farm** để có lộ trình theo mùa hiện hành.\n"
     }
+  },
+  "craft": {
+    "gameId": "poe1",
+    "season": "3.30 Covens of Umbra",
+    "recipes": [
+      {
+        "id": "poe1-giay-toc-chay-khang-cho-campaign",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Giày tốc chạy + kháng cho campaign",
+        "itemSlot": "boots",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Giày Rare có sẵn Movement Speed",
+          "ilvl": "Không cần cao",
+          "notes": "Ưu tiên đôi còn trống suffix để thêm kháng ở bench."
+        },
+        "materials": [
+          "1 Orb of Transmutation cho mỗi lần thêm kháng ở bench",
+          "Vài Orb of Augmentation / Orb of Alteration"
+        ],
+        "targetMods": [
+          "Movement Speed",
+          "maximum Life",
+          "Fire / Cold / Lightning Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Nhặt hoặc mua đôi giày có **Movement Speed**, kèm Life hoặc kháng càng tốt.",
+            "fallback": "Chưa có: dùng **Orb of Transmutation** rồi **Orb of Alteration** trên giày thường, dừng khi ra Movement Speed."
+          },
+          {
+            "step": 2,
+            "action": "Mở **Crafting Bench**, thêm loại kháng đang thiếu. Ở cấp thấp, một dòng kháng tốn khoảng 1 **Orb of Transmutation**.",
+            "fallback": "Hết suffix trống: đặt kháng sang món khác (nhẫn, đai), đừng phá đôi giày có tốc chạy."
+          },
+          {
+            "step": 3,
+            "action": "Đổi giày ngay khi nhặt được đôi có Movement Speed cao hơn, không đầu tư thêm.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Gần như không có.",
+        "estimatedCost": "Vài Orb of Transmutation / Alteration",
+        "patchNote": null,
+        "sourceRef": "https://pobarchives.com/build/hCabR9KF",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-sceptre-1-fire-spell-bang-vendor-recipe",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Sceptre +1 Fire Spell bằng vendor recipe",
+        "itemSlot": "weapon",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "RF / Fire DoT",
+          "Caster"
+        ],
+        "baseItem": {
+          "name": "Sceptre thường (trắng)",
+          "ilvl": "Không cần cao",
+          "notes": "Lấy base mặc được ở level hiện tại. Bản cuối game dùng Void Sceptre."
+        },
+        "materials": [
+          "Gem hệ Fire, tổng quality từ 40% trở lên",
+          "1 Regal Orb (tuỳ chọn)"
+        ],
+        "targetMods": [
+          "+1 to Level of all Fire Spell Skill Gems",
+          "Fire Damage over Time Multiplier"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Gom gem có tag Fire đủ tổng **40% quality**.",
+            "fallback": "Thiếu quality: dùng **Gemcutter's Prism** trên gem Fire đang rẻ."
+          },
+          {
+            "step": 2,
+            "action": "Bán cho NPC cùng lúc: 1 sceptre trắng + các gem đó, nhận sceptre Magic có **+1 Fire Spell**. Xem trước món nhận được trong cửa sổ bán rồi mới bấm.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Regal Orb** lên Rare, sau đó thêm một mod sát thương còn thiếu ở **Crafting Bench**.",
+            "fallback": "Regal ra mod xấu: vẫn dùng tạm, làm cây khác khi có thêm gem."
+          }
+        ],
+        "risk": "Tốn gem có quality; hãy kiểm tra ô kết quả trước khi bán.",
+        "estimatedCost": "Rẻ, chủ yếu là gem quality",
+        "patchNote": null,
+        "sourceRef": "https://pohx.net/crafts/recomb-sceptre/",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-ao-mau-khang-bang-essence-of-greed",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Áo máu + kháng bằng Essence of Greed",
+        "itemSlot": "body",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Áo giáp trắng hợp chỉ số của build",
+          "ilvl": "Cao nhất đang mặc được",
+          "notes": "Áo 5–6 link sẵn thì càng đáng làm."
+        },
+        "materials": [
+          "5–10 Essence of Greed (bậc đang có)",
+          "Orb of Transmutation / Alchemy cho bench"
+        ],
+        "targetMods": [
+          "maximum Life",
+          "Fire / Cold / Lightning Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Dùng **Essence of Greed** lên áo trắng: ra đồ Rare chắc chắn có Life.",
+            "fallback": "Essence bậc thấp chỉ dùng được trên đồ trắng. Ra xấu thì đổi áo trắng khác hoặc dùng bậc Screaming trở lên để roll lại đồ Rare."
+          },
+          {
+            "step": 2,
+            "action": "Dừng khi có Life + ít nhất 1 dòng kháng và còn trống 1 mod.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Lấp chỗ trống bằng kháng hoặc Life % ở **Crafting Bench**.",
+            "fallback": "Không còn chỗ trống mà tổng kháng vẫn đủ thì dùng luôn."
+          }
+        ],
+        "risk": "Thấp.",
+        "estimatedCost": "Rẻ, vài Essence bậc thấp",
+        "patchNote": "3.30: Weeping Essence không còn xuất hiện trên quái ở map vàng/đỏ, Wailing Essence không còn ở map đỏ. Muốn gom bậc thấp thì làm sớm.",
+        "sourceRef": "https://poedb.tw/us/Version_3.30.0",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-giay-fractured-essence-eldritch-implicit-rf",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Giày Fractured + Essence + Eldritch implicit (RF)",
+        "itemSlot": "boots",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "RF / Fire DoT",
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Giày Fractured % Life Regeneration Rate",
+          "ilvl": "Kiểm tra trên trade theo mod cần",
+          "notes": "Rẻ hơn thì lấy fracture Fire Resistance hoặc Life."
+        },
+        "materials": [
+          "20+ Screaming Essence of Sorrow / Envy / Greed (chọn 1 loại)",
+          "40+ Lesser Eldritch Ember",
+          "30+ Lesser Eldritch Ichor"
+        ],
+        "targetMods": [
+          "Movement Speed (20%+)",
+          "maximum Life",
+          "increased Life Regeneration Rate",
+          "+1% maximum Fire Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Mua đôi giày **Fractured** đúng mod.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Spam **Screaming Essence**: Sorrow cho Dexterity, Envy cho kháng Chaos, Greed cho Life. Dừng khi có Life hoặc kháng tốt và còn trống 1 mod.",
+            "fallback": "Hết 20 viên chưa ra: đổi sang Essence rẻ hơn trong 3 loại trên, dòng fracture không mất."
+          },
+          {
+            "step": 3,
+            "action": "Lấp chỗ trống ở **Crafting Bench** theo thứ tự ưu tiên: Movement Speed (kèm Onslaught nếu thiếu), Life, kháng.",
+            "fallback": ""
+          },
+          {
+            "step": 4,
+            "action": "Dùng **Lesser Eldritch Ember** tới khi ra +1% maximum Fire Resistance.",
+            "fallback": "Rất hên xui, có thể 1 lần hoặc hơn 100 lần. Đặt trần số viên trước khi bắt đầu."
+          },
+          {
+            "step": 5,
+            "action": "Dùng **Lesser Eldritch Ichor** tới khi ra Life Regeneration Rate.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Bước Eldritch implicit có thể ngốn nhiều viên hơn dự tính.",
+        "estimatedCost": "Tầm trung; Essence of Greed khoảng 1 chaos/viên theo guide",
+        "patchNote": null,
+        "sourceRef": "https://pohx.net/crafts/boots/",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-ao-energy-shield-bang-dense-fossil",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Áo Energy Shield bằng Dense Fossil",
+        "itemSlot": "body",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Energy Shield",
+          "Caster"
+        ],
+        "baseItem": {
+          "name": "Base ES cao (vd Vaal Regalia)",
+          "ilvl": "86 để có đủ bậc ES cao nhất",
+          "notes": "Mua base có sẵn quality hoặc % ES cao trong khoảng base."
+        },
+        "materials": [
+          "10–20 Dense Fossil",
+          "Resonator 1 lỗ (Primitive Chaotic Resonator)",
+          "Lesser Eldritch Ember / Ichor"
+        ],
+        "targetMods": [
+          "maximum Energy Shield",
+          "increased Energy Shield",
+          "Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Gắn **Dense Fossil** vào **Resonator** 1 lỗ.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Dùng lên áo, lặp lại tới khi có 2 dòng ES tốt và còn trống ít nhất 1 mod.",
+            "fallback": "Quá 20 lần chưa ra: bán áo có 1 dòng ES + kháng, mua base khác."
+          },
+          {
+            "step": 3,
+            "action": "Thêm % Energy Shield hoặc kháng ở **Crafting Bench**.",
+            "fallback": "Hết chỗ trống: dùng **Orb of Annulment** nếu có từ 3 mod rác trở lên, nếu không thì roll lại."
+          },
+          {
+            "step": 4,
+            "action": "Thêm implicit bằng **Lesser Eldritch Ember** và **Ichor**.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Mỗi lần dùng Fossil sẽ roll lại toàn bộ mod.",
+        "estimatedCost": "Theo giá Dense Fossil trong tab Item Trend",
+        "patchNote": null,
+        "sourceRef": "https://www.exiledbench.com/blog/choosing-crafting-bases-item-level",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-nhan-mau-3-khang-chinh-khang-bang-harvest",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Nhẫn máu + 3 kháng, chỉnh kháng bằng Harvest",
+        "itemSlot": "jewelry",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Two-Stone Ring",
+          "ilvl": "80+",
+          "notes": "Implicit cho sẵn 2 loại kháng. Chọn loại đang thiếu."
+        },
+        "materials": [
+          "10–20 Shrieking / Deafening Essence of Greed",
+          "300 Crystallised Lifeforce cho mỗi lần đổi kháng"
+        ],
+        "targetMods": [
+          "maximum Life",
+          "Fire / Cold / Lightning Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Spam **Essence of Greed** (Shrieking trở lên) tới khi có Life + 2 dòng kháng cao.",
+            "fallback": "Chỉ ra 1 dòng kháng nhưng còn trống suffix: qua bước 3 luôn."
+          },
+          {
+            "step": 2,
+            "action": "Kháng sai loại: dùng Harvest đổi loại kháng (vd Cold → Fire), giữ nguyên bậc.",
+            "fallback": "Đổi ra trùng với dòng đang có thì không áp dụng được, chọn cặp khác."
+          },
+          {
+            "step": 3,
+            "action": "Lấp chỗ trống bằng kháng ở **Crafting Bench**.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Thấp, luôn dùng tạm được.",
+        "estimatedCost": "Tầm trung",
+        "patchNote": "3.30: Harvest đổi loại kháng còn 300 Lifeforce chia cho 2 loại (trước là 500 của 1 loại).",
+        "sourceRef": "https://poedb.tw/us/Version_3.30.0",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-mu-mau-khang-voi-eldritch-implicit",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Mũ máu + kháng với Eldritch implicit",
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Mũ đúng loại phòng thủ của build",
+          "ilvl": "84+",
+          "notes": "Đồ có Influence không dùng được Eldritch."
+        },
+        "materials": [
+          "10–20 Essence of Greed hoặc Essence kháng rẻ nhất",
+          "Eldritch Ember và Ichor",
+          "1–2 Eldritch Chaos Orb"
+        ],
+        "targetMods": [
+          "maximum Life",
+          "Resistance",
+          "maximum Energy Shield / Armour / Evasion"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Spam **Essence** tới khi có ít nhất 3 mod dùng được ở cùng một phía (prefix hoặc suffix).",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Thêm implicit bằng **Eldritch Ember** và **Ichor**. Implicit bậc cao hơn sẽ chiếm ưu thế.",
+            "fallback": "Hai implicit cùng bậc thì không bên nào chiếm ưu thế: nâng một bên lên bậc cao hơn."
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Eldritch Chaos Orb** để roll lại phía còn xấu: Searing Exarch chiếm ưu thế thì roll prefix, Eater of Worlds chiếm ưu thế thì roll suffix.",
+            "fallback": "Vẫn xấu: roll thêm, phía đẹp không bị đụng tới."
+          },
+          {
+            "step": 4,
+            "action": "Lấp chỗ trống ở **Crafting Bench**.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Nhầm bên chiếm ưu thế sẽ phá đúng phía đang đẹp. Đọc kỹ implicit trước khi bấm.",
+        "estimatedCost": "Tầm trung, chủ yếu là Eldritch Chaos Orb",
+        "patchNote": null,
+        "sourceRef": "https://pobarchives.com/build/YwfRFqtq",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-giay-es-evasion-t1-life-fractured-3-khang-cao",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Giày ES/Evasion T1 Life Fractured, 3 kháng cao",
+        "itemSlot": "boots",
+        "stage": "endgame",
+        "difficulty": "hard",
+        "builds": [
+          "Energy Shield",
+          "Bow",
+          "Caster"
+        ],
+        "baseItem": {
+          "name": "Phantom Boots fractured T1 Life",
+          "ilvl": "84+ (86 nếu muốn 35% Movement Speed)",
+          "notes": "Mua base đã fracture và 20% quality rẻ hơn tự fracture."
+        },
+        "materials": [
+          "200–450 Deafening Essence of Anger / Hatred / Wrath (loại rẻ nhất)",
+          "Eldritch Orb of Annulment",
+          "Veiled Chaos Orb",
+          "Vật phẩm khoá suffix (bench hoặc Beastcraft)",
+          "Lesser Eldritch Ember / Ichor"
+        ],
+        "targetMods": [
+          "maximum Life (T1, fractured)",
+          "Movement Speed",
+          "Fire / Cold / Lightning Resistance (T2+)",
+          "increased Evasion and Energy Shield"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Spam **Deafening Essence** của loại kháng rẻ nhất tới khi 2 suffix còn lại là 2 kháng kia từ T2 trở lên.",
+            "fallback": "Trung bình khoảng 441 lần. Chấp nhận T3 thì còn khoảng 196 lần."
+          },
+          {
+            "step": 2,
+            "action": "Prefix đầy: dùng **Lesser Eldritch Ember** cho Searing Exarch chiếm ưu thế rồi **Eldritch Orb of Annulment** để xoá 1 prefix.",
+            "fallback": "Đã có implicit từ trước: dùng Lesser Ichor rồi Greater Ember để Exarch chiếm ưu thế."
+          },
+          {
+            "step": 3,
+            "action": "Khoá suffix bằng \"**Suffixes Cannot Be Changed**\" (bench hoặc Beastcraft, so giá trước).",
+            "fallback": ""
+          },
+          {
+            "step": 4,
+            "action": "Dùng **Veiled Chaos Orb**, sau đó **Eldritch Orb of Annulment** để bỏ prefix thừa.",
+            "fallback": "Annul trúng mod veiled (khoảng 1/2): quay lại bước 3."
+          },
+          {
+            "step": 5,
+            "action": "Craft Mana ở bench để chặn nhóm mod, unveil và chọn mod có **Movement Speed**.",
+            "fallback": "Không ra mod cần: làm lại từ bước 4."
+          },
+          {
+            "step": 6,
+            "action": "Thay Mana bằng % Evasion/ES ở bench, rồi roll implicit bằng Ember và Ichor bậc Lesser.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Rất tốn Essence; mỗi lần hỏng phải khoá suffix lại.",
+        "estimatedCost": "Cao, nhiều Divine Orb",
+        "patchNote": "3.30: khoá prefix/suffix ở bench cho giáp tăng lên 4 Divine + 4 Blessed Orb. Beastcraft không còn cần thú vàng. Quy trình gốc viết cho 3.29, tác giả lưu ý 3.30 đổi vài bước.",
+        "sourceRef": "https://note.com/mimei_poe/n/ne0b84fef0caf?hl=en",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-gang-attack-speed-essence-of-zeal-eldritch-chaos",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Găng Attack Speed: Essence of Zeal + Eldritch Chaos",
+        "itemSlot": "gloves",
+        "stage": "endgame",
+        "difficulty": "hard",
+        "builds": [
+          "Attack",
+          "Bow",
+          "Melee"
+        ],
+        "baseItem": {
+          "name": "Găng đúng loại phòng thủ, fractured 1 mod T1 nếu có",
+          "ilvl": "85+",
+          "notes": "Fracture suffix (vd kháng T1) giúp dễ hoàn thiện nhất."
+        },
+        "materials": [
+          "30+ Deafening Essence of Zeal",
+          "Eldritch Ember và Ichor bậc Greater",
+          "5–10 Eldritch Chaos Orb",
+          "Eldritch Exalted Orb"
+        ],
+        "targetMods": [
+          "Attack Speed",
+          "maximum Life",
+          "Resistance",
+          "Added Damage to Attacks"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Spam **Deafening Essence of Zeal** (chắc chắn có Attack Speed) tới khi đủ 3 suffix đẹp.",
+            "fallback": "Có Attack Speed + 1 suffix đẹp, còn trống 1: lấp bằng kháng ở bench."
+          },
+          {
+            "step": 2,
+            "action": "Dùng **Eldritch Ember** bậc cao hơn Ichor để Searing Exarch chiếm ưu thế (chỉ đụng tới prefix).",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Eldritch Chaos Orb** tới khi ra Life + 1 prefix sát thương hoặc phòng thủ.",
+            "fallback": "Prefix chỉ có 1 mod tốt và còn trống: dùng **Eldritch Exalted Orb** thay vì roll lại."
+          },
+          {
+            "step": 4,
+            "action": "Craft prefix cuối ở **Crafting Bench**, rồi mới roll implicit Exarch/Eater theo ý.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Đổi implicit giữa chừng làm đổi bên chiếm ưu thế. Để implicit làm sau cùng.",
+        "estimatedCost": "Cao",
+        "patchNote": null,
+        "sourceRef": "https://pobarchives.com/build/YwfRFqtq",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-void-sceptre-rf-bang-recombinator",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Void Sceptre RF bằng Recombinator",
+        "itemSlot": "weapon",
+        "stage": "endgame",
+        "difficulty": "hard",
+        "builds": [
+          "RF / Fire DoT"
+        ],
+        "baseItem": {
+          "name": "Nhiều Void Sceptre",
+          "ilvl": "84",
+          "notes": "Cần 2 nhóm: một cây có +1 Fire còn trống suffix, một cây có DoT Multiplier còn trống prefix."
+        },
+        "materials": [
+          "Nhiều Orb of Alteration + Orb of Augmentation",
+          "Gem Fire tổng 40%+ quality (cho vendor recipe)",
+          "Chi phí Recombinator"
+        ],
+        "targetMods": [
+          "+1 to Level of all Fire Spell Skill Gems",
+          "Fire Damage over Time Multiplier",
+          "increased Fire Damage"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Roll nhiều cây bằng **Orb of Alteration** và **Orb of Augmentation**, giữ cây có **Damage over Time Multiplier**.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Làm cây có **+1 Fire Spell** (roll ra, hoặc vendor recipe sceptre trắng + gem Fire 40% quality).",
+            "fallback": "Dính mod xấu: tạo điểm lưu bằng Beastcraft rồi annul."
+          },
+          {
+            "step": 3,
+            "action": "**Recombinate** 2 cây với nhau.",
+            "fallback": "Tỉ lệ thành công khoảng 22%, nên chuẩn bị sẵn 4–5 cặp."
+          },
+          {
+            "step": 4,
+            "action": "Craft ở bench: tối đa 3 mod craft, ưu tiên DoT Multiplier, rồi Fire Damage và Ignite.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Recombine hỏng sẽ mất cả 2 cây.",
+        "estimatedCost": "Cao, tuỳ số cặp phải làm",
+        "patchNote": "3.30: tỉ lệ ra đúng mod giảm từ khoảng 33% xuống khoảng 22%. Item level của kết quả lấy theo base được chọn, không còn lấy trung bình.",
+        "sourceRef": "https://pohx.net/crafts/recomb-sceptre/",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-utility-flask-tu-kich-hoat",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Utility Flask tự kích hoạt",
+        "itemSlot": "other",
+        "stage": "mid",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Granite / Jade / Quicksilver Flask",
+          "ilvl": "70+",
+          "notes": "Làm từng bình một, bắt đầu từ bình dùng nhiều nhất."
+        },
+        "materials": [
+          "4–8 Glassblower's Bauble",
+          "20–50 Orb of Alteration",
+          "Orb of Augmentation",
+          "1–5 Instilling Orb mỗi bình"
+        ],
+        "targetMods": [
+          "Increased effect / duration",
+          "Used when Charges reach full"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Đưa bình lên 20% quality bằng **Glassblower's Bauble** khi còn trắng.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Dùng **Orb of Transmutation**, rồi **Orb of Alteration** và **Orb of Augmentation** tới khi có prefix + suffix cần.",
+            "fallback": "Chỉ có 1 mod đẹp: dùng Augmentation trước khi Alteration lại."
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Instilling Orb** tới khi ra điều kiện \"Used when Charges reach full\".",
+            "fallback": "Ra điều kiện khác thì dùng tiếp, mod của bình không bị ảnh hưởng."
+          }
+        ],
+        "risk": "Không đáng kể.",
+        "estimatedCost": "Rẻ",
+        "patchNote": "3.30: Beastcraft thêm mod cho Flask giờ dùng được bất kỳ thú đỏ nào.",
+        "sourceRef": "https://poedb.tw/us/Version_3.30.0",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://pobarchives.com/build/hCabR9KF",
+      "https://pohx.net/crafts/recomb-sceptre/",
+      "https://poedb.tw/us/Version_3.30.0",
+      "https://pohx.net/crafts/boots/",
+      "https://www.exiledbench.com/blog/choosing-crafting-bases-item-level",
+      "https://pobarchives.com/build/YwfRFqtq",
+      "https://note.com/mimei_poe/n/ne0b84fef0caf?hl=en"
+    ],
+    "updatedAt": "2026-12-24T00:00:00.000Z"
   }
 }

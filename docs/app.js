@@ -17,7 +17,7 @@
   const CUR = Object.fromEntries(Object.entries(GAMES).map(([k, v]) => [k, v.currency]));
   const UNIT_VI = { chaos: 'Chaos', divine: 'Divine', exalted: 'Exalted' };
   const gameId = (x) => { const k = String(x || '').toLowerCase(); return GAMES[k] ? k : Object.keys(GAMES).find((id) => GAMES[id].alias === k) || null; };
-  const PAGES = ['season', 'builds', 'farm', 'items', 'pets', 'handbook'];
+  const PAGES = ['season', 'builds', 'farm', 'items', 'pets', 'handbook', 'craft'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeSrc = (u) => (/^(https?:\/\/|data\/img\/)/.test(u || '') ? esc(u) : '');
   // Search links always use English keywords (guides and videos for these games are in English); see en.js.
@@ -512,10 +512,22 @@
       ${sources([...(pd.sources || [])])}`;
   }
 
+  // ---------- Craft (rendered by craft.js) ----------
+  async function craftContext(r) {
+    const [d, s, bd, it] = await Promise.all([data(r.game, 'craft'), data(r.game, 'season'), data(r.game, 'builds'), GAMES[r.game].market ? data(r.game, 'items') : {}]);
+    const arc = archive(bd);
+    const cur = arc.seasons.find((x) => x.key === arc.current) || arc.seasons[0] || {};
+    const u = it.units || GAMES[r.game].units;
+    const prices = (it.rows || []).filter((x) => /currency|essence|omen|fossil|abyss|ritual/i.test(x.category || '')).sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 30)
+      .map((x) => `- ${x.name}: ${u.filter((k) => x.prices?.[k] != null).map((k) => `${(+x.prices[k]).toFixed(2)} ${k}`).join(' = ')}`).join('\n');
+    return { game: r.game, name: GAME[r.game], short: GAMES[r.game].short, d, season: [s.patch, s.name].filter(Boolean).join(' ') || d.season || '', changes: s.changes, builds: cur.builds || [], prices, meta, when, getJSON,
+      actions: repoInfo()?.actions || '', rerender: render, reload: reloadGame };
+  }
+
   // ---------- Status ----------
   function status() {
     const info = repoInfo();
-    const LABEL = { cleanup: 'Dọn dữ liệu', season: 'Mùa giải', builds: 'Build Starter', farm: 'Farm', items: 'Item Trend', guides: 'Hướng dẫn build' };
+    const LABEL = { cleanup: 'Dọn dữ liệu', season: 'Mùa giải', builds: 'Build Starter', farm: 'Farm', items: 'Item Trend', craft: 'Craft', pacts: 'Pactspirit', guides: 'Hướng dẫn build' };
     const rows = Object.entries(meta?.status || {}).sort();
     return `<div class="phead"><div class="grow"><div class="eyebrow">GitHub Actions</div><h1>Trạng thái cập nhật</h1>
       <div class="meta">${meta?.updatedAt ? `<span>Lần chạy gần nhất: ${when(meta.updatedAt)}</span>` : '<span>Chưa chạy lần nào</span>'}${meta ? `<span>· AI: ${esc(meta.ai)}</span>` : ''}</div></div>
@@ -527,7 +539,7 @@
       <h2 class="sec">Lịch tự động</h2>
       <ul>
         <li>Giá item PoE 1 và PoE 2 (poe.ninja): mỗi 3 giờ.</li>
-        <li>Mùa giải, Build, Farm, item TLI và hướng dẫn top build của cả 3 game: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
+        <li>Mùa giải, Build, Farm, Craft, item TLI và hướng dẫn top build của cả 3 game: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
         <li>Livestream Twitch: mỗi 30 phút.</li>
         <li>Muốn cập nhật ngay: ${info ? `mở <a href="${safeUrl(info.actions)}" target="_blank" rel="noopener">workflow Update data</a>` : 'mở tab Actions của repo, chọn workflow Update data'}, bấm <b>Run workflow</b>, chọn <b>game</b> (<code>poe</code>, <code>poe2</code>, <code>tli</code> hoặc <code>all</code>). Chỉ game được chọn bị làm mới. Trang có dữ liệu mới sau khoảng 3–15 phút.</li>
       </ul>`;
@@ -547,6 +559,14 @@
         if (!hb || !window.Handbook) { view.innerHTML = '<div class="empty">Chưa tải được cẩm nang.</div>'; return; }
         view.innerHTML = window.Handbook.render(r.game, hb);
         window.Handbook.mount(r.id);
+        return;
+      }
+      if (r.page === 'craft') {
+        const ctx = await craftContext(r);
+        const now = route();
+        if (now.page !== 'craft' || now.game !== r.game) return; // switched away while loading
+        view.innerHTML = window.Craft.render(ctx);
+        window.Craft.mount();
         return;
       }
       const d = await data(r.game, r.page);

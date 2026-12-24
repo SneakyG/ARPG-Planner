@@ -483,5 +483,634 @@
     "rows": [],
     "note": "Chưa có dữ liệu giá. Giá PoE 2 được lấy tự động từ poe.ninja (league Conquerors of Wraeclast) sau lần chạy workflow kế tiếp."
   },
-  "guides": {}
+  "guides": {},
+  "craft": {
+    "gameId": "poe2",
+    "season": "1.0 Conquerors of Wraeclast",
+    "recipes": [
+      {
+        "id": "poe2-va-vu-khi-khi-ket-boss-campaign",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vá vũ khí khi kẹt boss campaign",
+        "itemSlot": "weapon",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Vũ khí trắng đúng loại, cấp cao nhất cầm được",
+          "ilvl": "Cao nhất đang có",
+          "notes": "Ghé shop NPC mỗi lần lên level vì hàng đổi theo level."
+        },
+        "materials": [
+          "3–5 Orb of Transmutation",
+          "3–5 Orb of Augmentation",
+          "1 Regal Orb"
+        ],
+        "targetMods": [
+          "Physical / Elemental / Spell Damage",
+          "Attack Speed / Cast Speed"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Dùng **Orb of Transmutation** lên vũ khí trắng, tìm một dòng sát thương.",
+            "fallback": "Ra dòng phụ vô dụng: đổi sang cây trắng khác, Transmutation rất rẻ."
+          },
+          {
+            "step": 2,
+            "action": "**Orb of Augmentation** để có dòng thứ hai.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Cả 2 dòng đều dùng được thì mới **Regal Orb** lên Rare.",
+            "fallback": "Chỉ có 1 dòng tốt: giữ bản Magic và dùng tạm."
+          },
+          {
+            "step": 4,
+            "action": "Bấm **G** xem DPS skill, chỉ thay khi DPS thật sự tăng.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Đừng đốt Exalted, Chaos hay Divine ở giai đoạn này.",
+        "estimatedCost": "Rất rẻ",
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-giap-mau-bang-lesser-essence-of-the-body",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Giáp máu bằng Lesser Essence of the Body",
+        "itemSlot": "body",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Áo hoặc đai có sẵn 1 mod tốt",
+          "ilvl": "Theo level hiện tại",
+          "notes": "Essence bậc Lesser/thường/Greater chỉ dùng được trên đồ Magic."
+        },
+        "materials": [
+          "1 Lesser Essence of the Body",
+          "1–3 Orb of Transmutation",
+          "1–3 Orb of Augmentation"
+        ],
+        "targetMods": [
+          "maximum Life",
+          "Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Orb of Transmutation** lên đồ trắng, tìm dòng kháng hoặc phòng thủ.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Thêm **Orb of Augmentation** nếu còn trống.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Lesser Essence of the Body**: lên Rare và chắc chắn có 30–39 Life (trang sức 20–29).",
+            "fallback": "Món đã có Life sẵn: dùng Essence kháng thay cho Essence Life."
+          },
+          {
+            "step": 4,
+            "action": "Dừng ở đây, giữ **Exalted Orb** cho đồ đi map.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Thấp.",
+        "estimatedCost": "Rẻ",
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-giay-movement-speed-khang-de-vao-map",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Giày Movement Speed + kháng để vào map",
+        "itemSlot": "boots",
+        "stage": "early",
+        "difficulty": "easy",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Giày đúng loại phòng thủ",
+          "ilvl": "65+ nếu dùng để vào map",
+          "notes": "Mua sẵn đôi Magic có Movement Speed thường rẻ hơn tự roll."
+        },
+        "materials": [
+          "Orb of Transmutation + Orb of Augmentation",
+          "1 Essence kháng (vd Essence of Electricity cho Lightning)",
+          "1–2 Exalted Orb"
+        ],
+        "targetMods": [
+          "Movement Speed",
+          "Fire / Cold / Lightning Resistance",
+          "maximum Life"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Tìm **Movement Speed** bằng **Orb of Transmutation** và **Orb of Augmentation**.",
+            "fallback": "Sau 5–10 đôi chưa có: mua đôi Magic có Movement Speed trên trade."
+          },
+          {
+            "step": 2,
+            "action": "Dùng **Essence** đúng loại kháng đang thiếu để lên Rare.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Dùng **Exalted Orb** để thêm Life hoặc kháng.",
+            "fallback": "Ra dòng rác: dừng ở 1–2 viên, để dành currency cho vũ khí."
+          }
+        ],
+        "risk": "Thấp.",
+        "estimatedCost": "Khoảng 1–2 Exalted Orb + Essence",
+        "patchNote": null,
+        "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-vu-khi-vat-ly-cung-voi-greater-essence-of-haste",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vũ khí vật lý / cung với Greater Essence of Haste",
+        "itemSlot": "weapon",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Attack",
+          "Melee",
+          "Bow"
+        ],
+        "baseItem": {
+          "name": "Vũ khí base vật lý cao, trắng",
+          "ilvl": "75+ (82+ nếu dùng lâu dài)",
+          "notes": "Nâng quality trước khi bắt đầu."
+        },
+        "materials": [
+          "3–5 Greater Orb of Transmutation",
+          "3–5 Greater Orb of Augmentation",
+          "1 Greater Essence of Haste",
+          "2 Exalted Orb (hoặc Greater)",
+          "1 Preserved Jawbone"
+        ],
+        "targetMods": [
+          "Physical Damage",
+          "increased Physical Damage",
+          "Attack Speed",
+          "Critical Hit Chance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Greater Orb of Transmutation** + **Greater Orb of Augmentation**, cần ít nhất 1 prefix Physical Damage tốt.",
+            "fallback": "Không có prefix sát thương: đổi base, đừng dùng Essence."
+          },
+          {
+            "step": 2,
+            "action": "**Greater Essence of Haste**: chắc chắn có Attack Speed (vũ khí cận chiến 23–25%, cung/nỏ 14–16%).",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "**Exalted Orb** 2 lần để tìm thêm prefix Physical.",
+            "fallback": "Ra suffix rác: còn trống prefix thì qua bước 4."
+          },
+          {
+            "step": 4,
+            "action": "**Preserved Jawbone** thêm một mod Desecrated, rồi reveal và chọn mod sát thương.",
+            "fallback": "Ba lựa chọn đều xấu: chọn mod phụ có ích nhất rồi bán."
+          }
+        ],
+        "risk": "Exalted ra 2 suffix rác thì cây chỉ còn để bán.",
+        "estimatedCost": "Vài Exalted Orb + Essence",
+        "patchNote": null,
+        "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-ao-energy-shield-tu-base-trang",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Áo Energy Shield từ base trắng",
+        "itemSlot": "body",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Energy Shield",
+          "Caster",
+          "Minion"
+        ],
+        "baseItem": {
+          "name": "Vile Robe (ES) hoặc Sleek Jacket (ES/Evasion)",
+          "ilvl": "71 cho rẻ, 79 nếu giá không chênh nhiều",
+          "notes": "Base Magic có sẵn mod đẹp cũng được nếu giá không quá 3 lần base trắng."
+        },
+        "materials": [
+          "Greater Orb of Transmutation + Greater Orb of Augmentation",
+          "1 Greater Regal Orb hoặc Greater Essence of Enhancement",
+          "1 Greater Exalted Orb",
+          "Omen of Greater Exaltation + Omen of Dextral Exaltation",
+          "1 Preserved Rib"
+        ],
+        "targetMods": [
+          "increased Energy Shield",
+          "maximum Energy Shield (ES)",
+          "Spirit",
+          "Resistance (T2–T3)"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Greater Transmutation** + **Greater Augmentation**: cần Spirit, %ES hoặc ES T2, kèm 1 kháng T2–T3.",
+            "fallback": "Không ra: đổi base trắng khác."
+          },
+          {
+            "step": 2,
+            "action": "**Greater Regal Orb** tìm thêm dòng ES. Muốn chắc thì dùng **Greater Essence of Enhancement** (%ES T3).",
+            "fallback": "Regal ra rác: bán lại dạng dở, làm áo mới."
+          },
+          {
+            "step": 3,
+            "action": "Bật **Omen of Greater Exaltation** + **Omen of Dextral Exaltation**, rồi dùng **Greater Exalted Orb** để thêm 2 suffix.",
+            "fallback": "Chỉ ra 1 kháng: vẫn làm tiếp nếu 2 prefix ES đẹp."
+          },
+          {
+            "step": 4,
+            "action": "**Preserved Rib** thêm mod Desecrated, rồi reveal ở giếng Abyss.",
+            "fallback": "Hỏng prefix cuối: bán dạng 2 ES + 2 kháng."
+          }
+        ],
+        "risk": "Quên bật Omen trước khi dùng Exalted sẽ mất kiểm soát prefix/suffix.",
+        "estimatedCost": "Base tối đa khoảng 20 Exalted + Omen",
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-nhan-day-chuyen-mau-khang-voi-omen",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Nhẫn / dây chuyền máu + kháng với Omen",
+        "itemSlot": "jewelry",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Nhẫn có implicit kháng đang thiếu",
+          "ilvl": "75+",
+          "notes": "Dùng Catalyst trước bước cuối nếu muốn đẩy chỉ số."
+        },
+        "materials": [
+          "Orb of Transmutation + Orb of Augmentation",
+          "1 Essence of the Body",
+          "1 Greater Exalted Orb",
+          "Omen of Greater Exaltation + Omen of Dextral Exaltation",
+          "1 Preserved Collarbone"
+        ],
+        "targetMods": [
+          "maximum Life",
+          "Fire / Cold / Lightning Resistance",
+          "Chaos Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Transmutation** + **Augmentation**: giữ nhẫn có 1 kháng tốt.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "**Essence of the Body** lên Rare, chắc chắn 80–99 Life trên nhẫn và dây chuyền.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Bật **Omen of Greater Exaltation** + **Omen of Dextral Exaltation**, dùng **Exalted Orb** để thêm 2 suffix kháng.",
+            "fallback": "Trùng loại hoặc bậc thấp: dừng, dùng tạm cho đủ 75% kháng."
+          },
+          {
+            "step": 4,
+            "action": "**Preserved Collarbone** cho mod Desecrated cuối.",
+            "fallback": "Không cần thiết nếu kháng đã đủ."
+          }
+        ],
+        "risk": "Trung bình.",
+        "estimatedCost": "Vài Exalted Orb + 2 Omen",
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-mu-level-minion-skills",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Mũ + Level Minion Skills",
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Minion"
+        ],
+        "baseItem": {
+          "name": "Mũ ES hoặc ES lai",
+          "ilvl": "75+",
+          "notes": "+ Level of Minion Skills là suffix trên mũ. Kiểm tra bậc theo iLvl ở poe2db."
+        },
+        "materials": [
+          "Greater Orb of Transmutation + Augmentation",
+          "1 Regal Orb",
+          "Omen of Sinistral Coronation",
+          "1–2 Exalted Orb"
+        ],
+        "targetMods": [
+          "+# to Level of all Minion Skills",
+          "maximum Energy Shield",
+          "Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Transmutation** + **Augmentation** tới khi ra **+ Level Minion Skills**.",
+            "fallback": "Quá 10 base chưa ra: mua mũ Magic có sẵn dòng này."
+          },
+          {
+            "step": 2,
+            "action": "Bật **Omen of Sinistral Coronation** rồi **Regal Orb** để chắc chắn thêm một prefix (ES/Life).",
+            "fallback": "Omen đắt: dùng Regal thường, chấp nhận hên xui."
+          },
+          {
+            "step": 3,
+            "action": "**Exalted Orb** 1–2 lần tìm kháng hoặc ES.",
+            "fallback": "Ra rác thì dừng, mod Minion mới là phần quan trọng nhất."
+          }
+        ],
+        "risk": "Trung bình.",
+        "estimatedCost": "Vài Exalted Orb, tuỳ giá Omen",
+        "patchNote": null,
+        "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-gang-tay-sat-thuong-cho-build-danh",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Găng tay sát thương cho build đánh",
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "difficulty": "medium",
+        "builds": [
+          "Attack",
+          "Bow",
+          "Melee"
+        ],
+        "baseItem": {
+          "name": "Găng đúng loại phòng thủ",
+          "ilvl": "75+",
+          "notes": "Gắn rune phù hợp nếu muốn mở nhóm mod Marksman/Soul/Destruction."
+        },
+        "materials": [
+          "Greater Orb of Transmutation + Augmentation",
+          "1 Regal Orb",
+          "1 Greater Exalted Orb",
+          "Omen of Greater Exaltation + Omen of Dextral Exaltation"
+        ],
+        "targetMods": [
+          "Added Damage to Attacks",
+          "Attack Speed",
+          "Critical Damage Bonus",
+          "Resistance"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "**Transmutation** + **Augmentation**: cần prefix Added Damage cao.",
+            "fallback": "Chưa có: đổi base, đừng Regal."
+          },
+          {
+            "step": 2,
+            "action": "**Regal Orb** lên Rare.",
+            "fallback": ""
+          },
+          {
+            "step": 3,
+            "action": "Bật 2 Omen rồi dùng **Exalted Orb** để thêm 2 suffix (Attack Speed, Critical Damage hoặc kháng).",
+            "fallback": "Suffix sát thương không ra: kháng cao vẫn bán hoặc dùng được."
+          },
+          {
+            "step": 4,
+            "action": "Còn trống prefix: thêm **Preserved Rib** để lấy mod Desecrated.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Trung bình.",
+        "estimatedCost": "Vài Exalted Orb + 2 Omen",
+        "patchNote": null,
+        "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-staff-wand-level-spell-skills-bang-perfect-essence-of-sorcery",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Staff / wand + Level Spell Skills bằng Perfect Essence of Sorcery",
+        "itemSlot": "weapon",
+        "stage": "endgame",
+        "difficulty": "hard",
+        "builds": [
+          "Caster",
+          "DoT"
+        ],
+        "baseItem": {
+          "name": "Staff/wand Rare có 2 prefix sát thương tốt + 1 prefix rác",
+          "ilvl": "82+",
+          "notes": "Suffix nên có sẵn Cast Speed hoặc Crit."
+        },
+        "materials": [
+          "1 Perfect Essence of Sorcery",
+          "1 Omen of Sinistral Crystallisation",
+          "1 Preserved Jawbone",
+          "Omen of the Liege (tuỳ chọn)"
+        ],
+        "targetMods": [
+          "+3 spell skill (+# to Level of all Spell Skills)",
+          "increased Spell Damage",
+          "Damage as Extra Damage",
+          "Cast Speed"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Mở tooltip món đồ, xác định dòng **+ Level Spell Skills** nằm ở prefix hay suffix trong bản đang chơi.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Dòng này là prefix: bật **Omen of Sinistral Crystallisation** rồi đập **Perfect Essence of Sorcery**, chỉ prefix bị xoá, khoảng 1/3 trúng dòng rác.",
+            "fallback": "Mất prefix sát thương: bán lại dạng có + Level, hoặc thử lấy lại bằng bước 3."
+          },
+          {
+            "step": 3,
+            "action": "Còn trống mod: dùng **Preserved Jawbone**, kèm **Omen of the Liege** nếu muốn mod nhóm Amanamu.",
+            "fallback": "Ba lựa chọn đều xấu: bật **Omen of Abyssal Echoes** từ trước để có thêm 1 lượt reroll."
+          },
+          {
+            "step": 4,
+            "action": "Chỉ **Divine Orb** khi cả 6 mod đã đẹp.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Có khoảng 2/3 khả năng mất một prefix tốt.",
+        "estimatedCost": "Cao: Perfect Essence + Omen",
+        "patchNote": "1.0: mod + Level của skill phép được chuyển từ suffix sang prefix. Công thức cũ \"Perfect Essence chắc chắn xoá suffix\" không còn đúng.",
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-vu-khi-6-mod-fracture-omen-of-whittling",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vũ khí 6 mod: Fracture + Omen of Whittling",
+        "itemSlot": "weapon",
+        "stage": "endgame",
+        "difficulty": "hard",
+        "builds": [
+          "Attack",
+          "Bow",
+          "Melee",
+          "Caster"
+        ],
+        "baseItem": {
+          "name": "Vũ khí Rare có ít nhất 4 mod, 1 mod T1",
+          "ilvl": "82+",
+          "notes": "Làm nhiều cây cùng lúc vì bước fracture ngẫu nhiên."
+        },
+        "materials": [
+          "1 Fracturing Orb mỗi cây",
+          "Nhiều Greater / Perfect Chaos Orb",
+          "Omen of Whittling",
+          "1 Preserved Jawbone"
+        ],
+        "targetMods": [
+          "Physical Damage",
+          "increased Physical Damage",
+          "Critical Hit Chance",
+          "Attack Speed"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Dùng **Fracturing Orb** khi món có đúng 4 mod, trong đó 1 mod T1.",
+            "fallback": "Khoá trúng mod thường (3/4): bán cây đó hoặc giữ làm đồ tạm."
+          },
+          {
+            "step": 2,
+            "action": "Spam **Chaos Orb** tìm mod quan trọng thứ hai.",
+            "fallback": "Đặt trần số Chaos trước khi bắt đầu."
+          },
+          {
+            "step": 3,
+            "action": "Bật **Omen of Whittling** rồi **Chaos Orb**: chỉ thay mod có level thấp nhất.",
+            "fallback": "Mod đẹp lại là mod level thấp nhất: dừng dùng Whittling."
+          },
+          {
+            "step": 4,
+            "action": "**Exalted Orb** lấp chỗ trống, chừa 1 chỗ cho **Preserved Jawbone**.",
+            "fallback": ""
+          }
+        ],
+        "risk": "Fracture chỉ trúng mod mong muốn khoảng 1/4.",
+        "estimatedCost": "Rất cao",
+        "patchNote": "1.0: Fracturing Orb cần ít nhất 4 mod có thể fracture. Mod Desecrated không tính và không fracture được, nên để Desecration làm sau cùng.",
+        "sourceRef": "https://mobalytics.gg/poe-2/profile/perra/guides/poe2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-reforging-bang-forgemark-co-che-league",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Reforging bằng Forgemark (cơ chế league)",
+        "itemSlot": "other",
+        "stage": "endgame",
+        "difficulty": "medium",
+        "builds": [
+          "Mọi build"
+        ],
+        "baseItem": {
+          "name": "Đồ Rare gần hoàn thiện, còn 1–2 mod rác",
+          "ilvl": "Càng cao càng tốt",
+          "notes": "Đồ đã có mod Fractured thì không đánh Forgemark được nữa."
+        },
+        "materials": [
+          "Crimson Iron (vũ khí, quiver)",
+          "Scarlet Hide (giáp, đai)",
+          "Vermilion Gold (nhẫn, dây chuyền)",
+          "Bản Greater/Perfect nếu có"
+        ],
+        "targetMods": [
+          "Thay mod rác bằng mod Fractured mới"
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "action": "Chọn đúng nguyên liệu theo loại đồ và đánh **Forgemark** lên từng mod rác. Có thể đánh nhiều mod.",
+            "fallback": ""
+          },
+          {
+            "step": 2,
+            "action": "Dùng bản **Greater** (mod level 35+) hoặc **Perfect** (mod level 50+) để loại bậc thấp.",
+            "fallback": "Không có bản cao: chỉ làm trên đồ không quá quý."
+          },
+          {
+            "step": 3,
+            "action": "Mang tới **Reforging Bench** của Varric và reforge: mỗi Forgemark thành một mod Fractured ngẫu nhiên.",
+            "fallback": ""
+          },
+          {
+            "step": 4,
+            "action": "Mod còn lại vẫn craft tiếp được bằng **Chaos** hoặc **Annulment**.",
+            "fallback": "Mod Fractured mới ra xấu: không xoá được nữa, bán món đó."
+          }
+        ],
+        "risk": "Mod Fractured không xoá hay sửa được.",
+        "estimatedCost": "Tuỳ giá Forgemark trong tab Item Trend",
+        "patchNote": "Chỉ có trong league Conquerors of Wraeclast (1.0). Hết league có thể không còn.",
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-24T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crafting-guide",
+      "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "https://mobalytics.gg/poe-2/profile/perra/guides/poe2-crafting-guide"
+    ],
+    "updatedAt": "2026-12-24T00:00:00.000Z"
+  }
 }

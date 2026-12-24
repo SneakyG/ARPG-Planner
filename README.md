@@ -66,7 +66,7 @@ Nếu Actions hỏi bật workflow, bấm **I understand… enable them**.
 
 - **Tự động:** giá PoE mỗi 3 giờ; nội dung còn lại mỗi ngày lúc ~05:40 sáng giờ Việt Nam.
 - **Ngay lập tức:** bấm **Cập nhật ngay** trên trang, GitHub mở workflow, bấm **Run workflow**, rồi chọn:
-  - **scope**: `prices` chỉ lấy giá (nhanh), `meta` chỉ cập nhật nội dung AI, `live` chỉ làm mới livestream, `all` tất cả.
+  - **scope**: `prices` chỉ lấy giá (nhanh), `meta` chỉ cập nhật nội dung AI, `craft` chỉ cập nhật tab Craft, `live` chỉ làm mới livestream, `all` tất cả.
   - **game**: `poe` (PoE 1), `poe2` (PoE 2), `tli` (Torchlight) hoặc `all`. Chọn một game thì chỉ file của game đó bị ghi lại; dữ liệu game khác giữ nguyên.
 - Nút **Tải lại** trên trang chỉ đọc lại dữ liệu của game đang chọn.
 - GitHub tự tắt lịch chạy nếu repo không có hoạt động trong 60 ngày. Khi đó vào Actions bấm bật lại.
@@ -157,6 +157,24 @@ Các loại `blocks` (chữ trong `text` hỗ trợ `**đậm**` và `` `code` `
 Muốn giữ tiến độ checklist qua bản mới: đừng đổi `id` của checklist và item, và giữ nguyên `meta.version` (chỉ sửa nội dung).
 
 Thêm cẩm nang cho game khác: tạo `docs/data/handbook/<gameId>.json` cùng cấu trúc, rồi thêm `handbook: 'data/handbook/<gameId>.json'` vào game đó trong `const GAMES` ở đầu `docs/app.js`.
+
+## Craft (hướng dẫn craft đồ, cả 3 game)
+
+| Phần | File |
+|---|---|
+| Schema, kiểm tra dữ liệu AI, prompt riêng cho từng game, tìm kiếm | `docs/craft-core.js` (dùng chung cho trang và script Node) |
+| Giao diện tab Craft | `docs/craft.js`, phần `Craft` cuối `docs/app.css` |
+| Dữ liệu mẫu | mục `craft` trong `docs/data/seed/<game>.json` |
+| Dữ liệu cập nhật | `docs/data/<game>-craft.json` (workflow ghi, không sửa tay) |
+| Bước cập nhật | `refreshCraft` trong `lib/tasks.js`; câu tìm kiếm ở `queries.craft` trong `lib/games.js`; trang luôn đọc ở `sources.<game>.craft` trong `config.json` |
+
+- **Cập nhật riêng Craft:** Run workflow, chọn scope = `craft` và game cần làm mới. Trên máy: `node scripts/update.js --scope craft --game poe2`. Lịch hằng ngày cũng chạy bước này.
+- **Khi nào dữ liệu cũ được giữ:** AI trả sai JSON, dưới 5 công thức hợp lệ, hoặc thiếu một trong 3 giai đoạn. Lỗi hiện trong tab Craft và trang Trạng thái.
+- **Cùng mùa:** công thức mới được xếp trước, công thức cũ của mùa đó giữ lại (tối đa 30). **Mùa mới:** danh sách được thay hoàn toàn.
+- **Lưu trên trình duyệt:** `arpg-craft:<poe1|poe2|torchlight>:fav` và `:custom`. Mục yêu thích giữ bản sao riêng nên không mất khi đổi mùa.
+- **Tạo guide riêng:** người xem nhập Gemini key của chính họ, trình duyệt gọi thẳng Google. Không đặt key vào file nào trong `docs/`, vì trang và repo đều công khai.
+
+**Đổi mùa:** chạy workflow với scope = `all` (hoặc `meta`) và game cần đổi. Bước Mùa giải lấy tên mùa mới trước, rồi Craft viết công thức cho mùa đó. Chỉ sửa `RULES` trong `docs/craft-core.js` khi game thêm hoặc bỏ hẳn một hệ craft.
 
 ## Chạy trên máy (tuỳ chọn)
 
