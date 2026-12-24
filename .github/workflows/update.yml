@@ -10,7 +10,7 @@ on:
       scope:
         description: 'Phạm vi cập nhật'
         type: choice
-        options: [all, prices, meta, live]
+        options: [all, prices, meta, craft, live]
         default: all
       game:
         description: 'Game cần cập nhật (chỉ làm mới dữ liệu của game này)'
@@ -40,10 +40,10 @@ jobs:
       SCOPE: ${{ (github.event_name == 'schedule' && github.event.schedule == '17 */3 * * *') && 'prices' || inputs.scope || 'all' }}
       GAME: ${{ inputs.game || 'all' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Cập nhật dữ liệu
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -53,13 +53,13 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: node scripts/update.js --scope "$SCOPE" --game "$GAME"
       - name: Cài trình duyệt để chụp ảnh cây Atlas
-        if: env.SCOPE != 'prices'
+        if: env.SCOPE != 'prices' && env.SCOPE != 'craft'
         continue-on-error: true
         run: |
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
       - name: Chụp ảnh xem trước cho link farm
-        if: env.SCOPE != 'prices'
+        if: env.SCOPE != 'prices' && env.SCOPE != 'craft'
         continue-on-error: true
         run: node scripts/snap.js
       - name: Lưu dữ liệu vào repo
@@ -78,14 +78,14 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       # Twitch data is written straight into the site artifact and never committed (Twitch allows caching
       # API data for at most 24 hours; each deploy replaces the previous file).
       - name: Lấy danh sách livestream Twitch
@@ -95,8 +95,15 @@ jobs:
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
         run: node scripts/live.js
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      # Thử deploy lần 2 sau 30 giây nếu dịch vụ artifact của GitHub trả lỗi tạm thời.
+      - id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy1.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
