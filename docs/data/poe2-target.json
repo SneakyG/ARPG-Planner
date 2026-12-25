@@ -1,0 +1,956 @@
+{
+  "gameId": "poe2",
+  "season": "1.0 Conquerors of Wraeclast",
+  "recipes": [
+    {
+      "id": "poe2-target-ancient-faded-va-weathered-crisis-fragments-tu-precursor-fortress",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Ancient, Faded và Weathered Crisis Fragments từ Precursor Fortress",
+      "targets": [
+        "Ancient Crisis Fragment",
+        "Faded Crisis Fragment",
+        "Weathered Crisis Fragment"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Phiên bản Quest được trao trực tiếp từ chuỗi nhiệm vụ Precursor Fortress; phiên bản lặp lại rơi từ nội dung Precursor Fortress.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Precursor Fortress / The Burning Monolith",
+          "how": "Hoàn thành chuỗi nhiệm vụ Precursor Fortress để nhận 3 mảnh chìa khóa Quest hoặc farm quái trong Precursor Fortress để nhặt bản lặp lại mở The Burning Monolith (level 74)."
+        }
+      ],
+      "requirements": [
+        "Area level 74",
+        "Kháng nguyên tố cơ bản để chịu sát thương Lửa trong The Burning Monolith"
+      ],
+      "tips": [
+        "Sử dụng phiên bản Quest miễn phí để đánh thử nghiệm trước khi tiêu tốn các mảnh lặp lại.",
+        "Không bị mất kinh nghiệm khi tử vong trong khu vực The Burning Monolith."
+      ],
+      "timing": [
+        "Nên mở ngay khi mới bước vào Endgame để đối đầu với The Arbiter of Ash."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt đủ 3 mảnh lặp lại",
+          "action": "Sử dụng bộ 3 mảnh Quest được cấp miễn phí từ nhiệm vụ."
+        }
+      ],
+      "patchNote": "Từ patch Early Access 0.5.0, mọi boss Pinnacle đều có phiên bản Quest tiếp cận định hình và phiên bản farm lặp lại khó hơn.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.125Z"
+    },
+    {
+      "id": "poe2-target-thu-thach-zarokh-the-temporal-trong-trial-of-the-sekhemas",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Thử thách Zarokh, the Temporal trong Trial of the Sekhemas",
+      "targets": [
+        "Zarokh, the Temporal"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Boss kết thúc thử thách Ascendancy Trial of the Sekhemas.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial of the Sekhemas",
+          "how": "Vượt qua các tầng của Trial of the Sekhemas và đánh bại Zarokh, the Temporal ở phòng cuối."
+        }
+      ],
+      "requirements": [
+        "Hoàn thành các điều kiện đầu vào của Trial of the Sekhemas",
+        "Tốc độ di chuyển và DPS ổn định"
+      ],
+      "tips": [
+        "Tập trung học thuộc nhịp đòn đánh diện rộng của Zarokh để nâng cấp điểm Ascendancy an toàn."
+      ],
+      "timing": [
+        "Thực hiện ngay khi đủ cấp độ và trang bị cơ bản sau chiến dịch để lấy điểm Ascendancy."
+      ],
+      "fallbacks": [
+        {
+          "when": "Bị thất bại trong thử thách",
+          "action": "Nâng cấp thêm máu, kháng và quay lại thử lại khi lên level cao hơn."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-origin-core-origin-spark-origin-cradle-danh-the-arbiter-of-divinity",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Origin Core (Origin Spark + Origin Cradle) đánh The Arbiter of Divinity",
+      "targets": [
+        "Origin Core",
+        "Origin Spark",
+        "Origin Cradle"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Ghép từ Origin Spark và Origin Cradle thu thập trong Precursor Fortress.",
+      "builds": [
+        "Eviscerate Master at Arms",
+        "Lightning Spear Amazon",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Precursor Fortress / The Origin Tower",
+          "how": "Ghép Origin Spark và Origin Cradle thành Origin Core để mở đấu trường The Origin Tower (level 79) khiêu chiến The Arbiter of Divinity."
+        }
+      ],
+      "requirements": [
+        "Area level 79",
+        "DPS đơn mục tiêu cao để hạ boss nhanh chóng"
+      ],
+      "tips": [
+        "Trải nghiệm bản Quest trước để nắm rõ giai đoạn chuyển chiêu của The Arbiter of Divinity.",
+        "Người chơi không mất kinh nghiệm khi tử vong trong The Origin Tower."
+      ],
+      "timing": [
+        "Nên farm ở giữa mùa giải khi đã nâng cấp weapon và trang bị chính."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chỉ nhặt được 1 trong 2 mảnh Origin",
+          "action": "Giao dịch mua mảnh còn thiếu từ người chơi khác hoặc tiếp tục chạy Precursor Fortress."
+        }
+      ],
+      "patchNote": "Ghi nhận trong patch notes 1.0.0 thông qua chìa khóa Origin Spark và Origin Cradle.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-breachlord-sac-danh-xesht-we-that-are-one-trong-twisted-domain",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Breachlord Sac đánh Xesht, We That Are One trong Twisted Domain",
+      "targets": [
+        "Breachlord Sac"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Phiên bản Quest nhận qua chuỗi nhiệm vụ Breach; phiên bản lặp lại drop từ nội dung Breach.",
+      "builds": [
+        "Poisonburst Arrow Acolyte of Chayula",
+        "Minion Army Spirit Walker",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Breach / Twisted Domain",
+          "how": "Sử dụng Breachlord Sac để mở Twisted Domain (level 79) đối đầu với Xesht, We That Are One."
+        }
+      ],
+      "requirements": [
+        "Khả năng dọn quái diện rộng tốt để farm Breach",
+        "Kháng Elemental và Chaos vững vàng"
+      ],
+      "tips": [
+        "Tối ưu việc dọn dẹp các mảng Breach trong map để tăng cơ hội rớt Breachlord Sac bản lặp lại."
+      ],
+      "timing": [
+        "Thực hiện khi bắt đầu farm map Tier 15-16."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt được Breachlord Sac lặp lại",
+          "action": "Sử dụng Breachlord Sac phiên bản Quest được trao từ chuỗi nhiệm vụ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-raven-s-reflection-danh-the-raven-trickster-tangmazu",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Raven's Reflection đánh The Raven Trickster (Tangmazu)",
+      "targets": [
+        "Raven's Reflection"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Nhận từ questline Delirium hoặc rơi ngẫu nhiên khi tham gia nội dung Delirium.",
+      "builds": [
+        "Shrapnel and Dart Trap Infiltrator",
+        "Charged Slash Eviscerate Knight",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Delirium / The Withered Willow",
+          "how": "Đặt chìa khóa Raven's Reflection để mở The Withered Willow (level 79) khiêu chiến The Raven Trickster (Tangmazu)."
+        }
+      ],
+      "requirements": [
+        "Area level 79",
+        "DPS single-target mạnh và khả năng né đòn linh hoạt"
+      ],
+      "tips": [
+        "Dùng lượt chạy Quest để học thuộc các quỹ đạo tấn công của Tangmazu trước khi dùng chìa lặp lại."
+      ],
+      "timing": [
+        "Nên thực hiện ở mid-game khi bảng kĩ năng Passive đã hoàn thiện."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không nhặt được chìa Raven's Reflection lặp lại",
+          "action": "Mua từ thị trường giao dịch giữa các người chơi."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-call-of-the-shadows-va-effigy-pieces-danh-the-bodach",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Call of the Shadows và Effigy Pieces đánh The Bodach",
+      "targets": [
+        "Five effigy pieces",
+        "Call of the Shadows"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Thu thập 5 effigy pieces cho bản Quest hoặc 5 Call of the Shadows cho bản farm lặp lại.",
+      "builds": [
+        "Thorns Ritualist",
+        "Boneshatter Titan",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Ritual / Caer Tarth",
+          "how": "Gom đủ 5 mảnh Call of the Shadows (hoặc 5 effigy pieces ở bản quest) để mở Caer Tarth (level 79) đánh The Bodach."
+        }
+      ],
+      "requirements": [
+        "Khả năng chống chịu đòn đánh diện hẹp",
+        "Chỉ số DPS đủ hạ King in the Mists trên đường đi"
+      ],
+      "tips": [
+        "Đánh bại King in the Mists là bước trung gian trên đường tiến tới đấu trường của The Bodach."
+      ],
+      "timing": [
+        "Nên tiến hành ngay khi kích hoạt thường xuyên các đài Ritual trên Atlas."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa gom đủ 5 Call of the Shadows",
+          "action": "Ưu tiên hoàn thành questline Ritual để nhận đủ 5 effigy pieces."
+        }
+      ],
+      "patchNote": "Ritual sử dụng vật phẩm hoàn toàn khác nhau giữa phiên bản Quest và phiên bản lặp lại.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-the-triskelion-reforged-danh-the-aberration",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "The Triskelion Reforged đánh The Aberration",
+      "targets": [
+        "The Triskelion Reforged"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Nhận từ quest Expedition hoặc drop từ cơ chế Expedition.",
+      "builds": [
+        "Shield Wall Warbringer",
+        "Shield Wall Smith of Kitava",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Expedition / Ruins of Kingsmarch, the Fallen Star",
+          "how": "Sử dụng The Triskelion Reforged để vào Ruins of Kingsmarch, the Fallen Star (level 79) hạ gục The Aberration."
+        }
+      ],
+      "requirements": [
+        "Area level 79",
+        "Khả năng sinh tồn cao và dồn sát thương bộc phát"
+      ],
+      "tips": [
+        "Thận trọng khi chọn các cọc thuốc nổ Expedition để tránh tạo ra quá nhiều mod bất lợi cho bản thân."
+      ],
+      "timing": [
+        "Thực hiện ở giai đoạn Late Endgame khi đã tích lũy đủ mảnh Expedition."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa rơi The Triskelion Reforged lặp lại",
+          "action": "Sử dụng chìa Quest Triskelion Reforged được cấp từ nhiệm vụ Expedition."
+        }
+      ],
+      "patchNote": "Được xác nhận có mặt trong patch 1.0.0 thông qua patch notes chính thức.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.126Z"
+    },
+    {
+      "id": "poe2-target-kulemak-s-invitation-danh-vessel-of-kulemak",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Kulemak's Invitation đánh Vessel of Kulemak",
+      "targets": [
+        "Kulemak's Invitation"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Rơi từ sự kiện Abyss hoặc nhận qua chuỗi nhiệm vụ Abyss.",
+      "builds": [
+        "Minion Army Spirit Walker",
+        "Poisonburst Arrow Acolyte of Chayula",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Abyss / The Well of Souls",
+          "how": "Đặt Kulemak's Invitation để di chuyển tới đấu trường The Well of Souls (level 79) chiến đấu với Vessel of Kulemak."
+        }
+      ],
+      "requirements": [
+        "Tối đa các loại kháng elemental và kháng Chaos",
+        "Khả năng di chuyển linh hoạt né đòn"
+      ],
+      "tips": [
+        "Tập trung farm các khe nứt Abyss trong Waystone level cao để tăng tỉ lệ nhận Kulemak's Invitation."
+      ],
+      "timing": [
+        "Farm ở giai đoạn Endgame khi cần các trang bị đặc thù từ Abyss."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt được Kulemak's Invitation",
+          "action": "Giao dịch mua chìa khóa lặp lại từ người chơi khác."
+        }
+      ],
+      "patchNote": "Vessel of Kulemak cùng chìa Kulemak's Invitation được xác nhận có mặt trong bản 1.0.0.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.127Z"
+    },
+    {
+      "id": "poe2-target-sevira-s-signets-first-second-third-danh-sevira-sovereign-of-silas",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Sevira's Signets (First, Second, Third) đánh Sevira, Sovereign of Silas",
+      "targets": [
+        "Sevira's First Signet",
+        "Sevira's Second Signet",
+        "Sevira's Third Signet"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Phải thu thập đủ 3 Ấn (First, Second, Third Signet) từ nội dung league Conquerors of Wraeclast.",
+      "builds": [
+        "Eviscerate Master at Arms",
+        "Lightning Spear Amazon",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Conquerors of Wraeclast league / The Sanguar Sanctuary",
+          "how": "Thu thập đủ Sevira's First, Second và Third Signet để mở cửa The Sanguar Sanctuary (level 80) khiêu chiến Sevira, Sovereign of Silas."
+        }
+      ],
+      "requirements": [
+        "Area level 80",
+        "DPS đơn mục tiêu cực đại và khả năng chống chịu xuất sắc"
+      ],
+      "tips": [
+        "Đã được cập nhật vô hạn lượt hồi sinh (unlimited revives) và không mất kinh nghiệm khi tử vong trong The Sanguar Sanctuary từ bản 1.0.1."
+      ],
+      "timing": [
+        "Là đỉnh cao thử thách endgame của mùa 1.0, chỉ nên tham gia khi build đã đạt tối đa sức mạnh."
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu 1 trong 3 ấn Signet",
+          "action": "Mua ấn còn thiếu thông qua chợ giao dịch trade."
+        }
+      ],
+      "patchNote": "Bản hotfix 1.0.1 ngày 23/12/2026 đã cho phép The Sanguar Sanctuary có vô hạn lượt hồi sinh và không bị trừ điểm kinh nghiệm khi chết.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.127Z"
+    },
+    {
+      "id": "poe2-target-truy-cap-atziri-s-chamber-trong-atziri-s-temple-fate-of-the-vaal",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Truy cập Atziri's Chamber trong Atziri's Temple (Fate of the Vaal)",
+      "targets": [
+        "Atziri, the Red Queen"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Không cần item chìa khóa; mở lối tiếp cận trực tiếp thông qua cơ cấu Temple.",
+      "builds": [
+        "Charged Slash Eviscerate Knight",
+        "Shrapnel and Dart Trap Infiltrator",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Atziri's Temple (Fate of the Vaal)",
+          "how": "Xây dựng tuyến đường đến Atziri's Chamber trong Temple để trực tiếp đối đầu với Atziri, the Red Queen."
+        }
+      ],
+      "requirements": [
+        "Khả năng đối phó với cơ chế phản sát thương và kỹ năng diện rộng của Atziri",
+        "DPS đơn mục tiêu ổn định"
+      ],
+      "tips": [
+        "Lên kế hoạch định hình các căn phòng trong Temple của bạn hướng về căn phòng Atziri's Chamber mà không tốn chìa khóa."
+      ],
+      "timing": [
+        "Thực hiện ở giai đoạn Late Endgame khi đã nâng cấp cấu trúc Temple phù hợp."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa mở được đường vào Atziri's Chamber",
+          "action": "Tiếp tục chạy và xây dựng lại sơ đồ các phòng trong Fate of the Vaal Temple."
+        }
+      ],
+      "patchNote": "Atziri là trùm Pinnacle duy nhất trong 1.0 không cần item chìa khóa để tiếp cận.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T03:44:56.127Z"
+    },
+    {
+      "id": "poe2-target-phan-thuong-co-dinh-trong-campaign",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Phần thưởng cố định trong campaign",
+      "targets": [
+        "Support Gem",
+        "Điểm passive",
+        "Spirit, kháng, Life vĩnh viễn"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Nhận chắc chắn, chỉ cần không bỏ sót.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Mini boss và quest Act 1–4",
+          "how": "Làm theo checklist từng Act trong tab Cẩm nang."
+        }
+      ],
+      "requirements": [
+        "Đủ sát thương cho boss của Act đang đi"
+      ],
+      "tips": [
+        "The Crowbell (Hunting Grounds) cho 2 điểm passive.",
+        "Freythorn cho 30 Spirit."
+      ],
+      "timing": [
+        "Làm ngay khi đi qua, quay lại sau tốn thời gian hơn."
+      ],
+      "fallbacks": [
+        {
+          "when": "Bỏ sót",
+          "action": "Mở lại checklist trong Cẩm nang và quay lại bằng waypoint."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-vu-khi-leveling-tu-shop-npc-va-do-trang",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Vũ khí leveling từ shop NPC và đồ trắng",
+      "targets": [
+        "Vũ khí base cao nhất theo level"
+      ],
+      "itemSlot": "weapon",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Shop đổi hàng theo level.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Shop NPC trong làng",
+          "how": "Xem mỗi lần lên level."
+        },
+        {
+          "name": "Đồ trắng và Magic trong map mới",
+          "how": "Nhặt base đúng loại rồi dùng Transmutation, Augmentation."
+        }
+      ],
+      "requirements": [
+        "Có vài nghìn Gold",
+        "Đủ chỉ số để cầm"
+      ],
+      "tips": [
+        "Bấm G so DPS trước khi mua.",
+        "Bán đồ rare thừa lấy Gold, tách đồ lấy nguyên liệu."
+      ],
+      "timing": [
+        "Trước mỗi boss Act."
+      ],
+      "fallbacks": [
+        {
+          "when": "Kẹt boss",
+          "action": "Lên thêm 1–2 level ở map đông quái rồi thử lại."
+        },
+        {
+          "when": "Có currency",
+          "action": "Làm \"Vá vũ khí khi kẹt boss campaign\" ở phần Craft đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-giay-va-nhan-khang-de-vao-map",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Giày và nhẫn kháng để vào map",
+      "targets": [
+        "Giày Movement Speed",
+        "Nhẫn kháng Fire / Cold / Lightning"
+      ],
+      "itemSlot": "boots",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Đồ kháng dễ, tốc chạy cao thì hên xui.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Act 4 và map Tier thấp",
+          "how": "Nhặt mọi giày và nhẫn; giám định hết ở giai đoạn này."
+        },
+        {
+          "name": "NPC gamble",
+          "how": "Dùng Gold thừa để gamble giày hoặc nhẫn."
+        }
+      ],
+      "requirements": [
+        "Xong phần lớn campaign"
+      ],
+      "tips": [
+        "Giữ Essence kháng để sửa món gần đạt."
+      ],
+      "timing": [
+        "Khi còn thiếu kháng để đạt 75%."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra",
+          "action": "Craft giày theo công thức ở phần Craft đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-ingenuity-tu-king-in-the-mists",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Ingenuity từ King in the Mists",
+      "targets": [
+        "Ingenuity",
+        "Beetlebite",
+        "The Burden of Shadows",
+        "Pragmatism",
+        "From Nothing"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Ingenuity thuộc nhóm hay gặp của boss này. GGG chưa công bố bảng rơi bản 1.0.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "The King in the Mists (Crux of Nothingness)",
+          "how": "Cần An Audience with the King, thỉnh thoảng xuất hiện trong cửa sổ đổi thưởng Ritual."
+        }
+      ],
+      "requirements": [
+        "Khu vực level 80",
+        "Kháng 75%, single-target khá",
+        "Chạy Ritual ổn định"
+      ],
+      "tips": [
+        "Giữ tribute để mua Audience khi nó xuất hiện, dùng Defer nếu chưa đủ.",
+        "Đánh ở độ khó cao hơn mới có thể ra Pragmatism và From Nothing."
+      ],
+      "timing": [
+        "Từ khi chạy Ritual đều. Boss luôn rơi Head of the King dùng cho strat Ritual."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không gặp Audience",
+          "action": "Tiếp tục Ritual lấy Omen, bán hoặc dùng craft."
+        },
+        {
+          "when": "Chưa có Ingenuity",
+          "action": "Dùng đai rare Life + kháng."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-morior-invictus-tu-arbiter-of-ash",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Morior Invictus từ Arbiter of Ash",
+      "targets": [
+        "Morior Invictus",
+        "Solus Ipse",
+        "Sine Aequo",
+        "Ab Aeterno"
+      ],
+      "itemSlot": "body",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Morior Invictus là món hay gặp nhất của boss này; mod ngẫu nhiên nên ra bản hợp build mới khó. GGG chưa công bố bảng rơi bản 1.0.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "The Arbiter of Ash (The Burning Monolith)",
+          "how": "Cần đủ 1 Ancient, 1 Faded và 1 Weathered Crisis Fragment, lấy từ Iron, Copper và Stone Citadel."
+        }
+      ],
+      "requirements": [
+        "Khu vực level 74",
+        "Kháng 75% và đủ Life/ES",
+        "Single-target cao"
+      ],
+      "tips": [
+        "Ưu tiên mở đường tới Citadel khi thấy trên Atlas.",
+        "Gom 3–4 bộ Fragment rồi đánh liền."
+      ],
+      "timing": [
+        "Khi đang mở Atlas."
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu Citadel",
+          "action": "Chạy theo hướng chưa mở của Atlas, dùng Tháp để soi xa."
+        },
+        {
+          "when": "Mod không hợp",
+          "action": "Dùng áo ES hoặc Evasion craft."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-unique-tu-trialmaster-trial-of-chaos",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Unique từ Trialmaster (Trial of Chaos)",
+      "targets": [
+        "Glimpse of Chaos",
+        "Mahuxotl's Machination",
+        "Hateforge",
+        "Zerphi's Genesis",
+        "The Adorned"
+      ],
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Mỗi boss có nhóm Unique riêng. Danh sách lấy từ thời Early Access.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "The Trialmaster (Temple of Chaos)",
+          "how": "Dùng Inscribed Ultimatum loại 10 trial, area level 75+, gom đủ mảnh từ các boss trong lượt chạy."
+        }
+      ],
+      "requirements": [
+        "Area level 75+",
+        "Build trâu, chịu được modifier cộng dồn",
+        "Kháng Chaos cao giúp ích nhiều"
+      ],
+      "tips": [
+        "Chọn modifier ảnh hưởng ít tới build, bỏ modifier giảm hồi phục.",
+        "Dừng sớm khi modifier đã quá nguy hiểm."
+      ],
+      "timing": [
+        "Khi đã đủ kháng và có vũ khí ổn."
+      ],
+      "fallbacks": [
+        {
+          "when": "Hay chết giữa chừng",
+          "action": "Farm Ultimatum cấp thấp lấy Soul Core trước."
+        },
+        {
+          "when": "Không ra món cần",
+          "action": "Dùng găng rare ở phần Craft đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-temporalis-tu-zarokh",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Temporalis từ Zarokh",
+      "targets": [
+        "Temporalis",
+        "Sekhema's Resolve",
+        "Sandstorm Visage",
+        "Blessed Bonds",
+        "Against the Darkness"
+      ],
+      "itemSlot": "body",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Temporalis là món săn của cả mùa, rất hiếm.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Zarokh, the Temporal (Trial of the Sekhemas)",
+          "how": "Dùng Djinn Barya loại 4 trial, area level 75+, đi hết tầng 4."
+        }
+      ],
+      "requirements": [
+        "Area level 75+",
+        "Giữ được Honour: kháng Honour từ Relic càng cao càng tốt",
+        "Single-target cao"
+      ],
+      "tips": [
+        "Gắn Relic tăng Honour và giảm sát thương nhận.",
+        "Relic chuyên cho Zarokh giúp nhắm món cụ thể nếu có."
+      ],
+      "timing": [
+        "LV80+, khi chạy Sekhemas gần như không chết."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra",
+          "action": "Vẫn có The Adorned, relic và currency từ Trial để nuôi build."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-hand-of-wisdom-and-action-tu-xesht",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Hand of Wisdom and Action từ Xesht",
+      "targets": [
+        "Hand of Wisdom and Action",
+        "Xoph's Blood",
+        "The Pandemonius",
+        "Choir of the Storm",
+        "Skin of the Loyal"
+      ],
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Amulet của boss này hay gặp hơn găng. GGG chưa công bố bảng rơi bản 1.0.",
+      "builds": [
+        "Attack",
+        "Melee",
+        "Caster"
+      ],
+      "drops": [
+        {
+          "name": "Xesht, We That Are One (Twisted Domain)",
+          "how": "Cần Breachlord Sac, rơi từ hai Breachlord Tul và Esh. Mang tới the Dreamer ở Monastery of the Keepers."
+        }
+      ],
+      "requirements": [
+        "Khu vực level 79",
+        "Clear nhanh để chạy Breach",
+        "Single-target cao, kháng đủ mọi hệ"
+      ],
+      "tips": [
+        "Dùng Tablet Breach và nốt Breach trên Atlas.",
+        "Đánh độ khó cao hơn mới ra Skin of the Loyal."
+      ],
+      "timing": [
+        "Từ khoảng tuần 2, khi build clear Breach thoải mái."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra găng",
+          "action": "Dùng găng sát thương craft theo phần Craft đồ."
+        }
+      ],
+      "patchNote": "1.0: vào Xesht bằng Breachlord Sac. Guide Early Access ghi 300 Breach Splinter đã lỗi thời.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-unique-tu-raven-trickster-va-simulacrum",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Unique từ Raven Trickster và Simulacrum",
+      "targets": [
+        "Veilpiercer",
+        "The Auspex",
+        "Split Personality",
+        "Horror's Flight"
+      ],
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "GGG chưa công bố bảng rơi bản 1.0.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "The Raven Trickster (The Withered Willow)",
+          "how": "Cần Raven's Reflection, nhận khi hoàn thành một Simulacrum."
+        }
+      ],
+      "requirements": [
+        "Khu vực level 79",
+        "Clear nhanh và chịu được Fire lẫn Cold",
+        "Đi hết Simulacrum không chết"
+      ],
+      "tips": [
+        "Dùng Tablet Delirium để gom Splinter.",
+        "Bỏ qua sóng cuối nếu build chưa chịu nổi, làm lại sau."
+      ],
+      "timing": [
+        "Từ tuần 2."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không qua nổi Simulacrum",
+          "action": "Bán Splinter hoặc Simulacrum lấy vốn mua đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "poe2-target-olroth-aberration-va-unique-expedition",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Olroth, Aberration và Unique Expedition",
+      "targets": [
+        "Olrovasara",
+        "Svalinn",
+        "Keeper of the Arc",
+        "Olroth's Resolve",
+        "Eyes of the Runefather"
+      ],
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Olrovasara và Keeper of the Arc hay gặp hơn; Svalinn và Olroth's Resolve hiếm.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Olroth, Origin of the Fall",
+          "how": "Mở Expedition Logbook area level 79+, tìm biểu tượng đầu lâu."
+        },
+        {
+          "name": "The Aberration",
+          "how": "Hạ Olroth lấy Shattered Triskelion, Runeforge thành The Triskelion Reforged rồi gặp Makoru."
+        }
+      ],
+      "requirements": [
+        "Logbook level 79+",
+        "Single-target cao",
+        "Biết đọc modifier của Remnant"
+      ],
+      "tips": [
+        "Đặt thuốc nổ tránh Remnant khoá đúng hệ của build.",
+        "Farm Expedition thường để gom Logbook."
+      ],
+      "timing": [
+        "Suốt mùa, Expedition ổn định."
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu Logbook",
+          "action": "Dùng currency từ Expedition vendor để roll đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    }
+  ],
+  "added": 10,
+  "sources": [
+    "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+    "https://www.pathofexile.com/",
+    "https://www.pathofexile.com/game",
+    "https://poe.com/",
+    "https://www.toronto.ca/explore-enjoy/visitor-toronto/path-torontos-downtown-pedestrian-walkway/",
+    "https://www.path.org/"
+  ],
+  "model": "gemini-3.6-flash",
+  "game": "poe2",
+  "updatedAt": "2026-12-25T03:44:56.128Z"
+}
