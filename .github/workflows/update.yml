@@ -26,8 +26,10 @@ permissions:
   pages: write
   id-token: write
 
+# Mỗi game một hàng chờ riêng, nên có thể bấm Run cho nhiều game liên tiếp. GitHub chỉ giữ 1 lần chạy chờ mỗi nhóm,
+# vì vậy lượt chỉ deploy (push, livestream) dùng nhóm khác để không đẩy mất lần cập nhật đang chờ.
 concurrency:
-  group: update-data
+  group: ${{ (github.event_name == 'push' || github.event.schedule == '7,37 * * * *' || inputs.scope == 'live') && 'deploy-only' || format('update-{0}', inputs.game || 'all') }}
   cancel-in-progress: false
 
 jobs:
@@ -35,12 +37,14 @@ jobs:
     # Skip for pushes and for the 30-minute live refresh (and a manual "live" run): those only redeploy.
     if: github.event_name != 'push' && github.event.schedule != '7,37 * * * *' && inputs.scope != 'live'
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 120
     env:
       SCOPE: ${{ (github.event_name == 'schedule' && github.event.schedule == '17 */3 * * *') && 'prices' || inputs.scope || 'all' }}
       GAME: ${{ inputs.game || 'all' }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # bản mới nhất lúc bắt đầu chạy, không phải lúc bấm Run
       - uses: actions/setup-node@v5
         with:
           node-version: 22
@@ -69,13 +73,24 @@ jobs:
           git add docs/data
           if git diff --cached --quiet; then echo "Không có thay đổi"; exit 0; fi
           git commit -m "Cập nhật dữ liệu $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase
-          git push
+          # Lần chạy khác có thể vừa lưu xong: gộp meta.json theo từng dòng trạng thái, file khác lấy bản vừa cập nhật.
+          git config merge.meta.driver "node scripts/merge-meta.js %O %A %B"
+          echo "docs/data/meta.json merge=meta" >> .git/info/attributes
+          for i in 1 2 3 4 5; do
+            git fetch -q --unshallow origin main 2>/dev/null || git fetch -q origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Repo vừa có commit mới, thử lại lần $i"; sleep $((i * 5))
+          done
+          exit 1
 
   deploy:
     needs: update
     if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
