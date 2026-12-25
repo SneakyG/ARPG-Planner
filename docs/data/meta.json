@@ -4,60 +4,62 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-25T01:22:44.105Z",
-      "info": "580 món",
-      "ms": 1655
+      "at": "2026-12-25T02:44:50.512Z",
+      "info": "559 món",
+      "ms": 1000
     },
     "poe:season": {
-      "ok": false,
-      "at": "2026-12-24T02:58:58.653Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-25T02:45:11.059Z",
+      "info": "3.30 Covens of Umbra",
+      "ms": 20547
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-24T03:02:59.189Z",
+      "at": "2026-12-25T02:49:11.481Z",
       "error": "The operation was aborted due to timeout"
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-24T03:04:01.139Z",
+      "at": "2026-12-25T02:53:07.460Z",
       "info": "",
-      "ms": 53945
+      "ms": 227975
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-24T03:04:09.145Z",
+      "at": "2026-12-25T02:54:46.214Z",
       "info": "tạo 0, lỗi 0",
-      "ms": 2
+      "ms": 1
     },
     "tli:season": {
-      "ok": false,
-      "at": "2026-12-24T03:16:58.122Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-25T03:11:15.236Z",
+      "info": "SS14 Tartarus",
+      "ms": 7116
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-24T03:17:54.697Z",
+      "at": "2026-12-25T03:15:00.375Z",
       "info": "10 build",
-      "ms": 48572
+      "ms": 217139
     },
     "tli:farm": {
       "ok": true,
-      "at": "2026-12-24T03:21:48.211Z",
+      "at": "2026-12-25T03:15:46.813Z",
       "info": "",
-      "ms": 225510
+      "ms": 38434
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-24T03:25:05.340Z",
+      "at": "2026-12-25T03:18:53.125Z",
       "info": "0 món",
-      "ms": 189125
+      "ms": 178308
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-24T03:33:01.433Z",
-      "info": "tạo 4, lỗi 0",
-      "ms": 467571
+      "at": "2026-12-25T03:23:57.474Z",
+      "info": "tạo 1, lỗi 0",
+      "ms": 45348
     },
     "poe:cleanup": {
       "ok": true,
@@ -66,7 +68,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-24T03:25:13.862Z",
+      "at": "2026-12-25T03:19:01.661Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -76,59 +78,65 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-25T01:22:44.847Z",
+      "at": "2026-12-25T02:54:54.796Z",
       "info": "602 món",
-      "ms": 742
+      "ms": 574
     },
     "poe2:season": {
-      "ok": true,
-      "at": "2026-12-24T03:05:00.710Z",
-      "info": "1.0 Conquerors of Wraeclast",
-      "ms": 43043
+      "ok": false,
+      "at": "2026-12-25T02:58:55.319Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-24T03:05:19.785Z",
-      "info": "8 build",
-      "ms": 19075
+      "at": "2026-12-25T02:59:33.986Z",
+      "info": "10 build",
+      "ms": 38667
     },
     "poe2:farm": {
-      "ok": true,
-      "at": "2026-12-24T03:08:31.994Z",
-      "info": "",
-      "ms": 184206
+      "ok": false,
+      "at": "2026-12-25T03:03:43.331Z",
+      "error": "The operation was aborted due to timeout"
     },
     "poe2:guides": {
-      "ok": false,
-      "at": "2026-12-24T03:12:48.432Z",
-      "error": "1-0-conquerors-of-wraeclast-boneshatter-titan: The operation was aborted due to timeout"
+      "ok": true,
+      "at": "2026-12-25T03:11:00.112Z",
+      "info": "tạo 3, lỗi 0",
+      "ms": 206341
     },
     "poe:craft": {
-      "ok": false,
-      "at": "2026-12-24T04:39:30.600Z",
-      "error": "AI chỉ trả về 7 công thức craft hợp lệ, thiếu giai đoạn early. Giữ dữ liệu craft cũ."
+      "ok": true,
+      "at": "2026-12-25T02:54:38.210Z",
+      "info": "9 công thức mới, tổng 20",
+      "ms": 82746
     },
     "poe2:craft": {
+      "ok": true,
+      "at": "2026-12-25T03:07:25.770Z",
+      "info": "9 công thức mới, tổng 20",
+      "ms": 214435
+    },
+    "tli:craft": {
       "ok": false,
-      "at": "2026-12-24T09:35:57.625Z",
+      "at": "2026-12-25T03:23:04.122Z",
       "error": "The operation was aborted due to timeout"
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-25T01:22:44.847Z",
+  "updatedAt": "2026-12-25T03:24:05.481Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-24T03:33:09.439Z",
+      "updatedAt": "2026-12-25T03:24:05.481Z",
       "pricesAt": "2026-12-25T01:22:44.847Z",
       "craftAt": "2026-12-24T09:36:05.629Z"
     },
     "poe": {
-      "updatedAt": "2026-12-24T03:33:09.439Z",
+      "updatedAt": "2026-12-25T03:24:05.481Z",
       "pricesAt": "2026-12-25T01:22:44.847Z",
       "craftAt": "2026-12-24T04:39:38.604Z"
     },
     "tli": {
-      "updatedAt": "2026-12-24T03:33:09.439Z",
+      "updatedAt": "2026-12-25T03:24:05.481Z",
       "pricesAt": "2026-12-25T01:22:44.847Z"
     }
   },
