@@ -3,7 +3,7 @@
 //   node scripts/update.js                    -> every game, everything
 //   node scripts/update.js --scope prices     -> poe.ninja prices only (PoE 1 + PoE 2, fast, no AI)
 //   node scripts/update.js --scope meta       -> season, builds, farm, TLI items/pacts, guides
-//   node scripts/update.js --scope craft      -> crafting guide only
+//   node scripts/update.js --scope craft      -> crafting, buying and target-farm guides only
 //   node scripts/update.js --game poe2        -> one game only (poe | poe1 | poe2 | tli | torchlight | all)
 // Each game writes only its own files (docs/data/<game>-*.json) and its own status lines in meta.json.
 const fs = require('fs');
@@ -32,9 +32,9 @@ function planFor(id) {
     steps.push('season', 'builds', 'farm');
     if (!g.ninja) steps.push('items');
     if (g.pacts) steps.push('pacts');
-    steps.push('craft', 'guides');
+    steps.push('craft', 'trade', 'target', 'guides');
   }
-  if (scope === 'craft') steps.push('craft');
+  if (scope === 'craft') steps.push('craft', 'trade', 'target');
   return steps.map((k) => [id, k]);
 }
 // poe.ninja games get their league name and prices without AI.
@@ -77,7 +77,7 @@ async function main() {
         if (r.failed.length) info += ` (${r.failed.join('; ')})`;
       } else {
         const r = await tasks.refresh[kind](config, g);
-        info = kind === 'builds' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : kind === 'craft' ? `${r.added} công thức mới, tổng ${r.recipes.length}` : kind === 'pacts' ? `${r.items.length} Pactspirit` : kind === 'season' ? [r.patch, r.name].filter(Boolean).join(' ') : '';
+        info = kind === 'builds' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : ['craft', 'trade', 'target'].includes(kind) ? `${r.added} mục mới, tổng ${r.recipes.length}` : kind === 'pacts' ? `${r.items.length} Pactspirit` : kind === 'season' ? [r.patch, r.name].filter(Boolean).join(' ') : '';
         if (r.errors?.length) info += ` · lỗi: ${r.errors.join('; ')}`;
       }
       meta.status[key] = { ok: true, at: new Date().toISOString(), info, ms: Date.now() - t0 };

@@ -66,7 +66,7 @@ Nếu Actions hỏi bật workflow, bấm **I understand… enable them**.
 
 - **Tự động:** giá PoE mỗi 3 giờ; nội dung còn lại mỗi ngày lúc ~05:40 sáng giờ Việt Nam.
 - **Ngay lập tức:** bấm **Cập nhật ngay** trên trang, GitHub mở workflow, bấm **Run workflow**, rồi chọn:
-  - **scope**: `prices` chỉ lấy giá (nhanh), `meta` chỉ cập nhật nội dung AI, `craft` chỉ cập nhật tab Craft, `live` chỉ làm mới livestream, `all` tất cả.
+  - **scope**: `prices` chỉ lấy giá (nhanh), `meta` chỉ cập nhật nội dung AI, `craft` chỉ cập nhật tab Đồ & Craft (3 nhánh), `live` chỉ làm mới livestream, `all` tất cả.
   - **game**: `poe` (PoE 1), `poe2` (PoE 2), `tli` (Torchlight) hoặc `all`. Chọn một game thì chỉ file của game đó bị ghi lại; dữ liệu game khác giữ nguyên.
 - Nút **Tải lại** trên trang chỉ đọc lại dữ liệu của game đang chọn.
 - GitHub tự tắt lịch chạy nếu repo không có hoạt động trong 60 ngày. Khi đó vào Actions bấm bật lại.
@@ -174,7 +174,22 @@ Thêm cẩm nang cho game khác: tạo `docs/data/handbook/<gameId>.json` cùng 
 - **Lưu trên trình duyệt:** `arpg-craft:<poe1|poe2|torchlight>:fav` và `:custom`. Mục yêu thích giữ bản sao riêng nên không mất khi đổi mùa.
 - **Tạo guide riêng:** người xem nhập Gemini key của chính họ, trình duyệt gọi thẳng Google. Không đặt key vào file nào trong `docs/`, vì trang và repo đều công khai.
 
-**Đổi mùa:** chạy workflow với scope = `all` (hoặc `meta`) và game cần đổi. Bước Mùa giải lấy tên mùa mới trước, rồi Craft viết công thức cho mùa đó. Chỉ sửa `RULES` trong `docs/craft-core.js` khi game thêm hoặc bỏ hẳn một hệ craft.
+### Mua đồ (cùng tab với Craft)
+
+- Đường dẫn: `#/<game>/craft/buy`. Dữ liệu: `docs/data/<game>-trade.json`, mẫu ở mục `trade` trong `docs/data/seed/<game>.json`.
+- scope `craft` cập nhật cả hai: công thức craft và hướng dẫn mua. Mỗi phần lỗi riêng thì chỉ phần đó giữ dữ liệu cũ.
+- Prompt theo game: `BUY_RULES` trong `docs/craft-core.js`. Mức ngân sách của bộ lọc: `TIER_HINT` cùng file. Câu tìm kiếm: `queries.trade` trong `lib/games.js`. Trang luôn đọc: `sources.<game>.trade` trong `config.json`.
+- Hướng dẫn nhắc tới trang bán đồ bằng tiền thật hoặc hệ trade của game khác bị loại tự động.
+- Lưu trên trình duyệt: `arpg-trade:<poe1|poe2|torchlight>:fav` và `:custom`.
+
+### Tự farm (cùng tab)
+
+- Đường dẫn: `#/<game>/craft/farm`. Dữ liệu: `docs/data/<game>-target.json`, mẫu ở mục `target` trong `docs/data/seed/<game>.json`.
+- Prompt theo game: `TARGET_RULES` trong `docs/craft-core.js`. Câu tìm kiếm: `queries.target` trong `lib/games.js`. Trang luôn đọc: `sources.<game>.target` trong `config.json`.
+- Lưu trên trình duyệt: `arpg-target:<poe1|poe2|torchlight>:fav` và `:custom`.
+- scope `craft` cập nhật cả 3 nhánh Craft, Mua đồ, Tự farm.
+
+**Đổi mùa:** chạy workflow với scope = `all` (hoặc `meta`) và game cần đổi. Bước Mùa giải lấy tên mùa mới trước, rồi Craft viết công thức cho mùa đó. Chỉ sửa `RULES` (craft), `BUY_RULES` (mua đồ), `TARGET_RULES` (tự farm) trong `docs/craft-core.js` khi game đổi hẳn hệ craft, cách trade hoặc nguồn drop.
 
 ## Chạy trên máy (tuỳ chọn)
 

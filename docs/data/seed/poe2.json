@@ -1112,5 +1112,1124 @@
       "https://mobalytics.gg/poe-2/profile/perra/guides/poe2-crafting-guide"
     ],
     "updatedAt": "2026-12-24T00:00:00.000Z"
+  },
+  "trade": {
+    "gameId": "poe2",
+    "season": "1.0 Conquerors of Wraeclast",
+    "recipes": [
+      {
+        "id": "poe2-buy-vu-khi-leveling-mua-bang-1-5-exalted",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vũ khí leveling mua bằng 1–5 Exalted",
+        "itemSlot": "weapon",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "1–5 ex"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          },
+          {
+            "name": "NPC vendor / gamble",
+            "how": "Xem shop mỗi lần lên level. Gamble chỉ khi dư Gold."
+          }
+        ],
+        "keywords": "Required Level, Physical Damage, + Level of all Spell Skills",
+        "mustMods": [
+          "Required Level không cao hơn level hiện tại",
+          "Vũ khí đánh: DPS cao; vũ khí phép: + Level Spell Skills hoặc Spell Damage"
+        ],
+        "niceMods": [
+          "Attack Speed / Cast Speed",
+          "Mana Regeneration"
+        ],
+        "minRolls": [
+          "DPS cao hơn vũ khí hiện tại khoảng 30%"
+        ],
+        "avoid": [
+          "Yêu cầu chỉ số (Str/Dex/Int) chưa đủ",
+          "Tooltip DPS cao nhưng sai loại sát thương của skill"
+        ],
+        "pricing": [
+          "Đặt ô Buyout Price là **Exalted Orb Equivalent** để so giá giữa các loại currency.",
+          "Đặt giá trần 5 ex rồi sắp theo DPS giảm dần."
+        ],
+        "timing": [
+          "24 giờ đầu đồ leveling bán rất chạy. Kẹt boss thì mua, không thì đợi ngày 2–3."
+        ],
+        "scams": [
+          "Dùng Instant Buyout: món và giá đã khoá, không bị tráo."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món vừa giá",
+            "action": "Làm \"Vá vũ khí khi kẹt boss campaign\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-giay-movement-speed-khang-de-vao-map",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Giày Movement Speed + kháng để vào map",
+        "itemSlot": "boots",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài ex tới khoảng 15 ex"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "Movement Speed, total Elemental Resistance, maximum Life",
+        "mustMods": [
+          "Movement Speed",
+          "Pseudo: total Elemental Resistance"
+        ],
+        "niceMods": [
+          "maximum Life",
+          "Chaos Resistance",
+          "Rune socket còn trống"
+        ],
+        "minRolls": [
+          "Movement Speed 20%+",
+          "Tổng kháng 40%+"
+        ],
+        "avoid": [
+          "Movement Speed thấp (10–15%): sẽ phải thay sớm",
+          "Kháng tới từ rune có thể bị tính vào chỉ số hiển thị"
+        ],
+        "pricing": [
+          "Giảm yêu cầu Movement Speed từ 30% xuống 25% thường rẻ hơn hẳn.",
+          "Đặt ô Buyout Price là **Exalted Orb Equivalent** để so giá giữa các loại currency."
+        ],
+        "timing": [
+          "Mua khi vừa xong campaign. Giá giảm nhanh trong 2 tuần đầu nên chỉ mua đủ dùng."
+        ],
+        "scams": [
+          "Bỏ qua vài món rẻ nhất, nhìn cụm 5–6 món tương tự."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Mua đôi Magic có Movement Speed rồi craft tiếp theo công thức giày ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-bon-cap-nhan-khang-cho-act-4-va-map-dau",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Bốn cặp nhẫn kháng cho Act 4 và map đầu",
+        "itemSlot": "jewelry",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "1–3 ex mỗi nhẫn"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          },
+          {
+            "name": "NPC vendor / gamble",
+            "how": "Xem shop mỗi lần lên level. Gamble chỉ khi dư Gold."
+          }
+        ],
+        "keywords": "Fire Resistance, Cold Resistance, Lightning Resistance, Chaos Resistance",
+        "mustMods": [
+          "Một loại kháng cao"
+        ],
+        "niceMods": [
+          "maximum Life",
+          "Chỉ số đang thiếu"
+        ],
+        "minRolls": [
+          "Mỗi loại kháng 25%+"
+        ],
+        "avoid": [
+          "Trả thêm tiền cho mod sát thương trên nhẫn chỉ dùng tạm"
+        ],
+        "pricing": [
+          "Mua nhẫn 1 dòng kháng cao rẻ hơn nhiều nhẫn 3 kháng."
+        ],
+        "timing": [
+          "Mua trước khi đánh boss Act, đổi cặp theo hệ của boss."
+        ],
+        "scams": [
+          "Đọc lại đơn vị giá: ex và div nhìn giống nhau khi lướt nhanh."
+        ],
+        "alternatives": [
+          {
+            "when": "Hết hàng",
+            "action": "Mua nhẫn có implicit kháng từ NPC rồi dùng Essence kháng."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-vu-khi-mapping-tim-mon-con-craft-tiep-duoc",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vũ khí mapping: tìm món còn craft tiếp được",
+        "itemSlot": "weapon",
+        "stage": "mid",
+        "builds": [
+          "Attack",
+          "Melee",
+          "Bow",
+          "Caster"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "20 ex tới khoảng 1 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper (In Person)",
+            "how": "Nhắn người bán đang online, vào hideout và trade qua cửa sổ. Không trả lời thì chuyển người khác."
+          }
+        ],
+        "keywords": "Physical DPS, Critical Hit Chance, + Level of all Spell Skills, Empty Modifier",
+        "mustMods": [
+          "2 prefix sát thương tốt",
+          "Không corrupt"
+        ],
+        "niceMods": [
+          "Còn trống 1–2 mod",
+          "Attack Speed / Cast Speed",
+          "iLvl 82+"
+        ],
+        "minRolls": [
+          "Prefix sát thương từ T3 trở lên"
+        ],
+        "avoid": [
+          "Đồ Corrupted: không craft tiếp được",
+          "Đã có mod Desecrated xấu chiếm chỗ"
+        ],
+        "pricing": [
+          "Lọc món 4–5 mod, tự thêm mod cuối bằng **Exalted Orb** hoặc **Preserved Jawbone**.",
+          "Thử tăng một roll, nếu giá nhảy gấp đôi thì lùi lại."
+        ],
+        "timing": [
+          "Cuối tuần 1 tới tuần 2: nhiều người thay vũ khí, đồ cũ được bán rẻ."
+        ],
+        "scams": [
+          "Build vừa lên video thì vũ khí đúng base đó bị đẩy giá. Tìm base khác cùng loại."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món còn trống mod",
+            "action": "Craft theo \"Vũ khí vật lý / cung với Greater Essence of Haste\"."
+          }
+        ],
+        "patchNote": "1.0: mod + Level của skill phép nằm ở prefix, không còn ở suffix. Bộ lọc cũ tính theo suffix cần sửa lại.",
+        "sourceRef": "https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-ao-es-evasion-co-spirit",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Áo ES / Evasion có Spirit",
+        "itemSlot": "body",
+        "stage": "mid",
+        "builds": [
+          "Energy Shield",
+          "Minion",
+          "Caster"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "20 ex tới khoảng 1 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "Energy Shield, Evasion Rating, Spirit, total Elemental Resistance",
+        "mustMods": [
+          "Energy Shield (Equipment Filters, tổng trên món)",
+          "Resistance"
+        ],
+        "niceMods": [
+          "Spirit (build Minion / nhiều aura)",
+          "maximum Life",
+          "Quality 20%"
+        ],
+        "minRolls": [
+          "Đặt ES tối thiểu cao hơn áo đang mặc 20%"
+        ],
+        "avoid": [
+          "ES cao nhờ quality/rune đã gắn sẵn: so ở cùng quality",
+          "Spirit đắt mà build không dùng thêm được aura"
+        ],
+        "pricing": [
+          "Lọc theo **tổng ES của món**, đừng lọc từng mod ES.",
+          "Có Spirit thì giá tăng mạnh: tìm 2 lần, có và không có Spirit, rồi so."
+        ],
+        "timing": [
+          "Giá áo ES tăng khi có build ES mới nổi. Xem tab Build Starter trước khi mua."
+        ],
+        "scams": [
+          "Nhìn cụm 5–6 món, không nhìn món rẻ nhất."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Craft từ Vile Robe theo \"Áo Energy Shield từ base trắng\"."
+          },
+          {
+            "when": "Cần Spirit",
+            "action": "Lấy Spirit ở amulet, áo chỉ cần ES."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-nguyen-lieu-craft-omen-essence-abyssal-bones",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Nguyên liệu craft: Omen, Essence, Abyssal Bones",
+        "itemSlot": "other",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "Mua theo lô nhỏ, đủ cho 1–2 lần craft"
+        },
+        "channels": [
+          {
+            "name": "Currency Exchange",
+            "how": "Mở từ Act 1 (Finn ở Clearfell). Chỉ dành cho đồ xếp chồng: orb, essence, rune, omen."
+          },
+          {
+            "name": "Tab Item Trend của trang này",
+            "how": "Xem giá và xu hướng 7 ngày từ poe.ninja trước khi đặt lệnh."
+          }
+        ],
+        "keywords": "Omen, Greater Essence, Preserved Rib, Preserved Jawbone",
+        "mustMods": [
+          "Đúng tên và đúng bậc (Lesser / Greater / Perfect)"
+        ],
+        "niceMods": [
+          "Đang giảm giá 7 ngày"
+        ],
+        "minRolls": [
+          "Không áp dụng"
+        ],
+        "avoid": [
+          "Gom số lượng lớn khi giá đang ở đỉnh",
+          "Lệnh khớp ngay ở tỉ giá xấu"
+        ],
+        "pricing": [
+          "Đặt lệnh **tốt hơn Market Ratio một chút** rồi chờ khớp, thay vì đổi ngay.",
+          "Giữ Alt trên Market Ratio để xem các lệnh đang cạnh tranh."
+        ],
+        "timing": [
+          "Omen và Abyssal Bones thường rẻ ngày 1–3, tăng ở tuần 2–3 khi nhu cầu craft lên."
+        ],
+        "scams": [
+          "Kiểm tra hai ô \"I Want\" và \"I Have\" không bị đảo."
+        ],
+        "alternatives": [
+          {
+            "when": "Omen quá đắt",
+            "action": "Dùng công thức không cần Omen, chấp nhận hên xui ở bước Exalted."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-amulet-nhan-endgame-cho-build-phep-va-minion",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Amulet / nhẫn endgame cho build phép và minion",
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "builds": [
+          "Caster",
+          "Minion",
+          "DoT"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Trên 1 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper (In Person)",
+            "how": "Nhắn người bán đang online, vào hideout và trade qua cửa sổ. Không trả lời thì chuyển người khác."
+          }
+        ],
+        "keywords": "+ Level of all Skills, Spirit, maximum Energy Shield, Cast Speed",
+        "mustMods": [
+          "+ Level đúng loại skill của build"
+        ],
+        "niceMods": [
+          "Spirit",
+          "increased maximum Energy Shield",
+          "Resistance"
+        ],
+        "minRolls": [
+          "+2 trở lên; +3 chỉ khi ngân sách dư nhiều"
+        ],
+        "avoid": [
+          "+ Level Melee/Projectile trên build phép",
+          "Đã có Anoint sai: tính thêm tiền làm lại"
+        ],
+        "pricing": [
+          "Dùng nhóm **Count**: 1 mod bắt buộc + 2 trong 4 mod phụ.",
+          "So giá +2 kèm nhiều mod phụ với +3 trơn trong Path of Building."
+        ],
+        "timing": [
+          "Tuần 1 rất đắt. Đa số build đợi được tới tuần 2."
+        ],
+        "scams": [
+          "Hàng In Person: rê chuột xem lại món ngay trước khi bấm nhận."
+        ],
+        "alternatives": [
+          {
+            "when": "Vượt ngân sách",
+            "action": "Lấy +Level ở vũ khí, amulet chọn Spirit + ES."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-headhunter-mageblood-va-unique-hiem",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Headhunter, Mageblood và Unique hiếm",
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Kiểm tra poe.ninja trong ngày mua"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper (In Person)",
+            "how": "Nhắn người bán đang online, vào hideout và trade qua cửa sổ. Không trả lời thì chuyển người khác."
+          }
+        ],
+        "keywords": "tên Unique, Corrupted, Listed trong 24 giờ",
+        "mustMods": [
+          "Đúng tên Unique",
+          "Trạng thái Corrupted đúng ý muốn"
+        ],
+        "niceMods": [
+          "Roll cao ở mod build dùng"
+        ],
+        "minRolls": [
+          "Bản roll thấp vẫn đủ dùng cho đa số build"
+        ],
+        "avoid": [
+          "Listing cũ hơn 1 tuần: giá thường không còn đúng",
+          "Bản corrupt có implicit xấu mà giá ngang bản sạch"
+        ],
+        "pricing": [
+          "Bật lọc theo **Instant Buyout** để thấy giá thật sự mua được.",
+          "So 5–6 listing mới trong 24 giờ."
+        ],
+        "timing": [
+          "Tuần đầu rất ít hàng nên giá không ổn định. Tránh mua ngay sau khi có video build mới."
+        ],
+        "scams": [
+          "Giá thấp hơn cụm chung nhiều mà chỉ có In Person thường là mồi.",
+          "Chỉ trade trong game, không chuyển cọc."
+        ],
+        "alternatives": [
+          {
+            "when": "Chưa đủ tiền",
+            "action": "Dùng đai rare Life + kháng, dồn tiền cho vũ khí trước."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-mu-level-minion-skills-hoac-es-cao",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Mũ + Level Minion Skills hoặc ES cao",
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "builds": [
+          "Minion",
+          "Energy Shield"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "20 ex tới khoảng 1 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "+ Level of all Minion Skills, Energy Shield, total Elemental Resistance",
+        "mustMods": [
+          "Build Minion: + Level of all Minion Skills",
+          "Build ES: tổng Energy Shield cao"
+        ],
+        "niceMods": [
+          "Resistance",
+          "Còn trống mod"
+        ],
+        "minRolls": [
+          "+2 Level trở lên cho build Minion"
+        ],
+        "avoid": [
+          "Trả tiền cho mod Crit trên build Minion"
+        ],
+        "pricing": [
+          "Đặt ô Buyout Price là **Exalted Orb Equivalent** để so giá giữa các loại currency.",
+          "So bản +1 và +2: chênh nhiều thì dùng +1 trước."
+        ],
+        "timing": [
+          "Build Minion đang nằm nhóm đầu tier list 1.0 nên mũ loại này được săn nhiều."
+        ],
+        "scams": [
+          "Nhìn cụm 5–6 món tương tự."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Mũ + Level Minion Skills\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-buy-gang-sat-thuong-khang-cho-build-danh",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Găng sát thương + kháng cho build đánh",
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "builds": [
+          "Attack",
+          "Bow",
+          "Melee"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "10–50 ex"
+        },
+        "channels": [
+          {
+            "name": "Trade site / Market trong game",
+            "how": "Vào pathofexile.com/trade2 hoặc bấm phím / trong game. Chọn Instant Buyout rồi bấm **Secure Item** để mua từ Merchant's Tab, người bán offline vẫn được. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "Adds Damage to Attacks, Attack Speed, Critical Damage Bonus, Resistance",
+        "mustMods": [
+          "Added Damage to Attacks",
+          "Attack Speed hoặc Critical Damage Bonus"
+        ],
+        "niceMods": [
+          "Resistance",
+          "maximum Life"
+        ],
+        "minRolls": [
+          "Added Damage từ T3"
+        ],
+        "avoid": [
+          "Critical Damage khi build chưa có Crit Chance"
+        ],
+        "pricing": [
+          "Nhóm **Count**: 2 trong 4 mod sát thương/kháng."
+        ],
+        "timing": [
+          "Mua sau vũ khí."
+        ],
+        "scams": [
+          "Đọc lại đơn vị giá ex/div."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Găng tay sát thương cho build đánh\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-trading/",
+      "https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "target": {
+    "gameId": "poe2",
+    "season": "1.0 Conquerors of Wraeclast",
+    "recipes": [
+      {
+        "id": "poe2-target-phan-thuong-co-dinh-trong-campaign",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Phần thưởng cố định trong campaign",
+        "targets": [
+          "Support Gem",
+          "Điểm passive",
+          "Spirit, kháng, Life vĩnh viễn"
+        ],
+        "itemSlot": "other",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Nhận chắc chắn, chỉ cần không bỏ sót.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Mini boss và quest Act 1–4",
+            "how": "Làm theo checklist từng Act trong tab Cẩm nang."
+          }
+        ],
+        "requirements": [
+          "Đủ sát thương cho boss của Act đang đi"
+        ],
+        "tips": [
+          "The Crowbell (Hunting Grounds) cho 2 điểm passive.",
+          "Freythorn cho 30 Spirit."
+        ],
+        "timing": [
+          "Làm ngay khi đi qua, quay lại sau tốn thời gian hơn."
+        ],
+        "fallbacks": [
+          {
+            "when": "Bỏ sót",
+            "action": "Mở lại checklist trong Cẩm nang và quay lại bằng waypoint."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-vu-khi-leveling-tu-shop-npc-va-do-trang",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Vũ khí leveling từ shop NPC và đồ trắng",
+        "targets": [
+          "Vũ khí base cao nhất theo level"
+        ],
+        "itemSlot": "weapon",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Shop đổi hàng theo level.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Shop NPC trong làng",
+            "how": "Xem mỗi lần lên level."
+          },
+          {
+            "name": "Đồ trắng và Magic trong map mới",
+            "how": "Nhặt base đúng loại rồi dùng Transmutation, Augmentation."
+          }
+        ],
+        "requirements": [
+          "Có vài nghìn Gold",
+          "Đủ chỉ số để cầm"
+        ],
+        "tips": [
+          "Bấm G so DPS trước khi mua.",
+          "Bán đồ rare thừa lấy Gold, tách đồ lấy nguyên liệu."
+        ],
+        "timing": [
+          "Trước mỗi boss Act."
+        ],
+        "fallbacks": [
+          {
+            "when": "Kẹt boss",
+            "action": "Lên thêm 1–2 level ở map đông quái rồi thử lại."
+          },
+          {
+            "when": "Có currency",
+            "action": "Làm \"Vá vũ khí khi kẹt boss campaign\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-giay-va-nhan-khang-de-vao-map",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Giày và nhẫn kháng để vào map",
+        "targets": [
+          "Giày Movement Speed",
+          "Nhẫn kháng Fire / Cold / Lightning"
+        ],
+        "itemSlot": "boots",
+        "stage": "early",
+        "odds": "lucky",
+        "oddsNote": "Đồ kháng dễ, tốc chạy cao thì hên xui.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Act 4 và map Tier thấp",
+            "how": "Nhặt mọi giày và nhẫn; giám định hết ở giai đoạn này."
+          },
+          {
+            "name": "NPC gamble",
+            "how": "Dùng Gold thừa để gamble giày hoặc nhẫn."
+          }
+        ],
+        "requirements": [
+          "Xong phần lớn campaign"
+        ],
+        "tips": [
+          "Giữ Essence kháng để sửa món gần đạt."
+        ],
+        "timing": [
+          "Khi còn thiếu kháng để đạt 75%."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra",
+            "action": "Craft giày theo công thức ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-ingenuity-tu-king-in-the-mists",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Ingenuity từ King in the Mists",
+        "targets": [
+          "Ingenuity",
+          "Beetlebite",
+          "The Burden of Shadows",
+          "Pragmatism",
+          "From Nothing"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Ingenuity thuộc nhóm hay gặp của boss này. GGG chưa công bố bảng rơi bản 1.0.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The King in the Mists (Crux of Nothingness)",
+            "how": "Cần An Audience with the King, thỉnh thoảng xuất hiện trong cửa sổ đổi thưởng Ritual."
+          }
+        ],
+        "requirements": [
+          "Khu vực level 80",
+          "Kháng 75%, single-target khá",
+          "Chạy Ritual ổn định"
+        ],
+        "tips": [
+          "Giữ tribute để mua Audience khi nó xuất hiện, dùng Defer nếu chưa đủ.",
+          "Đánh ở độ khó cao hơn mới có thể ra Pragmatism và From Nothing."
+        ],
+        "timing": [
+          "Từ khi chạy Ritual đều. Boss luôn rơi Head of the King dùng cho strat Ritual."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không gặp Audience",
+            "action": "Tiếp tục Ritual lấy Omen, bán hoặc dùng craft."
+          },
+          {
+            "when": "Chưa có Ingenuity",
+            "action": "Dùng đai rare Life + kháng."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-morior-invictus-tu-arbiter-of-ash",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Morior Invictus từ Arbiter of Ash",
+        "targets": [
+          "Morior Invictus",
+          "Solus Ipse",
+          "Sine Aequo",
+          "Ab Aeterno"
+        ],
+        "itemSlot": "body",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Morior Invictus là món hay gặp nhất của boss này; mod ngẫu nhiên nên ra bản hợp build mới khó. GGG chưa công bố bảng rơi bản 1.0.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The Arbiter of Ash (The Burning Monolith)",
+            "how": "Cần đủ 1 Ancient, 1 Faded và 1 Weathered Crisis Fragment, lấy từ Iron, Copper và Stone Citadel."
+          }
+        ],
+        "requirements": [
+          "Khu vực level 74",
+          "Kháng 75% và đủ Life/ES",
+          "Single-target cao"
+        ],
+        "tips": [
+          "Ưu tiên mở đường tới Citadel khi thấy trên Atlas.",
+          "Gom 3–4 bộ Fragment rồi đánh liền."
+        ],
+        "timing": [
+          "Khi đang mở Atlas."
+        ],
+        "fallbacks": [
+          {
+            "when": "Thiếu Citadel",
+            "action": "Chạy theo hướng chưa mở của Atlas, dùng Tháp để soi xa."
+          },
+          {
+            "when": "Mod không hợp",
+            "action": "Dùng áo ES hoặc Evasion craft."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-unique-tu-trialmaster-trial-of-chaos",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Unique từ Trialmaster (Trial of Chaos)",
+        "targets": [
+          "Glimpse of Chaos",
+          "Mahuxotl's Machination",
+          "Hateforge",
+          "Zerphi's Genesis",
+          "The Adorned"
+        ],
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Mỗi boss có nhóm Unique riêng. Danh sách lấy từ thời Early Access.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The Trialmaster (Temple of Chaos)",
+            "how": "Dùng Inscribed Ultimatum loại 10 trial, area level 75+, gom đủ mảnh từ các boss trong lượt chạy."
+          }
+        ],
+        "requirements": [
+          "Area level 75+",
+          "Build trâu, chịu được modifier cộng dồn",
+          "Kháng Chaos cao giúp ích nhiều"
+        ],
+        "tips": [
+          "Chọn modifier ảnh hưởng ít tới build, bỏ modifier giảm hồi phục.",
+          "Dừng sớm khi modifier đã quá nguy hiểm."
+        ],
+        "timing": [
+          "Khi đã đủ kháng và có vũ khí ổn."
+        ],
+        "fallbacks": [
+          {
+            "when": "Hay chết giữa chừng",
+            "action": "Farm Ultimatum cấp thấp lấy Soul Core trước."
+          },
+          {
+            "when": "Không ra món cần",
+            "action": "Dùng găng rare ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-temporalis-tu-zarokh",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Temporalis từ Zarokh",
+        "targets": [
+          "Temporalis",
+          "Sekhema's Resolve",
+          "Sandstorm Visage",
+          "Blessed Bonds",
+          "Against the Darkness"
+        ],
+        "itemSlot": "body",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Temporalis là món săn của cả mùa, rất hiếm.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Zarokh, the Temporal (Trial of the Sekhemas)",
+            "how": "Dùng Djinn Barya loại 4 trial, area level 75+, đi hết tầng 4."
+          }
+        ],
+        "requirements": [
+          "Area level 75+",
+          "Giữ được Honour: kháng Honour từ Relic càng cao càng tốt",
+          "Single-target cao"
+        ],
+        "tips": [
+          "Gắn Relic tăng Honour và giảm sát thương nhận.",
+          "Relic chuyên cho Zarokh giúp nhắm món cụ thể nếu có."
+        ],
+        "timing": [
+          "LV80+, khi chạy Sekhemas gần như không chết."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra",
+            "action": "Vẫn có The Adorned, relic và currency từ Trial để nuôi build."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-hand-of-wisdom-and-action-tu-xesht",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Hand of Wisdom and Action từ Xesht",
+        "targets": [
+          "Hand of Wisdom and Action",
+          "Xoph's Blood",
+          "The Pandemonius",
+          "Choir of the Storm",
+          "Skin of the Loyal"
+        ],
+        "itemSlot": "gloves",
+        "stage": "endgame",
+        "odds": "lucky",
+        "oddsNote": "Amulet của boss này hay gặp hơn găng. GGG chưa công bố bảng rơi bản 1.0.",
+        "builds": [
+          "Attack",
+          "Melee",
+          "Caster"
+        ],
+        "drops": [
+          {
+            "name": "Xesht, We That Are One (Twisted Domain)",
+            "how": "Cần Breachlord Sac, rơi từ hai Breachlord Tul và Esh. Mang tới the Dreamer ở Monastery of the Keepers."
+          }
+        ],
+        "requirements": [
+          "Khu vực level 79",
+          "Clear nhanh để chạy Breach",
+          "Single-target cao, kháng đủ mọi hệ"
+        ],
+        "tips": [
+          "Dùng Tablet Breach và nốt Breach trên Atlas.",
+          "Đánh độ khó cao hơn mới ra Skin of the Loyal."
+        ],
+        "timing": [
+          "Từ khoảng tuần 2, khi build clear Breach thoải mái."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra găng",
+            "action": "Dùng găng sát thương craft theo phần Craft đồ."
+          }
+        ],
+        "patchNote": "1.0: vào Xesht bằng Breachlord Sac. Guide Early Access ghi 300 Breach Splinter đã lỗi thời.",
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-unique-tu-raven-trickster-va-simulacrum",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Unique từ Raven Trickster và Simulacrum",
+        "targets": [
+          "Veilpiercer",
+          "The Auspex",
+          "Split Personality",
+          "Horror's Flight"
+        ],
+        "itemSlot": "helmet",
+        "stage": "endgame",
+        "odds": "lucky",
+        "oddsNote": "GGG chưa công bố bảng rơi bản 1.0.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The Raven Trickster (The Withered Willow)",
+            "how": "Cần Raven's Reflection, nhận khi hoàn thành một Simulacrum."
+          }
+        ],
+        "requirements": [
+          "Khu vực level 79",
+          "Clear nhanh và chịu được Fire lẫn Cold",
+          "Đi hết Simulacrum không chết"
+        ],
+        "tips": [
+          "Dùng Tablet Delirium để gom Splinter.",
+          "Bỏ qua sóng cuối nếu build chưa chịu nổi, làm lại sau."
+        ],
+        "timing": [
+          "Từ tuần 2."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không qua nổi Simulacrum",
+            "action": "Bán Splinter hoặc Simulacrum lấy vốn mua đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe2-target-olroth-aberration-va-unique-expedition",
+        "gameId": "poe2",
+        "leagueVersion": "1.0 Conquerors of Wraeclast",
+        "title": "Olroth, Aberration và Unique Expedition",
+        "targets": [
+          "Olrovasara",
+          "Svalinn",
+          "Keeper of the Arc",
+          "Olroth's Resolve",
+          "Eyes of the Runefather"
+        ],
+        "itemSlot": "weapon",
+        "stage": "endgame",
+        "odds": "lucky",
+        "oddsNote": "Olrovasara và Keeper of the Arc hay gặp hơn; Svalinn và Olroth's Resolve hiếm.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Olroth, Origin of the Fall",
+            "how": "Mở Expedition Logbook area level 79+, tìm biểu tượng đầu lâu."
+          },
+          {
+            "name": "The Aberration",
+            "how": "Hạ Olroth lấy Shattered Triskelion, Runeforge thành The Triskelion Reforged rồi gặp Makoru."
+          }
+        ],
+        "requirements": [
+          "Logbook level 79+",
+          "Single-target cao",
+          "Biết đọc modifier của Remnant"
+        ],
+        "tips": [
+          "Đặt thuốc nổ tránh Remnant khoá đúng hệ của build.",
+          "Farm Expedition thường để gom Logbook."
+        ],
+        "timing": [
+          "Suốt mùa, Expedition ổn định."
+        ],
+        "fallbacks": [
+          {
+            "when": "Thiếu Logbook",
+            "action": "Dùng currency từ Expedition vendor để roll đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
   }
 }

@@ -1320,5 +1320,1240 @@
       "https://note.com/mimei_poe/n/ne0b84fef0caf?hl=en"
     ],
     "updatedAt": "2026-12-24T00:00:00.000Z"
+  },
+  "trade": {
+    "gameId": "poe1",
+    "season": "3.30 Covens of Umbra",
+    "recipes": [
+      {
+        "id": "poe1-buy-bo-do-leveling-gia-re-unique-giay-toc-chay",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Bộ đồ leveling giá rẻ (Unique + giày tốc chạy)",
+        "itemSlot": "other",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài chaos cho cả bộ. Món nào vượt quá thì bỏ qua."
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "NPC vendor",
+            "how": "Ghé shop mỗi lần lên level, hàng đổi theo level nhân vật."
+          }
+        ],
+        "keywords": "Tabula Rasa, Goldrim, Wanderlust, Movement Speed",
+        "mustMods": [
+          "Required Level bằng hoặc thấp hơn level hiện tại",
+          "Giày: Movement Speed"
+        ],
+        "niceMods": [
+          "Total Elemental Resistance",
+          "maximum Life"
+        ],
+        "minRolls": [
+          "Movement Speed 15%+",
+          "Bỏ qua roll của Unique, chỉ cần dùng được"
+        ],
+        "avoid": [
+          "Tabula Rasa đã corrupt có socket màu cố định thường rẻ hơn nhưng không đổi màu được",
+          "Đồ leveling roll hoàn hảo: trả thêm tiền không đáng"
+        ],
+        "pricing": [
+          "Đặt giá trần trong ô Buyout Price rồi sắp theo giá tăng dần.",
+          "Mua nhiều món từ cùng một người bán để đỡ phí thời gian."
+        ],
+        "timing": [
+          "Ngày 1–2: Tabula và Unique leveling thường đắt vì ai cũng cần. Đi campaign bằng đồ nhặt, mua khi giá hạ.",
+          "Từ tuần 2 trở đi rất hợp để làm nhân vật thứ hai."
+        ],
+        "scams": [
+          "Kiểm tra số link (6-link), không chỉ đếm số socket."
+        ],
+        "alternatives": [
+          {
+            "when": "Tabula quá đắt",
+            "action": "Dùng áo 4-link đúng màu, đủ cho hết campaign."
+          },
+          {
+            "when": "Không có giày tốc chạy",
+            "action": "Craft theo công thức \"Giày tốc chạy + kháng\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-vu-khi-danh-cho-build-attack-luc-moi-vao-map",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Vũ khí đánh cho build Attack lúc mới vào map",
+        "itemSlot": "weapon",
+        "stage": "early",
+        "builds": [
+          "Attack",
+          "Melee",
+          "Bow"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Dưới khoảng 20 chaos là hợp lý cho map trắng/vàng."
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper người bán",
+            "how": "Dùng khi hàng Instant Buyout đắt hơn rõ rệt. Người bán phải online; không trả lời thì bỏ qua, nhắn người kế tiếp."
+          }
+        ],
+        "keywords": "Physical DPS, Elemental DPS, Attacks per Second",
+        "mustMods": [
+          "Đúng loại vũ khí của skill",
+          "Physical DPS hoặc Elemental DPS (chọn đúng loại build cần)"
+        ],
+        "niceMods": [
+          "Attacks per Second cao",
+          "Còn trống 1 prefix hoặc suffix để thêm mod ở bench"
+        ],
+        "minRolls": [
+          "Cao hơn vũ khí đang dùng ít nhất 30% DPS mới đáng mua"
+        ],
+        "avoid": [
+          "Tổng DPS cao nhưng chia đôi physical và elemental",
+          "Mod \"to Spells\" trên vũ khí đánh"
+        ],
+        "pricing": [
+          "Lọc bằng DPS trong Weapon Filters thay vì từng mod.",
+          "Bỏ qua 2–3 món rẻ nhất nếu giá thấp bất thường. Lấy giá của **nhóm 5–6 món tương tự** làm chuẩn.",
+          "Tăng dần DPS tối thiểu tới khi giá nhảy vọt, rồi lùi lại một nấc."
+        ],
+        "timing": [
+          "Ngày 2–4: vũ khí tầm trung đổi giá rất nhanh, kiểm tra lại sau vài giờ."
+        ],
+        "scams": [
+          "Mua qua cửa sổ trade: rê chuột xem lại món **sau mỗi lần** người bán hủy rồi mở lại."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món đủ DPS trong ngân sách",
+            "action": "Mua base tốt còn trống mod rồi thêm sát thương ở **Crafting Bench**."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-va-khang-nhan-dai-giay-du-75",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Vá kháng: nhẫn, đai, giày đủ 75%",
+        "itemSlot": "jewelry",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài chaos mỗi món"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "+#% total Elemental Resistance, maximum Life",
+        "mustMods": [
+          "Pseudo: +#% total Elemental Resistance",
+          "maximum Life"
+        ],
+        "niceMods": [
+          "Strength/Dexterity/Intelligence đang thiếu",
+          "Còn trống suffix"
+        ],
+        "minRolls": [
+          "Total Elemental Resistance 60%+",
+          "maximum Life 40+"
+        ],
+        "avoid": [
+          "Dùng \"+#% total Resistances\": số này tính cả Chaos Resistance, dễ hiểu nhầm",
+          "Món đủ kháng nhưng không có Life"
+        ],
+        "pricing": [
+          "Dùng một dòng **Pseudo** tổng kháng thay vì chọn từng loại: nhiều kết quả hơn và rẻ hơn.",
+          "Mua thiếu một loại kháng rồi thêm bằng bench."
+        ],
+        "timing": [
+          "Nên mua ngay khi xong campaign, trước khi vào map vàng."
+        ],
+        "scams": [
+          "Bỏ qua 2–3 món rẻ nhất nếu giá thấp bất thường. Lấy giá của **nhóm 5–6 món tương tự** làm chuẩn."
+        ],
+        "alternatives": [
+          {
+            "when": "Giá cao",
+            "action": "Hạ tổng kháng xuống 45% và bù bằng bench."
+          },
+          {
+            "when": "Vẫn thiếu",
+            "action": "Dùng Flask kháng hoặc đổi implicit nhẫn."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-ao-6-link-cho-mapping",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Áo 6-link cho mapping",
+        "itemSlot": "body",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "Khoảng 1 div trở xuống tuỳ base"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Currency Exchange (Faustus)",
+            "how": "Chỉ dành cho đồ xếp chồng như currency, essence, fossil, map, divination card. Không mua trang bị ở đây."
+          }
+        ],
+        "keywords": "Links 6, Total Elemental Resistance, maximum Life / Energy Shield",
+        "mustMods": [
+          "Socket Filters: Links = 6",
+          "Đúng loại phòng thủ của build"
+        ],
+        "niceMods": [
+          "maximum Life hoặc Energy Shield",
+          "Không corrupt để còn craft được"
+        ],
+        "minRolls": [
+          "Life 70+ hoặc ES theo mức build cần"
+        ],
+        "avoid": [
+          "Áo corrupt khi chưa kiểm tra màu socket",
+          "6 socket nhưng chỉ 5 link"
+        ],
+        "pricing": [
+          "So giá áo 6-link sẵn với giá **base + số Orb of Fusing** trung bình cần dùng.",
+          "Áo 6-link có mod xấu thường rẻ: mua về rồi craft lại bằng Essence."
+        ],
+        "timing": [
+          "Tuần đầu áo 6-link đắt. Dùng 5-link tới khi giá hạ."
+        ],
+        "scams": [
+          "Đếm đường nối giữa các socket trong cửa sổ trade, đây là kiểu tráo phổ biến."
+        ],
+        "alternatives": [
+          {
+            "when": "Quá đắt",
+            "action": "Dùng 5-link và nâng level/quality gem trước."
+          },
+          {
+            "when": "Tìm được áo mod xấu",
+            "action": "Chuyển sang công thức \"Áo Energy Shield bằng Dense Fossil\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-sceptre-wand-cho-build-caster-va-rf",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Sceptre / wand cho build Caster và RF",
+        "itemSlot": "weapon",
+        "stage": "mid",
+        "builds": [
+          "Caster",
+          "RF / Fire DoT",
+          "DoT"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "Từ vài chục chaos tới khoảng 1–2 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper người bán",
+            "how": "Dùng khi hàng Instant Buyout đắt hơn rõ rệt. Người bán phải online; không trả lời thì bỏ qua, nhắn người kế tiếp."
+          }
+        ],
+        "keywords": "+# to Level of all Spell Skill Gems, Damage over Time Multiplier, Cast Speed",
+        "mustMods": [
+          "+1 to Level of all (hệ của build) Spell Skill Gems"
+        ],
+        "niceMods": [
+          "Damage over Time Multiplier (build DoT)",
+          "Cast Speed / Critical Strike Chance (build hit)",
+          "increased Spell Damage"
+        ],
+        "minRolls": [
+          "Có mod + Level rồi mới xét mod phụ"
+        ],
+        "avoid": [
+          "Cast Speed và Crit gần như vô dụng với Righteous Fire",
+          "+Level sai hệ (Cold trên build Fire)"
+        ],
+        "pricing": [
+          "Đặt mod bắt buộc ở nhóm **And**, đưa các mod phụ vào nhóm **Count** với tối thiểu 1–2 mod.",
+          "Weighted Sum chỉ để xếp hạng. Đừng giấu mod bắt buộc trong đó."
+        ],
+        "timing": [
+          "Cuối tuần giá thường cao hơn vì đông người chơi. Tìm vào giữa tuần."
+        ],
+        "scams": [
+          "Món được streamer dùng trong video mới thường bị đẩy giá 1–2 ngày. Tìm bằng mod, không tìm bằng tên món."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm theo \"Sceptre +1 Fire Spell bằng vendor recipe\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-san-deal-bang-live-search",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Săn deal bằng Live Search",
+        "itemSlot": "other",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "Đặt giá trần thấp hơn giá thị trường 20–30%"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Live Search",
+            "how": "Tạo bộ lọc hẹp rồi bấm Live Search. Phải để tab mở thì mới nhận món mới."
+          }
+        ],
+        "keywords": "Instant Buyout, Listed: gần đây, Buyout Price tối đa",
+        "mustMods": [
+          "2–3 mod cốt lõi của món đang cần",
+          "Buyout Price có giá trần"
+        ],
+        "niceMods": [
+          "Fractured mod T1",
+          "Còn trống mod để craft"
+        ],
+        "minRolls": [
+          "Đặt cao vừa đủ để mỗi giờ chỉ ra vài kết quả"
+        ],
+        "avoid": [
+          "Bộ lọc quá rộng: thông báo liên tục và mua nhầm",
+          "Mua món hiếm mà chưa biết ai cần"
+        ],
+        "pricing": [
+          "Ghi lại giá nhóm 5–6 món tương tự trước khi bật Live Search.",
+          "Chỉ mua để bán lại khi chênh lệch đủ bù phí Gold và thời gian giữ hàng."
+        ],
+        "timing": [
+          "Vài ngày đầu nhiều người bán chưa biết giá, dễ gặp món định giá thấp."
+        ],
+        "scams": [
+          "Giá quá rẻ mà người bán không trả lời thường là mồi để dìm giá."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món sau 1–2 ngày",
+            "action": "Nới 1 mod phụ hoặc tăng giá trần 10%."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-giay-gang-rare-3-khang-life-hoan-thien",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Giày / găng rare 3 kháng + Life hoàn thiện",
+        "itemSlot": "boots",
+        "stage": "endgame",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Nhiều divine; so trước với chi phí tự craft"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper người bán",
+            "how": "Dùng khi hàng Instant Buyout đắt hơn rõ rệt. Người bán phải online; không trả lời thì bỏ qua, nhắn người kế tiếp."
+          },
+          {
+            "name": "TFT Discord",
+            "how": "Chỉ dùng cho dịch vụ craft. Kiểm tra uy tín và đọc luật kênh trước, không đưa đồ khi chưa thống nhất."
+          }
+        ],
+        "keywords": "Movement Speed, Total Elemental Resistance, Fractured, Searing Exarch / Eater of Worlds implicit",
+        "mustMods": [
+          "Movement Speed 30%+ (giày)",
+          "maximum Life hoặc Energy Shield T1–T2",
+          "Total Elemental Resistance cao"
+        ],
+        "niceMods": [
+          "Fractured T1",
+          "Eldritch implicit đúng build",
+          "Chaos Resistance"
+        ],
+        "minRolls": [
+          "Total Elemental Resistance 90%+"
+        ],
+        "avoid": [
+          "Trả thêm tiền cho Eldritch implicit: tự roll lại được",
+          "Kháng dư quá mốc 75% khi đã tính cây passive"
+        ],
+        "pricing": [
+          "Tìm bản **chưa có implicit** rồi tự thêm Ember/Ichor, thường rẻ hơn.",
+          "So với giá base fractured + chi phí ở công thức craft giày endgame."
+        ],
+        "timing": [
+          "Tuần 2–3 nhiều người craft bán, giá mềm hơn tuần đầu."
+        ],
+        "scams": [
+          "Mua qua cửa sổ trade: rê chuột xem lại món **sau mỗi lần** người bán hủy rồi mở lại."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món đủ 3 kháng",
+            "action": "Mua 2 kháng còn trống suffix rồi thêm ở bench."
+          },
+          {
+            "when": "Giá vượt chi phí craft",
+            "action": "Dùng công thức \"Giày ES/Evasion T1 Life Fractured\"."
+          }
+        ],
+        "patchNote": "3.30: khoá prefix/suffix ở bench cho giáp tốn 4 Divine + 4 Blessed Orb, nên đồ rare hoàn thiện có thể đắt hơn mùa trước.",
+        "sourceRef": "https://poedb.tw/us/Version_3.30.0",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-unique-lon-mageblood-headhunter-va-do-dinh-hinh-build",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Unique lớn: Mageblood, Headhunter và đồ định hình build",
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Xem giá trên poe.ninja ngay trước khi mua"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          },
+          {
+            "name": "Whisper người bán",
+            "how": "Dùng khi hàng Instant Buyout đắt hơn rõ rệt. Người bán phải online; không trả lời thì bỏ qua, nhắn người kế tiếp."
+          },
+          {
+            "name": "Currency Exchange (Faustus)",
+            "how": "Chỉ dành cho đồ xếp chồng như currency, essence, fossil, map, divination card. Không mua trang bị ở đây."
+          }
+        ],
+        "keywords": "tên Unique, Corrupted: No, Mirrored: No",
+        "mustMods": [
+          "Đúng tên và đúng biến thể",
+          "Corrupted / Mirrored theo ý muốn"
+        ],
+        "niceMods": [
+          "Roll cao ở mod build thật sự dùng"
+        ],
+        "minRolls": [
+          "Kiểm tra trong Path of Building: roll cao thêm được bao nhiêu DPS"
+        ],
+        "avoid": [
+          "Trả giá cao cho roll ở mod không ảnh hưởng build",
+          "Bản corrupt mà không đọc implicit"
+        ],
+        "pricing": [
+          "So 2 đường: mua thẳng, hoặc gom **Divination Card** qua Currency Exchange.",
+          "Xem biểu đồ 7 ngày trên poe.ninja, đừng mua đúng ngày giá vọt."
+        ],
+        "timing": [
+          "Giá tính bằng divine thường tăng trong vài tuần đầu khi người chơi giàu lên. Nếu chắc chắn cần thì đừng chờ quá lâu."
+        ],
+        "scams": [
+          "Kiểm tra tên và roll từng dòng trong cửa sổ trade.",
+          "Đủ số lượng và đúng loại currency trước khi bấm nhận."
+        ],
+        "alternatives": [
+          {
+            "when": "Chưa đủ tiền",
+            "action": "Mua bản roll thấp trước, đổi bản đẹp sau."
+          },
+          {
+            "when": "Build không bắt buộc",
+            "action": "Nâng 3–4 món rare trước, thường tăng sức mạnh nhiều hơn."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-mu-life-es-khang-cho-mapping",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Mũ Life / ES + kháng cho mapping",
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Dưới 50 chaos"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "maximum Life, Energy Shield, total Elemental Resistance",
+        "mustMods": [
+          "maximum Life hoặc Energy Shield",
+          "Pseudo: +#% total Elemental Resistance"
+        ],
+        "niceMods": [
+          "Mana Reservation nếu build thiếu mana",
+          "Còn trống 1 mod"
+        ],
+        "minRolls": [
+          "Life 60+",
+          "Total Elemental Resistance 50%+"
+        ],
+        "avoid": [
+          "Đồ có Influence nếu định dùng Eldritch Ember/Ichor",
+          "Mod Minion trên build không có minion"
+        ],
+        "pricing": [
+          "Bỏ qua 2–3 món rẻ nhất nếu giá thấp bất thường. Lấy giá của **nhóm 5–6 món tương tự** làm chuẩn.",
+          "Bỏ yêu cầu implicit, tự thêm sau rẻ hơn."
+        ],
+        "timing": [
+          "Mua sau vũ khí và áo, vì mũ ít tăng sức mạnh hơn."
+        ],
+        "scams": [
+          "Mua qua cửa sổ trade: rê chuột xem lại món **sau mỗi lần** người bán hủy rồi mở lại."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Mũ máu + kháng với Eldritch implicit\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-buy-gang-attack-speed-sat-thuong-cho-build-danh",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Găng Attack Speed / sát thương cho build đánh",
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "builds": [
+          "Attack",
+          "Bow",
+          "Melee"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "50 chaos tới khoảng 1 div"
+        },
+        "channels": [
+          {
+            "name": "Trade site (pathofexile.com/trade)",
+            "how": "Chọn đúng league, bật \"Instant Buyout\" để mua ngay từ Merchant's Tab kể cả khi người bán offline. Có thêm phí Gold."
+          }
+        ],
+        "keywords": "Attack Speed, maximum Life, total Elemental Resistance, Adds Damage to Attacks",
+        "mustMods": [
+          "Attack Speed",
+          "maximum Life"
+        ],
+        "niceMods": [
+          "Added Damage to Attacks",
+          "Fractured suffix"
+        ],
+        "minRolls": [
+          "Attack Speed 10%+",
+          "Life 60+"
+        ],
+        "avoid": [
+          "Cast Speed trên build đánh"
+        ],
+        "pricing": [
+          "Đặt Attack Speed + Life ở nhóm And, phần còn lại ở nhóm Count."
+        ],
+        "timing": [
+          "Giá mềm hơn từ tuần 2."
+        ],
+        "scams": [
+          "Mua qua cửa sổ trade: rê chuột xem lại món **sau mỗi lần** người bán hủy rồi mở lại."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Găng Attack Speed: Essence of Zeal + Eldritch Chaos\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "https://poedb.tw/us/Version_3.30.0"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "target": {
+    "gameId": "poe1",
+    "season": "3.30 Covens of Umbra",
+    "recipes": [
+      {
+        "id": "poe1-target-base-trang-va-essence-cho-do-leveling",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Base trắng và Essence cho đồ leveling",
+        "targets": [
+          "Giày, áo, vũ khí base cao nhất theo level",
+          "Essence bậc thấp"
+        ],
+        "itemSlot": "other",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Rơi thường xuyên trong campaign.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Quái bị nhốt Essence trong campaign",
+            "how": "Mở mọi khối Essence gặp trên đường. Quái nguy hiểm thì hồi đầy bình trước khi mở."
+          },
+          {
+            "name": "Đồ trắng rơi ở map mới nhất",
+            "how": "Mỗi act nhặt 1–2 base đúng loại phòng thủ, có 3–4 link càng tốt."
+          },
+          {
+            "name": "Shop NPC",
+            "how": "Xem lại mỗi lần lên level: giày có Movement Speed, base 4-link."
+          }
+        ],
+        "requirements": [
+          "Level chênh map không quá 5",
+          "Đủ sát thương để giết quái Essence trong khoảng 20 giây"
+        ],
+        "tips": [
+          "Dùng loot filter hiện base trắng đúng loại build.",
+          "Gom Essence cùng loại rồi dùng một lần trên base tốt nhất."
+        ],
+        "timing": [
+          "Làm trên đường đi, không quay lại act cũ để farm."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra base tốt",
+            "action": "Dùng công thức \"Áo máu + kháng bằng Essence of Greed\" trên base thường."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-tabula-rasa-bang-card-humility",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Tabula Rasa bằng card Humility",
+        "targets": [
+          "Tabula Rasa",
+          "Humility (9 card)"
+        ],
+        "itemSlot": "body",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Card phổ biến, cần đủ 9 lá.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Ancient City",
+            "how": "Chạy lặp lại, ưu tiên map trắng vì chỉ cần giết nhanh."
+          },
+          {
+            "name": "Channel",
+            "how": "Dùng khi map này đang có trên Atlas."
+          }
+        ],
+        "requirements": [
+          "Vào được map trắng",
+          "Clear nhanh; không cần single-target mạnh"
+        ],
+        "tips": [
+          "Chạy map thường, bỏ qua boss nếu chậm.",
+          "Atlas passive tăng Divination Card giúp ích sớm."
+        ],
+        "timing": [
+          "Chỉ đáng làm khi chưa có áo 5–6 link. Dừng ngay khi đủ 9 lá."
+        ],
+        "fallbacks": [
+          {
+            "when": "Quá 1–2 giờ chưa đủ",
+            "action": "Dùng áo 4–5 link và dồn công vào level gem."
+          },
+          {
+            "when": "Đã có base 6 socket",
+            "action": "Dùng Orb of Fusing hoặc bench để lên 6-link."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poedb.tw/us/Humility",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-do-rare-3-khang-tu-map-trang-va-vang",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Đồ rare 3 kháng từ map trắng và vàng",
+        "targets": [
+          "Nhẫn, đai, giày rare có Life + kháng"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Rơi nhiều, nhưng phải nhặt và xem kỹ.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Map trắng/vàng có nhiều quái Rare",
+            "how": "Nhặt mọi nhẫn, đai, amulet rare; giám định rồi giữ món có Life + 2 kháng."
+          },
+          {
+            "name": "Heist / Expedition vendor",
+            "how": "Đổi nguyên liệu lấy trang sức rare khi có sẵn."
+          }
+        ],
+        "requirements": [
+          "Kháng gần 75%",
+          "Sống được với quái Rare trong map vàng"
+        ],
+        "tips": [
+          "Trang sức chiếm ít chỗ, đáng nhặt hơn vũ khí.",
+          "Giữ lại món còn trống 1 mod để thêm kháng ở bench."
+        ],
+        "timing": [
+          "Trước khi vào map đỏ."
+        ],
+        "fallbacks": [
+          {
+            "when": "Vẫn thiếu kháng",
+            "action": "Dùng công thức nhẫn Essence + Harvest ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-dawnbreaker-dawnstrider-tu-searing-exarch",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Dawnbreaker / Dawnstrider từ Searing Exarch",
+        "targets": [
+          "Dawnbreaker",
+          "Dawnstrider",
+          "Dissolution of the Flesh"
+        ],
+        "itemSlot": "boots",
+        "stage": "mid",
+        "odds": "easy",
+        "oddsNote": "Unique gần như luôn là Dawnbreaker hoặc Dawnstrider. Dissolution of the Flesh khoảng 2%.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The Searing Exarch",
+            "how": "Hoàn thành chuỗi map có ảnh hưởng Exarch để nhận Incandescent Invitation, rồi mở trong Map Device."
+          }
+        ],
+        "requirements": [
+          "Map đỏ ổn định",
+          "Kháng 75%, chịu được Fire Damage lớn",
+          "Single-target đủ kết thúc trong 2–3 phút"
+        ],
+        "tips": [
+          "Chọn ảnh hưởng Exarch cho mọi map đang chạy để tích tiến độ.",
+          "Đánh lần đầu để lấy tiến độ Voidstone, những lần sau mới tính là farm."
+        ],
+        "timing": [
+          "Khi đã vào map đỏ và chưa có đủ Voidstone."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra món cần",
+            "action": "Chuyển sang Eater of Worlds với cùng cách chạy."
+          },
+          {
+            "when": "Đánh không nổi",
+            "action": "Farm thêm map vàng, nâng vũ khí trước."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poestrat.com/farming/bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-melding-of-the-flesh-tu-eater-of-worlds",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Melding of the Flesh từ Eater of Worlds",
+        "targets": [
+          "Melding of the Flesh",
+          "Inextricable Fate",
+          "The Gluttonous Tide"
+        ],
+        "itemSlot": "other",
+        "stage": "mid",
+        "odds": "brutal",
+        "oddsNote": "Melding of the Flesh khoảng 2% mỗi lần; hai món còn lại ra gần như mọi lần.",
+        "builds": [
+          "Energy Shield",
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "The Eater of Worlds",
+            "how": "Chạy map có ảnh hưởng Eater để nhận Screaming Invitation, rồi mở trong Map Device."
+          }
+        ],
+        "requirements": [
+          "Kháng 75% và đủ Life/ES cho đòn lớn",
+          "Single-target khá, di chuyển tốt"
+        ],
+        "tips": [
+          "Gom nhiều Invitation rồi đánh một lượt.",
+          "Ichor rơi kèm dùng để craft implicit."
+        ],
+        "timing": [
+          "Kết hợp với việc hoàn thành Atlas."
+        ],
+        "fallbacks": [
+          {
+            "when": "Khoảng 50 lần chưa ra",
+            "action": "Theo xác suất 2% thì khoảng 1/3 người chơi vẫn chưa có. Nên bán Invitation nếu chơi trade, hoặc đổi cách chỉnh kháng."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poestrat.com/farming/bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-thread-of-hope-tu-sirus",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Thread of Hope từ Sirus",
+        "targets": [
+          "Thread of Hope"
+        ],
+        "itemSlot": "other",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Khoảng 5% mỗi lần giết bản thường; là Unique hay gặp nhất ở bản Uber.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Sirus, Awakener of Worlds",
+            "how": "Giết 4 Conqueror để ghép chìa khoá mở Sirus."
+          },
+          {
+            "name": "Uber Sirus",
+            "how": "Mở bằng 4 Awakening Fragment khi build đã rất mạnh."
+          }
+        ],
+        "requirements": [
+          "Map T14+",
+          "Single-target cao",
+          "Biết né bão và chùm sáng của Sirus"
+        ],
+        "tips": [
+          "Tập cơ chế ở bản thường trước.",
+          "Uber Sirus ra Thread of Hope thường hơn nhưng khó hơn nhiều."
+        ],
+        "timing": [
+          "Sau khi có ít nhất 2 Voidstone."
+        ],
+        "fallbacks": [
+          {
+            "when": "Chưa ra",
+            "action": "Đi lại passive tree để không cần Thread of Hope."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poestrat.com/farming/bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-mageblood-bang-the-apothecary",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Mageblood bằng The Apothecary",
+        "targets": [
+          "Mageblood",
+          "The Apothecary (5 card)"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Card cực hiếm. Có thể cả mùa không đủ 5 lá.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Crimson Temple",
+            "how": "Chạy bản đồ này ở khu vực level 75 trở lên. Đây là nơi duy nhất PoEDB liệt kê."
+          },
+          {
+            "name": "Scrying Orb",
+            "how": "Khi có, chép danh sách card của Crimson Temple sang map dễ chạy hơn."
+          }
+        ],
+        "requirements": [
+          "Area level 75+",
+          "Clear rất nhanh, 2–3 phút mỗi map",
+          "Đủ map để chạy hàng trăm lượt"
+        ],
+        "tips": [
+          "Lấy các nốt Atlas tăng Divination Card.",
+          "Nốt cho boss cuối nhân đôi card chỉ đáng lấy khi chắc chắn giết được boss."
+        ],
+        "timing": [
+          "Chỉ bắt đầu khi build đã xong các phần khác."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra sau thời gian dài",
+            "action": "Dùng đai rare craft hoặc Headhunter; ở league trade thì bán lẻ từng card."
+          }
+        ],
+        "patchNote": "3.30: Crimson Temple trở lại Atlas. Guide mùa 3.29 chỉ farm ở Cage đã lỗi thời.",
+        "sourceRef": "https://poedb.tw/us/The_Apothecary",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-headhunter-bang-the-doctor",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Headhunter bằng The Doctor",
+        "targets": [
+          "Headhunter",
+          "The Doctor (8 card)"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Cần 8 lá card hiếm.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Burial Chambers",
+            "how": "Map chính để farm card này."
+          },
+          {
+            "name": "Waste Pool",
+            "how": "Nguồn thứ hai, dùng khi thuận Atlas hơn."
+          }
+        ],
+        "requirements": [
+          "Area level 75+",
+          "Clear nhanh, build chịu được mật độ quái cao"
+        ],
+        "tips": [
+          "Nhặt cả The Nurse nếu gặp: 8 lá đổi 1 The Doctor.",
+          "Giữ một chiến lược card cho cả buổi, không đổi map liên tục."
+        ],
+        "timing": [
+          "Giữa tới cuối mùa."
+        ],
+        "fallbacks": [
+          {
+            "when": "Quá lâu",
+            "action": "Đai rare có Life, kháng và sát thương vẫn đủ cho mọi map."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poedb.tw/us/The_Doctor",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-bottled-faith-va-garb-of-the-ephemeral-tu-cortex",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Bottled Faith và Garb of the Ephemeral từ Cortex",
+        "targets": [
+          "Bottled Faith",
+          "Garb of the Ephemeral"
+        ],
+        "itemSlot": "body",
+        "stage": "endgame",
+        "odds": "lucky",
+        "oddsNote": "Garb of the Ephemeral khoảng 9%, Bottled Faith khoảng 5% mỗi lần.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Venarius trong Cortex",
+            "how": "Vào bằng map Cortex từ nội dung Synthesis. Mỗi lần giết chắc chắn có 1 Unique."
+          }
+        ],
+        "requirements": [
+          "Map T16 ổn định",
+          "Single-target cao, kháng Cold tốt"
+        ],
+        "tips": [
+          "Đánh liền nhiều lượt cho quen đòn.",
+          "Bỏ qua quái phụ không cản đường."
+        ],
+        "timing": [
+          "Khi đã có đủ Voidstone."
+        ],
+        "fallbacks": [
+          {
+            "when": "Chưa ra",
+            "action": "Dùng flask sát thương thường và áo rare từ phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poestrat.com/farming/bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-vu-khi-mu-base-cao-cho-craft",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Vũ khí / mũ base cao cho craft",
+        "targets": [
+          "Base iLvl 84–86",
+          "Fractured item"
+        ],
+        "itemSlot": "weapon",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Base trắng dễ có; Fractured đúng mod thì hên xui.",
+        "builds": [
+          "Attack",
+          "Caster",
+          "Melee"
+        ],
+        "drops": [
+          {
+            "name": "Map T14–T16",
+            "how": "Area level càng cao thì iLvl base càng cao. Hiện base cần trong loot filter."
+          },
+          {
+            "name": "Quái Rare và boss map",
+            "how": "Kiểm tra mọi món Fractured, kể cả khi mod khác xấu."
+          }
+        ],
+        "requirements": [
+          "Map đỏ",
+          "Loot filter đã chỉnh cho đúng base"
+        ],
+        "tips": [
+          "Chọn 2–3 base cần nhất, ẩn phần còn lại."
+        ],
+        "timing": [
+          "Từ khi vào map đỏ."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không có Fractured phù hợp",
+            "action": "Craft từ base thường bằng Essence."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-mu-va-gang-rare-tu-essence-trong-map",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Mũ và găng rare từ Essence trong map",
+        "targets": [
+          "Deafening Essence",
+          "Mũ, găng base đúng loại"
+        ],
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "odds": "easy",
+        "oddsNote": "Essence xuất hiện đều nếu lấy đúng nốt Atlas.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Khối Essence trong map",
+            "how": "Mở hết khối gặp được; ưu tiên khối nhiều loại Essence."
+          }
+        ],
+        "requirements": [
+          "Single-target đủ giết quái Essence trong map đang chạy"
+        ],
+        "tips": [
+          "Lấy cụm Essence trên Atlas passive.",
+          "Gộp 3 Essence cùng loại lên bậc cao hơn."
+        ],
+        "timing": [
+          "Ngay từ map vàng."
+        ],
+        "fallbacks": [
+          {
+            "when": "Thiếu loại cần",
+            "action": "Dùng loại khác có mod gần tương đương rồi bù ở bench."
+          }
+        ],
+        "patchNote": "3.30: Essence bậc thấp bớt xuất hiện ở map cao, nên map cao chủ yếu cho bậc cao.",
+        "sourceRef": "https://poedb.tw/us/Version_3.30.0",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "poe1-target-mu-forbidden-shako-tu-oshabi",
+        "gameId": "poe1",
+        "leagueVersion": "3.30 Covens of Umbra",
+        "title": "Mũ Forbidden Shako từ Oshabi",
+        "targets": [
+          "Forbidden Shako",
+          "Sacred Crystallised Lifeforce"
+        ],
+        "itemSlot": "helmet",
+        "stage": "endgame",
+        "odds": "easy",
+        "oddsNote": "Khoảng một nửa số lần giết. Support ngẫu nhiên nên ra đúng dòng cần thì hên xui.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Oshabi, Avatar of the Grove",
+            "how": "Gặp trong Harvest ở map cao, chạy Harvest đều để tăng số lần gặp."
+          }
+        ],
+        "requirements": [
+          "Map T14+",
+          "Single-target cao"
+        ],
+        "tips": [
+          "Lấy nhánh Harvest trên Atlas passive.",
+          "Mỗi lần giết luôn kèm Sacred Crystallised Lifeforce."
+        ],
+        "timing": [
+          "Kết hợp farm Lifeforce để craft."
+        ],
+        "fallbacks": [
+          {
+            "when": "Support không hợp",
+            "action": "Dùng mũ rare có Eldritch implicit ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://poestrat.com/farming/bosses",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://poedb.tw/us/Humility",
+      "https://poestrat.com/farming/bosses",
+      "https://poedb.tw/us/The_Apothecary",
+      "https://poedb.tw/us/The_Doctor",
+      "https://poedb.tw/us/Version_3.30.0"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
   }
 }

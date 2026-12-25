@@ -4547,5 +4547,1214 @@
       "https://maxroll.gg/torchlight-infinite/resources/gear-corrosion-guide"
     ],
     "updatedAt": "2026-12-24T00:00:00.000Z"
+  },
+  "trade": {
+    "gameId": "torchlight",
+    "season": "SS14 Tartarus",
+    "recipes": [
+      {
+        "id": "torchlight-buy-vu-khi-dau-tien-khi-mo-trade-house",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Vũ khí đầu tiên khi mở Trade House",
+        "itemSlot": "weapon",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài FE. Đừng tiêu quá nửa số FE đang có."
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          },
+          {
+            "name": "NPC và đồ nhặt",
+            "how": "Đủ dùng khi Trade House chưa mở."
+          }
+        ],
+        "keywords": "Gear Damage, Attack Speed, Cast Speed, Level",
+        "mustMods": [
+          "Đúng loại vũ khí của skill",
+          "Sát thương gốc cao hơn món hiện tại"
+        ],
+        "niceMods": [
+          "Attack Speed / Cast Speed",
+          "Critical Strike Rating"
+        ],
+        "minRolls": [
+          "Tăng ít nhất khoảng 30% sát thương hiển thị"
+        ],
+        "avoid": [
+          "Yêu cầu level cao hơn nhân vật",
+          "Dòng sát thương sai hệ của build"
+        ],
+        "pricing": [
+          "Bật **Price Filter** với giá trần trước, rồi mới thêm affix.",
+          "Chỉ chọn 1–2 affix quan trọng nhất. Chọn nhiều sẽ ra ít món và đắt."
+        ],
+        "timing": [
+          "Ngày đầu mùa đồ tầm thấp đắt so với giá trị. Chờ 1–2 ngày sẽ có nhiều hàng hơn."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Không có món vừa giá",
+            "action": "Làm \"Vá vũ khí lúc leveling\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Buy_Items",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-giap-va-giay-va-khang-de-vao-netherrealm",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Giáp và giày vá kháng để vào Netherrealm",
+        "itemSlot": "body",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài FE mỗi món"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Max Life, Fire Resistance, Cold Resistance, Lightning Resistance, Movement Speed",
+        "mustMods": [
+          "Loại kháng đang thiếu",
+          "Max Life hoặc Max Energy Shield"
+        ],
+        "niceMods": [
+          "Movement Speed (giày)",
+          "Giáp gốc cao"
+        ],
+        "minRolls": [
+          "Đủ để chạm mốc kháng tối đa, không cần dư"
+        ],
+        "avoid": [
+          "Kháng dư quá mốc",
+          "Món nhiều dòng sát thương khi chỉ cần sống sót"
+        ],
+        "pricing": [
+          "Lọc từng loại kháng đang thiếu, không lọc cả 3 cùng lúc."
+        ],
+        "timing": [
+          "Mua ngay trước khi lên độ khó mới, không mua sớm."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Dùng công thức \"Giáp đủ kháng để vào Netherrealm\" với Precious Ember."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Buy_Items",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-pactspirit-dau-mua-theo-build",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Pactspirit đầu mùa theo build",
+        "itemSlot": "other",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Bắt đầu từ Pactspirit phổ biến, để dành FE cho con chính"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Basic Search",
+            "how": "Dùng cho nguyên liệu, Pactspirit và đồ tìm theo tên."
+          },
+          {
+            "name": "Tab Pet → Build của trang này",
+            "how": "Chọn 3 Battle Pactspirit để xem build nào hợp trước khi mua."
+          }
+        ],
+        "keywords": "tên Pactspirit bằng tiếng Anh",
+        "mustMods": [
+          "Hiệu ứng khớp loại sát thương của build"
+        ],
+        "niceMods": [
+          "Dùng được cho nhiều build"
+        ],
+        "minRolls": [
+          "Không áp dụng"
+        ],
+        "avoid": [
+          "Mua theo độ hiếm mà không đọc hiệu ứng",
+          "Mua cả bộ trước khi chốt build"
+        ],
+        "pricing": [
+          "So giá theo từng con; tính tổng số bản cần để nâng cấp."
+        ],
+        "timing": [
+          "Con được build top dùng thường đắt trong tuần đầu."
+        ],
+        "scams": [
+          "Con vừa xuất hiện trong video thường tăng giá. Chờ vài ngày hoặc chọn con cùng công dụng.",
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Con chính quá đắt",
+            "action": "Dùng con cùng hệ độ hiếm thấp hơn rồi đổi sau."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Buy_Items",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-legendary-chua-corrode-cho-mapping",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Legendary chưa Corrode cho mapping",
+        "itemSlot": "other",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "50–500 FE tuỳ món"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          },
+          {
+            "name": "Check Price trong túi đồ",
+            "how": "Bấm vào món của bạn để xem giá các món tương tự đang bán."
+          }
+        ],
+        "keywords": "tên Legendary, Uncorroded, Priceless",
+        "mustMods": [
+          "Đúng tên Legendary",
+          "Trạng thái Uncorroded nếu còn muốn craft hoặc Corrode"
+        ],
+        "niceMods": [
+          "Roll trên mức trung bình ở dòng build dùng"
+        ],
+        "minRolls": [
+          "Từ giữa khoảng roll trở lên"
+        ],
+        "avoid": [
+          "Bản đã Corrode không craft tiếp được",
+          "Trả giá cao cho roll ở dòng build không dùng"
+        ],
+        "pricing": [
+          "So giá bản Corroded và Uncorroded riêng, hai loại chênh nhau nhiều.",
+          "Bản chưa giám định là đánh cược: kết quả có thể rẻ hơn giá mua rất nhiều."
+        ],
+        "timing": [
+          "Giữa mùa nhiều hàng hơn, giá mềm dần trừ món của build top."
+        ],
+        "scams": [
+          "Kiểm tra lại bộ lọc trước khi mua món đắt.",
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Mua bản roll thấp trước, dùng Truth Ember sau."
+          },
+          {
+            "when": "Không có hàng",
+            "action": "Dùng đồ rare có dòng tương tự."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Priceless",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-vu-khi-rare-ilvl-86-99-con-cho-craft",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Vũ khí rare iLvl 86–99 còn chỗ craft",
+        "itemSlot": "weapon",
+        "stage": "mid",
+        "builds": [
+          "Attack",
+          "Caster",
+          "DoT",
+          "Minion"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "50–300 FE"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Base Affix, Attack Speed, Cast Speed, Critical Strike Damage, Additional Damage",
+        "mustMods": [
+          "Base Affix hợp build",
+          "1–2 dòng Advanced đúng loại"
+        ],
+        "niceMods": [
+          "Còn trống affix",
+          "Dòng Basic bậc T1–T2"
+        ],
+        "minRolls": [
+          "Dòng Advanced từ T2"
+        ],
+        "avoid": [
+          "Đủ 6 dòng nhưng 3 dòng rác",
+          "Base Affix sai hệ: rất khó sửa"
+        ],
+        "pricing": [
+          "Tính: giá món + Ember để sửa phần còn lại, so với món hoàn chỉnh.",
+          "Tìm hai lần: lần đầu theo Base Affix, lần sau theo dòng Advanced."
+        ],
+        "timing": [
+          "Khi giá Flame Elementium/Ember tăng, đồ làm sẵn thường lợi hơn tự craft."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Theo công thức \"Vũ khí mapping iLvl 86–99\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://vortexgaming.io/en/postdetail/518142",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-nhan-day-chuyen-dai-theo-he-sat-thuong",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Nhẫn, dây chuyền, đai theo hệ sát thương",
+        "itemSlot": "jewelry",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "50–200 FE mỗi món"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Fire / Cold / Lightning / Erosion Damage, Max Life, Resistance",
+        "mustMods": [
+          "Một dòng sát thương đúng hệ",
+          "Max Life hoặc kháng đang thiếu"
+        ],
+        "niceMods": [
+          "Attack Speed / Cast Speed",
+          "Critical Strike Rating"
+        ],
+        "minRolls": [
+          "Dòng sát thương từ T2"
+        ],
+        "avoid": [
+          "Sát thương sai hệ dù số cao"
+        ],
+        "pricing": [
+          "Nếu không ra kết quả, nới giá trị tối thiểu hoặc bỏ bớt affix, giữ lại 1–2 dòng chính."
+        ],
+        "timing": [
+          "Mua sau khi vũ khí đã ổn, vì vũ khí tăng sức mạnh nhiều hơn."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Lấy món 2 dòng tốt rồi thay dòng rác bằng Precious Ember."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://vortexgaming.io/en/postdetail/518142",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-vu-khi-priceless-co-ultimate-affix",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Vũ khí Priceless có Ultimate Affix",
+        "itemSlot": "weapon",
+        "stage": "endgame",
+        "builds": [
+          "Attack",
+          "Caster",
+          "DoT",
+          "Minion"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Trên 500 FE, thường cao hơn nhiều"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          },
+          {
+            "name": "Check Price trong túi đồ",
+            "how": "Bấm vào món của bạn để xem giá các món tương tự đang bán."
+          }
+        ],
+        "keywords": "Priceless, Ultimate Affix, Base Affix, iLvl 100",
+        "mustMods": [
+          "Priceless (iLvl 100)",
+          "1 Ultimate Affix đúng build",
+          "Base Affix đúng build"
+        ],
+        "niceMods": [
+          "Ultimate Affix thứ hai",
+          "2 dòng Advanced T1"
+        ],
+        "minRolls": [
+          "Ưu tiên đúng affix hơn roll cao, giá trị roll lại được bằng Truth Ember"
+        ],
+        "avoid": [
+          "Đồ đã Corrode nếu còn định craft",
+          "Ultimate Affix đắt nhưng build không tận dụng"
+        ],
+        "pricing": [
+          "Mua món **1 Ultimate + Base Affix đúng** rồi tự hoàn thiện, thường rẻ hơn món đủ 6 dòng.",
+          "Theo dõi cùng một bộ lọc 2–3 ngày để biết giá thật."
+        ],
+        "timing": [
+          "Vài tuần cuối mùa nhiều người bán đồ, nhưng thời gian dùng còn ngắn."
+        ],
+        "scams": [
+          "Món quá đắt so với cụm chung thường được treo để neo giá. Chỉ so các món cùng Base Affix.",
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Vượt ngân sách",
+            "action": "Craft theo \"Vũ khí Priceless 6 affix\", dừng ở 1 Ultimate."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Priceless",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-legendary-da-corrode-tot",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Legendary đã Corrode tốt",
+        "itemSlot": "other",
+        "stage": "endgame",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "So với giá 2–3 bản Uncorroded"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Corroded, tên Legendary, T0",
+        "mustMods": [
+          "Affix được nâng đúng dòng build cần"
+        ],
+        "niceMods": [
+          "2 dòng cùng được nâng"
+        ],
+        "minRolls": [
+          "Dòng chính ở bậc cao nhất"
+        ],
+        "avoid": [
+          "Affix được nâng là dòng phụ",
+          "Còn định đổi affix sau này: đồ Corroded đã khoá"
+        ],
+        "pricing": [
+          "So giá bản Corroded với chi phí tự Corrode **2–3 bản Uncorroded**.",
+          "Chênh ít thì mua bản có sẵn, khỏi chịu rủi ro."
+        ],
+        "timing": [
+          "Giữa mùa trở đi mới có nhiều bản Corroded đẹp."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Giữ bản Uncorroded và thử Corrosion với bản dự phòng."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://maxroll.gg/torchlight-infinite/resources/gear-corrosion-guide",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-mua-nguyen-lieu-va-de-danh-fe-sau-thue",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Mua nguyên liệu và để dành FE sau thuế",
+        "itemSlot": "other",
+        "stage": "endgame",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "high",
+          "text": "Theo kế hoạch craft, mua từng đợt"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Basic Search",
+            "how": "Dùng cho nguyên liệu, Pactspirit và đồ tìm theo tên."
+          }
+        ],
+        "keywords": "Precious Ember, Matchless Ember, Ultimate Ember, Truth Ember",
+        "mustMods": [
+          "Đúng loại Ember cho dòng cần làm"
+        ],
+        "niceMods": [
+          "Giá đơn vị thấp hơn khi mua lô lớn"
+        ],
+        "minRolls": [
+          "Không áp dụng"
+        ],
+        "avoid": [
+          "Mua đủ cho cả món trước khi biết có ra dòng chính không"
+        ],
+        "pricing": [
+          "Tính theo **giá mỗi viên**, không theo giá cả lô.",
+          "Bán đồ để lấy FE thì trừ thuế khi tính vốn: TLI Toolkit dùng mức 12,5%, nên món 80 FE còn khoảng 70 FE."
+        ],
+        "timing": [
+          "Ember thường tăng khi nhiều người bắt đầu làm đồ Priceless."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Ember đắt",
+            "action": "Bán Ember đang có và mua món làm sẵn."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlitoolkit.com/guides/fe-farming",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-mu-life-es-khang",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Mũ Life / ES + kháng",
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Dưới 50 FE"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Max Life, Max Energy Shield, Resistance",
+        "mustMods": [
+          "Max Life hoặc Max Energy Shield",
+          "Loại kháng đang thiếu"
+        ],
+        "niceMods": [
+          "Giáp gốc cao"
+        ],
+        "minRolls": [
+          "T3 trở lên"
+        ],
+        "avoid": [
+          "Trả thêm cho dòng sát thương nhỏ"
+        ],
+        "pricing": [
+          "Đặt Price Filter trước, chỉ lọc 2 dòng."
+        ],
+        "timing": [
+          "Mua khi chuẩn bị lên độ khó mới."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Mũ sinh tồn: Life / ES + kháng\" bằng Flame Sand."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Buy_Items",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-gang-toc-do-danh-cast",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Găng tốc độ đánh / cast",
+        "itemSlot": "gloves",
+        "stage": "mid",
+        "builds": [
+          "Attack",
+          "Caster"
+        ],
+        "budget": {
+          "tier": "mid",
+          "text": "50–200 FE"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Attack Speed, Cast Speed, Critical Strike Damage, Max Life",
+        "mustMods": [
+          "Attack Speed hoặc Cast Speed đúng build"
+        ],
+        "niceMods": [
+          "Max Life",
+          "Critical Strike Damage"
+        ],
+        "minRolls": [
+          "Dòng tốc độ từ T2"
+        ],
+        "avoid": [
+          "Nhầm Attack Speed với Cast Speed"
+        ],
+        "pricing": [
+          "Bỏ lọc kháng, bù kháng ở món khác sẽ rẻ hơn."
+        ],
+        "timing": [
+          "Mua sau vũ khí."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [
+          {
+            "when": "Đắt",
+            "action": "Làm \"Mũ và găng thủ + sát thương cho mapping\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://vortexgaming.io/en/postdetail/518142",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-buy-giay-movement-speed-life",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Giày Movement Speed + Life",
+        "itemSlot": "boots",
+        "stage": "early",
+        "builds": [
+          "Mọi build"
+        ],
+        "budget": {
+          "tier": "low",
+          "text": "Vài FE"
+        },
+        "channels": [
+          {
+            "name": "Trade House – Advanced Search",
+            "how": "Dùng cho trang bị: chọn loại đồ, thêm affix và giá trị tối thiểu, rồi bật **Price Filter**."
+          }
+        ],
+        "keywords": "Movement Speed, Max Life, Resistance",
+        "mustMods": [
+          "Movement Speed"
+        ],
+        "niceMods": [
+          "Max Life",
+          "Resistance"
+        ],
+        "minRolls": [
+          "Cao hơn đôi đang mang"
+        ],
+        "avoid": [
+          "Hy sinh hết kháng để lấy tốc chạy"
+        ],
+        "pricing": [
+          "Chỉ lọc Movement Speed + giá trần, rồi tự chọn món có thêm Life."
+        ],
+        "timing": [
+          "Đáng mua sớm vì tăng tốc farm ngay."
+        ],
+        "scams": [
+          "Xem kỹ **số lượng và loại tiền** hiện dưới icon trước khi bấm Buy."
+        ],
+        "alternatives": [],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/en/Buy_Items",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://tlidb.com/en/Buy_Items",
+      "https://tlidb.com/en/Priceless",
+      "https://vortexgaming.io/en/postdetail/518142",
+      "https://maxroll.gg/torchlight-infinite/resources/gear-corrosion-guide",
+      "https://tlitoolkit.com/guides/fe-farming"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "target": {
+    "gameId": "torchlight",
+    "season": "SS14 Tartarus",
+    "recipes": [
+      {
+        "id": "torchlight-target-do-leveling-va-flame-sand",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Đồ leveling và Flame Sand",
+        "targets": [
+          "Vũ khí, giáp theo level",
+          "Flame Sand"
+        ],
+        "itemSlot": "weapon",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Rơi thường xuyên.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Stage cốt truyện",
+            "how": "Nhặt vũ khí có sát thương gốc cao, phần thừa phân giải."
+          },
+          {
+            "name": "Boss cuối chương",
+            "how": "Kiểm tra mọi Legendary rơi ra, nhiều món dùng tốt lúc leveling."
+          }
+        ],
+        "requirements": [
+          "Level gần bằng stage"
+        ],
+        "tips": [
+          "Thay vũ khí trước, giáp sau."
+        ],
+        "timing": [
+          "Trong lúc đi cốt truyện."
+        ],
+        "fallbacks": [
+          {
+            "when": "Yếu so với stage",
+            "action": "Làm \"Vá vũ khí lúc leveling\" ở phần Craft đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-mo-cac-plane-netherrealm",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Mở các plane Netherrealm",
+        "targets": [
+          "Cinder từ Plane Watcher",
+          "Legendary riêng của plane boss"
+        ],
+        "itemSlot": "other",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Tiến độ chắc chắn, đồ kèm theo thì hên xui.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Plane Watcher",
+            "how": "Hạ để lấy Cinder. Mốc mở: Blistering Lava Sea 3, Steel Forge 8, Thunder Wastes 15, Voidlands 24, Void Rift 31."
+          },
+          {
+            "name": "Plane boss và Traveler",
+            "how": "Khi hạ được, chắc chắn có một Legendary thuộc nhóm riêng."
+          }
+        ],
+        "requirements": [
+          "Kháng đủ mốc",
+          "Giết boss stage hiện tại không chết"
+        ],
+        "tips": [
+          "Ưu tiên mở plane mới thay vì farm lại plane cũ."
+        ],
+        "timing": [
+          "Vài ngày đầu mùa."
+        ],
+        "fallbacks": [
+          {
+            "when": "Kẹt ở một mốc",
+            "action": "Lùi một Timemark để nâng đồ."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Netherrealm",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-ao-va-giay-giu-mang-tu-stage-thap",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Áo và giày giữ mạng từ stage thấp",
+        "targets": [
+          "Áo, giày có Max Life và kháng"
+        ],
+        "itemSlot": "boots",
+        "stage": "early",
+        "odds": "easy",
+        "oddsNote": "Đồ thường rơi nhiều.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Netherrealm Timemark thấp",
+            "how": "Chạy stage clear nhanh nhất, nhặt giày và áo iLvl 76+."
+          }
+        ],
+        "requirements": [
+          "Vào được Netherrealm"
+        ],
+        "tips": [
+          "Giữ món có Movement Speed."
+        ],
+        "timing": [
+          "Tới khi đủ kháng."
+        ],
+        "fallbacks": [
+          {
+            "when": "Thiếu kháng",
+            "action": "Craft bằng Precious Ember."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-ao-crimson-king-dragon-breath-armor",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Áo Crimson King / Dragon Breath Armor",
+        "targets": [
+          "Crimson King",
+          "Dragon Breath Armor",
+          "Ghost Slaughter",
+          "Furious Heart"
+        ],
+        "itemSlot": "body",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of War.",
+        "builds": [
+          "Attack",
+          "Melee",
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Trial: God of War",
+            "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Giết càng nhiều quái trước khi hết giờ thì bậc thưởng càng cao và được thêm thời gian."
+          }
+        ],
+        "requirements": [
+          "Clear diện rộng nhanh",
+          "Không cần single-target cao"
+        ],
+        "tips": [
+          "Chọn Confusion Card và Compass thiên về God of War.",
+          "Dồn quái thành cụm trước khi dùng skill lớn."
+        ],
+        "timing": [
+          "Khi clear được stage hiện tại dễ dàng."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra",
+            "action": "Đổi Fluorescent Memory lấy Legendary ở Spacetime Wanderer nếu có món cần."
+          },
+          {
+            "when": "Cần áo ngay",
+            "action": "Dùng áo rare craft."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Gameplay",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-mu-tu-trial-god-of-might",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Mũ từ Trial: God of Might",
+        "targets": [
+          "Last Words of Chaos",
+          "Divine Ember",
+          "Forlorn Crystal",
+          "Polygonal Enclosure"
+        ],
+        "itemSlot": "helmet",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of Might.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Trial: God of Might",
+            "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Sống càng lâu thưởng càng tốt."
+          }
+        ],
+        "requirements": [
+          "Build trâu, hồi phục tốt",
+          "Kháng đủ mốc"
+        ],
+        "tips": [
+          "Đặt trang bị thiên về phòng thủ cho lượt này nếu có bộ thứ hai."
+        ],
+        "timing": [
+          "Khi phòng thủ đã ổn."
+        ],
+        "fallbacks": [
+          {
+            "when": "Chết sớm",
+            "action": "Quay lại Trial: God of War, cần clear nhiều hơn là trâu."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Gameplay",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-legendary-tu-chest-mimic",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Legendary từ Chest Mimic",
+        "targets": [
+          "Loner's Boots",
+          "Ice Breaker",
+          "Windbreath Convergence",
+          "False God's Skin"
+        ],
+        "itemSlot": "boots",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Mystery Chest có thể là Chest Mimic hoặc không.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Chest Mimic",
+            "how": "Mở mọi Mystery Chest gặp trong Netherrealm. Mimic hiện ra thì hạ để nhận thưởng."
+          }
+        ],
+        "requirements": [
+          "Single-target vừa đủ hạ Mimic nhanh"
+        ],
+        "tips": [
+          "Chạy nhiều stage ngắn để gặp nhiều rương hơn."
+        ],
+        "timing": [
+          "Làm kèm khi farm bình thường, không cần chuyên."
+        ],
+        "fallbacks": [
+          {
+            "when": "Lâu không gặp",
+            "action": "Mua bản roll thấp ở Trade House."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Gameplay",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-mu-va-day-chuyen-tu-trial-god-of-machines",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Mũ và dây chuyền từ Trial: God of Machines",
+        "targets": [
+          "Surging Inspiration",
+          "Necklace of Firebird",
+          "Mistaken Authority",
+          "Decayed Mind"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "mid",
+        "odds": "lucky",
+        "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of Machines.",
+        "builds": [
+          "Caster",
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Trial: God of Machines",
+            "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Bảo vệ lõi máy; qua càng nhiều đợt thưởng càng tốt."
+          }
+        ],
+        "requirements": [
+          "Clear nhanh quanh một điểm cố định"
+        ],
+        "tips": [
+          "Đứng cạnh lõi, ưu tiên giết quái bắn xa."
+        ],
+        "timing": [
+          "Khi clear đợt cuối không để lõi mất máu nhiều."
+        ],
+        "fallbacks": [
+          {
+            "when": "Lõi hay vỡ",
+            "action": "Hạ Timemark một bậc."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Gameplay",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-legendary-tu-trial-goddess-of-hunting",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Legendary từ Trial: Goddess of Hunting",
+        "targets": [
+          "Thunder Jawbone",
+          "Shadow of Thunderlight's Footsteps",
+          "Skin of Malice",
+          "Starlit Body"
+        ],
+        "itemSlot": "helmet",
+        "stage": "endgame",
+        "odds": "lucky",
+        "oddsNote": "Độ hiếm của thử thách càng cao thưởng càng tốt.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Trial: Goddess of Hunting",
+            "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Chọn một blessing và một thử thách, rồi hạ boss Netherrealm."
+          }
+        ],
+        "requirements": [
+          "Single-target cao",
+          "Chịu được modifier của boss"
+        ],
+        "tips": [
+          "Chọn thử thách hiếm nhất mà build vẫn giết được boss."
+        ],
+        "timing": [
+          "Sau khi boss stage thường không còn đáng lo."
+        ],
+        "fallbacks": [
+          {
+            "when": "Boss quá khó",
+            "action": "Chọn thử thách bậc thấp hơn."
+          }
+        ],
+        "patchNote": null,
+        "sourceRef": "https://tlidb.com/Gameplay",
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-gang-first-aember-tu-caged-beast",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Găng First Aember từ Caged Beast",
+        "targets": [
+          "First Aember"
+        ],
+        "itemSlot": "gloves",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Chỉ rơi từ một cơ chế, ở độ khó cao.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Caged Beast (cơ chế mùa Tartarus)",
+            "how": "Chạy ở độ khó Profound trở lên."
+          }
+        ],
+        "requirements": [
+          "Vào được Profound",
+          "Single-target cao, phòng thủ tốt"
+        ],
+        "tips": [
+          "Dồn điểm cơ chế mùa vào Caged Beast."
+        ],
+        "timing": [
+          "Trong mùa SS14; cơ chế mùa có thể đổi ở mùa sau."
+        ],
+        "fallbacks": [
+          {
+            "when": "Chưa vào Profound",
+            "action": "Nâng vũ khí Priceless trước."
+          },
+          {
+            "when": "Không ra",
+            "action": "Dùng găng rare tốc độ đánh / cast."
+          }
+        ],
+        "patchNote": "SS14: món mới của mùa. Điều kiện rơi lấy từ bài tổng hợp ngoài, nên xem lại mô tả trong game.",
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-giay-illusory-chimera-tu-vorax",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Giày Illusory Chimera từ Vorax",
+        "targets": [
+          "Illusory Chimera"
+        ],
+        "itemSlot": "boots",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Chỉ rơi từ Vorax ở mốc cao.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Vorax",
+            "how": "Chạy Vorax ở Timemark 8 trở lên."
+          }
+        ],
+        "requirements": [
+          "Timemark 8+",
+          "Clear nhanh và sống tốt"
+        ],
+        "tips": [
+          "Dùng Compass và talent tăng tần suất Vorax."
+        ],
+        "timing": [
+          "Khi Timemark 8 đã chạy đều."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra",
+            "action": "Giữ giày rare Movement Speed + Life."
+          }
+        ],
+        "patchNote": "SS14: món mới của mùa. Nên xem lại mô tả nguồn rơi trong game.",
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "torchlight-target-day-chuyen-immolating-world-tu-drone",
+        "gameId": "torchlight",
+        "leagueVersion": "SS14 Tartarus",
+        "title": "Dây chuyền Immolating World từ Drone",
+        "targets": [
+          "Immolating World"
+        ],
+        "itemSlot": "jewelry",
+        "stage": "endgame",
+        "odds": "brutal",
+        "oddsNote": "Chỉ rơi từ Drone ở mốc cao.",
+        "builds": [
+          "Mọi build"
+        ],
+        "drops": [
+          {
+            "name": "Drone",
+            "how": "Chạy cơ chế Drone ở Timemark 8 trở lên."
+          }
+        ],
+        "requirements": [
+          "Timemark 8+",
+          "Sát thương ổn định"
+        ],
+        "tips": [
+          "Dùng Compass và talent tăng tần suất Drone."
+        ],
+        "timing": [
+          "Song song với farm Compass Legendary ở Timemark 8."
+        ],
+        "fallbacks": [
+          {
+            "when": "Không ra",
+            "action": "Dùng dây chuyền rare đúng hệ sát thương."
+          }
+        ],
+        "patchNote": "SS14: món mới của mùa. Nên xem lại mô tả nguồn rơi trong game.",
+        "sourceRef": null,
+        "isCustom": false,
+        "updatedAt": "2026-12-25T00:00:00.000Z"
+      }
+    ],
+    "sources": [
+      "https://tlidb.com/Netherrealm",
+      "https://tlidb.com/Gameplay"
+    ],
+    "updatedAt": "2026-12-25T00:00:00.000Z"
   }
 }
