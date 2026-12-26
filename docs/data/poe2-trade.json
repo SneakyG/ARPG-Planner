@@ -3,6 +3,583 @@
   "season": "1.0 Conquerors of Wraeclast",
   "recipes": [
     {
+      "id": "poe2-buy-vu-khi-khoi-dau-giai-doan-leveling-early-map",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Vũ khí khởi đầu giai đoạn Leveling & Early Map",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Boneshatter Titan",
+        "Eviscerate Master at Arms",
+        "Melee"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Dưới 10-20 Exalted Orb (hoặc mua trực tiếp từ NPC vendor bằng Gold khi leveling)"
+      },
+      "channels": [
+        {
+          "name": "NPC Vendor",
+          "how": "Kiểm tra shop NPC ở từng Act khi lên level để tìm vũ khí 2-handed có Physical Damage cao"
+        },
+        {
+          "name": "Market trong game / Merchant's Tab",
+          "how": "Tìm đồ rao Instant Buyout qua phím /, dùng Secure Item trả thêm phí Gold để mua ngay"
+        }
+      ],
+      "keywords": "Increased Physical Damage, Adds Physical Damage, Attack Speed",
+      "mustMods": [
+        "Increased Physical Damage",
+        "Adds Physical Damage to Attacks"
+      ],
+      "niceMods": [
+        "Increased Attack Speed",
+        "Increased Critical Strike Chance"
+      ],
+      "minRolls": [
+        "+40% Increased Physical Damage",
+        "Adds 10 to 20 Physical Damage"
+      ],
+      "avoid": [
+        "Vũ khí thêm Elemental Damage nhưng không có Physical Damage base cho skill Scaling Physical",
+        "Base vũ khí cấp quá thấp có dps gốc kém"
+      ],
+      "pricing": [
+        "So sánh Physical DPS (pDPS) trên poe.ninja hoặc công cụ price check trong game",
+        "Không trả quá 1 Divine Orb cho vũ khí starter leveling"
+      ],
+      "timing": [
+        "Mua ngay 1-2 ngày đầu league để rush Waystone/Map",
+        "Giá các món starter này giảm rất nhanh sau tuần đầu"
+      ],
+      "scams": [
+        "Chú ý kiểm tra đúng chỉ số Physical DPS trước khi ấn Secure Item hoặc giao dịch In Person",
+        "Cẩn thận đồ bị reroll socket/link không giống như rao"
+      ],
+      "alternatives": [
+        {
+          "when": "Không tìm được vũ khí phù hợp trên Trade site",
+          "action": "Dùng Orb of Chance hoặc Perfect Orb of Augmentation tự nâng cấp base rare lượm được khi đi Map"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.pathofexile.com/game",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.020Z"
+    },
+    {
+      "id": "poe2-buy-giay-co-movement-speed-khang-nguyen-to",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Giày có Movement Speed & Kháng Nguyên Tố",
+      "itemSlot": "boots",
+      "stage": "early",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Khoảng 14-40 Exalted Orb (tương đương 1-3 Chaos Orb với tỷ giá 1 Chaos Orb = 14.13 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Search chỉ số Movement Speed và Total Elemental Resistance"
+        },
+        {
+          "name": "Merchant's Tab (Ange)",
+          "how": "Mua từ người bán offline bằng Secure Item với phí Gold"
+        }
+      ],
+      "keywords": "Movement Speed, Maximum Life, Elemental Resistance",
+      "mustMods": [
+        "Increased Movement Speed",
+        "Maximum Life"
+      ],
+      "niceMods": [
+        "Fire Resistance",
+        "Cold Resistance",
+        "Lightning Resistance"
+      ],
+      "minRolls": [
+        "+20% Movement Speed",
+        "+50 to Maximum Life",
+        "+50% Total Elemental Resistance"
+      ],
+      "avoid": [
+        "Giày không có Movement Speed làm chậm tốc độ farm",
+        "Giày yêu cầu chỉ số Attribute (Str/Dex/Int) quá cao mà build không đủ"
+      ],
+      "pricing": [
+        "Lọc theo tổng lượng Resistance và Movement Speed",
+        "Đồ thiếu 1 mod kháng có thể tự mua rẻ rồi dùng Orbs để bù sau"
+      ],
+      "timing": [
+        "Cực kỳ quan trọng ở ngày 1-3 của league để hoàn thiện kháng 75%"
+      ],
+      "scams": [
+        "Tránh mua nhầm đồ thiếu bệ socket chuẩn hoặc dính mod giảm Movement Speed"
+      ],
+      "alternatives": [
+        {
+          "when": "Giày 30% Movement Speed quá đắt",
+          "action": "Tạm dùng giày 20% Movement Speed có Life cao và 3 dòng kháng"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-vu-khi-wand-buff-chi-so-minion",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Vũ khí / Wand buff chỉ số Minion",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Minion Army Spirit Walker",
+        "Minion"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Tự ước lượng theo thị trường (khoảng 10-50 Exalted Orb cho đồ starter)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Lọc minion skill gem level và minion damage"
+        },
+        {
+          "name": "Currency Exchange",
+          "how": "Đổi Chaos Orb / Exalted Orb lấy currency để trade đồ"
+        }
+      ],
+      "keywords": "Minion Damage, Level of All Minion Skill Gems, Minion Attack Speed",
+      "mustMods": [
+        "Increased Minion Damage",
+        "+1 to Level of all Minion Skill Gems"
+      ],
+      "niceMods": [
+        "Minions have Increased Attack Speed",
+        "Minions have Increased Cast Speed"
+      ],
+      "minRolls": [
+        "+1 Level of Minion Gems",
+        "+30% Minion Damage"
+      ],
+      "avoid": [
+        "Gems level modifier chỉ tác động tới spell thường thay vì Minion gems",
+        "Mod đòn đánh dành cho player thay vì minion"
+      ],
+      "pricing": [
+        "Tìm kiếm theo mod +1 Minion Gem Level làm gốc, sau đó đếm số dòng phụ"
+      ],
+      "timing": [
+        "Giai đoạn đầu league nên ưu tiên mua wand +1 gem level rẻ để kích DPS minion"
+      ],
+      "scams": [
+        "Nhìn kỹ dòng +1 All Skill Gems với +1 Spell Skill Gems specific nguyên tố"
+      ],
+      "alternatives": [
+        {
+          "when": "Wand +1 Minion Gems bị đắt",
+          "action": "Dùng tạm Wand có % Minion Damage cao kết hợp Spirit Focus offhand"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-ao-giap-that-lung-body-armour-mau-khang-cao",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Áo Giáp Thắt Lưng / Body Armour Máu & Kháng Cao",
+      "itemSlot": "body",
+      "stage": "mid",
+      "builds": [
+        "Shield Wall Warbringer",
+        "Charged Slash Eviscerate Knight",
+        "Melee",
+        "Energy Shield"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Từ 1.00 đến 3.00 Divine Orb (tương đương 354.40 - 1063.20 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Tìm base Armour / Energy Shield phù hợp với build"
+        },
+        {
+          "name": "Merchant's Tab",
+          "how": "Mua từ shop Ange để tiết kiệm thời gian chờ whisper"
+        }
+      ],
+      "keywords": "Maximum Life, Armour, Energy Shield, Elemental Resistance",
+      "mustMods": [
+        "Maximum Life",
+        "Increased Armour and Energy Shield",
+        "Total Elemental Resistance"
+      ],
+      "niceMods": [
+        "Additional Physical Damage Reduction",
+        "Maximum Elemental Resistances"
+      ],
+      "minRolls": [
+        "+80 to Maximum Life",
+        "+1000 Total Armour",
+        "+80% Total Elemental Resistance"
+      ],
+      "avoid": [
+        "Mua giáp có chỉ số phòng thủ base thấp không phù hợp với Ascendancy",
+        "Đồ dính mod trừ HP / ES regen"
+      ],
+      "pricing": [
+        "Tra cứu trên poe.ninja giá Divine Orb (354.40 Exalted) để đổi đúng tỉ giá khi giao dịch"
+      ],
+      "timing": [
+        "Giữa tuần thứ nhất và tuần thứ hai khi người chơi nâng cấp giáp endgame xả giáp mid-game"
+      ],
+      "scams": [
+        "Kiểm tra kỹ phẩm chất Quality và số lượng Socket/Link trước khi bấm chấp nhận trade"
+      ],
+      "alternatives": [
+        {
+          "when": "Giáp rare 6-link quá đắt",
+          "action": "Mua giáp rare 5-link có chỉ số cực cao hoặc mua giáp Unique vừa tầm"
+        }
+      ],
+      "patchNote": "Cập nhật điều chỉnh tỉ lệ rơi đồ endgame và phần thưởng cơ chế league (Thread difficulty & League mechanic changes)",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-cung-mid-game-cho-poisonburst-arrow",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Cung Mid-Game cho Poisonburst Arrow",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "builds": [
+        "Poisonburst Arrow Acolyte of Chayula",
+        "Bow",
+        "DoT"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng 2.00 - 4.00 Divine Orb (tương đương 708.80 - 1417.60 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Search Bow có Chaos Damage over Time Multiplier và Attack Speed"
+        },
+        {
+          "name": "TFT Discord / In-person Trade",
+          "how": "Whisper trực tiếp ingame người bán"
+        }
+      ],
+      "keywords": "Damage over Time Multiplier, Chaos Damage over Time, Attack Speed, Physical Damage",
+      "mustMods": [
+        "Damage over Time Multiplier",
+        "Increased Attack Speed",
+        "Adds Chaos Damage"
+      ],
+      "niceMods": [
+        "Increased Poison Duration",
+        "Chance to Poison on Hit"
+      ],
+      "minRolls": [
+        "+18% to Damage over Time Multiplier",
+        "+14% Increased Attack Speed"
+      ],
+      "avoid": [
+        "Cung thiên về Crit Strike mà không có dòng DoT Multiplier cho Poison",
+        "Base cung tốc độ bắn quá chậm (dưới 1.3 attacks per second)"
+      ],
+      "pricing": [
+        "Tra theo dòng Chaos DoT Multiplier, đây là dòng tăng DPS Poison mạnh nhất"
+      ],
+      "timing": [
+        "Nên mua khi bắt đầu tiến vào Red Maps / Netherrealm"
+      ],
+      "scams": [
+        "Đề phòng mua nhầm cung mod Elemental DoT (Fire/Cold) thay vì Chaos/Poison DoT"
+      ],
+      "alternatives": [
+        {
+          "when": "Cung DoT Multiplier đắt đỏ",
+          "action": "Mua cung Physical DPS cao kèm mod Chance to Poison để xài tạm"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-trang-suc-caster-amulet-ring-cap-gem-cast-speed",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Trang Sức Caster (Amulet/Ring) Cấp Gem & Cast Speed",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "builds": [
+        "Essence Drain Lich",
+        "Caster",
+        "DoT"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng 1.00 - 3.00 Divine Orb (hoặc 350 - 1000 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Lọc Amulet có +1 All Spell Gems hoặc +1 Chaos Skill Gems"
+        },
+        {
+          "name": "Market trong game",
+          "how": "Lọc trang sức có ô socket và mod mana regen/cast speed"
+        }
+      ],
+      "keywords": "Level of All Chaos Spell Skill Gems, Cast Speed, Maximum Life, Mana Regeneration",
+      "mustMods": [
+        "+1 to Level of all Chaos Spell Skill Gems",
+        "Maximum Life"
+      ],
+      "niceMods": [
+        "Increased Cast Speed",
+        "Chaos Damage over Time Multiplier",
+        "Mana Regeneration Rate"
+      ],
+      "minRolls": [
+        "+1 Chaos Gem Level",
+        "+60 Maximum Life",
+        "+10% Cast Speed"
+      ],
+      "avoid": [
+        "Trang sức dính mod Adds Physical/Elemental Damage to Attacks (không tác dụng cho Essence Drain)",
+        "Thiếu Mana Regen làm hụt mana khi spam skill"
+      ],
+      "pricing": [
+        "Ước lượng giá dựa trên sự xuất hiện của dòng + Gem Level và DoT Multiplier"
+      ],
+      "timing": [
+        "Mua ngay khi chuẩn bị chinh phục Boss Atlas / Endgame Waystones"
+      ],
+      "scams": [
+        "Nhìn kỹ mod + Gem Level cho Spell hay cho Attack"
+      ],
+      "alternatives": [
+        {
+          "when": "Amulet +1 Gem Level có giá cao",
+          "action": "Mua Amulet rare 80+ Life kèm 2 dòng Kháng và Cast Speed high roll"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-khien-endgame-chuyen-thu-block-cho-smith-of-kitava",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Khiên Endgame Chuyên Thủ & Block cho Smith of Kitava",
+      "itemSlot": "other",
+      "stage": "endgame",
+      "builds": [
+        "Shield Wall Smith of Kitava",
+        "Shield Wall Warbringer",
+        "Melee"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Từ 5.00 đến 15.00 Divine Orb (tương đương khoảng 1772 - 5316 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Lọc khiên Tower Shield base có Armour cao, Chance to Block và Life"
+        },
+        {
+          "name": "In Person Trade / TFT",
+          "how": "Thương lượng với crafter chuyên bán đồ shield tank"
+        }
+      ],
+      "keywords": "Chance to Block, Armour, Maximum Life, Recover Life on Block",
+      "mustMods": [
+        "Chance to Block",
+        "Maximum Life",
+        "High Base Armour"
+      ],
+      "niceMods": [
+        "Recover % of Life when you Block",
+        "+% to Maximum Fire/Cold/Lightning Resistance",
+        "Reduced Extra Damage from Critical Strikes"
+      ],
+      "minRolls": [
+        "+30% Chance to Block",
+        "+100 Maximum Life",
+        "+1500 Armour"
+      ],
+      "avoid": [
+        "Khiên có Chance to Block thấp (<25%)",
+        "Khiên base Evasion/ES khi chơi build thuần Shield Wall Armour"
+      ],
+      "pricing": [
+        "Tra giá dựa theo mod 'Recover Life on Block' hoặc '+% Maximum Resistance', đây là các mod endgame cao cấp"
+      ],
+      "timing": [
+        "Mua ở tuần 2-3 khi đẩy content T16+ Waystones hoặc Boss endgame"
+      ],
+      "scams": [
+        "Chú ý phân biệt mod Recover Life (cố định) và Recover % Life (chỉ số phần trăm xịn hơn nhiều)"
+      ],
+      "alternatives": [
+        {
+          "when": "Khiên craft hoàn chỉnh đắt đỏ",
+          "action": "Mua khiên base cao cấp có sẵn Fractured mod Chance to Block rồi tự dùng Perfect Exalted Orb (giá ~1.93 Divine) để chế"
+        }
+      ],
+      "patchNote": "Điều chỉnh hệ thống rớt item cốt lõi (Improvements to Core Item Drops 3.30/PoE2 Core)",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-jewel-unique-amanamu-s-gaze-cho-minion-army",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Jewel Unique Amanamu's Gaze cho Minion Army",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "builds": [
+        "Minion Army Spirit Walker",
+        "Minion"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "9.86 Divine Orb (hoặc 3494.38 Exalted Orb theo tỷ giá poe.ninja)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Gõ tên 'Amanamu's Gaze' vào ô tìm kiếm Unique Item"
+        },
+        {
+          "name": "Merchant's Tab (Ange)",
+          "how": "Mua Instant Buyout qua phím /"
+        }
+      ],
+      "keywords": "Amanamu's Gaze, Minion Damage over Time Multiplier, Ghastly Eye Jewel",
+      "mustMods": [
+        "Minions have +% to Damage over Time Multiplier per Ghastly Eye Jewel"
+      ],
+      "niceMods": [
+        "Corrupted implicit: Cannot be Affected by Corrupted Blood"
+      ],
+      "minRolls": [
+        "Max roll modifier (nếu có)"
+      ],
+      "avoid": [
+        "Jewel bị Corrupt dính mod xấu gây hại cho Minion",
+        "Jewel giả/nhái tên gần giống"
+      ],
+      "pricing": [
+        "Giá niêm yết chuẩn khoảng 9.86 Divine Orb (~3494 Exalted Orb). Kiểm tra kĩ poe.ninja để không bị mua đắt"
+      ],
+      "timing": [
+        "Thường tăng giá nhẹ vào tuần thứ 2-3 khi nhiều người chơi minion hoàn thiện endgame build"
+      ],
+      "scams": [
+        "Khi trade In Person, kiểm tra đúng tên Amanamu's Gaze chứ không phải Tecrod's Gaze (giá 24.56 Divine) hoặc jewel độc bản khác"
+      ],
+      "alternatives": [
+        {
+          "when": "Chưa đủ 9.86 Divine Orb",
+          "action": "Dùng tạm các viên Rare Ghastly Eye Jewels có mod Minion Life và Minion Physical/Flat Damage"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.021Z"
+    },
+    {
+      "id": "poe2-buy-vu-khi-set-endgame-lightning-spear-amazon",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Vũ Khí Sét Endgame (Lightning Spear Amazon)",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "builds": [
+        "Lightning Spear Amazon",
+        "Attack"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "10.00 - 30.00 Divine Orb (tương đương 3544 - 10632 Exalted Orb)"
+      },
+      "channels": [
+        {
+          "name": "Trade site pathofexile.com/trade2",
+          "how": "Lọc Spear / Vũ khí có Elemental DPS (Lightning Damage) và Attack Speed cực cao"
+        },
+        {
+          "name": "In Person / Crafter Trade",
+          "how": "Mua trực tiếp vũ khí được craft bằng Perfect Exalted Orb và Omen of Whittling / Omen of Light"
+        }
+      ],
+      "keywords": "Adds Lightning Damage, Increased Attack Speed, Critical Strike Chance, Elemental Damage with Attack Skills",
+      "mustMods": [
+        "Adds High Lightning Damage",
+        "Increased Attack Speed",
+        "Increased Critical Strike Chance"
+      ],
+      "niceMods": [
+        "Adds Fire/Cold Damage",
+        "Increased Elemental Damage with Attack Skills",
+        "Critical Strike Multiplier"
+      ],
+      "minRolls": [
+        "Adds 20 to 500 Lightning Damage",
+        "+18% Increased Attack Speed",
+        "+8.5% Critical Strike Chance"
+      ],
+      "avoid": [
+        "Vũ khí có Physical DPS cao nhưng thiếu Flat Lightning Damage",
+        "Base spear có tốc độ đánh gốc quá chậm"
+      ],
+      "pricing": [
+        "Tính tổng Elemental DPS (eDPS) trên công cụ trade site để định giá chính xác"
+      ],
+      "timing": [
+        "Giá giữ cao xuyên suốt tuần 2-4 của league do build Lightning Spear rất phổ biến"
+      ],
+      "scams": [
+        "Đo lường eDPS kỹ càng, tránh bị lừa bởi vũ khí có tổng DPS nhìn cao nhưng là Physical Damage không ăn khớp với build Lightning"
+      ],
+      "alternatives": [
+        {
+          "when": "Vũ khí top tier quá đắt",
+          "action": "Mua base có Fractured T1 Lightning Damage (dùng Fracturing Orb giá ~2.62 Divine), sau đó tự spam Omen & Perfect Exalted Orb để hoàn thiện"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.pathofexile.com/",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T02:58:28.022Z"
+    },
+    {
       "id": "poe2-buy-vu-khi-can-chien-dps-vat-ly-giai-doan-dau",
       "gameId": "poe2",
       "leagueVersion": "1.0 Conquerors of Wraeclast",
@@ -1179,10 +1756,9 @@
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game",
     "https://poe.com/",
-    "https://www.toronto.ca/explore-enjoy/visitor-toronto/path-torontos-downtown-pedestrian-walkway/",
     "https://www.path.org/"
   ],
   "model": "gemini-3.6-flash",
   "game": "poe2",
-  "updatedAt": "2026-12-25T03:43:23.975Z"
+  "updatedAt": "2026-12-26T02:58:28.022Z"
 }

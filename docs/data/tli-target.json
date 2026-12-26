@@ -1,0 +1,860 @@
+{
+  "gameId": "torchlight",
+  "season": "SS14 Tartarus",
+  "recipes": [
+    {
+      "id": "torchlight-target-farm-ice-breaker-loner-s-boots-windbreath-convergence-va-false-god-s-s",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Farm Ice Breaker, Loner's Boots, Windbreath Convergence và False God's Skin từ Chest Mimic",
+      "targets": [
+        "Ice Breaker",
+        "Loner's Boots",
+        "Windbreath Convergence",
+        "False God's Skin"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Có cơ hội rơi trang bị Legendary độc quyền khi mở Mystery Chest gặp Chest Mimic",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Chest Mimic",
+          "how": "Tìm các Mystery Chest xuất hiện ngẫu nhiên trong bất kỳ màn Netherrealm nào để kích hoạt Chest Mimic"
+        }
+      ],
+      "requirements": [
+        "Tiến vào và mở các màn Netherrealm"
+      ],
+      "tips": [
+        "Hãy cẩn thận vì Chest Mimic giả dạng thành Mystery Chest"
+      ],
+      "timing": [
+        "Nên thực hiện ngay ở giai đoạn đầu khi vừa tiếp cận Netherrealm"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa gặp được Chest Mimic",
+          "action": "Tiếp tục làm mới và chạy thêm các bản đồ Netherrealm"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-farm-crimson-king-ghost-slaughter-furious-heart-va-dragon-breath-armor",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Farm Crimson King, Ghost Slaughter, Furious Heart và Dragon Breath Armor từ Trial: God of War",
+      "targets": [
+        "Crimson King",
+        "Ghost Slaughter",
+        "Furious Heart",
+        "Dragon Breath Armor"
+      ],
+      "itemSlot": "body",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Có cơ hội rơi đồ Legendary độc quyền sau khi hoàn thành thử thách",
+      "builds": [
+        "Rehan 2 - Seething Silhouette Whirlwind",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Kích hoạt 1 Trial: God of War trong màn Netherrealm, tiêu diệt tối đa số lượng quái vật trước khi hết giờ"
+        }
+      ],
+      "requirements": [
+        "DPS diện rộng đủ tốt để hạ quái nhanh nhằm kéo dài thời gian và tăng cấp phần thưởng"
+      ],
+      "tips": [
+        "Hạ càng nhiều quái vật càng tốt để gia tăng cấp độ thưởng và kiếm thêm thời gian"
+      ],
+      "timing": [
+        "Farm ở giai đoạn đầu hoặc giữa mùa khi cần tìm áo và vũ khí Unique"
+      ],
+      "fallbacks": [
+        {
+          "when": "Không kịp tiêu diệt đủ quái do hết giờ",
+          "action": "Tăng tốc độ di chuyển và dọn map trước khi kích hoạt Trial"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-farm-forlorn-crystal-polygonal-enclosure-last-words-of-chaos-va-divine",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Farm Forlorn Crystal, Polygonal Enclosure, Last Words of Chaos và Divine Ember từ Trial: God of Might",
+      "targets": [
+        "Forlorn Crystal",
+        "Polygonal Enclosure",
+        "Last Words of Chaos",
+        "Divine Ember"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Sống sót càng lâu phần thưởng rơi ra càng phong phú",
+      "builds": [
+        "Selena 1 - Howling Gale",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Might",
+          "how": "Kích hoạt Trial: God of Might trong Netherrealm stage và duy trì sự sống trong trial"
+        }
+      ],
+      "requirements": [
+        "Khả năng phòng thủ và sống sót tốt để trụ vững trong thời gian dài"
+      ],
+      "tips": [
+        "Tập trung né tránh sát thương để kéo dài thời gian sống sót tối đa"
+      ],
+      "timing": [
+        "Nên farm ở giai đoạn giữa mùa khi build đã có khung phòng thủ vững chắc"
+      ],
+      "fallbacks": [
+        {
+          "when": "Bị ngã gục quá sớm trong thử thách",
+          "action": "Bổ sung thêm kháng và các chỉ số sinh tồn cho nhân vật"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-farm-surging-inspiration-mistaken-authority-decayed-mind-va-necklace-o",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Farm Surging Inspiration, Mistaken Authority, Decayed Mind và Necklace of Firebird từ Trial: God of Machines",
+      "targets": [
+        "Surging Inspiration",
+        "Mistaken Authority",
+        "Decayed Mind",
+        "Necklace of Firebird"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Càng bảo vệ được nhiều đợt quái tấn công mechanical core thì phần thưởng càng cao",
+      "builds": [
+        "Youga 2 - Spacetime Elapse DoT",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Machines",
+          "how": "Kích hoạt Trial: God of Machines trong màn Netherrealm và tiêu diệt các đợt quái vật để bảo vệ mechanical core"
+        }
+      ],
+      "requirements": [
+        "Tốc độ dọn đợt quái tốt để ngăn quái phá hủy mechanical core"
+      ],
+      "tips": [
+        "Tập trung tiêu diệt các đợt quái tiệm cận mechanical core"
+      ],
+      "timing": [
+        "Thực hiện ở giai đoạn mid game"
+      ],
+      "fallbacks": [
+        {
+          "when": "Mechanical core bị phá gục sớm",
+          "action": "Nâng cấp kỹ năng diện rộng để ngăn chặn quái tiếp cận core"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-farm-thunder-jawbone-shadow-of-thunderlight-s-footsteps-skin-of-malice",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Farm Thunder Jawbone, Shadow of Thunderlight's Footsteps, Skin of Malice và Starlit Body từ Trial: Goddess of Hunting",
+      "targets": [
+        "Thunder Jawbone",
+        "Shadow of Thunderlight's Footsteps",
+        "Skin of Malice",
+        "Starlit Body"
+      ],
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Phần thưởng phụ thuộc vào độ hiếm (Rarity) của thử thách được lựa chọn",
+      "builds": [
+        "Erika 1 - Corrosive Throw",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Chọn blessing và test từ Goddess of Hunting trong Netherrealm stage, sau đó hạ gục Netherrealm Boss"
+        }
+      ],
+      "requirements": [
+        "DPS đơn mục tiêu lớn để nhanh chóng đánh bại Netherrealm Boss ở độ hiếm cao"
+      ],
+      "tips": [
+        "Chọn độ hiếm (Rarity) của trial càng cao thì phần thưởng thu được càng dồi dào"
+      ],
+      "timing": [
+        "Nên tiến hành ở giai đoạn endgame khi DPS đã tối ưu để đánh Boss"
+      ],
+      "fallbacks": [
+        {
+          "when": "Boss quá mạnh không thể đánh bại",
+          "action": "Giảm bớt độ hiếm Rarity đã chọn để đảm bảo tiêu diệt được Boss"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-doi-flame-elementium-tu-the-fluorescent-memory-tai-spacetime-wanderer",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Đổi Flame Elementium từ thẻ Fluorescent Memory tại Spacetime Wanderer",
+      "targets": [
+        "Flame Elementium"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Đổi trực tiếp lấy 1, 9 hoặc 100 Flame Elementium khi đủ số lượng thẻ bài tương ứng",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer",
+          "how": "Thu thập các thẻ Fluorescent Memory (Maud's Trick cho 1 FE, Lost Secrets cho 9 FE, Hundredfold Windfall cho 100 FE) từ Netherrealm và trao đổi tại Spacetime Wanderer"
+        }
+      ],
+      "requirements": [
+        "Cày Netherrealm để thu thập Fluorescent Memory"
+      ],
+      "tips": [
+        "Tích lũy thẻ Hundredfold Windfall để nhận trực tiếp Flame Elementium x100"
+      ],
+      "timing": [
+        "Có thể thực hiện liên tục từ early đến endgame"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa đủ bộ thẻ",
+          "action": "Tiếp tục dọn map Netherrealm để thu thập thêm các mảnh Fluorescent Memory"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-doi-do-ultimate-legendary-dinh-darkest-corrosion-qua-the-defile-the-st",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Đổi đồ Ultimate Legendary dính Darkest Corrosion qua thẻ Defile the Stars",
+      "targets": [
+        "Defile the Stars"
+      ],
+      "itemSlot": "body",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Nhận trang bị Ultimate Legendary chịu ảnh hưởng bởi Darkest Corrosion",
+      "builds": [
+        "Gemma 2 - Frost Core / Ice Shards",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer",
+          "how": "Thu thập đủ thẻ Fluorescent Memory 'Defile the Stars' rơi từ Netherrealm để đổi tại Spacetime Wanderer"
+        }
+      ],
+      "requirements": [
+        "Cày các màn Netherrealm cấp cao"
+      ],
+      "tips": [
+        "Đổi bài Defile the Stars để săn các món Ultimate Legendary mạnh nhất"
+      ],
+      "timing": [
+        "Nên tập trung ở giai đoạn endgame khi hoàn thiện trang bị"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa đủ thẻ Defile the Stars",
+          "action": "Đổi các thẻ khác như Supernova Explosion hoặc Unfettered Constellation để lấy trang bị Legendary tạm thời"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-san-twin-reflection-qua-the-gaze-upon-the-reflection-va-unhatched-shad",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Săn Twin Reflection qua thẻ Gaze Upon the Reflection và Unhatched Shadow",
+      "targets": [
+        "Twin Reflection"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Dùng để sao chép trang bị tại Zenoth the Lightless",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer",
+          "how": "Thu thập thẻ Gaze Upon the Reflection đổi lấy Twin Reflection, hoặc dùng Unhatched Shadow đổi lấy Gaze Upon the Reflection"
+        }
+      ],
+      "requirements": [
+        "Chạy Netherrealm độ khó cao để thu thập Fluorescent Memory giá trị"
+      ],
+      "tips": [
+        "Có thể đổi Unhatched Shadow để lấy Gaze Upon the Reflection trước khi đổi sang Twin Reflection"
+      ],
+      "timing": [
+        "Giai đoạn endgame khi cần sao chép trang bị quý giá tại Zenoth the Lightless"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa đổi được Twin Reflection",
+          "action": "Tiếp tục tích lũy các thẻ Unhatched Shadow hoặc Gaze Upon the Reflection trong Netherrealm"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:04:06.525Z"
+    },
+    {
+      "id": "torchlight-target-do-leveling-va-flame-sand",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Đồ leveling và Flame Sand",
+      "targets": [
+        "Vũ khí, giáp theo level",
+        "Flame Sand"
+      ],
+      "itemSlot": "weapon",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Rơi thường xuyên.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Stage cốt truyện",
+          "how": "Nhặt vũ khí có sát thương gốc cao, phần thừa phân giải."
+        },
+        {
+          "name": "Boss cuối chương",
+          "how": "Kiểm tra mọi Legendary rơi ra, nhiều món dùng tốt lúc leveling."
+        }
+      ],
+      "requirements": [
+        "Level gần bằng stage"
+      ],
+      "tips": [
+        "Thay vũ khí trước, giáp sau."
+      ],
+      "timing": [
+        "Trong lúc đi cốt truyện."
+      ],
+      "fallbacks": [
+        {
+          "when": "Yếu so với stage",
+          "action": "Làm \"Vá vũ khí lúc leveling\" ở phần Craft đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-mo-cac-plane-netherrealm",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mở các plane Netherrealm",
+      "targets": [
+        "Cinder từ Plane Watcher",
+        "Legendary riêng của plane boss"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Tiến độ chắc chắn, đồ kèm theo thì hên xui.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Plane Watcher",
+          "how": "Hạ để lấy Cinder. Mốc mở: Blistering Lava Sea 3, Steel Forge 8, Thunder Wastes 15, Voidlands 24, Void Rift 31."
+        },
+        {
+          "name": "Plane boss và Traveler",
+          "how": "Khi hạ được, chắc chắn có một Legendary thuộc nhóm riêng."
+        }
+      ],
+      "requirements": [
+        "Kháng đủ mốc",
+        "Giết boss stage hiện tại không chết"
+      ],
+      "tips": [
+        "Ưu tiên mở plane mới thay vì farm lại plane cũ."
+      ],
+      "timing": [
+        "Vài ngày đầu mùa."
+      ],
+      "fallbacks": [
+        {
+          "when": "Kẹt ở một mốc",
+          "action": "Lùi một Timemark để nâng đồ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-ao-va-giay-giu-mang-tu-stage-thap",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Áo và giày giữ mạng từ stage thấp",
+      "targets": [
+        "Áo, giày có Max Life và kháng"
+      ],
+      "itemSlot": "boots",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Đồ thường rơi nhiều.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Netherrealm Timemark thấp",
+          "how": "Chạy stage clear nhanh nhất, nhặt giày và áo iLvl 76+."
+        }
+      ],
+      "requirements": [
+        "Vào được Netherrealm"
+      ],
+      "tips": [
+        "Giữ món có Movement Speed."
+      ],
+      "timing": [
+        "Tới khi đủ kháng."
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu kháng",
+          "action": "Craft bằng Precious Ember."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-ao-crimson-king-dragon-breath-armor",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Áo Crimson King / Dragon Breath Armor",
+      "targets": [
+        "Crimson King",
+        "Dragon Breath Armor",
+        "Ghost Slaughter",
+        "Furious Heart"
+      ],
+      "itemSlot": "body",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of War.",
+      "builds": [
+        "Attack",
+        "Melee",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Giết càng nhiều quái trước khi hết giờ thì bậc thưởng càng cao và được thêm thời gian."
+        }
+      ],
+      "requirements": [
+        "Clear diện rộng nhanh",
+        "Không cần single-target cao"
+      ],
+      "tips": [
+        "Chọn Confusion Card và Compass thiên về God of War.",
+        "Dồn quái thành cụm trước khi dùng skill lớn."
+      ],
+      "timing": [
+        "Khi clear được stage hiện tại dễ dàng."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra",
+          "action": "Đổi Fluorescent Memory lấy Legendary ở Spacetime Wanderer nếu có món cần."
+        },
+        {
+          "when": "Cần áo ngay",
+          "action": "Dùng áo rare craft."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-mu-tu-trial-god-of-might",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mũ từ Trial: God of Might",
+      "targets": [
+        "Last Words of Chaos",
+        "Divine Ember",
+        "Forlorn Crystal",
+        "Polygonal Enclosure"
+      ],
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of Might.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Might",
+          "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Sống càng lâu thưởng càng tốt."
+        }
+      ],
+      "requirements": [
+        "Build trâu, hồi phục tốt",
+        "Kháng đủ mốc"
+      ],
+      "tips": [
+        "Đặt trang bị thiên về phòng thủ cho lượt này nếu có bộ thứ hai."
+      ],
+      "timing": [
+        "Khi phòng thủ đã ổn."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chết sớm",
+          "action": "Quay lại Trial: God of War, cần clear nhiều hơn là trâu."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-legendary-tu-chest-mimic",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Legendary từ Chest Mimic",
+      "targets": [
+        "Loner's Boots",
+        "Ice Breaker",
+        "Windbreath Convergence",
+        "False God's Skin"
+      ],
+      "itemSlot": "boots",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Mystery Chest có thể là Chest Mimic hoặc không.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Chest Mimic",
+          "how": "Mở mọi Mystery Chest gặp trong Netherrealm. Mimic hiện ra thì hạ để nhận thưởng."
+        }
+      ],
+      "requirements": [
+        "Single-target vừa đủ hạ Mimic nhanh"
+      ],
+      "tips": [
+        "Chạy nhiều stage ngắn để gặp nhiều rương hơn."
+      ],
+      "timing": [
+        "Làm kèm khi farm bình thường, không cần chuyên."
+      ],
+      "fallbacks": [
+        {
+          "when": "Lâu không gặp",
+          "action": "Mua bản roll thấp ở Trade House."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-mu-va-day-chuyen-tu-trial-god-of-machines",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mũ và dây chuyền từ Trial: God of Machines",
+      "targets": [
+        "Surging Inspiration",
+        "Necklace of Firebird",
+        "Mistaken Authority",
+        "Decayed Mind"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Thuộc nhóm rơi riêng của Trial: God of Machines.",
+      "builds": [
+        "Caster",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Machines",
+          "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Bảo vệ lõi máy; qua càng nhiều đợt thưởng càng tốt."
+        }
+      ],
+      "requirements": [
+        "Clear nhanh quanh một điểm cố định"
+      ],
+      "tips": [
+        "Đứng cạnh lõi, ưu tiên giết quái bắn xa."
+      ],
+      "timing": [
+        "Khi clear đợt cuối không để lõi mất máu nhiều."
+      ],
+      "fallbacks": [
+        {
+          "when": "Lõi hay vỡ",
+          "action": "Hạ Timemark một bậc."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-legendary-tu-trial-goddess-of-hunting",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Legendary từ Trial: Goddess of Hunting",
+      "targets": [
+        "Thunder Jawbone",
+        "Shadow of Thunderlight's Footsteps",
+        "Skin of Malice",
+        "Starlit Body"
+      ],
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Độ hiếm của thử thách càng cao thưởng càng tốt.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Xuất hiện ngẫu nhiên trong mọi stage Netherrealm. Chọn một blessing và một thử thách, rồi hạ boss Netherrealm."
+        }
+      ],
+      "requirements": [
+        "Single-target cao",
+        "Chịu được modifier của boss"
+      ],
+      "tips": [
+        "Chọn thử thách hiếm nhất mà build vẫn giết được boss."
+      ],
+      "timing": [
+        "Sau khi boss stage thường không còn đáng lo."
+      ],
+      "fallbacks": [
+        {
+          "when": "Boss quá khó",
+          "action": "Chọn thử thách bậc thấp hơn."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-gang-first-aember-tu-caged-beast",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Găng First Aember từ Caged Beast",
+      "targets": [
+        "First Aember"
+      ],
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Chỉ rơi từ một cơ chế, ở độ khó cao.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Caged Beast (cơ chế mùa Tartarus)",
+          "how": "Chạy ở độ khó Profound trở lên."
+        }
+      ],
+      "requirements": [
+        "Vào được Profound",
+        "Single-target cao, phòng thủ tốt"
+      ],
+      "tips": [
+        "Dồn điểm cơ chế mùa vào Caged Beast."
+      ],
+      "timing": [
+        "Trong mùa SS14; cơ chế mùa có thể đổi ở mùa sau."
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa vào Profound",
+          "action": "Nâng vũ khí Priceless trước."
+        },
+        {
+          "when": "Không ra",
+          "action": "Dùng găng rare tốc độ đánh / cast."
+        }
+      ],
+      "patchNote": "SS14: món mới của mùa. Điều kiện rơi lấy từ bài tổng hợp ngoài, nên xem lại mô tả trong game.",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-giay-illusory-chimera-tu-vorax",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Giày Illusory Chimera từ Vorax",
+      "targets": [
+        "Illusory Chimera"
+      ],
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Chỉ rơi từ Vorax ở mốc cao.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Vorax",
+          "how": "Chạy Vorax ở Timemark 8 trở lên."
+        }
+      ],
+      "requirements": [
+        "Timemark 8+",
+        "Clear nhanh và sống tốt"
+      ],
+      "tips": [
+        "Dùng Compass và talent tăng tần suất Vorax."
+      ],
+      "timing": [
+        "Khi Timemark 8 đã chạy đều."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra",
+          "action": "Giữ giày rare Movement Speed + Life."
+        }
+      ],
+      "patchNote": "SS14: món mới của mùa. Nên xem lại mô tả nguồn rơi trong game.",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-target-day-chuyen-immolating-world-tu-drone",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Dây chuyền Immolating World từ Drone",
+      "targets": [
+        "Immolating World"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Chỉ rơi từ Drone ở mốc cao.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Drone",
+          "how": "Chạy cơ chế Drone ở Timemark 8 trở lên."
+        }
+      ],
+      "requirements": [
+        "Timemark 8+",
+        "Sát thương ổn định"
+      ],
+      "tips": [
+        "Dùng Compass và talent tăng tần suất Drone."
+      ],
+      "timing": [
+        "Song song với farm Compass Legendary ở Timemark 8."
+      ],
+      "fallbacks": [
+        {
+          "when": "Không ra",
+          "action": "Dùng dây chuyền rare đúng hệ sát thương."
+        }
+      ],
+      "patchNote": "SS14: món mới của mùa. Nên xem lại mô tả nguồn rơi trong game.",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    }
+  ],
+  "added": 8,
+  "sources": [
+    "https://tlidb.com/Gameplay",
+    "https://tlidb.com/Netherrealm",
+    "https://torchlight.xd.com/",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlightcurriculum.com/torchlight/"
+  ],
+  "model": "gemini-3.6-flash",
+  "game": "tli",
+  "updatedAt": "2026-12-26T03:04:06.527Z"
+}

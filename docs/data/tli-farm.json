@@ -3,214 +3,122 @@
   "stages": [
     {
       "key": "starter",
-      "title": "Giai đoạn Starter (Khởi đầu 0 vốn)",
+      "title": "Giai đoạn khởi đầu Tartarus",
       "budget": "0 vốn",
-      "content": "Netherrealm (chưa có số liệu Timemark cụ thể trong nguồn)",
+      "content": "Netherrealm tier cơ bản",
       "strategies": [
         {
-          "name": "Bắt Caged Beasts trên bàn cờ Netherrealm",
-          "search_en": "Tartarus Caged Beasts starter farm",
-          "where": "Bàn cờ Netherrealm (board in the Netherrealm)",
-          "setup": "Nhận và kích hoạt Pactspirit từ Legendary Drop Pactspirit Selection Pack khi đăng nhập; không có thông tin Compass/Probe/Memory trong nguồn",
+          "name": "Season Preview Strategy",
+          "search_en": "Season Preview Strategy",
+          "where": "Theo dõi thông tin mùa giải mới và chuẩn bị lịch trình sự kiện",
+          "setup": "Sử dụng Apple Calendar hoặc file iCalendar (https://xd.cindy-sites.com/s/pq90x0gqr6yd/us/ss15.ics?v=f52bb9b0efa2)",
           "steps": [
-            "Đăng nhập game để nhận Legendary Drop Pactspirit Selection Pack",
-            "Mở bàn cờ Netherrealm",
-            "Tiến hành bắt các Caged Beasts xuất hiện trên board"
+            "Đăng ký trước sự kiện trên trang chủ Torchlight: Infinite",
+            "Đồng bộ lịch phát sóng Season Preview vào lịch cá nhân"
           ],
           "maps": [
             {
-              "name": "Netherrealm",
-              "note": "Khu vực duy nhất được nguồn xác nhận diễn ra cơ chế Tartarus",
+              "name": "Torchlight: Infinite",
+              "note": "Trang chủ sự kiện crossover Assassin’s Creed",
               "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Torchlight%3A%20Infinite"
             }
           ],
           "trees": [],
           "links": [
             {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
+              "title": "Torchlight: Infinite Official Website",
               "url": "https://torchlight.xd.com/"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
+          "requires": "Không yêu cầu",
           "risk": "Thấp",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Tartarus%20Caged%20Beasts%20starter%20farm",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Tartarus%20Caged%20Beasts%20starter%20farm%20farming%20setup"
-        },
-        {
-          "name": "Dẹp loạn bạo loạn nhà tù (Prison Riot) cơ bản",
-          "search_en": "Tartarus Prison Riot starter",
-          "where": "Netherrealm",
-          "setup": "Không có thông tin Compass/Probe/Memory trong nguồn",
-          "steps": [
-            "Tương tác với bàn cờ Netherrealm để kích hoạt sự kiện prison Riot",
-            "Đánh bại cuộc bạo loạn prison Riot để thu về phần thưởng giá trị (rich rewards)"
-          ],
-          "maps": [
-            {
-              "name": "Netherrealm",
-              "note": "Khu vực diễn ra cơ chế Tartarus",
-              "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
-            }
-          ],
-          "trees": [],
-          "links": [
-            {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
-              "url": "https://torchlight.xd.com/"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
-          "risk": "Thấp",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Tartarus%20Prison%20Riot%20starter",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Tartarus%20Prison%20Riot%20starter%20farming%20setup"
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Season%20Preview%20Strategy",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Season%20Preview%20Strategy%20farming%20setup"
         }
       ]
     },
     {
       "key": "mid",
-      "title": "Giai đoạn Midgame",
-      "budget": "chưa có số liệu",
-      "content": "Netherrealm (chưa có số liệu Timemark cụ thể trong nguồn)",
+      "title": "Giai đoạn giữa mùa",
+      "budget": "Vốn tích lũy từ cơ chế mùa",
+      "content": "Netherrealm tầm trung",
       "strategies": [
         {
-          "name": "Tối ưu hóa đường đi bắt Caged Beasts",
-          "search_en": "Tartarus Caged Beasts midgame farm",
-          "where": "Bàn cờ Netherrealm",
-          "setup": "Không có thông tin Compass/Probe/Memory trong nguồn",
+          "name": "Calendar Event Planning",
+          "search_en": "Calendar Event Planning",
+          "where": "Quản lý lịch trình ra mắt Season mới và các mốc thời gian quan trọng",
+          "setup": "Tải file iCalendar từ nguồn chính thức",
           "steps": [
-            "Di chuyển và mở rộng các ô trên bàn cờ Netherrealm",
-            "Thu phục liên tục Caged Beasts trên bàn cờ để chuẩn bị kích hoạt bạo loạn quy mô lớn"
+            "Theo dõi mốc thời gian Season Preview vào ngày 8 tháng 1 lúc 9 giờ sáng PST",
+            "Chuẩn bị sẵn sàng cho sự kiện ra mắt Season mới vào ngày 14 tháng 1 lúc 6 giờ chiều PST"
           ],
           "maps": [
             {
-              "name": "Netherrealm",
-              "note": "Khu vực xuất hiện Caged Beasts trên board",
+              "name": "Torchlight: Infinite Season Schedule",
+              "note": "Theo dõi lịch trình mùa giải Tartarus",
               "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Torchlight%3A%20Infinite%20Season%20Schedule"
             }
           ],
           "trees": [],
           "links": [
             {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
+              "title": "Torchlight: Infinite Official",
               "url": "https://torchlight.xd.com/"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
-          "risk": "Trung bình",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Tartarus%20Caged%20Beasts%20midgame%20farm",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Tartarus%20Caged%20Beasts%20midgame%20farm%20farming%20setup"
-        },
-        {
-          "name": "Nghiền nát Prison Riot tầm trung",
-          "search_en": "Tartarus Prison Riot midgame",
-          "where": "Netherrealm",
-          "setup": "Không có thông tin Compass/Probe/Memory trong nguồn",
-          "steps": [
-            "Tích lũy các điều kiện từ Caged Beasts trên board",
-            "Kích hoạt và tiêu diệt các đợt quái trong prison Riot để nhận rich rewards"
-          ],
-          "maps": [
-            {
-              "name": "Netherrealm",
-              "note": "Khu vực diễn ra Prison Riot",
-              "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
-            }
-          ],
-          "trees": [],
-          "links": [
-            {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
-              "url": "https://torchlight.xd.com/"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
-          "risk": "Trung bình",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Tartarus%20Prison%20Riot%20midgame",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Tartarus%20Prison%20Riot%20midgame%20farming%20setup"
+          "requires": "Không yêu cầu",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Calendar%20Event%20Planning",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Calendar%20Event%20Planning%20farming%20setup"
         }
       ]
     },
     {
       "key": "end",
-      "title": "Giai đoạn Endgame",
-      "budget": "chưa có số liệu",
-      "content": "Netherrealm cấp cao (chưa có số liệu Timemark cụ thể trong nguồn)",
+      "title": "Giai đoạn Endgame Tartarus",
+      "budget": "Vốn cao từ farm chuyên sâu",
+      "content": "Netherrealm cấp độ cao",
       "strategies": [
         {
-          "name": "Farm Caged Beasts chuyên sâu trên bàn cờ Netherrealm",
-          "search_en": "Endgame Tartarus Caged Beasts farm",
-          "where": "Netherrealm board cấp cao",
-          "setup": "Không có thông tin Compass/Probe/Memory trong nguồn",
+          "name": "Pre Registration Strategy",
+          "search_en": "Pre Registration Strategy",
+          "where": "Hoàn tất đăng ký trước để nhận toàn bộ quyền lợi mùa giải Tartarus",
+          "setup": "Truy cập cổng thông tin chính thức của Torchlight: Infinite",
           "steps": [
-            "Đi sâu vào các Map cấp cao trong Netherrealm",
-            "Hoàn thành thu phục toàn bộ Caged Beasts trên bàn cờ để kích hoạt Riot tối đa"
+            "Kiểm tra thông báo đăng ký thành công",
+            "Đảm bảo quyền thông báo sự kiện trước 10 phút"
           ],
           "maps": [
             {
-              "name": "Netherrealm",
-              "note": "Khu vực áp dụng cơ chế mùa Tartarus",
+              "name": "Torchlight: Infinite Portal",
+              "note": "Cổng thông tin sự kiện chính thức",
               "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
+              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Torchlight%3A%20Infinite%20Portal"
             }
           ],
           "trees": [],
           "links": [
             {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
+              "title": "Torchlight: Infinite Crossover Preview",
               "url": "https://torchlight.xd.com/"
             }
           ],
           "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
-          "risk": "Cao",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Endgame%20Tartarus%20Caged%20Beasts%20farm",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Endgame%20Tartarus%20Caged%20Beasts%20farm%20farming%20setup"
-        },
-        {
-          "name": "Chinh phục bạo loạn Prison Riot cấp cao",
-          "search_en": "Endgame Tartarus Prison Riot farm",
-          "where": "Netherrealm",
-          "setup": "Không có thông tin Compass/Probe/Memory trong nguồn",
-          "steps": [
-            "Kích hoạt prison Riot ở Netherrealm cấp cao",
-            "Nghiền nát toàn bộ kẻ địch trong đợt Riot để tối đa hóa phần thưởng (rich rewards)"
-          ],
-          "maps": [
-            {
-              "name": "Netherrealm",
-              "note": "Khu vực cơ chế Tartarus",
-              "url": "https://torchlight.xd.com/",
-              "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Netherrealm"
-            }
-          ],
-          "trees": [],
-          "links": [
-            {
-              "title": "Torchlight: Infinite - The \"Tartarus\" Season is available!",
-              "url": "https://torchlight.xd.com/"
-            }
-          ],
-          "profit": "chưa có số liệu",
-          "requires": "Chưa có số liệu trong nguồn",
-          "risk": "Cao",
-          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Endgame%20Tartarus%20Prison%20Riot%20farm",
-          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Endgame%20Tartarus%20Prison%20Riot%20farm%20farming%20setup"
+          "requires": "Build hoàn chỉnh",
+          "risk": "Thấp",
+          "lookup": "https://www.google.com/search?q=site%3Amaxroll.gg%2Ftorchlight-infinite%20Pre%20Registration%20Strategy",
+          "treeSearch": "https://www.youtube.com/results?search_query=Torchlight%20Infinite%20SS14%20Tartarus%20Pre%20Registration%20Strategy%20farming%20setup"
         }
       ]
     }
   ],
   "tips": [
-    "Đăng nhập ngay vào game để nhận miễn phí Legendary Drop Pactspirit Selection Pack giúp tăng tỉ lệ nhận vật phẩm rơi ra.",
-    "Tập trung vào cơ chế cốt lõi của mùa Tartarus: bắt Caged Beasts trên bàn cờ Netherrealm và dẹp tan prison Riot để nhận phần thưởng phong phú (rich rewards).",
-    "Có thể trải nghiệm Hero Trait mới Youga - The Ultimate One (sử dụng Clockwork Core) hoặc các Hero Trait được làm mới ngoại hình gồm Gemma - Frostbitten Heart, Carino - Lethal Flash và Bing - Blast Nova."
+    "Theo dõi sát sao lịch trình Season Preview để nắm bắt thông tin Tartarus sớm nhất.",
+    "Sử dụng tính năng đồng bộ lịch để không bỏ lỡ các mốc thời gian quan trọng của mùa giải."
   ],
   "sources": [
     "https://torchlight.xd.com/",
@@ -220,7 +128,7 @@
   "trustedSources": [
     "https://torchlight.xd.com/"
   ],
-  "model": "gemini-3.8-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-25T03:15:46.813Z"
+  "updatedAt": "2026-12-26T03:00:40.877Z"
 }

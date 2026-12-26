@@ -1,0 +1,989 @@
+{
+  "gameId": "torchlight",
+  "season": "SS14 Tartarus",
+  "recipes": [
+    {
+      "id": "torchlight-craft-wand-starter-caster",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Wand Starter Caster",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Gemma 2 - Frost Core / Ice Shards"
+      ],
+      "baseItem": {
+        "name": "Caster Wand",
+        "ilvl": "Lv. 60+",
+        "notes": "Base trang bị phép khởi đầu giai đoạn Early Game"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Added Cold Damage to Spells",
+        "Spell Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** và **Flame Sand** tại Arms Dealer để craft affix Basic tăng Spell Damage.",
+          "fallback": "Dùng **Truth Ember** để roll lại giá trị nếu chỉ số quá thấp."
+        },
+        {
+          "step": 2,
+          "action": "Tiếp tục craft mod bổ sung bằng **Precious Ember** cho tới khi đạt Added Cold Damage to Spells.",
+          "fallback": "Nếu roll ra mod không mong muốn, craft lại bằng **Precious Ember** để ghi đè."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Enchant** để gắn mod phụ trợ hoàn thiện.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tiêu tốn Flame Sand nếu phải roll lại nhiều lần.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.294Z"
+    },
+    {
+      "id": "torchlight-craft-vu-khi-melee-early",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Vũ Khí Melee Early",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Rehan 2 - Seething Silhouette Whirlwind"
+      ],
+      "baseItem": {
+        "name": "Two-Handed Axe",
+        "ilvl": "Lv. 60+",
+        "notes": "Phôi vũ khí cận chiến cho giai đoạn đầu game"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Physical Damage",
+        "Attack Speed"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** và **Flame Sand** craft affix Physical Damage.",
+          "fallback": "Dùng **Truth Ember** để cải thiện giá trị mod."
+        },
+        {
+          "step": 2,
+          "action": "Craft mod Attack Speed bằng **Precious Ember**.",
+          "fallback": "Tẩy mod bằng cách craft đè lại với **Precious Ember**."
+        },
+        {
+          "step": 3,
+          "action": "Hoàn thiện trang bị bằng **Enchant** tại Arms Dealer.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tiêu hao nguyên liệu cơ bản ban đầu.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-non-phong-thu-early",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Nón Phòng Thủ Early",
+      "itemSlot": "helmet",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Rosa 2 - Frost Spike"
+      ],
+      "baseItem": {
+        "name": "Armored Helmet",
+        "ilvl": "Lv. 60+",
+        "notes": "Tăng cường giáp và sinh lực giai đoạn đầu"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "Armor"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Craft mod maximum Life bằng **Precious Ember** và **Flame Sand**.",
+          "fallback": "Roll lại giá trị mod bằng **Truth Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Craft thêm mod Armor sử dụng **Precious Ember**.",
+          "fallback": "Craft lại nếu xuất hiện mod rác."
+        },
+        {
+          "step": 3,
+          "action": "Thêm **Enchant** chống chịu.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Mất Flame Sand khi gặp may mắn kém.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-vu-khi-mid-game-projectile",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Vũ Khí Mid-game Projectile",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Erika 1 - Corrosive Throw"
+      ],
+      "baseItem": {
+        "name": "Agility Dagger",
+        "ilvl": "Lv. 85+",
+        "notes": "Tăng tốc độ tấn công và sát thương DoT/Projectile"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Attack Speed",
+        "Corrosive Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Matchless Ember** và **Flame Elementium** để craft mod Advanced Attack Speed.",
+          "fallback": "Dùng **Truth Ember** để tối ưu giá trị Advanced."
+        },
+        {
+          "step": 2,
+          "action": "Craft mod Advanced thứ 2 về Corrosive Damage bằng **Matchless Ember**.",
+          "fallback": "Nếu cạn Flame Elementium, dùng tạm **Precious Ember** lấy mod Basic."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Fossil** hỗ trợ tăng tỉ lệ và hoàn thiện bằng **Enchant**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tiêu tốn Flame Elementium nếu không ra đúng mod Advanced mong muốn.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-nhan-dot-mid-game",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Nhẫn DoT Mid-game",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Youga 2 - Spacetime Elapse DoT"
+      ],
+      "baseItem": {
+        "name": "DoT Ring",
+        "ilvl": "Lv. 85+",
+        "notes": "Phôi trang sức gia tăng sát thương DoT giai đoạn Mid Game"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Energy Core"
+      ],
+      "targetMods": [
+        "Damage over Time",
+        "maximum Energy Shield"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Matchless Ember** cùng **Flame Elementium** craft mod Advanced Damage over Time.",
+          "fallback": "Roll lại chỉ số mod bằng **Truth Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Craft mod Advanced thứ hai về maximum Energy Shield bằng **Matchless Ember**.",
+          "fallback": "Dùng **Precious Ember** thay thế nếu thiếu nguyên liệu."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Energy Core** để tối ưu hóa năng lượng và thêm mod bằng **Enchant**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn kém Flame Elementium khi roll mod Advanced.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-ao-giap-mid-game-caster",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Áo Giáp Mid-game Caster",
+      "itemSlot": "body",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Selena 1 - Howling Gale"
+      ],
+      "baseItem": {
+        "name": "Robe Base",
+        "ilvl": "Lv. 85+",
+        "notes": "Cung cấp Energy Shield và Spell Damage"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "maximum Energy Shield",
+        "Spell Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Craft mod Advanced Energy Shield bằng **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Dùng **Truth Ember** nếu mod có tier thấp."
+        },
+        {
+          "step": 2,
+          "action": "Craft mod Advanced thứ 2 bằng **Matchless Ember**.",
+          "fallback": "Chuyển sang dùng **Precious Ember** craft mod Basic nếu hết nguyên liệu cao cấp."
+        },
+        {
+          "step": 3,
+          "action": "Thêm mod kháng hoặc chỉ số phụ bằng **Enchant**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Xác suất roll không ra dòng mong muốn.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-vu-khi-priceless-endgame-dot",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Vũ Khí Priceless Endgame DoT",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Selena 1 - Wilting Beam"
+      ],
+      "baseItem": {
+        "name": "Priceless Wand",
+        "ilvl": "Item Lv. 100",
+        "notes": "Trang bị Priceless non-Legendary rơi từ stage Lv. 86 trở lên mới có thể sở hữu affix Ultimate qua craft"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Ultimate DoT Damage",
+        "Ultimate Spell Damage",
+        "Damage over Time"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chuẩn bị phôi Priceless iLvl 100 có 1-2 Base affixes. Craft tối đa 2 mod Ultimate bằng **Ultimate Ember** và **Flame Elementium**.",
+          "fallback": "Dùng **Truth Ember** để tối ưu giá trị mod Ultimate."
+        },
+        {
+          "step": 2,
+          "action": "Craft tối đa 2 mod Advanced bằng **Matchless Ember**.",
+          "fallback": "Ghi đè mod hỏng bằng craft đè trước khi dùng Corrosion."
+        },
+        {
+          "step": 3,
+          "action": "Tiến hành **Corrosion** để nâng cấp tối thượng cho trang bị.",
+          "fallback": "Nếu bị hỏng do Corrosion, trang bị đã Corrode không thể craft tiếp được và phải thay phôi mới."
+        }
+      ],
+      "risk": "Trang bị bị khóa hoặc hỏng hoàn toàn sau khi Corrode.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị bỏ từ SS13.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.295Z"
+    },
+    {
+      "id": "torchlight-craft-giay-priceless-endgame-lightning",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Giày Priceless Endgame Lightning",
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Youga 3 - Splitting Lightning Bolt"
+      ],
+      "baseItem": {
+        "name": "Priceless Boots",
+        "ilvl": "Item Lv. 100",
+        "notes": "Phôi Priceless iLvl 100 rơi từ Netherrealm stage Lv. 86+"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Movement Speed",
+        "Ultimate Energy Shield",
+        "Lightning Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Ultimate Ember** và **Flame Elementium** để craft mod Ultimate Movement Speed trên phôi Priceless iLvl 100.",
+          "fallback": "Tối ưu hóa chỉ số bằng **Truth Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Craft mod Ultimate thứ 2 và 2 mod Advanced bằng **Matchless Ember**.",
+          "fallback": "Điều chỉnh các dòng Advanced trước khi sang bước Corrosion."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Corrosion** để hoàn thiện vật phẩm.",
+          "fallback": "Trang bị biến đổi hỏng do Corrosion không thể chỉnh sửa hay craft tiếp."
+        }
+      ],
+      "risk": "Có nguy cơ hỏng phôi Priceless iLvl 100 đắt giá khi Corrode thất bại.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị bỏ từ SS13.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.296Z"
+    },
+    {
+      "id": "torchlight-craft-gang-tay-priceless-endgame-frost",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Craft Găng Tay Priceless Endgame Frost",
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Rehan 2 - Frost Spike",
+        "Rosa 2 - Frost Spike"
+      ],
+      "baseItem": {
+        "name": "Priceless Gloves",
+        "ilvl": "Item Lv. 100",
+        "notes": "Priceless gear rơi tại các stage Lv. 86 trở lên"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Ultimate Cold Damage",
+        "Attack Speed",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Craft 2 mod Ultimate bằng **Ultimate Ember** và **Flame Elementium** trên phôi Priceless Item Lv. 100.",
+          "fallback": "Roll lại giá trị mod bằng **Truth Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Craft 2 mod Advanced bằng **Matchless Ember**.",
+          "fallback": "Roll lại mod Advanced nếu xuất hiện dòng rác."
+        },
+        {
+          "step": 3,
+          "action": "Thực hiện **Corrosion** ở bước cuối cùng.",
+          "fallback": "Đồ bị khóa sau Corrode không thể sửa chữa, cần chuẩn bị phôi dự phòng."
+        }
+      ],
+      "risk": "Thất bại ở bước Corrosion sẽ khóa vĩnh viễn trang bị.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị bỏ từ SS13.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-26T03:02:52.296Z"
+    },
+    {
+      "id": "torchlight-va-vu-khi-luc-leveling",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Vá vũ khí lúc leveling",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Vũ khí đúng loại, sát thương gốc cao nhất",
+        "ilvl": "Cao nhất đang có",
+        "notes": "Sát thương gốc quan trọng hơn affix ở giai đoạn này."
+      },
+      "materials": [
+        "Flame Sand",
+        "Vài Precious Ember"
+      ],
+      "targetMods": [
+        "Gear Physical / Elemental Damage",
+        "Attack Speed / Cast Speed"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chọn vũ khí có sát thương gốc cao và còn trống affix.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Tới **Arms Dealer**, chọn Craft, dùng **Precious Ember** để thêm affix Basic.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dừng khi có 1–2 dòng sát thương.",
+          "fallback": "Ra dòng rác: thay đúng dòng đó một lần, vẫn xấu thì chờ vũ khí mới."
+        }
+      ],
+      "risk": "Đừng dùng Matchless hay Ultimate Ember khi leveling.",
+      "estimatedCost": "Rẻ, chủ yếu Flame Sand",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Craft",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-giap-du-khang-de-vao-netherrealm",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Giáp đủ kháng để vào Netherrealm",
+      "itemSlot": "body",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Áo đúng loại phòng thủ (Armor / Evasion / Energy Shield)",
+        "ilvl": "76+",
+        "notes": "Mốc 76–81 craft được tới T3."
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Max Life",
+        "Max Energy Shield",
+        "Fire / Cold / Lightning Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Xem bảng chỉ số, ghi ra loại kháng đang thiếu.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Precious Ember** thêm Max Life và kháng vào affix trống.",
+          "fallback": "Ra kháng đã dư: thay dòng đó, giữ dòng Life."
+        },
+        {
+          "step": 3,
+          "action": "Đủ kháng thì dừng, để dành **Precious Ember** cho vũ khí.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp.",
+      "estimatedCost": "Rẻ",
+      "patchNote": null,
+      "sourceRef": "https://tlicompendium.com/en/game-mechanics/crafting/rare-item-crafting",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-giay-movement-speed-cho-giai-doan-dau",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Giày Movement Speed cho giai đoạn đầu",
+      "itemSlot": "boots",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Giày có sẵn Movement Speed",
+        "ilvl": "76+",
+        "notes": "Nhặt hoặc mua đôi có sẵn dòng này rẻ hơn tự roll."
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Movement Speed",
+        "Max Life",
+        "Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Lấy đôi giày đã có **Movement Speed**.",
+          "fallback": "Chưa có: dùng **Precious Ember** trên affix trống để tìm."
+        },
+        {
+          "step": 2,
+          "action": "Khoá hoặc giữ nguyên dòng Movement Speed, chỉ thay các dòng còn lại.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Thêm Max Life và kháng.",
+          "fallback": "Hết Ember: chấp nhận 1 dòng kháng, farm tiếp."
+        }
+      ],
+      "risk": "Thay nhầm dòng Movement Speed.",
+      "estimatedCost": "Rẻ",
+      "patchNote": null,
+      "sourceRef": "https://tlicompendium.com/en/game-mechanics/crafting/rare-item-crafting",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-vu-khi-mapping-ilvl-86-99",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Vũ khí mapping iLvl 86–99",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Attack",
+        "Caster",
+        "DoT"
+      ],
+      "baseItem": {
+        "name": "Vũ khí non-Legendary, Base Affix hợp build",
+        "ilvl": "86–99",
+        "notes": "Mốc này craft được T3–T1 nhưng chưa có Ultimate."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember"
+      ],
+      "targetMods": [
+        "Gear Damage",
+        "Attack Speed / Cast Speed",
+        "Critical Strike Rating",
+        "Additional Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chọn 2 dòng Advanced mạnh nhất cho build. Mỗi món chỉ được tối đa 2 dòng Advanced.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** tìm từng dòng Advanced.",
+          "fallback": "Ra dòng Advanced không cần: thay ngay dòng đó, đừng làm dòng khác trước."
+        },
+        {
+          "step": 3,
+          "action": "Lấp phần còn lại bằng **Precious Ember** (Basic).",
+          "fallback": "Chưa ra T1: T2–T3 là đủ cho mapping."
+        },
+        {
+          "step": 4,
+          "action": "Dừng khi đủ sát thương, để dành **Flame Elementium** cho đồ Priceless.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Đổ quá nhiều Flame Elementium vào món sẽ thay.",
+      "estimatedCost": "Tầm trung; giá FE đổi theo ngày, xem Trade Market",
+      "patchNote": null,
+      "sourceRef": "https://tlicompendium.com/en/game-mechanics/crafting/rare-item-crafting",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-mu-va-gang-thu-sat-thuong-cho-mapping",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mũ và găng thủ + sát thương cho mapping",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Găng hoặc mũ đúng loại phòng thủ",
+        "ilvl": "82–99",
+        "notes": "Mốc 82–85 craft tới T2 bằng Flame Sand, rẻ hơn mốc 86+."
+      },
+      "materials": [
+        "Flame Sand (82–85) hoặc Flame Elementium (86+)",
+        "Precious Ember",
+        "Matchless Ember"
+      ],
+      "targetMods": [
+        "Max Life",
+        "Attack Speed / Cast Speed",
+        "Resistance",
+        "Critical Strike Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Tính trước: 1–2 dòng sát thương Advanced, còn lại là Life và kháng.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** lấy dòng sát thương.",
+          "fallback": "Quá đắt: bỏ dòng thứ hai, thay bằng Life T1–T2."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Precious Ember** lấp Life và kháng cho đủ mốc.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Trung bình.",
+      "estimatedCost": "Tầm trung",
+      "patchNote": null,
+      "sourceRef": "https://tlicompendium.com/en/game-mechanics/crafting/rare-item-crafting",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-mu-sinh-ton-life-es-khang",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mũ sinh tồn: Life / ES + kháng",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Mũ có giáp gốc cao",
+        "ilvl": "82–85",
+        "notes": "Mốc này vẫn trả bằng Flame Sand nên hợp để tiết kiệm."
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Max Life",
+        "Max Energy Shield",
+        "Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** lấy Max Life hoặc Max Energy Shield trước.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Lấp kháng còn thiếu.",
+          "fallback": "Đúng loại kháng đã dư: thay dòng đó thay vì đổi cả mũ."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Energy Core** nâng Energy nếu mũ còn dùng lâu.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp.",
+      "estimatedCost": "Rẻ tới trung bình",
+      "patchNote": null,
+      "sourceRef": "https://tlicompendium.com/en/game-mechanics/crafting/rare-item-crafting",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-nhan-day-chuyen-dai-theo-loai-sat-thuong",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Nhẫn / dây chuyền / đai theo loại sát thương",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Trang sức có Base Affix hợp build",
+        "ilvl": "86–99",
+        "notes": "Trang sức (trinket) không nâng Energy được."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Precious Ember",
+        "1–2 Matchless Ember"
+      ],
+      "targetMods": [
+        "Damage theo hệ của build",
+        "Max Life",
+        "Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Lọc trên Trade Market món có sẵn 2 dòng tốt và còn affix cần thay.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** cho 1 dòng sát thương Advanced.",
+          "fallback": "Không ra sau trần ngân sách: mua món có sẵn dòng đó."
+        },
+        {
+          "step": 3,
+          "action": "**Precious Ember** lấp kháng.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Trung bình.",
+      "estimatedCost": "Tầm trung",
+      "patchNote": null,
+      "sourceRef": "https://maxroll.gg/torchlight-infinite/resources/crafting-in-torchlight-infinite",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-vu-khi-priceless-6-affix-2-ultimate-2-advanced",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Vũ khí Priceless 6 affix (2 Ultimate + 2 Advanced)",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Attack",
+        "Caster",
+        "DoT",
+        "Minion"
+      ],
+      "baseItem": {
+        "name": "Vũ khí Priceless có Base Affix đúng build",
+        "ilvl": "100",
+        "notes": "Priceless chỉ rơi ở stage Lv. 86+, có 1–2 Base Affix."
+      },
+      "materials": [
+        "Nhiều Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember",
+        "Ultimate Ember",
+        "Truth Ember"
+      ],
+      "targetMods": [
+        "2 Ultimate Affix",
+        "2 Advanced Affix",
+        "2 Basic Affix T1"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Viết sẵn danh sách 6 affix, chia prefix/suffix. Giới hạn mỗi món: **2 Ultimate + 2 Advanced**.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Làm dòng Basic bằng **Precious Ember** trước để thu hẹp pool, chọn đúng dòng cùng nhóm với dòng hiếm cần né.",
+          "fallback": "Dòng Basic chưa đạt T1: T2 vẫn chấp nhận được."
+        },
+        {
+          "step": 3,
+          "action": "**Matchless Ember** cho 2 dòng Advanced.",
+          "fallback": "Ra Advanced sai: thay lại đúng ô đó."
+        },
+        {
+          "step": 4,
+          "action": "**Ultimate Ember** cho 2 dòng Ultimate.",
+          "fallback": "Hết ngân sách sau dòng Ultimate đầu: dừng, món có 1 Ultimate vẫn dùng tốt."
+        },
+        {
+          "step": 5,
+          "action": "Cuối cùng dùng **Truth Ember** roll lại giá trị các dòng.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Rất tốn Flame Elementium, dễ vượt ngân sách.",
+      "estimatedCost": "Rất cao; giá FE đổi theo ngày",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Ultimate_Ember",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-ao-priceless-phong-thu-toi-da",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Áo Priceless phòng thủ tối đa",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Áo Priceless",
+        "ilvl": "100",
+        "notes": "Áo nhận được nhiều Energy hơn các món một tay."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Precious / Matchless / Ultimate Ember",
+        "Energy Core",
+        "Truth Ember"
+      ],
+      "targetMods": [
+        "Max Life / Max Energy Shield",
+        "Damage Reduction",
+        "Resistance",
+        "Ultimate Affix phòng thủ"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chọn áo có Base Affix hữu ích, đây là phần không craft lại được dễ dàng.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "**Precious Ember**: Life/ES và kháng T1.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "**Matchless Ember** rồi **Ultimate Ember** cho các dòng cao cấp, tối đa 2 mỗi loại.",
+          "fallback": "Dòng Ultimate không hợp: thay ô đó, đừng đụng các ô đã xong."
+        },
+        {
+          "step": 4,
+          "action": "Nâng Energy bằng **Energy Core**, rồi **Truth Ember** cho giá trị.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Cao.",
+      "estimatedCost": "Rất cao",
+      "patchNote": "Từ SS13 không còn thêm Dream affix vào đồ. Guide cũ có bước Dream Interpretation đã lỗi thời.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "torchlight-corrosion-do-legendary",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Corrosion đồ Legendary",
+      "itemSlot": "other",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Bản Legendary thứ hai, đã craft xong",
+        "ilvl": "100",
+        "notes": "Luôn giữ một bản đang mặc, chỉ corrode bản dự phòng."
+      },
+      "materials": [
+        "Nguyên liệu Corrosion (Darkness hoặc Darkest)",
+        "Bản Legendary dự phòng"
+      ],
+      "targetMods": [
+        "Nâng 1–2 affix lên bậc cao nhất"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Hoàn tất mọi bước craft trước, vì đồ đã **Corrode** không craft tiếp được.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Chọn **Darkness**: 30% nâng 1 affix, 70% không có lợi.",
+          "fallback": "Kết quả xấu làm món bị khoá vào tài khoản: tháo bỏ, dùng bản đang mặc."
+        },
+        {
+          "step": 3,
+          "action": "Chọn **Darkest** khi cần nâng 2 affix: 15% nâng 2, 15% nâng 1, 70% không có lợi.",
+          "fallback": "Affix được nâng là ngẫu nhiên, có thể trúng dòng không cần."
+        },
+        {
+          "step": 4,
+          "action": "Có 2–3 bản dự phòng thì mới nên làm Darkest.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Khoảng 70% ra kết quả không có lợi.",
+      "estimatedCost": "Cao, tính theo số bản dự phòng",
+      "patchNote": "Tỉ lệ lấy từ guide Maxroll cập nhật tháng 11/2024. Xem lại bảng tỉ lệ trong game trước khi làm ở SS14.",
+      "sourceRef": "https://maxroll.gg/torchlight-infinite/resources/gear-corrosion-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "added": 9,
+  "sources": [
+    "https://tlidb.com/en/Priceless",
+    "https://torchlight.xd.com/",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlightcurriculum.com/torchlight/"
+  ],
+  "model": "gemini-3.6-flash",
+  "game": "tli",
+  "updatedAt": "2026-12-26T03:02:52.297Z"
+}
