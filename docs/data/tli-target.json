@@ -3,6 +3,348 @@
   "season": "SS14 Tartarus",
   "recipes": [
     {
+      "id": "torchlight-target-ice-breaker-loner-s-boots-mystery-chest-chest-mimic",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Ice Breaker + Loner's Boots - Mystery Chest / Chest Mimic",
+      "targets": [
+        "Ice Breaker",
+        "Loner's Boots"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Mystery Chest events may appear in any Netherrealm stage with a chance to drop exclusive Legendary gear.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Mystery Chest / Chest Mimic",
+          "how": "Chạy các stage trong Netherrealm và tìm các sự kiện Mystery Chest, đề phòng Chest Mimic giả mạo."
+        }
+      ],
+      "requirements": [
+        "DPS tối thiểu để clear quái event",
+        "Level và tier map bất kỳ trong Netherrealm"
+      ],
+      "tips": [
+        "Chú ý quan sát các rương bất thường trong Netherrealm stage"
+      ],
+      "timing": [
+        "Farm ngay từ giai đoạn đầu khi mở khóa Netherrealm"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.584Z"
+    },
+    {
+      "id": "torchlight-target-windbreath-convergence-false-god-s-skin-mystery-chest",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Windbreath Convergence + False God's Skin - Mystery Chest",
+      "targets": [
+        "Windbreath Convergence",
+        "False God's Skin"
+      ],
+      "itemSlot": "body",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Có cơ hội rơi từ Mystery Chest events trong bất kỳ Netherrealm stage nào.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Mystery Chest",
+          "how": "Khám phá các Netherrealm stage để tìm Mystery Chest và Chest Mimic."
+        }
+      ],
+      "requirements": [
+        "Hoàn thành các stage đầu của Netherrealm"
+      ],
+      "tips": [
+        "Kiểm tra kỹ mọi rương xuất hiện trong màn chơi"
+      ],
+      "timing": [
+        "Giai đoạn đầu mùa SS14 Tartarus"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.584Z"
+    },
+    {
+      "id": "torchlight-target-crimson-king-ghost-slaughter-trial-god-of-war",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Crimson King + Ghost Slaughter - Trial: God of War",
+      "targets": [
+        "Crimson King",
+        "Ghost Slaughter"
+      ],
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Trial: God of War xuất hiện trong bất kỳ Netherrealm stage nào và có cơ hội rơi trang bị độc quyền.",
+      "builds": [
+        "Attack",
+        "Melee"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Tìm Trial: God of War trong Netherrealm stage và đánh bại nhiều quái nhất có thể trước khi hết giờ."
+        }
+      ],
+      "requirements": [
+        "Clear quái nhanh trong thời gian giới hạn của trial"
+      ],
+      "tips": [
+        "Tối ưu hóa AoE clear để tăng reward levels trong trial"
+      ],
+      "timing": [
+        "Giai đoạn mid game khi build đã có tốc độ dọn map tốt"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
+      "id": "torchlight-target-furious-heart-dragon-breath-armor-trial-god-of-war",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Furious Heart + Dragon Breath Armor - Trial: God of War",
+      "targets": [
+        "Furious Heart",
+        "Dragon Breath Armor"
+      ],
+      "itemSlot": "body",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Rơi từ Trial: God of War trong Netherrealm.",
+      "builds": [
+        "Attack",
+        "Melee"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Kích hoạt trial trong Netherrealm stage và tiêu diệt quái để gia tăng thời gian và phần thưởng."
+        }
+      ],
+      "requirements": [
+        "Single-target và AoE cân bằng tốt"
+      ],
+      "tips": [
+        "Tận dụng các cơ chế gia tăng thời gian trong trial"
+      ],
+      "timing": [
+        "Mid game"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
+      "id": "torchlight-target-forlorn-crystal-polygonal-enclosure-trial-god-of-might",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Forlorn Crystal + Polygonal Enclosure - Trial: God of Might",
+      "targets": [
+        "Forlorn Crystal",
+        "Polygonal Enclosure"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Trial: God of Might xuất hiện trong Netherrealm stage, sinh tồn càng lâu phần thưởng càng phong phú.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Might",
+          "how": "Tìm và kích hoạt Trial: God of Might trong Netherrealm, sống sót qua các đợt tấn công."
+        }
+      ],
+      "requirements": [
+        "Kháng tốt và khả năng hồi phục cao để sinh tồn"
+      ],
+      "tips": [
+        "Xây dựng lớp phòng thủ vững chắc để kéo dài thời gian sinh tồn"
+      ],
+      "timing": [
+        "Mid game"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
+      "id": "torchlight-target-surging-inspiration-mistaken-authority-trial-god-of-machines",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Surging Inspiration + Mistaken Authority - Trial: God of Machines",
+      "targets": [
+        "Surging Inspiration",
+        "Mistaken Authority"
+      ],
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Rơi từ Trial: God of Machines tùy thuộc vào số wave quái đánh bại.",
+      "builds": [
+        "Minion",
+        "Caster"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Machines",
+          "how": "Bảo vệ lõi cơ khí trong Netherrealm stage qua nhiều đợt quái."
+        }
+      ],
+      "requirements": [
+        "DPS cao để bảo vệ lõi cơ khí khỏi các wave quái mạnh ở endgame"
+      ],
+      "tips": [
+        "Kiểm soát vị trí để bảo vệ core hiệu quả"
+      ],
+      "timing": [
+        "Endgame khi build đã đạt ngưỡng sát thương cao"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
+      "id": "torchlight-target-thunder-jawbone-shadow-of-thunderlight-s-footsteps-goddess-of-hunting",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Thunder Jawbone + Shadow of Thunderlight's Footsteps - Goddess of Hunting",
+      "targets": [
+        "Thunder Jawbone",
+        "Shadow of Thunderlight's Footsteps"
+      ],
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Độ hiếm phụ thuộc vào trial Rarity được chọn khi thách đấu Netherrealm Boss.",
+      "builds": [
+        "Bow",
+        "Attack"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Chọn phước lành và thử thách từ Goddess of Hunting, sau đó đánh bại Netherrealm Boss."
+        }
+      ],
+      "requirements": [
+        "Single-target DPS cực mạnh để hạ gục Netherrealm Boss ở mức Rarity cao"
+      ],
+      "tips": [
+        "Chọn trial Rarity cao nhất có thể chịu đựng được để tối ưu tỉ lệ rơi"
+      ],
+      "timing": [
+        "Endgame"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
+      "id": "torchlight-target-skin-of-malice-starlit-body-trial-goddess-of-hunting",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Skin of Malice + Starlit Body - Trial: Goddess of Hunting",
+      "targets": [
+        "Skin of Malice",
+        "Starlit Body"
+      ],
+      "itemSlot": "body",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Drop độc quyền từ Trial: Goddess of Hunting khi hoàn thành thử thách Netherrealm Boss.",
+      "builds": [
+        "Caster",
+        "DoT"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Kích hoạt trial Goddess of Hunting trong Netherrealm và chiến thắng Netherrealm Boss."
+        }
+      ],
+      "requirements": [
+        "Build hoàn chỉnh với trang bị Tier cao và cơ chế phòng thủ tốt ở endgame"
+      ],
+      "tips": [
+        "Nâng cấp Void Chart và chọn buff phù hợp trước khi đánh boss"
+      ],
+      "timing": [
+        "Endgame giai đoạn cuối mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang craft, hoặc món thay thế tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2026-12-27T02:22:28.585Z"
+    },
+    {
       "id": "torchlight-target-farm-ice-breaker-loner-s-boots-windbreath-convergence-va-false-god-s-s",
       "gameId": "torchlight",
       "leagueVersion": "SS14 Tartarus",
@@ -854,7 +1196,7 @@
     "https://store.steampowered.com/app/41500/Torchlight/",
     "https://torchlightcurriculum.com/torchlight/"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-26T03:04:06.527Z"
+  "updatedAt": "2026-12-27T02:22:28.585Z"
 }

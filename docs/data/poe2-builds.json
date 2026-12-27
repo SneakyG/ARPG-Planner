@@ -6,7 +6,7 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2026-12-26T02:49:31.685Z",
+      "updatedAt": "2026-12-27T02:14:33.309Z",
       "builds": [
         {
           "rank": 1,
@@ -20,7 +20,7 @@
           "clear": 5,
           "boss": 4,
           "tank": 4,
-          "why": "Lựa chọn hàng đầu cho League Start với tốc độ dọn bản đồ vượt trội, sát thương diện rộng tốt và không yêu cầu đồ đạc phức tạp.",
+          "why": "Build cực kỳ toàn diện cho khởi đầu mùa giải 1.0, khả năng dọn bản đồ nhanh chóng và tốn rất ít chi phí trang bị.",
           "guides": [
             {
               "title": "Eviscerate Master at Arms Build Guide",
@@ -42,7 +42,7 @@
           "clear": 4,
           "boss": 5,
           "tank": 4,
-          "why": "Build triệu hồi quái vô cùng an toàn cho người mới chơi 0 vốn, quân đoàn đệ tự nhận sát thương thay và hạ gục boss hiệu quả.",
+          "why": "Lối chơi đệ đệ an toàn, cho phép người chơi vừa di chuyển né chiêu vừa để quân đoàn đệ gây sát thương tối đa lên Boss.",
           "guides": [
             {
               "title": "Minion Army Spirit Walker Build Guide",
@@ -54,39 +54,17 @@
         },
         {
           "rank": 3,
-          "name": "Shield Wall Warbringer",
-          "search_en": "Shield Wall Warbringer",
-          "class": "Warbringer",
-          "tier": "S",
-          "playstyle": "Tanker",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 5,
-          "why": "Lối chơi khiên siêu trâu bò, chống chịu cực cao giúp người chơi dễ dàng vượt qua các nội dung nguy hiểm đầu mùa giải mà hiếm khi bị đột tử.",
-          "guides": [
-            {
-              "title": "Shield Wall Warbringer Build Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
-            }
-          ],
-          "id": "1-0-conquerors-of-wraeclast-shield-wall-warbringer",
-          "season": "1.0 Conquerors of Wraeclast"
-        },
-        {
-          "rank": 4,
           "name": "Poisonburst Arrow Acolyte of Chayula",
           "search_en": "Poisonburst Arrow Acolyte of Chayula",
           "class": "Acolyte of Chayula",
           "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
-          "difficulty": "Trung bình",
+          "difficulty": "Dễ",
           "clear": 5,
           "boss": 4,
           "tank": 3,
-          "why": "Sát thương độc lan tỏa bùng nổ giúp cày map nhanh chóng, lý tưởng cho những ai thích phong cách bắn cung dọn quái diện rộng.",
+          "why": "Sát thương độc lan rộng giúp dọn quái cực nhanh, phù hợp cho việc cày dịch vụ và tích lũy Divine Orb đầu mùa.",
           "guides": [
             {
               "title": "Poisonburst Arrow Acolyte of Chayula Build Guide",
@@ -97,18 +75,40 @@
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
+          "rank": 4,
+          "name": "Shield Wall Warbringer",
+          "search_en": "Shield Wall Warbringer",
+          "class": "Warbringer",
+          "tier": "S",
+          "playstyle": "Tanker",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 3,
+          "boss": 4,
+          "tank": 5,
+          "why": "Khả năng chống chịu cực cao nhờ khiên, giúp người chơi mới dễ dàng vượt qua các Waystone cấp cao mà ít bị ngộ sát.",
+          "guides": [
+            {
+              "title": "Shield Wall Warbringer Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+            }
+          ],
+          "id": "1-0-conquerors-of-wraeclast-shield-wall-warbringer",
+          "season": "1.0 Conquerors of Wraeclast"
+        },
+        {
           "rank": 5,
           "name": "Boneshatter Titan",
           "search_en": "Boneshatter Titan",
           "class": "Titan",
           "tier": "S",
-          "playstyle": "Tanker",
+          "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
           "boss": 4,
           "tank": 5,
-          "why": "Xương sống cận chiến vững chắc, kết hợp sát thương va đập mạnh mẽ và chỉ số phòng thủ tự nhiên cao từ Titan.",
+          "why": "Cận chiến lực sĩ cực kỳ xịn cho League Starter với lượng sát thương vật lý dồn dập cùng chỉ số phòng thủ trâu bò.",
           "guides": [
             {
               "title": "Boneshatter Titan Leveling Guide",
@@ -127,10 +127,10 @@
           "playstyle": "Tanker",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 4,
+          "clear": 3,
           "boss": 4,
           "tank": 5,
-          "why": "Cực kỳ kiên cố nhờ khả năng sinh tồn của Smith of Kitava và kỹ năng Shield Wall, thích hợp cày kéo giai đoạn đầu.",
+          "why": "Tận dụng nội tại chống chịu mạnh mẽ của Smith of Kitava kết hợp kỹ năng Shield Wall cho khởi đầu vô cùng vững chắc.",
           "guides": [
             {
               "title": "Shield Wall Smith of Kitava Leveling Guide",
@@ -146,13 +146,13 @@
           "search_en": "Charged Slash Eviscerate Knight",
           "class": "Knight",
           "tier": "S",
-          "playstyle": "All-Rounder",
+          "playstyle": "Boss Killer",
           "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 4,
+          "clear": 4,
+          "boss": 5,
           "tank": 4,
-          "why": "Sự kết hợp hoàn hảo giữa đòn đánh tụ lực dọn màn hình và khả năng sinh tồn cận chiến ổn định của lớp Knight.",
+          "why": "Sát thương đơn mục tiêu cao cùng khả năng dồn nhát chém chí mạng, rất hiệu quả khi hạ gục các Boss đầu mùa.",
           "guides": [
             {
               "title": "Charged Slash Eviscerate Knight Build Guide",
@@ -174,7 +174,7 @@
           "clear": 5,
           "boss": 3,
           "tank": 3,
-          "why": "Tốc độ đánh xa ấn tượng với tia sét nảy diện rộng, rất mượt mà trong việc nâng cấp bản đồ giai đoạn league starter.",
+          "why": "Tốc độ dọn quái diện rộng tuyệt vời nhờ sát thương điện, thích hợp cho người thích phong cách đánh xa cơ động.",
           "guides": [
             {
               "title": "Lightning Spear Amazon Build Guide",
@@ -186,24 +186,24 @@
         },
         {
           "rank": 9,
-          "name": "Essence Drain Lich",
-          "search_en": "Essence Drain Lich",
-          "class": "Lich",
+          "name": "Shrapnel and Dart Trap Infiltrator",
+          "search_en": "Shrapnel and Dart Trap Infiltrator",
+          "class": "Infiltrator",
           "tier": "A",
-          "playstyle": "Speed Mapper",
+          "playstyle": "Boss Killer",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 3,
-          "tank": 4,
-          "why": "Lối chơi gây sát thương theo thời gian (DoT) an toàn, kết hợp khả năng hút hồi phục giúp người chơi duy trì máu mượt mà.",
+          "clear": 4,
+          "boss": 5,
+          "tank": 3,
+          "why": "Lối chơi đặt bẫy an toàn, không phụ thuộc vào vũ khí đắt tiền mà vẫn gây ra sát thương nổ cực lớn lên mục tiêu.",
           "guides": [
             {
-              "title": "Essence Drain Lich Build Guide",
-              "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
+              "title": "Shrapnel and Dart Trap Infiltrator Build Guide",
+              "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide"
             }
           ],
-          "id": "1-0-conquerors-of-wraeclast-essence-drain-lich",
+          "id": "1-0-conquerors-of-wraeclast-shrapnel-and-dart-trap-infiltrator",
           "season": "1.0 Conquerors of Wraeclast"
         },
         {
@@ -216,9 +216,9 @@
           "budget": "Thấp",
           "difficulty": "Dễ",
           "clear": 4,
-          "boss": 4,
+          "boss": 3,
           "tank": 5,
-          "why": "Build phản sát thương cực kỳ thư thái, quái tự chết khi tấn công bạn, rất thân thiện cho người mới bắt đầu.",
+          "why": "Phản sát thương hiệu quả giúp dọn dẹp các nhóm quái đông đảo mà không cần thao tác phức tạp.",
           "guides": [
             {
               "title": "Thorns Ritualist Build Guide",
@@ -229,16 +229,16 @@
           "season": "1.0 Conquerors of Wraeclast"
         }
       ],
-      "notes": "Trong mùa giải Path of Exile 2 1.0 Conquerors of Wraeclast, các build thuộc Tier S và A đều có khả năng khởi đầu league tốt mà không đòi hỏi nhiều Divine Orb hay trang bị đắt tiền. Các lựa chọn dùng đệ (Minion) hoặc lối chơi khiên (Shield Wall/Thorns) mang lại độ an toàn sinh tồn tuyệt đối cho người chơi từ 0 vốn.",
+      "notes": "Trong mùa giải Path of Exile 2 1.0 Conquerors of Wraeclast, các lớp nhân vật cận chiến chịu đựng như Titan, Knight, Warbringer và các build Minion/Trap có lợi thế rất lớn ở giai đoạn khởi đầu nhờ chi phí thấp và độ an toàn cao.",
       "sources": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
         "https://www.path.org/",
-        "https://en.wikipedia.org/wiki/PATH_(rail_system)",
-        "https://www.path.org/where-we-work/americas/united-states/"
+        "https://www.path.org/where-we-work/americas/united-states/",
+        "https://www.pathcenter.org/"
       ],
       "model": "gemini-3.6-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2026-12-26T02:49:31.685Z"
+  "updatedAt": "2026-12-27T02:14:33.309Z"
 }

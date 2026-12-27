@@ -4,61 +4,61 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-26T21:54:43.758Z",
-      "info": "588 món",
-      "ms": 1831
+      "at": "2026-12-27T01:52:52.737Z",
+      "info": "583 món",
+      "ms": 658
     },
     "poe:season": {
       "ok": true,
-      "at": "2026-12-26T02:41:08.791Z",
+      "at": "2026-12-27T01:54:22.103Z",
       "info": "3.30 Covens of Umbra",
-      "ms": 259407
+      "ms": 89366
     },
     "poe:builds": {
       "ok": false,
-      "at": "2026-12-26T02:41:14.373Z",
+      "at": "2026-12-27T01:56:03.952Z",
       "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "poe:farm": {
       "ok": true,
-      "at": "2026-12-26T02:42:13.741Z",
+      "at": "2026-12-27T01:57:20.317Z",
       "info": "",
-      "ms": 51366
+      "ms": 68362
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-26T02:48:36.301Z",
+      "at": "2026-12-27T02:13:55.097Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "tli:season": {
       "ok": false,
-      "at": "2026-12-26T02:59:29.783Z",
+      "at": "2026-12-27T02:18:48.554Z",
       "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-26T03:00:14.121Z",
+      "at": "2026-12-27T02:19:36.877Z",
       "info": "10 build",
-      "ms": 36337
+      "ms": 40319
     },
     "tli:farm": {
       "ok": true,
-      "at": "2026-12-26T03:00:40.877Z",
+      "at": "2026-12-27T02:20:12.173Z",
       "info": "",
-      "ms": 18752
+      "ms": 27292
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-26T03:01:04.728Z",
+      "at": "2026-12-27T02:20:34.545Z",
       "info": "0 món",
-      "ms": 15847
+      "ms": 14368
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-26T03:05:04.665Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 50134
+      "at": "2026-12-27T02:22:36.591Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     },
     "poe:cleanup": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-26T03:01:13.262Z",
+      "at": "2026-12-27T02:20:43.080Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -77,104 +77,102 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-26T21:54:44.587Z",
+      "at": "2026-12-27T02:14:03.937Z",
       "info": "604 món",
-      "ms": 829
+      "ms": 833
     },
     "poe2:season": {
       "ok": true,
-      "at": "2026-12-26T02:49:05.687Z",
+      "at": "2026-12-27T02:14:05.565Z",
       "info": "1.0 Conquerors of Wraeclast",
-      "ms": 20764
+      "ms": 1628
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-26T02:49:31.685Z",
+      "at": "2026-12-27T02:14:33.309Z",
       "info": "10 build",
-      "ms": 25998
+      "ms": 27744
     },
     "poe2:farm": {
-      "ok": true,
-      "at": "2026-12-26T02:52:53.254Z",
-      "info": "",
-      "ms": 193565
+      "ok": false,
+      "at": "2026-12-27T02:15:13.057Z",
+      "error": "Expected ',' or '}' after property value in JSON at position 2376 (line 1 column 2377)"
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-26T02:59:17.425Z",
+      "at": "2026-12-27T02:18:15.545Z",
       "info": "tạo 0, lỗi 0",
       "ms": 1
     },
     "poe:craft": {
       "ok": true,
-      "at": "2026-12-26T02:43:22.003Z",
-      "info": "9 mục mới, tổng 29",
-      "ms": 60260
+      "at": "2026-12-27T02:06:35.824Z",
+      "info": "10 mục mới, tổng 30",
+      "ms": 547507
     },
     "poe2:craft": {
       "ok": true,
-      "at": "2026-12-26T02:57:14.280Z",
-      "info": "9 mục mới, tổng 30",
-      "ms": 253022
+      "at": "2026-12-27T02:16:14.658Z",
+      "info": "6 mục mới, tổng 30",
+      "ms": 53597
     },
     "tli:craft": {
       "ok": true,
-      "at": "2026-12-26T03:02:52.297Z",
-      "info": "9 mục mới, tổng 19",
-      "ms": 99035
+      "at": "2026-12-27T02:21:20.201Z",
+      "info": "9 mục mới, tổng 28",
+      "ms": 37121
     },
     "poe2:trade": {
       "ok": true,
-      "at": "2026-12-26T02:58:28.023Z",
-      "info": "9 mục mới, tổng 28",
-      "ms": 65739
+      "at": "2026-12-27T02:17:03.778Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 41118
     },
     "poe2:target": {
       "ok": true,
-      "at": "2026-12-26T02:59:09.420Z",
+      "at": "2026-12-27T02:18:07.540Z",
       "info": "12 mục mới, tổng 30",
-      "ms": 33393
+      "ms": 55758
     },
     "poe:trade": {
       "ok": true,
-      "at": "2026-12-26T02:47:06.728Z",
-      "info": "9 mục mới, tổng 19",
-      "ms": 216720
+      "at": "2026-12-27T02:10:29.222Z",
+      "info": "8 mục mới, tổng 27",
+      "ms": 225393
     },
     "poe:target": {
       "ok": true,
-      "at": "2026-12-26T02:48:28.296Z",
-      "info": "10 mục mới, tổng 22",
-      "ms": 73566
+      "at": "2026-12-27T02:13:47.091Z",
+      "info": "13 mục mới, tổng 30",
+      "ms": 189866
     },
     "tli:trade": {
-      "ok": true,
-      "at": "2026-12-26T03:03:15.804Z",
-      "info": "9 mục mới, tổng 21",
-      "ms": 15503
+      "ok": false,
+      "at": "2026-12-27T02:22:13.643Z",
+      "error": "AI chỉ trả về 0 hướng dẫn mua đồ hợp lệ. Giữ dữ liệu cũ."
     },
     "tli:target": {
       "ok": true,
-      "at": "2026-12-26T03:04:06.527Z",
-      "info": "8 mục mới, tổng 19",
-      "ms": 42721
+      "at": "2026-12-27T02:22:28.586Z",
+      "info": "8 mục mới, tổng 27",
+      "ms": 6940
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-26T21:54:44.587Z",
+  "updatedAt": "2026-12-27T02:22:44.592Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-26T03:05:12.674Z",
+      "updatedAt": "2026-12-27T02:22:44.592Z",
       "pricesAt": "2026-12-26T21:54:44.587Z",
       "craftAt": "2026-12-25T03:45:04.133Z"
     },
     "poe": {
-      "updatedAt": "2026-12-26T03:05:12.674Z",
+      "updatedAt": "2026-12-27T02:22:44.592Z",
       "pricesAt": "2026-12-26T21:54:44.587Z",
       "craftAt": "2026-12-24T04:39:38.604Z"
     },
     "tli": {
-      "updatedAt": "2026-12-26T03:05:12.674Z",
+      "updatedAt": "2026-12-27T02:22:44.592Z",
       "pricesAt": "2026-12-26T21:54:44.587Z"
     }
   },
