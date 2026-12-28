@@ -43,6 +43,8 @@
   const ui = (g) => (UI[uk(g)] = UI[uk(g)] || NEW_UI());
   let cx = null;    // context of the tab on screen (set by render)
   let busy = null;  // AbortController of the running AI call
+  // Open a mode already filtered to one build (links on the build page).
+  function focusBuild(game, mode, name) { UI[`${game}:${mode}`] = { ...NEW_UI(), build: 'b:' + name }; }
   let watch = null; // polling for a workflow run started from this tab
 
   const isAll = (r) => (r.builds || []).some((b) => C.fold(b) === 'moi build');
@@ -59,7 +61,7 @@
     const b = s.build.startsWith('b:') ? cx.builds.find((x) => x.name === s.build.slice(2)) : null;
     const tag = s.build.startsWith('t:') ? C.fold(s.build.slice(2)) : '';
     const list = allRecipes().filter((r) => (!s.stage || r.stage === s.stage) && (!s.slot || r.itemSlot === s.slot)
-      && (!s.tier || M().tier(r) === s.tier) && (s.only !== 'fav' || fav.has(r.id)) && (s.only !== 'custom' || r.isCustom)
+      && (!s.tier || M().tier(r) === s.tier) && window.Ninja.keepCard(cx.game, r) && (s.only !== 'fav' || fav.has(r.id)) && (s.only !== 'custom' || r.isCustom)
       && (!b || C.recipeFitsBuild(r, b)) && (!tag || r.builds.some((x) => C.fold(x) === tag)) && C.matches(r, s.q));
     const st = Object.keys(C.STAGES), sl = Object.keys(C.SLOTS), df = Object.keys(C.DIFFS), ti = Object.keys(cx.mode === 'target' ? C.ODDS : C.TIERS);
     const by = {
@@ -112,7 +114,7 @@
     return `<article class="cft" data-id="${esc(r.id)}">
       <button type="button" class="cft-star" data-cx="fav" aria-pressed="${fav}" aria-label="${fav ? 'Bỏ lưu' : 'Lưu yêu thích'}: ${esc(r.title)}" title="${fav ? 'Bỏ lưu' : 'Lưu yêu thích'}">${fav ? '★' : '☆'}</button>
       <details${open ? ' open' : ''}><summary>
-        <span class="cft-badges"><span class="cft-g">${esc(cx.short)}</span><span class="cft-st s-${esc(r.stage)}">${esc(C.STAGES[r.stage])}</span>${tgt ? `<span class="cft-df o-${esc(r.odds)}">Độ khả thi: ${esc(C.ODDS[r.odds])}</span>` : buy ? `<span class="cft-df t-${esc(r.budget.tier)}">Ngân sách: ${esc(C.TIERS[r.budget.tier])}</span>` : `<span class="cft-df d-${esc(r.difficulty)}">${esc(C.DIFFS[r.difficulty])}</span>`}<span class="cft-g">${esc(C.SLOTS[r.itemSlot])}</span>${r.isCustom ? '<span class="cft-mine">Tự tạo</span>' : ''}${old ? `<span class="cft-old">${esc(r.leagueVersion || 'Mùa cũ')}</span>` : ''}${r.patchNote ? '<span class="cft-pn">Lưu ý bản mới</span>' : ''}</span>
+        <span class="cft-badges"><span class="cft-g">${esc(cx.short)}</span><span class="cft-st s-${esc(r.stage)}">${esc(C.STAGES[r.stage])}</span>${tgt ? `<span class="cft-df o-${esc(r.odds)}">Độ khả thi: ${esc(C.ODDS[r.odds])}</span>` : buy ? `<span class="cft-df t-${esc(r.budget.tier)}">Ngân sách: ${esc(C.TIERS[r.budget.tier])}</span>` : `<span class="cft-df d-${esc(r.difficulty)}">${esc(C.DIFFS[r.difficulty])}</span>`}<span class="cft-g">${esc(C.SLOTS[r.itemSlot])}</span>${r.isCustom ? '<span class="cft-mine">Tự tạo</span>' : ''}${old ? `<span class="cft-old">${esc(r.leagueVersion || 'Mùa cũ')}</span>` : ''}${r.patchNote ? '<span class="cft-pn">Lưu ý bản mới</span>' : ''}${window.Ninja.cardBadge(cx.game, r)}</span>
         <span class="cft-t">${esc(r.title)}</span>
         <span class="cft-sub">${tgt ? (r.targets.length ? `<span class="cft-tg">${esc(r.targets.join(', '))}</span>` : '') : buy ? (r.budget.text ? `<span>${esc(r.budget.text)}</span>` : '') : r.estimatedCost ? `<span>Chi phí: ${esc(r.estimatedCost)}</span>` : ''}${r.builds.map((b) => `<span class="chip">${esc(b)}</span>`).join('')}</span>
       </summary>
@@ -121,6 +123,7 @@
         ${old ? `<p class="note">Nội dung viết cho ${esc(r.leagueVersion)}. Mod và giá có thể đã đổi ở ${esc(cx.season)}.</p>` : ''}
         ${r.isCustom ? `<p class="note">${esc(M().note)}</p>` : ''}
         ${tgt ? targetBody(r) : buy ? buyBody(r) : body(r)}
+        ${window.Ninja.cardPanel(cx.game, r)}
         <div class="cft-act"><button type="button" class="hb-btn" data-cx="copy">${esc(M().copy)}</button>${buy && TRADE[cx.game] ? `<a class="hb-btn" href="${TRADE[cx.game]}" target="_blank" rel="noopener">Mở trade site ↗</a>` : ''}${r.isCustom ? '<button type="button" class="hb-btn cft-del" data-cx="del">Xóa</button>' : ''}
           ${r.sourceRef ? `<a href="${url(r.sourceRef)}" target="_blank" rel="noopener">Nguồn tham khảo ↗</a>` : ''}<span class="muted small">${esc(cx.when(r.updatedAt))}</span></div>
       </div></details></article>`;
@@ -187,6 +190,7 @@
           <button type="button" class="cf-chip" data-cx="only" data-v="fav" aria-pressed="${s.only === 'fav'}">★ Yêu thích</button><button type="button" class="cf-chip" data-cx="only" data-v="custom" aria-pressed="${s.only === 'custom'}">Tự tạo</button></div>
         <div class="cf-chips" role="group" aria-label="Loại đồ">${chips('slot', { ...C.SLOTS, jewelry: 'Nhẫn / Dây chuyền / Đai' }, 'Mọi loại đồ')}</div>
         ${buy ? `<div class="cf-chips" role="group" aria-label="Ngân sách">${chips('tier', Object.fromEntries(Object.entries(C.TIERS).map(([k, t]) => [k, `${t} (${hint[k]})`])), 'Mọi ngân sách')}</div>` : cx.mode === 'target' ? `<div class="cf-chips" role="group" aria-label="Độ khả thi">${chips('tier', C.ODDS, 'Mọi độ khả thi')}</div>` : ''}
+        ${window.Ninja.toolbar(cx.game, 'craft')}
         <div class="cf-info"><span id="cf-n" class="muted" aria-live="polite"></span><button type="button" class="cf-clear" data-cx="clear">Xóa bộ lọc</button></div>
       </div>
       <div id="cf-list" class="cf-list"></div>
@@ -202,7 +206,7 @@
       : `<div class="empty">${s.only === 'fav' ? 'Chưa có mục nào được lưu khớp bộ lọc. Bấm ☆ trên một thẻ để lưu.' : s.only === 'custom' ? `Chưa có guide tự tạo khớp bộ lọc. Bấm “${esc(M().make)}” để viết cho build của bạn.` : 'Không có kết quả khớp. Thử bỏ bớt bộ lọc hoặc tìm bằng tên tiếng Anh của mod.'}</div>`;
     document.getElementById('cf-n').textContent = `${list.length} / ${allRecipes().length} ${M().unit}`;
     document.querySelector('.cf-clear').hidden = !(s.q || s.stage || s.slot || s.build || s.tier || s.only);
-    document.querySelectorAll('.cf-chip').forEach((b) => b.setAttribute('aria-pressed', String(s[b.dataset.cx] === b.dataset.v)));
+    document.querySelectorAll('.cf-chip[data-cx]').forEach((b) => b.setAttribute('aria-pressed', String(s[b.dataset.cx] === b.dataset.v)));
   }
   let flash = null; // { game, mode, id, text }: message shown once the tab with a new guide is on screen
   function mount() {
@@ -377,7 +381,7 @@
     }
   });
   document.addEventListener('toggle', (e) => {
-    const c = e.target.closest && e.target.closest('.cft');
+    const c = e.target.parentElement?.matches?.('.cft') && e.target.parentElement; // not the details nested in a card
     if (c && cx) ui(cx.game).open[e.target.open ? 'add' : 'delete'](c.dataset.id);
   }, true);
   document.addEventListener('input', (e) => { if (e.target.id === 'cf-q' && cx) { ui(cx.game).q = e.target.value; drawList(); } });
@@ -389,5 +393,5 @@
   });
   document.addEventListener('submit', (e) => { if (e.target.id === 'cf-form') { e.preventDefault(); submit(e.target); } });
 
-  window.Craft = { render, mount };
+  window.Craft = { focusBuild, render, mount };
 })();

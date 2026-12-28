@@ -1,6 +1,7 @@
 {
   "contact": "",
   "guidesTopN": 5,
+  "guidesTrendN": 3,
   "guidesMaxAgeDays": 7,
   "ai": {
     "provider": "gemini",
@@ -61,7 +62,13 @@
       "season": [
         "https://www.arpg-timeline.com/game/path-of-exile/timeline"
       ],
-      "builds": [],
+      "builds": [
+        "https://maxroll.gg/poe/tierlists/league-starter-build-tier-list"
+      ],
+      "trend": [
+        "https://pobarchives.com/meta",
+        "https://vtomes.com/poe/guides/3-30-meta-builds/"
+      ],
       "farm": [
         "https://poe-vault.com/guides/atlas-passive-skill-tree-strategies"
       ],
@@ -84,6 +91,10 @@
       "builds": [
         "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
       ],
+      "trend": [
+        "https://arpgmeta.com/poe-2-builds-tier-list/",
+        "https://pobarchives.com/meta?game=poe2"
+      ],
       "farm": [
         "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy"
       ],
@@ -103,6 +114,9 @@
         "https://www.arpg-timeline.com/game/torchlite-infinite"
       ],
       "builds": [
+        "https://tlifaq.pages.dev/"
+      ],
+      "trend": [
         "https://tlifaq.pages.dev/"
       ],
       "farm": [

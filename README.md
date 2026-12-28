@@ -5,7 +5,7 @@ Trang tra cứu meta cho **Path of Exile**, **Path of Exile 2** và **Torchlight
 | Trang | Nội dung | Nguồn | Tần suất |
 |---|---|---|---|
 | Mùa giải | Tên mùa, patch, ngày, cơ chế mới, buff/nerf, livestream Twitch | PoE 1/PoE 2: poe.ninja + web · TLI: web, AI tóm tắt | Mỗi ngày (live: 30 phút) |
-| Build Starter | Build xếp hạng, link guide, hướng dẫn chi tiết cho top 5 | Web (tier list) + AI | Mỗi ngày |
+| Build | Starter, Trend và lọc theo giá; link guide, hướng dẫn chi tiết cho 5 build Starter và 3 build Trend đầu | Web (tier list) + AI | Mỗi ngày |
 | Farm | Lộ trình farm Starter → Mid → Endgame | Web + AI (PoE 1/PoE 2 kèm giá poe.ninja) | Mỗi ngày |
 | Item Trend | Món tăng giá / giao dịch nhiều / giá trị cao | PoE 1 (Chaos/Divine) và PoE 2 (Exalted/Divine): poe.ninja, không cần AI · TLI: web + AI | PoE 3 giờ · TLI mỗi ngày |
 | Trạng thái | Lần chạy gần nhất, mục nào lỗi | `docs/data/meta.json` | — |
@@ -191,6 +191,22 @@ Thêm cẩm nang cho game khác: tạo `docs/data/handbook/<gameId>.json` cùng 
 
 **Đổi mùa:** chạy workflow với scope = `all` (hoặc `meta`) và game cần đổi. Bước Mùa giải lấy tên mùa mới trước, rồi Craft viết công thức cho mùa đó. Chỉ sửa `RULES` (craft), `BUY_RULES` (mua đồ), `TARGET_RULES` (tự farm) trong `docs/craft-core.js` khi game đổi hẳn hệ craft, cách trade hoặc nguồn drop.
 
+## Gợi ý từ poe.ninja (Ninja Gear Sync)
+
+Khối **Gợi ý từ poe.ninja** nằm trong từng build và từng thẻ Craft / Mua đồ / Tự farm, chỉ cho Mid-game và Endgame. Leveling luôn khóa. Không có gì tự ghi đè: phải bấm **Áp dụng** trong cửa sổ so sánh, và hoàn tác được. Lựa chọn chỉ lưu trên trình duyệt.
+
+| Việc | File |
+|---|---|
+| Quy tắc: slot, giai đoạn, độ tin cậy, đọc item PoB, kiểm tra snapshot | `docs/ninja-core.js` (dùng chung cho trang và Node) |
+| Giao diện, duyệt, hoàn tác, bộ nhớ trình duyệt | `docs/ninja.js` |
+| Tạo `docs/data/<game>-ninja.json` | `lib/ninja-gear.js`, bước `ninja` trong `scripts/update.js` |
+
+- **Nguồn tự động:** giá Unique từ API economy của poe.ninja, ghép với các Unique mà guide của build nhắc tới. Không dùng AI để chọn món. Chạy cùng các scope `prices`, `meta`, `craft`, `all`; trang guide được quét lại sau 20 giờ.
+- **Không có % ladder tự động:** poe.ninja không cho bên thứ ba dùng API builds/character/PoB (https://poe.ninja/docs/api). Đừng thêm lệnh gọi tới các API đó. Muốn có tỷ lệ dùng, bấm **Nhập mã PoB** và dán mã của vài nhân vật; mã được đọc ngay trên trình duyệt.
+- **Game:** `poe` và `poe2` có dữ liệu. `tli` hiện "Chưa hỗ trợ auto-sync". Khai báo ở `ADAPTERS` trong `docs/ninja-core.js`.
+- **Không cần proxy hay API key mới:** GitHub Actions gọi poe.ninja, trang chỉ đọc file JSON cùng tên miền nên không vướng CORS. Nút **Đồng bộ poe.ninja** đọc lại file này; muốn lấy giá mới hơn thì chạy workflow với scope `prices`.
+- **Khóa trình duyệt:** `ninja_cache_`, `ninja_dismissed_`, `ninja_applied_history_`, `ninja_pob_` + `poe1` / `poe2` / `torchlight`.
+
 ## Chạy trên máy (tuỳ chọn)
 
 Cần Node.js 18+.
@@ -259,7 +275,28 @@ Chọn 3 Battle Pactspirit, trang xếp hạng build phù hợp trong mùa hiệ
 
 ## Build theo mùa
 
-Build được lưu theo từng mùa. Khi mùa mới bắt đầu, lần cập nhật kế tiếp tạo danh sách mới, còn danh sách mùa cũ được giữ lại. Trên trang Build Starter: chọn mùa ở ô thứ hai (hoặc "Tất cả mùa") và gõ tên build/class/hero vào ô tìm kiếm. Mỗi thẻ build có nhãn mùa.
+Build được lưu theo từng mùa. Khi mùa mới bắt đầu, lần cập nhật kế tiếp tạo danh sách mới, còn danh sách mùa cũ được giữ lại. Trên trang Build: chọn mùa ở ô thứ hai (hoặc "Tất cả mùa") và gõ tên build/class/hero vào ô tìm kiếm. Mỗi thẻ build có nhãn mùa.
+
+## Build: Starter, Trend và Budget
+
+Một tab, bốn cách xem: `#/<game>/builds`, `/builds/starter`, `/builds/trend`, `/builds/budget`. Build có trong cả hai danh sách chỉ hiện một thẻ với cả hai nhãn.
+
+**Chỉnh mốc giá:** sửa `BUDGETS` ở đầu `docs/builds-core.js`. Bộ lọc, nhóm giá và prompt AI cùng đọc số này.
+
+| Game | Rẻ | Tầm trung | Cao cấp | Đơn vị |
+|---|---|---|---|---|
+| `poe` | tới 10 | 10–100 | trên 100 | divine |
+| `poe2` | tới 1 | 1–20 | trên 20 | divine |
+| `tli` | tới 500 | 500–5.000 | trên 5.000 | FE |
+
+`cheap` là mức cao nhất còn gọi là Rẻ, `high` là mức mà trên đó gọi là Cao cấp. Số trong bảng là quy ước ban đầu, nên chỉnh theo kinh tế từng mùa. Sửa xong thì trang đổi ngay sau khi deploy, không cần chạy lại AI.
+
+- **Giá của build:** chỉ hiện con số khi guide có nêu và câu trích có thật trong nguồn. Không có thì xếp nhóm theo mức vốn (Thấp / Trung bình / Cao) và ghi rõ là mốc của nhóm.
+- **Nhãn biến động:** theo giá 7 ngày trên poe.ninja của các Unique mà guide nhắc tới, bỏ qua món quá rẻ so với cả bộ. Trên 30% là Dễ FOMO, trên 10% là Đang tăng, dưới −15% là Đang giảm. TLI không có giá công khai nên chỉ có nhãn khi guide nói rõ. Ngưỡng ở hàm `volatility`.
+- **Trend:** bước `trend` (scope `meta` hoặc `all`) đọc các trang ở `sources.<game>.trend` trong `config.json` và kết quả tìm kiếm, bỏ trang không nói về mùa hiện hành. Lưu ở `docs/data/<game>-trend.json`. Lỗi hoặc dưới 3 build thì giữ danh sách cũ. Không gọi API ladder của poe.ninja.
+- **Đổi mùa:** kiểm tra lại link trong `sources.poe.trend`, vì trang của Vtomes viết riêng cho 3.30. Link cũ không gây lỗi, chỉ bị bỏ qua.
+- **Số hướng dẫn AI viết cho build Trend:** `guidesTrendN` trong `config.json`.
+- **Trình duyệt:** `arpg-build-cache:` (bản tải gần nhất) và `arpg-build-fav:` (build đã lưu) + `poe1` / `poe2` / `torchlight`.
 
 ## Link ở trang Farm
 

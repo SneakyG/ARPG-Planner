@@ -29,16 +29,17 @@ function planFor(id) {
   const steps = [];
   if ((scope === 'all' || scope === 'prices') && g.ninja) steps.push('items');
   if (scope === 'all' || scope === 'meta') {
-    steps.push('season', 'builds', 'farm');
+    steps.push('season', 'builds', 'trend', 'farm');
     if (!g.ninja) steps.push('items');
     if (g.pacts) steps.push('pacts');
     steps.push('craft', 'trade', 'target', 'guides');
   }
   if (scope === 'craft') steps.push('craft', 'trade', 'target');
+  if (g.ninja && scope !== 'live') steps.push('ninja'); // last: reads the builds and guides saved above
   return steps.map((k) => [id, k]);
 }
 // poe.ninja games get their league name and prices without AI.
-const usesAI = (id, kind) => !((gameOf(id).ninja && (kind === 'items' || kind === 'season')) || kind === 'pacts');
+const usesAI = (id, kind) => !((gameOf(id).ninja && (kind === 'items' || kind === 'season')) || kind === 'pacts' || kind === 'ninja');
 
 async function main() {
   fs.mkdirSync(DATA, { recursive: true });
@@ -49,6 +50,7 @@ async function main() {
   meta.status = meta.status || {};
   meta.games = meta.games || {};
   meta.guidesTopN = config.guidesTopN || 5;
+  meta.guidesTrendN = config.guidesTrendN ?? 3;
   meta.aiModels = config.ai?.gemini?.models || []; // model list for the page's "Tạo guide riêng" form
 
   for (const g of games) {
@@ -77,7 +79,7 @@ async function main() {
         if (r.failed.length) info += ` (${r.failed.join('; ')})`;
       } else {
         const r = await tasks.refresh[kind](config, g);
-        info = kind === 'builds' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : ['craft', 'trade', 'target'].includes(kind) ? `${r.added} mục mới, tổng ${r.recipes.length}` : kind === 'pacts' ? `${r.items.length} Pactspirit` : kind === 'season' ? [r.patch, r.name].filter(Boolean).join(' ') : '';
+        info = kind === 'builds' || kind === 'trend' ? `${r.builds.length} build` : kind === 'items' ? `${(r.rows || r.items || []).length} món` : ['craft', 'trade', 'target'].includes(kind) ? `${r.added} mục mới, tổng ${r.recipes.length}` : kind === 'ninja' ? `${Object.keys(r.index).length} Unique, ${Object.values(r.builds).filter((b) => b.items.length).length}/${Object.keys(r.builds).length} build có gợi ý` : kind === 'pacts' ? `${r.items.length} Pactspirit` : kind === 'season' ? [r.patch, r.name].filter(Boolean).join(' ') : '';
         if (r.errors?.length) info += ` · lỗi: ${r.errors.join('; ')}`;
       }
       meta.status[key] = { ok: true, at: new Date().toISOString(), info, ms: Date.now() - t0 };

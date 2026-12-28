@@ -2555,5 +2555,266 @@
       "https://poedb.tw/us/Version_3.30.0"
     ],
     "updatedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "trend": {
+    "current": "3-30-covens-of-umbra",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "seasons": [
+      {
+        "key": "3-30-covens-of-umbra",
+        "label": "3.30 Covens of Umbra",
+        "patch": "3.30",
+        "name": "Covens of Umbra",
+        "updatedAt": "2026-12-25T00:00:00.000Z",
+        "builds": [
+          {
+            "rank": 1,
+            "id": "3-30-covens-of-umbra-t-ethereal-knives-of-the-massacre",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Ethereal Knives of the Massacre Elementalist",
+            "guides": [
+              {
+                "title": "PoB của 7Masacre",
+                "url": "https://pobb.in/h7_UWmMYUeNz"
+              }
+            ],
+            "name": "Ethereal Knives of the Massacre",
+            "class": "Elementalist",
+            "skill": "Ethereal Knives of the Massacre",
+            "stage": "endgame",
+            "playstyle": "Speed Mapper",
+            "budget": "Cao",
+            "share": "5.2%",
+            "shareOf": "build",
+            "shareAt": "25/12/2026",
+            "move": "up",
+            "why": "Đứng đầu ladder tuần 6, vượt Righteous Fire. Được chọn để cày currency với tốc độ cao và nhiều Item Rarity.",
+            "pros": [
+              "Cày currency nhanh",
+              "Tận dụng Item Rarity"
+            ],
+            "cons": [
+              "Không hợp nhân vật mới",
+              "Hầu hết người chơi mặc Headhunter và Elegant Hubris"
+            ],
+            "upgrades": {
+              "mid": [
+                "The Gull, Blunderbore, Lost Unity: khoảng 95% người chơi build này mặc"
+              ],
+              "high": [
+                "Headhunter (91% người chơi mặc)",
+                "Elegant Hubris (96%)",
+                "The Covetous Dark (89%)"
+              ]
+            }
+          },
+          {
+            "rank": 2,
+            "id": "3-30-covens-of-umbra-righteous-fire",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Righteous Fire Chieftain",
+            "guides": [
+              {
+                "title": "Kế hoạch build của Pohx",
+                "url": "https://mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain"
+              }
+            ],
+            "name": "Righteous Fire",
+            "class": "Chieftain",
+            "skill": "Righteous Fire",
+            "stage": "both",
+            "playstyle": "Tanker",
+            "budget": "Thấp",
+            "difficulty": "Dễ",
+            "share": "4.4%",
+            "shareOf": "build",
+            "shareAt": "25/12/2026",
+            "move": "down",
+            "why": "Hạng hai ở league thường và đứng đầu Hardcore (7.9%). Có lộ trình bắt đầu từ level 1.",
+            "pros": [
+              "Rất trâu, dễ tin cậy",
+              "Chơi được từ level 1"
+            ],
+            "cons": [
+              "Không dành cho Uber boss"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "3-30-covens-of-umbra-cyclone-cyclone-of-tumult",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Cyclone of Tumult Slayer",
+            "guides": [
+              {
+                "title": "Build của FGKorbyn21",
+                "url": "https://mobalytics.gg/poe/profile/fgkorbyn21/builds/3-30-shrine-stacker-cyclone-moonfall-fps-and-map-destroyer"
+              }
+            ],
+            "name": "Cyclone of Tumult",
+            "class": "Slayer",
+            "skill": "Cyclone of Tumult",
+            "stage": "endgame",
+            "playstyle": "Speed Mapper",
+            "budget": "Cao",
+            "share": "3.5%",
+            "shareOf": "build",
+            "shareAt": "25/12/2026",
+            "why": "Bản Cyclone cận chiến phổ biến nhất tuần 6, mạnh lên rõ khi có Headhunter.",
+            "pros": [
+              "Clear nhanh",
+              "Còn nhiều chỗ nâng cấp"
+            ],
+            "cons": [
+              "Cần claw The Covetous Dark",
+              "Không nên làm nhân vật đầu tiên"
+            ],
+            "upgrades": {
+              "mid": [
+                "The Covetous Dark"
+              ],
+              "high": [
+                "Headhunter"
+              ]
+            }
+          },
+          {
+            "rank": 4,
+            "id": "3-30-covens-of-umbra-t-wretched-defiler-spectres",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Wretched Defiler Spectres Necromancer",
+            "guides": [
+              {
+                "title": "Maxroll Wretched Defiler",
+                "url": "https://maxroll.gg/poe/build-guides/wretched-defiler-spectre-necromancer-league-starter"
+              }
+            ],
+            "name": "Wretched Defiler Spectres",
+            "class": "Necromancer",
+            "skill": "Raise Spectre",
+            "stage": "both",
+            "playstyle": "All-Rounder",
+            "budget": "Trung bình",
+            "share": "3.1%",
+            "shareOf": "build",
+            "shareAt": "25/12/2026",
+            "move": "up",
+            "why": "Tăng từ 2.6% lên 3.1% trong một tháng. Bắt đầu bằng Absolution rồi chuyển dần sang Spectre.",
+            "pros": [
+              "Có guide từ đầu mùa tới map",
+              "Lối chơi minion an toàn"
+            ],
+            "cons": [
+              "Phải mua Wraithlord để vào giai đoạn chính",
+              "Map đầu vẫn dựa vào Forged Frostbearer"
+            ],
+            "upgrades": {
+              "cheap": [
+                "Absolution, rồi Forged Frostbearer cho map đầu"
+              ],
+              "mid": [
+                "Wraithlord để dùng Wretched Defiler"
+              ]
+            }
+          },
+          {
+            "rank": 5,
+            "id": "3-30-covens-of-umbra-t-divine-retribution",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Divine Retribution Gladiator",
+            "guides": [
+              {
+                "title": "PoB của madowy",
+                "url": "https://pobb.in/vzoxxxohNTr7"
+              }
+            ],
+            "name": "Divine Retribution",
+            "class": "Gladiator",
+            "skill": "Divine Retribution",
+            "stage": "both",
+            "playstyle": "All-Rounder",
+            "share": "2.5%",
+            "shareOf": "build",
+            "shareAt": "25/12/2026",
+            "move": "new",
+            "why": "Mới vào nhóm dẫn đầu, cuối tháng 11 chưa có mặt. Guide chỉ rõ lúc chuyển sang skill chính.",
+            "pros": [
+              "Bắt đầu được từ Act 1",
+              "Cận chiến, có mốc chuyển rõ ràng"
+            ],
+            "cons": [
+              "Build mới, ít dữ liệu để đối chiếu"
+            ]
+          },
+          {
+            "rank": 6,
+            "id": "3-30-covens-of-umbra-storm-burst-of-repulsion-totem",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Storm Burst of Repulsion Totem Hierophant",
+            "guides": [],
+            "name": "Storm Burst of Repulsion Totem",
+            "class": "Hierophant",
+            "skill": "Storm Burst of Repulsion",
+            "stage": "both",
+            "playstyle": "Boss Killer",
+            "budget": "Thấp",
+            "share": "2.9%",
+            "shareOf": "build",
+            "shareAt": "17/11/2026",
+            "move": "up",
+            "why": "Tăng từ 1.1% lên 2.9% trong tuần đầu mùa.",
+            "pros": [
+              "Đánh boss tốt",
+              "Đứng xa nhờ totem"
+            ],
+            "cons": [
+              "Số liệu từ tháng 11, có thể đã đổi"
+            ]
+          },
+          {
+            "rank": 7,
+            "id": "3-30-covens-of-umbra-t-animate-weapon-of-ranged-arms",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Animate Weapon of Ranged Arms Necromancer",
+            "guides": [],
+            "name": "Animate Weapon of Ranged Arms",
+            "class": "Necromancer",
+            "skill": "Animate Weapon of Ranged Arms",
+            "stage": "both",
+            "share": "2.7%",
+            "shareOf": "build",
+            "shareAt": "17/11/2026",
+            "move": "up",
+            "why": "Tăng từ 1.1% lên 2.7% trong tuần đầu mùa. Skill vẫn chiếm khoảng 3% vào cuối tháng 12.",
+            "cons": [
+              "Tỷ lệ từ tháng 11, có thể đã đổi"
+            ]
+          },
+          {
+            "rank": 8,
+            "id": "3-30-covens-of-umbra-t-lightning-tendrils-of-eccentricity",
+            "season": "3.30 Covens of Umbra",
+            "search_en": "Lightning Tendrils of Eccentricity Elementalist",
+            "guides": [],
+            "name": "Lightning Tendrils of Eccentricity",
+            "class": "Elementalist",
+            "skill": "Lightning Tendrils of Eccentricity",
+            "stage": "both",
+            "share": "1.8%",
+            "shareOf": "build",
+            "shareAt": "17/11/2026",
+            "move": "up",
+            "why": "Tăng gấp ba trong tuần đầu mùa. Skill vẫn chiếm khoảng 3% vào cuối tháng 12.",
+            "cons": [
+              "Tỷ lệ từ tháng 11, có thể đã đổi"
+            ]
+          }
+        ],
+        "notes": "Tỷ lệ lấy từ bài thống kê ladder của Vtomes (25/12) và Guides Factory (17/11). Tỷ lệ phổ biến không nói lên sức mạnh.",
+        "sources": [
+          "https://vtomes.com/poe/guides/3-30-meta-builds/",
+          "https://guides-factory.com/guides/path-of-exile-329-best-builds-day-14-league-meta-tier-list"
+        ]
+      }
+    ]
   }
 }

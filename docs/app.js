@@ -31,7 +31,6 @@
   let live = null;
   const liveUI = { channel: {} }; // selected Twitch channel, per game
   let itemsUI = { mode: 'hot', cat: '', q: '' };
-  let buildsUI = { play: '', budget: '', season: '', q: '' };
 
   // ---------- Static data ----------
   const seeds = {};
@@ -121,7 +120,7 @@
     const cadence = kind === 'items' && GAMES[r.game].market ? 'Tự cập nhật mỗi 3 giờ' : 'Tự cập nhật mỗi ngày';
     return `<div class="phead"><div class="grow"><div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(title)}</h1>
       <div class="meta">${origin}${data?.updatedAt ? `<span>${when(data.updatedAt)}</span>` : ''}${data?.model ? `<span>· AI: ${esc(data.model)}</span>` : ''}<span>· ${cadence}</span></div></div>
-      ${extra}<button class="btn ghost" data-reload="1" title="Tải lại dữ liệu ${esc(GAMES[r.game].name)}">Tải lại</button>${updateLink('Cập nhật ngay', r.game)}</div>${repoInfo() ? `<p class="hint">Cập nhật ngay chỉ làm mới game đang chọn: trong Run workflow chọn <b>game</b> = <code>${r.game}</code>.</p>` : ''}<div id="msg"></div>`;
+      ${extra}<button class="btn ghost" data-reload="1" title="Tải lại dữ liệu ${esc(GAMES[r.game].name)}">Tải lại</button>${updateLink('Cập nhật ngay', r.game)}</div>${repoInfo() ? `<p class="hint">Cập nhật ngay chỉ làm mới game đang chọn: trong Run workflow chọn <b>game</b> = <code>${r.game}</code>${kind === 'builds' ? ', <b>scope</b> = <code>meta</code> để lấy mới Starter, Trend và khoảng giá' : ''}.</p>` : ''}<div id="msg"></div>`;
   }
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   const sources = (list) => (list && list.length ? `<div class="sources">Nguồn: ${list.map((u) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70))}</a>`).join(' · ')}</div>` : '');
@@ -203,70 +202,9 @@
     const label = (d?.season || '').replace(/^(Path of Exile 2|Path of Exile|Torchlight: Infinite)\s*/, '') || 'Mùa hiện tại';
     return { current: 'cur', origin: d?.origin, seasons: [{ key: 'cur', label, builds: d?.builds || [], notes: d?.notes, sources: d?.sources, updatedAt: d?.updatedAt }] };
   }
+  const Ninja = window.Ninja; // gear suggestions, see ninja.js
+  const Builds = window.Builds; // Build tab, see builds.js
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
-  function builds(r, d) {
-    const arc = archive(d);
-    const cur = arc.seasons.find((s) => s.key === arc.current) || arc.seasons[0] || { label: '', builds: [] };
-    const sel = buildsUI.season || cur.key;
-    const chosen = sel === 'all' ? arc.seasons : arc.seasons.filter((s) => s.key === sel);
-    const all = chosen.flatMap((s) => (s.builds || []).map((b) => ({ ...b, _season: s.label, _current: s.key === arc.current })));
-    const q = norm(buildsUI.q);
-    const list = all.filter((b) => (!buildsUI.play || b.playstyle === buildsUI.play) && (!buildsUI.budget || b.budget === buildsUI.budget)
-      && (!q || norm([b.name, b.class, b.why, b._season, b.tier, b.playstyle].join(' ')).includes(q)));
-    const opts = (arr, curV, label) => `<option value="">${label}</option>` + [...new Set(arr.filter(Boolean))].map((v) => `<option ${v === curV ? 'selected' : ''}>${esc(v)}</option>`).join('');
-    const seasonOpts = arc.seasons.map((s) => `<option value="${esc(s.key)}" ${s.key === sel ? 'selected' : ''}>${esc(s.label)}${s.key === arc.current ? ' (hiện tại)' : ''} · ${(s.builds || []).length} build</option>`).join('')
-      + `<option value="all" ${sel === 'all' ? 'selected' : ''}>Tất cả mùa</option>`;
-    const shownSeason = chosen.length === 1 ? chosen[0] : null;
-    const meta0 = { origin: d?.origin, updatedAt: shownSeason?.updatedAt || d?.updatedAt, model: shownSeason?.model };
-    const hasBars = (b) => [b.clear, b.boss, b.tank].some((v) => +v > 0);
-    return head(r, `${GAME[r.game]} · League Starter`, 'Build Starter xếp hạng', meta0, 'builds') + `
-      <div class="filters">
-        <input id="f-bq" type="search" placeholder="Tìm build, class, hero, skill…" value="${esc(buildsUI.q)}" aria-label="Tìm build">
-        <select id="f-season" aria-label="Chọn mùa">${seasonOpts}</select>
-        <select id="f-play" aria-label="Lọc playstyle">${opts(all.map((b) => b.playstyle), buildsUI.play, 'Mọi playstyle')}</select>
-        <select id="f-budget" aria-label="Lọc ngân sách">${opts(all.map((b) => b.budget), buildsUI.budget, 'Mọi ngân sách')}</select>
-      </div>
-      <p class="muted count">${list.length} build${q ? ` khớp “${esc(buildsUI.q)}”` : ''} · ${sel === 'all' ? `${arc.seasons.length} mùa` : esc(shownSeason?.label || '')}</p>
-      ${list.length ? `<div class="blist">${list.map((b) => `
-        <article class="build">
-          <div class="rank">${esc(b.rank)}<small>HẠNG</small></div>
-          <div class="body">
-            <div class="season-tag ${b._current ? 'now' : 'old'}">${esc(b._season)}${b._current ? ' · mùa hiện tại' : ' · mùa cũ'}</div>
-            <h3><span class="tier ${esc(b.tier)}">${esc(b.tier || '?')}</span>${esc(b.name)}</h3>
-            <div class="cls">${esc(b.class || '')}</div>
-            <div class="chips">${[b.playstyle, b.budget && 'Vốn ' + b.budget.toLowerCase(), b.difficulty && 'Độ khó: ' + b.difficulty].filter(Boolean).map((c) => `<span class="chip">${esc(c)}</span>`).join('')}</div>
-            ${hasBars(b) ? `<div class="bars">${bar5('Clear', b.clear)}${bar5('Boss', b.boss)}${bar5('Tank', b.tank)}</div>` : ''}
-            <div>${esc(b.why || '')}</div>
-            <div class="links">
-              <a class="main" href="#/${r.game}/build/${encodeURIComponent(b.id)}">Xem hướng dẫn build →</a>
-              ${(b.guides || []).map((g) => `<a href="${safeUrl(g.url)}" target="_blank" rel="noopener">${esc(g.title || 'Guide')} ↗</a>`).join('')}
-              ${!(b.guides || []).length ? searchLinks(r.game, b).map(([t, u]) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">Tìm trên ${t} ↗</a>`).join('') : ''}
-            </div>
-          </div>
-        </article>`).join('')}</div>` : `<div class="empty">Không có build phù hợp. Thử bỏ bớt bộ lọc hoặc chọn “Tất cả mùa”.</div>`}
-      ${shownSeason?.notes ? `<p class="note">${esc(shownSeason.notes)}</p>` : ''}
-      ${sources(shownSeason ? shownSeason.sources : [...new Set(chosen.flatMap((s) => s.sources || []))])}`;
-  }
-
-  // ---------- Build detail ----------
-  async function buildDetail(r) {
-    const [list, g] = await Promise.all([data(r.game, 'builds'), guide(r.game, r.id)]);
-    const arc = archive(list);
-    let b = null, season = null;
-    for (const s of arc.seasons) { const x = (s.builds || []).find((y) => y.id === r.id); if (x) { b = x; season = s; break; } }
-    if (!b) return `<p><a href="#/${r.game}/builds">← Danh sách build</a></p><div class="empty">Không tìm thấy build này (danh sách có thể đã được cập nhật).</div>`;
-    const isCur = season.key === arc.current;
-    return `<p><a href="#/${r.game}/builds">← Danh sách build</a></p>
-      <div class="phead"><div class="grow"><div class="season-tag ${isCur ? 'now' : 'old'}">${esc(season.label)}${isCur ? ' · mùa hiện tại' : ' · mùa cũ'}</div>
-      <div class="eyebrow">Hạng ${esc(b.rank)} · ${esc(b.class || '')}</div><h1>${esc(b.name)}</h1>
-      <div class="meta"><span class="tier ${esc(b.tier)}">${esc(b.tier)}</span>${g.updatedAt ? `<span>Hướng dẫn: ${when(g.updatedAt)}</span>` : ''}${g.model ? `<span>· AI: ${esc(g.model)}</span>` : ''}</div></div>
-      </div>
-      ${!isCur ? `<p class="note">Build này thuộc mùa cũ (${esc(season.label)}). Cơ chế và cân bằng có thể đã thay đổi ở mùa hiện tại.</p>` : ''}
-      <div class="links">${(b.guides || []).map((x) => `<a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${esc(x.title || 'Guide')} ↗</a>`).join('')}
-      ${searchLinks(r.game, b).map(([t, u]) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">Tìm trên ${t} ↗</a>`).join('')}</div>
-      <p>${esc(b.why || '')}</p>
-      ${g.markdown ? `<div class="md">${window.renderMarkdown(g.markdown)}</div>${sources(g.sources)}` : `<div class="empty">Chưa có hướng dẫn chi tiết cho build này. Hướng dẫn được AI viết tự động cho ${esc(meta?.guidesTopN || 5)} build xếp hạng cao nhất mỗi lần cập nhật. Trong lúc chờ, dùng các link guide phía trên.</div>`}`;
-  }
 
   // ---------- Farm ----------
   // Preview image for a setup link: local screenshot, remote thumbnail, or none.
@@ -515,20 +453,18 @@
   // ---------- Craft (rendered by craft.js) ----------
   async function craftContext(r) {
     const mode = { buy: 'trade', farm: 'target' }[r.id] || 'craft'; // #/<game>/craft, /craft/buy, /craft/farm
-    const [d, s, bd, it] = await Promise.all([data(r.game, mode), data(r.game, 'season'), data(r.game, 'builds'), GAMES[r.game].market ? data(r.game, 'items') : {}]);
-    const arc = archive(bd);
-    const cur = arc.seasons.find((x) => x.key === arc.current) || arc.seasons[0] || {};
+    const [d, s, bd, it] = await Promise.all([data(r.game, mode), data(r.game, 'season'), Builds.load(r.game), GAMES[r.game].market ? data(r.game, 'items') : {}]);
     const u = it.units || GAMES[r.game].units;
     const prices = (it.rows || []).filter((x) => /currency|essence|omen|fossil|abyss|ritual/i.test(x.category || '')).sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 30)
       .map((x) => `- ${x.name}: ${u.filter((k) => x.prices?.[k] != null).map((k) => `${(+x.prices[k]).toFixed(2)} ${k}`).join(' = ')}`).join('\n');
-    return { game: r.game, mode, name: GAME[r.game], short: GAMES[r.game].short, d, season: [s.patch, s.name].filter(Boolean).join(' ') || d.season || '', changes: s.changes, builds: cur.builds || [], prices, meta, when, getJSON, load: data,
+    return { game: r.game, mode, name: GAME[r.game], short: GAMES[r.game].short, d, season: [s.patch, s.name].filter(Boolean).join(' ') || d.season || '', changes: s.changes, builds: Builds.current(bd), prices, meta, when, getJSON, load: data,
       actions: repoInfo()?.actions || '', rerender: render, reload: reloadGame };
   }
 
   // ---------- Status ----------
   function status() {
     const info = repoInfo();
-    const LABEL = { cleanup: 'Dọn dữ liệu', season: 'Mùa giải', builds: 'Build Starter', farm: 'Farm', items: 'Item Trend', craft: 'Craft', trade: 'Mua đồ', target: 'Tự farm', pacts: 'Pactspirit', guides: 'Hướng dẫn build' };
+    const LABEL = { cleanup: 'Dọn dữ liệu', season: 'Mùa giải', builds: 'Build Starter', trend: 'Build Trend', farm: 'Farm', items: 'Item Trend', craft: 'Craft', trade: 'Mua đồ', target: 'Tự farm', ninja: 'Gợi ý poe.ninja', pacts: 'Pactspirit', guides: 'Hướng dẫn build' };
     const rows = Object.entries(meta?.status || {}).sort();
     return `<div class="phead"><div class="grow"><div class="eyebrow">GitHub Actions</div><h1>Trạng thái cập nhật</h1>
       <div class="meta">${meta?.updatedAt ? `<span>Lần chạy gần nhất: ${when(meta.updatedAt)}</span>` : '<span>Chưa chạy lần nào</span>'}${meta ? `<span>· AI: ${esc(meta.ai)}</span>` : ''}</div></div>
@@ -540,7 +476,7 @@
       <h2 class="sec">Lịch tự động</h2>
       <ul>
         <li>Giá item PoE 1 và PoE 2 (poe.ninja): mỗi 3 giờ.</li>
-        <li>Mùa giải, Build, Farm, Craft, Mua đồ, Tự farm, item TLI và hướng dẫn top build của cả 3 game: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
+        <li>Mùa giải, Build Starter, Build Trend, Farm, Craft, Mua đồ, Tự farm, item TLI và hướng dẫn top build của cả 3 game: mỗi ngày lúc khoảng 05:40 sáng (giờ Việt Nam).</li>
         <li>Livestream Twitch: mỗi 30 phút.</li>
         <li>Muốn cập nhật ngay: ${info ? `mở <a href="${safeUrl(info.actions)}" target="_blank" rel="noopener">workflow Update data</a>` : 'mở tab Actions của repo, chọn workflow Update data'}, bấm <b>Run workflow</b>, chọn <b>game</b> (<code>poe</code>, <code>poe2</code>, <code>tli</code> hoặc <code>all</code>). Chỉ game được chọn bị làm mới. Trang có dữ liệu mới sau khoảng 3–15 phút.</li>
       </ul>`;
@@ -553,7 +489,16 @@
     view.innerHTML = '<p class="muted">Đang tải…</p>';
     try {
       if (r.page === 'status') { view.innerHTML = status(); return; }
-      if (r.page === 'build') { view.innerHTML = await buildDetail(r); return; }
+      if (r.page === 'build' || r.page === 'builds') {
+        const d = await Builds.load(r.game);
+        await Ninja.load(r.game, Builds.current(d));
+        const html = r.page === 'build' ? await Builds.detail(r, d, meta) : Builds.page(r, d, meta);
+        const now = route();
+        if (now.page !== r.page || now.game !== r.game || now.id !== r.id) return; // switched away while loading
+        view.innerHTML = html;
+        if (r.page === 'builds') Builds.mount();
+        return;
+      }
       if (r.page === 'pets') { view.innerHTML = await pets(r); return; }
       if (r.page === 'handbook') {
         const hb = await getJSON(GAMES[r.game].handbook);
@@ -564,6 +509,7 @@
       }
       if (r.page === 'craft') {
         const ctx = await craftContext(r);
+        await Ninja.load(r.game, ctx.builds);
         const now = route();
         if (now.page !== 'craft' || now.game !== r.game || now.id !== r.id) return; // switched away while loading
         view.innerHTML = window.Craft.render(ctx);
@@ -571,7 +517,7 @@
         return;
       }
       const d = await data(r.game, r.page);
-      view.innerHTML = { season, builds, farm, items }[r.page](r, d);
+      view.innerHTML = { season, farm, items }[r.page](r, d);
     } catch (e) {
       view.innerHTML = `<p class="err">Không tải được dữ liệu: ${esc(e.message)}</p>`;
     }
@@ -592,9 +538,9 @@
     if (!t) return;
     if (t.dataset.g) {
       const r = route();
-      if (t.dataset.g !== r.game) { buildsUI.season = ''; buildsUI.play = ''; buildsUI.budget = ''; itemsUI.cat = ''; }
+      if (t.dataset.g !== r.game) itemsUI.cat = '';
       const page = r.page === 'status' || r.page === 'build' || (r.page === 'pets' && !GAMES[t.dataset.g].pets) || (r.page === 'handbook' && !GAMES[t.dataset.g].handbook) ? 'builds' : r.page;
-      location.hash = `#/${t.dataset.g}/${page}${page === 'craft' && r.id ? '/' + r.id : ''}`; return;
+      location.hash = `#/${t.dataset.g}/${page}${(page === 'craft' || page === 'builds') && r.page === page && r.id ? '/' + r.id : ''}`; return;
     }
     if (t.dataset.reload) { t.disabled = true; const r0 = route(); await reloadGame(r0.page === 'status' ? null : r0.game); return; }
     if (t.dataset.live) { const r0 = route(); liveUI.channel[r0.game] = t.dataset.live; const y = window.scrollY; await render(); window.scrollTo(0, y); document.querySelector('.stage')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
@@ -617,9 +563,6 @@
     }
   });
   document.addEventListener('change', (e) => {
-    if (e.target.id === 'f-season') { buildsUI.season = e.target.value; buildsUI.play = ''; buildsUI.budget = ''; render(); }
-    if (e.target.id === 'f-play') { buildsUI.play = e.target.value; render(); }
-    if (e.target.id === 'f-budget') { buildsUI.budget = e.target.value; render(); }
     if (e.target.id === 'f-cat') { itemsUI.cat = e.target.value; render(); }
     if (e.target.id === 'f-prar') { petsUI.rar = e.target.value; render(); }
     if (e.target.id === 'f-psort') { petsUI.sort = e.target.value; render(); }
@@ -628,10 +571,10 @@
   let qTimer;
   document.addEventListener('input', (e) => {
     const id = e.target.id;
-    if (id !== 'f-q' && id !== 'f-bq' && id !== 'f-pq') return;
+    if (id !== 'f-q' && id !== 'f-pq') return;
     clearTimeout(qTimer);
     qTimer = setTimeout(async () => {
-      if (id === 'f-q') itemsUI.q = e.target.value; else if (id === 'f-pq') petsUI.q = e.target.value; else buildsUI.q = e.target.value;
+      if (id === 'f-q') itemsUI.q = e.target.value; else petsUI.q = e.target.value;
       await render();
       const f = $('#' + id); if (f) { f.focus(); f.setSelectionRange(f.value.length, f.value.length); }
     }, 300);
@@ -647,6 +590,9 @@
   };
   document.addEventListener('mouseover', inspectPet);
   document.addEventListener('focusin', inspectPet);
+
+  Builds.init({ esc, safeUrl, when, head, sources, bar5, searchLinks, guide, archive, data, seed, name: (g) => GAME[g], rerender: async () => { const y = window.scrollY; await render(); window.scrollTo(0, y); } });
+  Ninja.init({ load: data, repo: () => repoInfo()?.actions || '', rerender: async () => { const y = window.scrollY; await render(); window.scrollTo(0, y); } });
 
   window.addEventListener('hashchange', async () => {
     const keep = petScroll; petScroll = null;
