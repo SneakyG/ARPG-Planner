@@ -3,6 +3,384 @@
   "season": "SS14 Tartarus",
   "recipes": [
     {
+      "id": "torchlight-buy-mua-trang-bi-tan-cong-co-ban-cho-selena-1-howling-gale",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mua trang bị tấn công cơ bản cho Selena 1 - Howling Gale",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Selena 1 - Howling Gale"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Tự ước lượng dựa trên lượng Flame Elementium hiện có trong Inventory qua Price Filter"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search để lọc vũ khí phù hợp với build"
+        }
+      ],
+      "keywords": "Attack Speed, Additional Damage",
+      "mustMods": [
+        "Added Physical Damage",
+        "Attack Speed"
+      ],
+      "niceMods": [
+        "Critical Strike Rating"
+      ],
+      "minRolls": [
+        "Mức roll trung bình đủ để qua map đầu"
+      ],
+      "avoid": [
+        "Các dòng tăng chỉ số không liên quan đến sát thương tấn công"
+      ],
+      "pricing": [
+        "Kiểm tra giá qua hệ thống Price Filter của Trade House"
+      ],
+      "timing": [
+        "Giai đoạn đầu mùa giải khi giá nguyên liệu còn thấp"
+      ],
+      "scams": [
+        "Chú ý kỹ số lượng hiển thị ở góc trên bên phải icon món đồ"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Sử dụng vũ khí nhặt được từ NPC hoặc tự craft đơn giản"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-nang-cap-giap-chong-chiu-cho-gemma-2-frost-core-ice-shards",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Nâng cấp Giáp chống chịu cho Gemma 2 - Frost Core / Ice Shards",
+      "itemSlot": "body",
+      "stage": "mid",
+      "builds": [
+        "Gemma 2 - Frost Core / Ice Shards"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng giá trung bình tính bằng Flame Elementium (FE)"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Advanced Search để tìm áo giáp có chỉ số phòng thủ phù hợp"
+        }
+      ],
+      "keywords": "Max Life, Armor, Energy Shield",
+      "mustMods": [
+        "High Max Life",
+        "Resistances"
+      ],
+      "niceMods": [
+        "Additional Energy Shield"
+      ],
+      "minRolls": [
+        "Roll thuộc tính phòng thủ từ trung bình khá trở lên"
+      ],
+      "avoid": [
+        "Đồ thiếu chỉ số kháng nguyên tố"
+      ],
+      "pricing": [
+        "Kiểm tra giá qua tính năng lọc giá tại Trade House"
+      ],
+      "timing": [
+        "Giai đoạn giữa mùa khi bắt đầu đẩy sâu vào Netherrealm"
+      ],
+      "scams": [
+        "Lưu ý kiểm tra thông tin chi tiết bằng cách click vào món đồ trước khi bấm nút Buy"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Mua base sạch rồi tự craft mod kháng và máu"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-mua-giay-toc-do-cho-youga-2-spacetime-elapse-dot",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mua Giày tốc độ cho Youga 2 - Spacetime Elapse DoT",
+      "itemSlot": "boots",
+      "stage": "mid",
+      "builds": [
+        "Youga 2 - Spacetime Elapse DoT"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Dựa trên số lượng Flame Elementium có sẵn trong lịch sử giao dịch"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Lọc giày theo Movement Speed bằng Advanced Search"
+        }
+      ],
+      "keywords": "Movement Speed, Life, Resistance",
+      "mustMods": [
+        "Movement Speed",
+        "Max Life"
+      ],
+      "niceMods": [
+        "Cooldown Recovery Speed"
+      ],
+      "minRolls": [
+        "Tốc độ di chuyển từ trung bình trở lên"
+      ],
+      "avoid": [
+        "Giày không có dòng tăng tốc độ di chuyển"
+      ],
+      "pricing": [
+        "So sánh giá thông qua công cụ Price Filter"
+      ],
+      "timing": [
+        "Giữa mùa giải khi cần tối ưu hóa tốc độ dọn map"
+      ],
+      "scams": [
+        "Nhớ rằng Trade Tax sẽ được tính và trừ khi bạn nhận đồ ở mục History"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Tìm kiếm các base giày cấp thấp hơn nhưng có dòng di chuyển"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-mua-mu-dinh-huong-sat-thuong-cho-erika-1-corrosive-throw",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mua Mũ định hướng sát thương cho Erika 1 - Corrosive Throw",
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "builds": [
+        "Erika 1 - Corrosive Throw"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Giá cao bằng Flame Elementium cho các món đồ Legendary hoặc Corrode"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Advanced Search để chọn đúng loại mũ Legendary và kiểm tra trạng thái Corrode"
+        }
+      ],
+      "keywords": "Critical Strike, Damage, Corrosive",
+      "mustMods": [
+        "Critical Strike Rating",
+        "Max Life"
+      ],
+      "niceMods": [
+        "Additional Damage"
+      ],
+      "minRolls": [
+        "Roll cao cho các dòng sát thương"
+      ],
+      "avoid": [
+        "Các món Legendary có trạng thái hiển thị giá và chỉ số bị nhiễu do lỗi hiển thị giữa bản Corrode và chưa Corrode"
+      ],
+      "pricing": [
+        "Xem kỹ giá hiển thị ngay dưới icon trước khi bấm nút Buy"
+      ],
+      "timing": [
+        "Giai đoạn cuối mùa khi đã tích lũy đủ lượng lớn Flame Elementium"
+      ],
+      "scams": [
+        "Kiểm tra cẩn thận mục History ở góc trên bên phải Trade House sau khi mua để nhận hàng và kiểm tra Trade Tax chính xác"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Sử dụng mũ hiếm (Rare) tự craft với các mod tối tân"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-sam-trang-suc-toi-uu-cho-youga-3-splitting-lightning-bolt",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Sắm Trang sức tối ưu cho Youga 3 - Splitting Lightning Bolt",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "builds": [
+        "Youga 3 - Splitting Lightning Bolt"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Dựa theo giá thị trường hiện tại của Flame Elementium trong Trade House"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search với bộ lọc mod nâng cao cho nhẫn và dây chuyền"
+        }
+      ],
+      "keywords": "Lightning Damage, Critical Strike, Penetration",
+      "mustMods": [
+        "Lightning Damage",
+        "Critical Strike Multiplier"
+      ],
+      "niceMods": [
+        "Added Mana or Energy Shield"
+      ],
+      "minRolls": [
+        "Roll gần tối đa cho các chỉ số sát thương nguyên tố sét"
+      ],
+      "avoid": [
+        "Các dòng tăng sát thương vật lý thuần túy không phù hợp với build sét"
+      ],
+      "pricing": [
+        "Sử dụng tính năng Price Filter để tìm các deal tốt nhất"
+      ],
+      "timing": [
+        "Cuối mùa giải khi các nguồn nguyên liệu và trang sức end-game dồi dào"
+      ],
+      "scams": [
+        "Đảm bảo xem xét chi tiết lịch sử giao dịch (History) để nhận đồ tránh nhầm lẫn về số lượng bị trừ thuế"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Craft trang sức từ các base nhẫn/dây chuyền rớt ra trong Netherrealm"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-mua-gang-tay-bo-tro-cho-rehan-2-frost-spike",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mua Găng tay bổ trợ cho Rehan 2 - Frost Spike",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "builds": [
+        "Rehan 2 - Frost Spike"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Mức giá trung bình bằng Flame Elementium trên Trade House"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm bằng Advanced Search kết hợp bộ lọc giá"
+        }
+      ],
+      "keywords": "Attack Speed, Frost, Armor",
+      "mustMods": [
+        "Attack Speed",
+        "Max Life"
+      ],
+      "niceMods": [
+        "Added Cold Damage"
+      ],
+      "minRolls": [
+        "Roll thuộc tính ở mức khá để duy trì chỉ số phòng thủ và tốc độ"
+      ],
+      "avoid": [
+        "Các dòng tăng sát thương lửa hoặc phép thuật không liên quan"
+      ],
+      "pricing": [
+        "Sử dụng Price Filter để sàng lọc các cửa hàng bán giá hợp lý"
+      ],
+      "timing": [
+        "Giữa mùa giải khi cần nâng cấp mạnh mẽ khả năng càn quét bản đồ"
+      ],
+      "scams": [
+        "Đọc kỹ thông tin chi tiết trên màn hình hiển thị item trước khi bấm xác nhận mua"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Tự craft găng tay từ phôi đồ nhặt trong map"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.506Z"
+    },
+    {
+      "id": "torchlight-buy-mua-vu-khi-toi-thuong-cho-thea-1-split-lightning-bolt",
+      "gameId": "torchlight",
+      "leagueVersion": "SS14 Tartarus",
+      "title": "Mua Vũ khí tối thượng cho Thea 1 - Split Lightning Bolt",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "builds": [
+        "Thea 1 - Split Lightning Bolt"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Giá trị cao tính bằng Flame Elementium cho vũ khí end-game"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search với các tiêu chí lọc khắt khe về sát thương sét"
+        }
+      ],
+      "keywords": "Lightning Damage, Cast Speed, Critical Strike",
+      "mustMods": [
+        "High Added Lightning Damage",
+        "Cast Speed"
+      ],
+      "niceMods": [
+        "Lightning Penetration"
+      ],
+      "minRolls": [
+        "Roll giá trị cao gần tối đa cho các mod chủ đạo"
+      ],
+      "avoid": [
+        "Vũ khí có dòng bổ trợ cho tấn công cận chiến"
+      ],
+      "pricing": [
+        "Tham khảo giá qua Price Filter và xem kỹ lịch sử giá các phiên bản vũ khí Corrode"
+      ],
+      "timing": [
+        "Giai đoạn cuối mùa khi chuẩn bị chinh phục các thử thách khó nhất của Netherrealm"
+      ],
+      "scams": [
+        "Chú ý các món đồ Legendary có sự chênh lệch hiển thị giá giữa trạng thái Corrode và chưa Corrode"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng/quá đắt",
+          "action": "Sử dụng vũ khí phụ trợ tự craft hoặc săn Boss rớt"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T03:01:12.507Z"
+    },
+    {
       "id": "torchlight-buy-mua-vu-khi-co-ban-cho-selena-1-howling-gale-early",
       "gameId": "torchlight",
       "leagueVersion": "SS14 Tartarus",
@@ -1181,7 +1559,7 @@
       "updatedAt": "2026-12-25T00:00:00.000Z"
     }
   ],
-  "added": 9,
+  "added": 7,
   "sources": [
     "https://tlidb.com/en/Buy_Items",
     "https://torchlight.xd.com/",
@@ -1190,5 +1568,5 @@
   ],
   "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-26T03:03:15.804Z"
+  "updatedAt": "2026-12-28T03:01:12.507Z"
 }

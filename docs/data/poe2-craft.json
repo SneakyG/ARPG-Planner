@@ -3,6 +3,391 @@
   "season": "1.0 Conquerors of Wraeclast",
   "recipes": [
     {
+      "id": "poe2-early-weapon-cho-melee",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Early Weapon cho Melee",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Eviscerate Master at Arms",
+        "Shield Wall Warbringer",
+        "Boneshatter Titan"
+      ],
+      "baseItem": {
+        "name": "Martial Weapon",
+        "ilvl": "15+",
+        "notes": "Base vật lý cơ bản cho giai đoạn đầu"
+      },
+      "materials": [
+        "1x Orb of Transmutation",
+        "1x Orb of Augmentation",
+        "1x Regal Orb"
+      ],
+      "targetMods": [
+        "Increased Physical Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Orb of Transmutation** lên base Normal để lên Magic (tối đa 1 prefix + 1 suffix).",
+          "fallback": "Dùng lại Transmutation nếu mod ra quá tệ."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Orb of Augmentation** để thêm 1 mod còn thiếu nếu item magic chưa đủ 2 mod.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Regal Orb** để nâng cấp item Magic lên Rare, thêm 1 modifier.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Mod ra ngẫu nhiên không đúng ý.",
+      "estimatedCost": "2.53 × Exalted Orb",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-midgame-rare-armour-voi-forgemark",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Midgame Rare Armour với Forgemark",
+      "itemSlot": "body",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Rare Armour",
+        "ilvl": "50+",
+        "notes": "Đồ hiếm trung cấp cần nâng cấp chỉ số"
+      },
+      "materials": [
+        "1x Crimson Copper",
+        "1x Exalted Orb"
+      ],
+      "targetMods": [
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Crimson Copper** đặt một Upgrading Forgemark lên một modifier bạn chọn.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Mang item tới Reforging Bench để nâng tier của modifier đó.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Exalted Orb** để augments thêm modifier mới cho item Rare.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn chi phí khi dùng Exalted Orb.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-midgame-accessory-ring-amulet",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Midgame Accessory (Ring/Amulet)",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Ring",
+        "ilvl": "60+",
+        "notes": "Bổ sung kháng nguyên tố và thuộc tính"
+      },
+      "materials": [
+        "1x Gnawed Jawbone",
+        "1x Chaos Orb"
+      ],
+      "targetMods": [
+        "resistance",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Gnawed Jawbone** để Desecrate item Rare, nhận thêm 1 hidden modifier và chọn từ các tùy chọn.",
+          "fallback": "Dùng Chaos Orb để reroll nếu các option quá tệ."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Chaos Orb** để loại bỏ 1 modifier ngẫu nhiên và augments thêm modifier mới nếu cần.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Mất dòng ngon khi dùng Chaos Orb.",
+      "estimatedCost": "18.71 exalted",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-midgame-quiver-bow-item",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Midgame Quiver / Bow Item",
+      "itemSlot": "other",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Lightning Spear Amazon",
+        "Ice Shot Deadeye",
+        "Poisonburst Arrow Acolyte of Chayula"
+      ],
+      "baseItem": {
+        "name": "Quiver",
+        "ilvl": "60+",
+        "notes": "Tăng cường sát thương cho các build tấn công xa"
+      },
+      "materials": [
+        "1x Crimson Iron",
+        "1x Exalted Orb"
+      ],
+      "targetMods": [
+        "Attack Speed",
+        "Critical Strike Chance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Crimson Iron** thay thế 1 modifier được chọn bằng một Forgemark.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Reforge item tại Reforging Bench để Fracture Forgemark đó.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Exalted Orb** để bổ sung thêm modifier ngẫu nhiên.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Fracture nhầm dòng không mong muốn.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-endgame-high-tier-weapon",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Endgame High-Tier Weapon",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Eviscerate Master at Arms",
+        "Minion Army Spirit Walker",
+        "Stormblast Bolts Tactician"
+      ],
+      "baseItem": {
+        "name": "Martial Weapon",
+        "ilvl": "80+",
+        "notes": "Vũ khí cấp cao tối ưu hóa sát thương"
+      },
+      "materials": [
+        "1x Sovereign Iron",
+        "1x Fracturing Orb",
+        "1x Divine Orb"
+      ],
+      "targetMods": [
+        "increased Physical Damage",
+        "Attack Speed"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Sovereign Iron** để tạo Perfect Forgemark lên modifier chính cần giữ.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Đảm bảo item Rare có ít nhất 4 Fracturable modifiers, sau đó dùng **Fracturing Orb** để khóa cố định một modifier ngẫu nhiên.",
+          "fallback": "Dùng Orb of Annulment nếu cần xóa bớt mod xấu trước khi dùng Fracturing Orb."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Divine Orb** để tối ưu hóa giá trị số học (numeric values) của các modifiers trên item.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Rủi ro rất cao khi dùng Fracturing Orb và tốn kém chi phí.",
+      "estimatedCost": "379.38 exalted",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-endgame-armour-chuyen-sau",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Endgame Armour chuyên sâu",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Boneshatter Titan",
+        "Shield Wall Warbringer",
+        "Minion Army Spirit Walker"
+      ],
+      "baseItem": {
+        "name": "Armour",
+        "ilvl": "80+",
+        "notes": "Đồ phòng thủ cao cấp cho Endgame"
+      },
+      "materials": [
+        "1x Sanguine Iron",
+        "1x Ancient Jawbone",
+        "1x Orb of Annulment"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "increased Armour/Energy Shield"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Sanguine Iron** để đặt Greater Forgemark lên modifier chọn trước.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Ancient Jawbone** để Desecrate item Rare cấp độ cao, mở khóa thêm hidden modifier chất lượng cao.",
+          "fallback": "Dùng Orb of Annulment để xóa modifier rác nếu lỡ ra sai ý."
+        }
+      ],
+      "risk": "Lệ phí nguyên liệu đắt đỏ và có thể hỏng dòng.",
+      "estimatedCost": "283.35 exalted",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-endgame-jewelry-amulet-toi-uu",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Endgame Jewelry / Amulet tối ưu",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Amulet",
+        "ilvl": "80+",
+        "notes": "Lấy các chỉ số sát thương và thuộc tính hiếm"
+      },
+      "materials": [
+        "1x Sovereign Iron",
+        "1x Chaos Orb",
+        "1x Divine Orb"
+      ],
+      "targetMods": [
+        "global Critical Strike Multiplier",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Sovereign Iron** để áp dụng Perfect Forgemark lên dòng quan trọng nhất.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Chaos Orb** để tinh chỉnh lại các dòng ngẫu nhiên còn lại trên item Rare.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Divine Orb** để roll lại các giá trị số đạt mức cao nhất có thể.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn kém Divine Orb và Chaos Orb.",
+      "estimatedCost": "372.28 exalted",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
+      "id": "poe2-endgame-helmet-boots-cao-cap",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Endgame Helmet / Boots cao cấp",
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Helmet",
+        "ilvl": "80+",
+        "notes": "Lấy chỉ số phòng thủ và tốc độ di chuyển/thuộc tính"
+      },
+      "materials": [
+        "1x Ancient Jawbone",
+        "1x Fracturing Orb",
+        "1x Exalted Orb"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "Movement Speed"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Ancient Jawbone** để Desecrate item Rare cấp 75+, chọn hidden modifier tối ưu.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Fracturing Orb** khi item có ít nhất 4 Fracturable modifiers để khóa dòng xịn.",
+          "fallback": ""
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Exalted Orb** để bù đắp các dòng thiếu hụt cuối cùng.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thất bại khi khóa dòng bằng Fracturing Orb.",
+      "estimatedCost": "1361.28 exalted",
+      "patchNote": null,
+      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
+      "isCustom": false,
+      "updatedAt": "2026-12-28T02:52:54.817Z"
+    },
+    {
       "id": "poe2-giap-magic-2-mod-co-ban-theo-chuoi-transmutation-augmentation",
       "gameId": "poe2",
       "leagueVersion": "1.0 Conquerors of Wraeclast",
@@ -1035,447 +1420,17 @@
       "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
       "isCustom": false,
       "updatedAt": "2026-12-25T03:37:58.666Z"
-    },
-    {
-      "id": "poe2-vu-khi-endgame-fractured-desecrated-6-mod",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Vũ khí Endgame Fractured + Desecrated 6-Mod",
-      "itemSlot": "weapon",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Eviscerate Master at Arms",
-        "Charged Slash Eviscerate Knight",
-        "Lightning Spear Amazon"
-      ],
-      "baseItem": {
-        "name": "High Level Martial Weapon Rare (ilvl 75+)",
-        "ilvl": "iLvl 75+",
-        "notes": "Base vũ khí cao cấp nhất ở endgame để đạt Tier 1 modifier"
-      },
-      "materials": [
-        "1x Fracturing Orb",
-        "1x Sovereign Iron",
-        "1x Ancient Jawbone",
-        "5x Exalted Orb",
-        "2x Chaos Orb",
-        "1x Omen of Sinistral Annulment"
-      ],
-      "targetMods": [
-        "Fractured T1 Physical Damage",
-        "Desecrated Modifier",
-        "High Attack Speed",
-        "Critical Strike Chance"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Chuẩn bị vũ khí Rare có đúng 4 modifier có thể Fracturable, trong đó có 1 modifier T1 Physical Damage mong muốn.",
-          "fallback": "Nếu item chưa có 4 mod, dùng **Exalted Orb** để augment cho đủ 4 mod."
-        },
-        {
-          "step": 2,
-          "action": "Sử dụng **Fracturing Orb** để khóa cứng (Fracture) 1 modifier ngẫu nhiên trong số 4 mod. Cần chọn lại phôi nếu đập không trúng mod T1 Physical Damage.",
-          "fallback": "Nếu Fracturing Orb khóa trúng mod rác, hủy phôi và bắt đầu lại với phôi khác."
-        },
-        {
-          "step": 3,
-          "action": "Khi đã có mod Fractured T1 mong muốn, dùng **Chaos Orb** liên tục roll các mod còn lại cho đến khi ra Attack Speed/Critical Chance cao.",
-          "fallback": "Nếu ra 2 suffix ngon nhưng bị 1 prefix xấu cản trở, kích hoạt **Omen of Sinistral Annulment** trước khi dùng **Orb of Annulment** để đảm bảo xóa đúng 1 prefix."
-        },
-        {
-          "step": 4,
-          "action": "Áp dụng **Sovereign Iron** để gắn Perfect Forgemark lên 1 modifier chỉ định và reforge tại Reforging Bench để nâng tier và khóa mod đó.",
-          "fallback": ""
-        },
-        {
-          "step": 5,
-          "action": "Sử dụng **Ancient Jawbone** để Desecrate vũ khí endgame và chọn hidden modifier mạnh nhất khi reveal.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Fracturing Orb chọn ngẫu nhiên 1 trong 4 mod (tỉ lệ 25% trúng mod mong muốn), tốn kém chi phí cực lớn.",
-      "estimatedCost": "4379.72 exalted",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:37:58.666Z"
-    },
-    {
-      "id": "poe2-mu-energy-shield-endgame-voi-omen-cleansing",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Mũ Energy Shield Endgame với Omen Cleansing",
-      "itemSlot": "helmet",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Energy Shield",
-        "Minion Army Spirit Walker"
-      ],
-      "baseItem": {
-        "name": "High ES Helmet Rare",
-        "ilvl": "iLvl 75+",
-        "notes": "Base mũ Energy Shield tier cao để tối đa hóa ES"
-      },
-      "materials": [
-        "1x Omen of Sinistral Erasure",
-        "1x Omen of Dextral Annulment",
-        "1x Divine Orb",
-        "4x Exalted Orb",
-        "1x Ancient Jawbone"
-      ],
-      "targetMods": [
-        "+ maximum Energy Shield",
-        "% Energy Shield",
-        "+ maximum Life",
-        "Elemental Resistances"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Craft hoặc roll mũ Rare đạt 3 dòng prefix ES cực cao (+ maximum ES, % ES, Hybrid ES).",
-          "fallback": "Nếu prefix đã hoàn hảo nhưng suffix bị đầy mod rác, kích hoạt **Omen of Sinistral Erasure** trước khi dùng currency thích hợp để xóa toàn bộ prefix xấu hoặc dùng **Omen of Dextral Annulment** loại bỏ đúng suffix mong muốn."
-        },
-        {
-          "step": 2,
-          "action": "Kích hoạt **Omen of Dextral Annulment**, sau đó dùng **Orb of Annulment** để xóa chính xác 1 suffix rác mà không làm ảnh hưởng đến 3 prefix ES quý giá.",
-          "fallback": "Nếu lỡ xóa nhầm do không kích hoạt Omen đúng thứ tự, phải roll lại prefix từ đầu."
-        },
-        {
-          "step": 3,
-          "action": "Dùng các viên **Exalted Orb** chèn thêm các suffix kháng (Resistances) cao cấp.",
-          "fallback": ""
-        },
-        {
-          "step": 4,
-          "action": "Dùng **Divine Orb** để reroll giá trị số của các dòng modifier về sát mức tối đa (max roll).",
-          "fallback": ""
-        },
-        {
-          "step": 5,
-          "action": "Dùng **Ancient Jawbone** đập vào mũ để Desecrate và chọn dòng ẩn gia tăng ES hoặc Mana.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Giá trị của Omen of Sinistral Erasure và Omen of Dextral Annulment rất cao, cần tính toán kỹ trước khi bấm.",
-      "estimatedCost": "6740.96 exalted",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:37:58.666Z"
-    },
-    {
-      "id": "poe2-gang-tay-minion-trap-endgame-voi-perfect-exalted",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Găng tay Minion / Trap Endgame với Perfect Exalted",
-      "itemSlot": "gloves",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Minion Army Spirit Walker",
-        "Shrapnel and Dart Trap Infiltrator"
-      ],
-      "baseItem": {
-        "name": "Dex / Int Gloves Rare",
-        "ilvl": "iLvl 75+",
-        "notes": "Base găng tay lai Eviscerate/ES hoặc Dex/Int"
-      },
-      "materials": [
-        "1x Perfect Exalted Orb",
-        "1x Omen of Whittling",
-        "1x Ancient Collarbone",
-        "1x Divine Orb"
-      ],
-      "targetMods": [
-        "+ Minion Damage / Trap Damage",
-        "+ Attack/Cast Speed",
-        "+ maximum Life",
-        "Desecrated Modifier"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Tạo phôi găng tay Rare có sẵn các dòng cơ bản mong muốn.",
-          "fallback": "Nếu dòng thứ 5 là dòng rác, kích hoạt **Omen of Whittling** trước khi thao tác để loại bỏ/thay đổi điều kiện."
-        },
-        {
-          "step": 2,
-          "action": "Sử dụng **Perfect Exalted Orb** để augment chính xác 1 modifier cấp cao nhất (Tier 1) vào vị trí modifier còn trống.",
-          "fallback": "Nếu mod augment ra không đúng loại mong muốn, dùng Annulment Omen để xử lý lại."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Ancient Collarbone** để Desecrate găng tay nhằm mở khóa hidden modifier chuyên dụng cho Minion/Trap.",
-          "fallback": ""
-        },
-        {
-          "step": 4,
-          "action": "Sử dụng **Divine Orb** chỉnh giá trị chỉ số của modifier lên cao nhất.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Sử dụng Perfect Exalted Orb đòi hỏi chi phí rất cao và cần chuẩn bị phôi chuẩn.",
-      "estimatedCost": "3562.68 exalted",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:37:58.666Z"
-    },
-    {
-      "id": "poe2-nhan-trang-suc-endgame-corrupted-voi-vaal-orb",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Nhẫn / Trang sức Endgame Corrupted với Vaal Orb",
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Perfect Stats Rare Ring / Amulet",
-        "ilvl": "iLvl 75+",
-        "notes": "Trang sức Rare đã hoàn thiện đầy đủ 6 modifier chuẩn T1/T2"
-      },
-      "materials": [
-        "1x Vaal Orb",
-        "1x Divine Orb"
-      ],
-      "targetMods": [
-        "Vaal Implicit (Skill Gem Level, Max Resistance, Damage, etc.)"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Hoàn thiện tất cả chỉ số trên trang sức bằng **Divine Orb** để đảm bảo mọi mod đạt số liệu cao nhất. Trang sức chưa bị Corrupted.",
-          "fallback": "Nếu số liệu chưa max, tiếp tục dùng Divine Orb trước khi Vaal."
-        },
-        {
-          "step": 2,
-          "action": "Dùng 1 **Vaal Orb** trực tiếp lên trang sức. Món đồ sẽ bị sửa đổi ngẫu nhiên và nhận trạng thái Corrupted (không thể craft thêm).",
-          "fallback": "Nếu Vaal Orb biến trang sức thành Rare ngẫu nhiên khác (brick) hoặc giữ nguyên không đổi implicit tốt, công thức thất bại và mất món đồ."
-        }
-      ],
-      "risk": "Vaal Orb có thể làm hỏng hoàn toàn món đồ đắt giá (brick item). Không thể đảo ngược sau khi đã Corrupted.",
-      "estimatedCost": "316.48 exalted",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:37:58.666Z"
-    },
-    {
-      "id": "poe2-vu-khi-rare-dau-game-qua-alchemy-route",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Vũ khí Rare đầu game qua Alchemy route",
-      "itemSlot": "weapon",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Boneshatter Titan",
-        "Shield Wall Warbringer",
-        "Eviscerate Master at Arms"
-      ],
-      "baseItem": {
-        "name": "Normal Martial Weapon",
-        "ilvl": "20-40",
-        "notes": "Chọn vũ khí cơ bản có sát thương cơ bản cao phù hợp level levelling."
-      },
-      "materials": [
-        "1x Orb of Alchemy",
-        "1x Artificer's Orb"
-      ],
-      "targetMods": [
-        "Added Physical Damage",
-        "Increased Physical Damage",
-        "Attack Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Orb of Alchemy** lên phôi vũ khí Normal để nâng trực tiếp lên Rare với 4 modifier ngẫu nhiên.",
-          "fallback": "Nếu roll ra modifier phép thuật hoặc không có chỉ số sát thương vật lý, tìm một phôi Normal khác để thử lại do phôi đầu game rất dễ nhặt."
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Artificer's Orb** để thêm Augment Socket vào vũ khí nhằm lắp Rune hỗ trợ sát thương.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Các modifier roll hoàn toàn ngẫu nhiên, có thể ra chỉ số không tương thích với build cận chiến.",
-      "estimatedCost": "2.28 Exalted Orb",
-      "patchNote": "Hệ thống crafting 1.0 hỗ trợ Alchemy route rẻ hơn đáng kể so với việc ghép từng bước Transmutation.",
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:07:25.768Z"
-    },
-    {
-      "id": "poe2-giay-di-chuyen-va-khang-co-ban-transmutation-route",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Giày di chuyển và kháng cơ bản (Transmutation route)",
-      "itemSlot": "boots",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Normal Boots",
-        "ilvl": "15-35",
-        "notes": "Phôi giày bất kỳ có base giáp/né tránh phù hợp chỉ số nhân vật."
-      },
-      "materials": [
-        "1x Orb of Transmutation",
-        "1x Orb of Augmentation",
-        "1x Regal Orb"
-      ],
-      "targetMods": [
-        "Movement Speed",
-        "Elemental Resistance",
-        "maximum Life"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Orb of Transmutation** lên phôi Normal để nâng lên Magic (nhận 1 modifier, ưu tiên roll trúng Movement Speed làm prefix).",
-          "fallback": "Nếu không ra Movement Speed, chuẩn bị phôi giày Normal khác để làm lại."
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Orb of Augmentation** để thêm 1 suffix (ưu tiên kháng nguyên tố hoặc thuộc tính). Lưu ý đồ Magic chỉ chứa tối đa 1 prefix và 1 suffix.",
-          "fallback": ""
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Regal Orb** nâng cấp đồ Magic thành Rare và thêm 1 modifier thứ 3 ngẫu nhiên.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Regal Orb có thể ra modifier không mong muốn nhưng vẫn giữ được 2 dòng tốt ban đầu.",
-      "estimatedCost": "1.47 Exalted Orb",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:07:25.768Z"
-    },
-    {
-      "id": "poe2-ao-giap-rare-5-mod-khoi-dau-voi-exalted-orb",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Áo giáp Rare 5 mod khởi đầu với Exalted Orb",
-      "itemSlot": "body",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Shield Wall Warbringer",
-        "Shield Wall Smith of Kitava",
-        "Thorns Ritualist"
-      ],
-      "baseItem": {
-        "name": "Normal Armour Body Armour",
-        "ilvl": "30-50",
-        "notes": "Base có chỉ số Armour hoặc Evasion cao phục vụ phòng thủ giai đoạn đầu campaign/early maps."
-      },
-      "materials": [
-        "1x Orb of Alchemy",
-        "1x Exalted Orb",
-        "1x Artificer's Orb"
-      ],
-      "targetMods": [
-        "maximum Life",
-        "Armour",
-        "Elemental Resistance"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Orb of Alchemy** lên phôi Normal để tạo đồ Rare 4 modifier.",
-          "fallback": "Nếu ra 4 dòng hoàn toàn vô dụng, chuyển phôi khác."
-        },
-        {
-          "step": 2,
-          "action": "Kiểm tra nếu đồ có ít nhất 2 dòng phòng thủ/Life tốt, dùng **Exalted Orb** để đập thêm modifier thứ 5.",
-          "fallback": "Nếu đồ chỉ có các dòng rác, giữ nguyên 4 dòng để dùng tạm qua campaign thay vì tốn Exalted Orb."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Artificer's Orb** để đục Augment Socket cho áo giáp nhằm khảm Rune.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Exalted Orb roll thêm modifier ngẫu nhiên vào slot trống.",
-      "estimatedCost": "3.28 Exalted Orb",
-      "patchNote": null,
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:07:25.769Z"
-    },
-    {
-      "id": "poe2-vu-khi-nang-cap-tier-bang-crimson-copper",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Vũ khí nâng cấp Tier bằng Crimson Copper",
-      "itemSlot": "weapon",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "Charged Slash Eviscerate Knight",
-        "Boneshatter Titan",
-        "Eviscerate Master at Arms"
-      ],
-      "baseItem": {
-        "name": "Rare Martial Weapon",
-        "ilvl": "60+",
-        "notes": "Vũ khí Rare đã có dòng Added Physical Damage hoặc Increased Physical Damage nhưng tier còn thấp."
-      },
-      "materials": [
-        "1x Crimson Copper",
-        "1x Chaos Orb"
-      ],
-      "targetMods": [
-        "Increased Physical Damage",
-        "Attack Speed",
-        "Added Physical Damage"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Nếu trang bị có dòng rác không thể sửa, dùng **Chaos Orb** để xóa ngẫu nhiên 1 modifier và thêm 1 modifier mới cho tới khi xuất hiện dòng Physical mong muốn.",
-          "fallback": "Nếu xóa nhầm dòng tốt, tiếp tục reroll bằng Chaos Orb nếu trang bị còn tiềm năng."
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Crimson Copper** đặt Upgrading Forgemark lên modifier sát thương vật lý đã chọn.",
-          "fallback": ""
-        },
-        {
-          "step": 3,
-          "action": "Mang trang bị tới Reforging Bench để nâng tier của modifier đã được đánh dấu Forgemark.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Chaos Orb xóa ngẫu nhiên modifier nên có nguy cơ mất dòng quan trọng trước khi kịp gắn Forgemark.",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": "Cơ chế Forgemark tại Reforging Bench hỗ trợ nâng cấp trực tiếp modifier mong muốn trong 1.0.",
-      "sourceRef": "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
-      "isCustom": false,
-      "updatedAt": "2026-12-25T03:07:25.769Z"
     }
   ],
-  "added": 6,
+  "added": 8,
   "sources": [
     "https://metabot.gg/en/path-of-exile-2/guides/crafting-guide",
     "https://www.pathofexile.com/",
     "https://www.pathofexile.com/game",
     "https://www.path.org/",
-    "https://www.path.org/where-we-work/americas/united-states/",
-    "https://www.pathcenter.org/"
+    "https://www.pathhelps.org/"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "poe2",
-  "updatedAt": "2026-12-27T02:16:14.657Z"
+  "updatedAt": "2026-12-28T02:52:54.818Z"
 }
