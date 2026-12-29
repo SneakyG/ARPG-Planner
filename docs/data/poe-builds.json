@@ -6,7 +6,7 @@
       "label": "3.30 Covens of Umbra",
       "patch": "3.30",
       "name": "Covens of Umbra",
-      "updatedAt": "2026-12-28T16:02:17.384Z",
+      "updatedAt": "2026-12-29T04:26:57.799Z",
       "builds": [
         {
           "rank": 1,
@@ -20,24 +20,25 @@
           "clear": 4,
           "boss": 5,
           "tank": 4,
-          "why": "Được xếp hạng cao nhất S Tier trên Maxroll cho 3.30 nhờ khả năng thả Totem an toàn và sát thương boss cực cao.",
+          "why": "Đứng đầu bảng S Tier nhờ lối chơi cắm Totem an toàn, sát thương đơn mục tiêu cao và không đòi hỏi ngân sách đầu tư ban đầu.",
           "skill": "Storm Burst of Repulsion",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Lối chơi thả Totem an toàn từ xa",
-            "Sát thương boss rất mạnh khi mới bắt đầu",
-            "Không phụ thuộc nhiều vào trang bị đắt tiền"
+            "Sát thương hạ gục Boss rất mạnh",
+            "Lối chơi Totem an toàn khi vượt map",
+            "Chi phí khởi đầu cực kỳ rẻ"
           ],
           "cons": [
-            "Lối chơi Totem có thể hơi chậm với người thích chạy nhanh",
-            "Phụ thuộc vào quản lý Mana và Totem"
+            "Cần thời gian làm quen lối đặt Totem",
+            "Sát thương bị gián đoạn nếu Totem bị phá",
+            "Tốc độ dọn map ở mức khá"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Storm Burst of Repulsion Totem Guide",
+              "title": "Storm Burst of Repulsion Totem Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/storm-burst-of-repulsion-totem-hierophant-league-starter"
             }
           ],
@@ -60,24 +61,25 @@
           "clear": 5,
           "boss": 4,
           "tank": 4,
-          "why": "Build Minion mạnh mẽ thuộc S Tier, bản cập nhật Spectre Wickerman giúp tăng thêm sức mạnh cho các build Spectre.",
+          "why": "Lựa chọn S Tier đệ tử tốt nhất mùa giải với khả năng dọn map nhanh chóng và lối chơi thoải mái.",
           "skill": "Raise Spectre",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Đệ đệ tự dọn quái hiệu quả",
-            "Lối chơi thong thả, an toàn",
-            "Dễ dàng nâng cấp ở giai đoạn đầu mùa"
+            "Khả năng dọn map diện rộng xuất sắc",
+            "Lối chơi rảnh tay an toàn cho người mới",
+            "Cần ít đồ để khởi đầu mượt mà"
           ],
           "cons": [
-            "Phụ thuộc vào việc triệu hồi và giữ sống Spectre",
-            "Tầm nhìn bị cản trở bởi số lượng đệ"
+            "Phụ thuộc vào AI di chuyển của đệ tử",
+            "Cần tìm và gọi đúng loại Spectre",
+            "Khó dồn DPS cực nhanh lên đơn mục tiêu"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Forged Frostbearer Spectres Guide",
+              "title": "Forged Frostbearer Spectres Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/forged-frostbearer-spectre-necromancer-league-starter"
             }
           ],
@@ -90,74 +92,35 @@
         },
         {
           "rank": 3,
-          "name": "Wretched Defiler Spectre Necromancer",
-          "search_en": "Wretched Defiler Spectre Necromancer",
-          "class": "Necromancer",
-          "tier": "S",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 5,
-          "boss": 4,
-          "tank": 4,
-          "why": "Tận dụng sức mạnh của Wretched Defiler Spectre kết hợp buff Spectre ở bản 3.30 giúp dọn map cực nhanh.",
-          "skill": "Raise Spectre",
-          "price": null,
-          "priceTrend": "",
-          "priceTrendNote": "",
-          "pros": [
-            "Tốc độ dọn quái diện rộng rất xuất sắc",
-            "An toàn cho người chơi mới bắt đầu từ 0 vốn",
-            "Vận hành tốt với đồ cơ bản"
-          ],
-          "cons": [
-            "Cần tìm đúng quái Spectre để triệu hồi",
-            "Sát thương đơn mục tiêu phụ thuộc vào trang bị nâng cấp"
-          ],
-          "upgrades": {},
-          "guides": [
-            {
-              "title": "Wretched Defiler Spectre Necromancer Guide",
-              "url": "https://maxroll.gg/poe/build-guides/wretched-defiler-spectre-necromancer-league-starter"
-            }
-          ],
-          "stage": "",
-          "share": "",
-          "shareOf": "",
-          "move": "",
-          "id": "3-30-covens-of-umbra-wretched-defiler-spectre-necromancer",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 4,
           "name": "Smite of Divine Judgement",
           "search_en": "Smite of Divine Judgement",
-          "class": "Templar",
+          "class": "Templar / Marauder / Duelist",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 4,
           "boss": 4,
-          "tank": 4,
-          "why": "Thuộc S Tier league starter với khả năng cận chiến kèm aura buff sát thương nguyên tố mạnh mẽ.",
+          "tank": 5,
+          "why": "Build S Tier sở hữu độ chống chịu vượt trội cùng khả năng gây sát thương diện rộng và đơn mục tiêu cân bằng.",
           "skill": "Smite of Divine Judgement",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Sát thương nguyên tố cao",
-            "Hỗ trợ đồng đội hoặc đệ với aura Smite",
-            "Trụ đường và dọn map ổn định"
+            "Độ chống chịu cực kỳ cao",
+            "Sát thương đầu ra vô cùng ổn định",
+            "An toàn khi tham gia các hoạt động nguy hiểm"
           ],
           "cons": [
-            "Lối chơi cận chiến yêu cầu di chuyển linh hoạt",
-            "Cần chú ý chỉ số kháng và phòng thủ"
+            "Lối chơi cận chiến yêu cầu di chuyển áp sát",
+            "Tốc độ di chuyển cơ bản ở mức trung bình",
+            "Yêu cầu nâng cấp vũ khí cận chiến theo cấp"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Smite of Divine Judgement Guide",
+              "title": "Smite of Divine Judgement Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/smite-of-divine-judgement-league-starter"
             }
           ],
@@ -169,35 +132,36 @@
           "season": "3.30 Covens of Umbra"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Facebreaker Luminary",
           "search_en": "Facebreaker Luminary",
-          "class": "Luminary",
+          "class": "Templar / Marauder / Duelist",
           "tier": "S",
-          "playstyle": "Tanker",
+          "playstyle": "Boss Killer",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 4,
-          "tank": 5,
-          "why": "Build S Tier tận dụng găng tay Facebreaker để có sát thương cực lớn mà không cần mua vũ khí đắt tiền.",
-          "skill": "Facebreaker Melee Skill",
+          "clear": 3,
+          "boss": 5,
+          "tank": 4,
+          "why": "Tận dụng găng tay Facebreaker để có lượng sát thương khủng mà không tốn chi phí sắm vũ khí, giữ vững vị trí S Tier.",
+          "skill": "Luminary",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Không cần tốn tiền mua vũ khí đắt tiền",
-            "Khả năng chống chịu cao",
-            "Dễ dàng nâng cấp ở đầu mùa"
+            "Tiết kiệm chi phí nhờ không cần mua vũ khí",
+            "Sát thương dồn Boss đơn mục tiêu rất mạnh",
+            "Dễ dàng nâng cấp trang bị đầu mùa"
           ],
           "cons": [
-            "Bị giới hạn tốc độ đánh và phạm vi cận chiến",
-            "Bắt buộc phải có găng tay Facebreaker"
+            "Tầm đánh tương đối ngắn",
+            "Tốc độ dọn map chậm hơn các build phép",
+            "Kỹ năng Luminary bị nerf nhẹ ở bản 3.30"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Facebreaker Luminary Guide",
+              "title": "Facebreaker Luminary Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/facebreaker-luminary-league-starter"
             }
           ],
@@ -209,9 +173,9 @@
           "season": "3.30 Covens of Umbra"
         },
         {
-          "rank": 6,
-          "name": "Poison Ranged Animate Weapons",
-          "search_en": "Poison Ranged Animate Weapons",
+          "rank": 5,
+          "name": "Poison Ranged Animate Weapons Necromancer",
+          "search_en": "Poison Ranged Animate Weapons Necromancer",
           "class": "Necromancer",
           "tier": "S",
           "playstyle": "Boss Killer",
@@ -220,24 +184,25 @@
           "clear": 4,
           "boss": 5,
           "tank": 4,
-          "why": "Đạt S Tier nhờ lượng sát thương độc (Poison) cộng dồn cực kỳ khủng khiếp lên boss.",
+          "why": "Xếp hạng S Tier chuyên trị Boss nhờ lượng DPS độc cực cao từ dàn vũ khí triệu hồi tấn công từ xa.",
           "skill": "Animate Weapon",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Sát thương đơn mục tiêu cực tốt",
-            "Đánh boss an toàn từ khoảng cách xa",
-            "Chi phí đầu tư ban đầu thấp"
+            "Lượng sát thương Boss đầu ra cực kỳ lớn",
+            "Tấn công tầm xa giúp giữ vị trí an toàn",
+            "Tận dụng cơ chế Poison tối ưu sát thương"
           ],
           "cons": [
-            "Cần thao tác triệu hồi vũ khí trước trận chiến",
-            "Lối chơi có phần chuẩn bị rườm rà"
+            "Thao tác triệu hồi vũ khí ban đầu hơi phức tạp",
+            "Tốc độ bắt đầu mỗi Map chậm hơn bình thường",
+            "Yêu cầu quản lý số lượng đệ tử đang hoạt động"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Poison Ranged Animate Weapons Guide",
+              "title": "Poison Ranged Animate Weapons Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/poison-ranged-animate-weapons-league-starter"
             }
           ],
@@ -245,7 +210,48 @@
           "share": "",
           "shareOf": "",
           "move": "",
-          "id": "3-30-covens-of-umbra-poison-ranged-animate-weapons",
+          "id": "3-30-covens-of-umbra-poison-ranged-animate-weapons-necromancer",
+          "season": "3.30 Covens of Umbra"
+        },
+        {
+          "rank": 6,
+          "name": "Wretched Defiler Spectre Necromancer",
+          "search_en": "Wretched Defiler Spectre Necromancer",
+          "class": "Necromancer",
+          "tier": "S",
+          "playstyle": "Speed Mapper",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "clear": 5,
+          "boss": 4,
+          "tank": 4,
+          "why": "Lựa chọn S Tier xuất sắc để cày Map tốc độ cao nhờ đệ tử Wretched Defiler đánh tầm xa quét sạch màn hình.",
+          "skill": "Raise Spectre",
+          "price": null,
+          "priceTrend": "",
+          "priceTrendNote": "",
+          "pros": [
+            "Tốc độ dọn Map thuộc hàng nhanh nhất",
+            "Phạm vi tiêu diệt quái cực kỳ rộng",
+            "Lối chơi nhàn nhã và ít tốn thao tác"
+          ],
+          "cons": [
+            "Bắt buộc phải triệu hồi đúng quái Wretched Defiler",
+            "Khả năng phòng thủ phụ thuộc vào đệ tử hu hút quái",
+            "Dồn sát thương đơn mục tiêu siêu cấp cần thêm đồ"
+          ],
+          "upgrades": {},
+          "guides": [
+            {
+              "title": "Wretched Defiler Spectre Necromancer Open Guide",
+              "url": "https://maxroll.gg/poe/build-guides/wretched-defiler-spectre-necromancer-league-starter"
+            }
+          ],
+          "stage": "",
+          "share": "",
+          "shareOf": "",
+          "move": "",
+          "id": "3-30-covens-of-umbra-wretched-defiler-spectre-necromancer",
           "season": "3.30 Covens of Umbra"
         },
         {
@@ -260,24 +266,25 @@
           "clear": 5,
           "boss": 3,
           "tank": 3,
-          "why": "Lựa chọn A Tier tuyệt vời cho việc dọn map nhanh chóng với hiệu ứng đóng băng an toàn.",
+          "why": "Dẫn đầu A Tier với khả năng đóng băng toàn màn hình, tốc độ cày Map xuất sắc và cực kỳ thích hợp bắt đầu mùa giải.",
           "skill": "Ice Nova",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Tốc độ dọn bản đồ cực nhanh",
-            "Khả năng đóng băng quái giúp tăng độ an toàn",
-            "Rất dễ chơi và lên cấp"
+            "Phạm vi sát thương nổ rộng cực kỳ đã tay",
+            "Đóng băng quái vật giúp tăng độ an toàn",
+            "Dễ dàng nâng cấp khi lên bản đồ cao"
           ],
           "cons": [
-            "Khả năng chống chịu đơn thuần ở mức trung bình",
-            "Sát thương boss cần trang bị tốt hơn ở endgame"
+            "Chống chịu cơ bản của Elementalist không quá cao",
+            "Cần chú ý vị trí đứng khi xả kỹ năng",
+            "Sát thương diệt Boss lớn cần đầu tư thêm trang bị"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Ice Nova Elementalist Guide",
+              "title": "Ice Nova Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/ice-nova-elementalist-league-starter"
             }
           ],
@@ -294,30 +301,31 @@
           "search_en": "Penance Brand Ignite Elementalist",
           "class": "Elementalist",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "clear": 4,
+          "clear": 5,
           "boss": 4,
           "tank": 3,
-          "why": "Build Brand kết hợp cơ chế Ignite của Elementalist giúp gây sát thương liên tục mà không cần đứng yên.",
+          "why": "Build A Tier mạnh mẽ với hiệu ứng thiêu đốt lan truyền, cho phép cắm Brand và chạy mượt mà qua các Map.",
           "skill": "Penance Brand",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Lối chơi cắm Brand rồi chạy vô cùng rảnh tay",
-            "Sát thương thiêu đốt lan truyền dọn quái tốt",
-            "Đánh boss ổn định"
+            "Sát thương Thiêu Đốt lan rộng dọn quái nhanh",
+            "Lối chơi cắm Brand rồi di chuyển rất mượt",
+            "Sát thương đầu ra tốt với đồ khởi đầu"
           ],
           "cons": [
-            "Cần thời gian tích sát thương Ignite",
-            "Phòng thủ dựa nhiều vào né tránh và di chuyển"
+            "Cần thời gian chờ sát thương Thiêu Đốt rút máu",
+            "Chống chịu ở mức trung bình",
+            "Cần hiểu cơ chế dồn năng lượng của Penance Brand"
           ],
           "upgrades": {},
           "guides": [
             {
-              "title": "Penance Brand Ignite Elementalist Guide",
+              "title": "Penance Brand Ignite Open Guide",
               "url": "https://maxroll.gg/poe/build-guides/penance-brand-ignite-elementalist"
             }
           ],
@@ -327,89 +335,9 @@
           "move": "",
           "id": "3-30-covens-of-umbra-penance-brand-ignite-elementalist",
           "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 9,
-          "name": "Earthshatter Slayer",
-          "search_en": "Earthshatter Slayer",
-          "class": "Slayer",
-          "tier": "A",
-          "playstyle": "Tanker",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 5,
-          "why": "Build Melee Warcry mạnh mẽ của Slayer, duy trì sát thương và sức chống chịu xuất sắc trong 3.30.",
-          "skill": "Earthshatter",
-          "price": null,
-          "priceTrend": "",
-          "priceTrendNote": "",
-          "pros": [
-            "Độ chống chịu và hồi phục của Slayer rất cao",
-            "Sát thương diện rộng đập đất cực nổ",
-            "Không phụ thuộc đồ đắt tiền ban đầu"
-          ],
-          "cons": [
-            "Phải bấm nhiều nút combo Warcry",
-            "Tốc độ đánh melee chậm hơn phép thuật"
-          ],
-          "upgrades": {},
-          "guides": [
-            {
-              "title": "Earthshatter Slayer Guide",
-              "url": "https://maxroll.gg/poe/build-guides/earthshatter-slayer-league-starter"
-            }
-          ],
-          "stage": "",
-          "share": "",
-          "shareOf": "",
-          "move": "",
-          "id": "3-30-covens-of-umbra-earthshatter-slayer",
-          "season": "3.30 Covens of Umbra"
-        },
-        {
-          "rank": 10,
-          "name": "Exsanguinate Miner Trickster",
-          "search_en": "Exsanguinate Miner Trickster",
-          "class": "Trickster",
-          "tier": "A",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
-          "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 3,
-          "tank": 4,
-          "why": "Sử dụng Mine để tự động hóa Exsanguinate, đem lại tốc độ dọn quái cực kỳ mượt mà và phòng thủ an toàn từ Trickster.",
-          "skill": "Exsanguinate",
-          "price": null,
-          "priceTrend": "",
-          "priceTrendNote": "",
-          "pros": [
-            "Tốc độ clear map thuộc hàng top",
-            "Trickster cung cấp khả năng phòng thủ toàn diện",
-            "Chi phí khởi điểm rất rẻ"
-          ],
-          "cons": [
-            "Lối chơi quăng mìn không phải ai cũng thích",
-            "Sát thương boss đơn mục tiêu yêu cầu nâng cấp thêm"
-          ],
-          "upgrades": {},
-          "guides": [
-            {
-              "title": "Exsanguinate Miner Trickster Guide",
-              "url": "https://maxroll.gg/poe/build-guides/exsanguinate-miner-trickster-league-starter"
-            }
-          ],
-          "stage": "",
-          "share": "",
-          "shareOf": "",
-          "move": "",
-          "id": "3-30-covens-of-umbra-exsanguinate-miner-trickster",
-          "season": "3.30 Covens of Umbra"
         }
       ],
-      "notes": "Meta Path of Exile 3.30 Covens of Umbra chứng kiến sự lên ngôi của các build Totem (Storm Burst of Repulsion) và đệ Spectre (nhờ buff Wickerman +1 Spectre). Lối chơi Luminary Flame Link bị nerf nhẹ nhưng Rallying Cry giữ nguyên, giúp các build cận chiến như Facebreaker vẫn giữ vị trí S Tier. Các lựa chọn đầu mùa ưu tiên tiêu chí an toàn, chi phí thấp và dễ cày kéo từ 0 vốn.",
+      "notes": "Trong cập nhật bản 3.30 Covens of Umbra, các build cày mùa giải ít bị ảnh hưởng bởi Patch Notes. Dù Luminary bị giảm sức mạnh nhẹ và Winter Orb chịu 3 lần nerf, các lựa chọn S Tier như Totem và Spectre vẫn cực kỳ mạnh mẽ để bắt đầu từ 0 vốn.",
       "sources": [
         "https://maxroll.gg/poe/tierlists/league-starter-build-tier-list"
       ],
@@ -648,5 +576,5 @@
     }
   ],
   "game": "poe",
-  "updatedAt": "2026-12-28T16:02:17.385Z"
+  "updatedAt": "2026-12-29T04:26:57.799Z"
 }

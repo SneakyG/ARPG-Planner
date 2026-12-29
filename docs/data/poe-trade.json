@@ -3,6 +3,447 @@
   "season": "3.30 Covens of Umbra",
   "recipes": [
     {
+      "id": "poe1-buy-mua-unique-weapon-giai-doan-dau-cho-storm-burst-of-repulsion-totem-hie",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Unique Weapon giai đoạn đầu cho Storm Burst of Repulsion Totem Hierophant",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Storm Burst of Repulsion Totem Hierophant"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "vài Chaos Orb hoặc vài trăm Rogue's Marker"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Tìm kiếm item cố định tên, lọc Online Only hoặc bật Instant Buyout mua qua Faustus"
+        }
+      ],
+      "keywords": "staff, spell damage, cast speed",
+      "mustMods": [
+        "Increased Spell Damage"
+      ],
+      "niceMods": [
+        "Cast Speed",
+        "Lightning Damage"
+      ],
+      "minRolls": [
+        "giá trị thấp hoặc trung bình để tiết kiệm currency"
+      ],
+      "avoid": [
+        "đồ roll quá cao bị đẩy giá vô lý"
+      ],
+      "pricing": [
+        "Kiểm tra giá tối thiểu trên trade site, so sánh bằng Chaos Orb"
+      ],
+      "timing": [
+        "Mua ngay những ngày đầu league khi vừa lên bản đồ"
+      ],
+      "scams": [
+        "Không mua các bản Corrupted có dòng phụ xấu"
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng",
+          "action": "Dùng wand hoặc scepter hiếm nhặt được lúc leveling có dòng +1 to Level of Lightning Spell Gems"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-base-item-cho-minion-helmet-giai-doan-early",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Base Item cho Minion Helmet giai đoạn Early",
+      "itemSlot": "helmet",
+      "stage": "early",
+      "builds": [
+        "Forged Frostbearer Spectres Necromancer",
+        "Poison Ranged Animate Weapons Necromancer",
+        "Wretched Defiler Spectre Necromancer"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Dưới 10 Chaos Orb"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Nhập tên base item, thêm Stat Filter cho minion level"
+        }
+      ],
+      "keywords": "bone helmet, +to level of socketed minion gems",
+      "mustMods": [
+        "+2 to Level of Socketed Minion Gems"
+      ],
+      "niceMods": [
+        "Maximum Life",
+        "Elemental Resistances"
+      ],
+      "minRolls": [
+        "+2 Level minion"
+      ],
+      "avoid": [
+        "đồ thiếu kháng nguyên tố cơ bản"
+      ],
+      "pricing": [
+        "So sánh lượng kháng và lượng máu đi kèm trên trade"
+      ],
+      "timing": [
+        "Mua sớm trước khi giá minion gear tăng cao"
+      ],
+      "scams": [
+        "Tránh nhầm lẫn base helmet thường với Bone Helmet"
+      ],
+      "alternatives": [
+        {
+          "when": "khi quá đắt",
+          "action": "Tự mua base trắng và dùng Essence of Bound to craft"
+        }
+      ],
+      "patchNote": "Thread difficulty is coming down, and league mechanic rewards are going up in Covens of Umbra",
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-giay-toc-do-chay-va-khang-cho-mid-game-moi-build",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Giày tốc độ chạy và Kháng cho Mid Game (Mọi build)",
+      "itemSlot": "boots",
+      "stage": "mid",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "10 đến 50 Chaos Orb"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Dùng bộ lọc AND hoặc Pseudo để tổng hợp kháng nguyên tố và tốc độ di chuyển"
+        }
+      ],
+      "keywords": "movement velocity, maximum life, elemental resistance",
+      "mustMods": [
+        "30% increased Movement Speed",
+        "+#% to total Elemental Resistance"
+      ],
+      "niceMods": [
+        "Maximum Life",
+        "Suppress Spell Damage"
+      ],
+      "minRolls": [
+        "30% movement speed"
+      ],
+      "avoid": [
+        "giày dưới 25% movement speed"
+      ],
+      "pricing": [
+        "Lọc tối đa giá bằng maximum listing price trên giao diện trade"
+      ],
+      "timing": [
+        "Mua khi bắt đầu vào bản đồ đỏ (Red Maps)"
+      ],
+      "scams": [
+        "Kiểm tra kỹ dòng kháng hỗn hợp xem có đủ bù đắp thiếu hụt không"
+      ],
+      "alternatives": [
+        {
+          "when": "khi không tìm thấy dòng kháng vừa ý",
+          "action": "Mua giày có tốc độ chạy cao rồi tự craft thêm kháng bằng bench craft"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-wand-scepter-sat-thuong-phep-cho-ice-nova-elementalist",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Wand/Scepter sát thương phép cho Ice Nova Elementalist",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "builds": [
+        "Ice Nova Elementalist",
+        "Penance Brand Ignite Elementalist"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "50 đến 200 Chaos Orb hoặc đổi ra Divine Orb tương đương"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Dùng stat filter tìm dòng tăng sát thương nguyên tố lạnh hoặc phép"
+        }
+      ],
+      "keywords": "wand, spell damage, cold damage, cast speed",
+      "mustMods": [
+        "+1 to Level of All Cold Spell Skill Gems",
+        "Increased Spell Damage"
+      ],
+      "niceMods": [
+        "Cast Speed",
+        "Critical Strike Multiplier"
+      ],
+      "minRolls": [
+        "+1 gem level"
+      ],
+      "avoid": [
+        "vũ khí có tốc độ đánh tay thay vì tốc độ cast phép"
+      ],
+      "pricing": [
+        "So sánh giá trị dựa trên số lượng dòng tăng cấp skill gem"
+      ],
+      "timing": [
+        "Mua vào giữa mùa khi thị trường ổn định"
+      ],
+      "scams": [
+        "Đảm bảo wand có loại damage phù hợp với kỹ năng lạnh (Cold)"
+      ],
+      "alternatives": [
+        {
+          "when": "quá đắt",
+          "action": "Sử dụng công thức Vendor Recipe để tạo vũ khí +1 spell gem cơ bản"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-ao-giap-unique-endgame-cho-facebreaker-luminary",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Áo giáp Unique Endgame cho Facebreaker Luminary",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "builds": [
+        "Facebreaker Luminary"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "vài Divine Orb (Divine Orb có giá khoảng 203.20 chaos)"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Nhập tên áo unique, chọn Instant Buyout qua Faustus hoặc whisper trực tiếp"
+        }
+      ],
+      "keywords": "unique body armour, physical damage",
+      "mustMods": [
+        "Unarmed physical attack damage multipliers"
+      ],
+      "niceMods": [
+        "Maximum Life",
+        "Armour"
+      ],
+      "minRolls": [
+        "Kiểm tra kỹ các khoảng roll stat quan trọng trước khi mua"
+      ],
+      "avoid": [
+        "các phiên bản roll min stat bị bán giá cao"
+      ],
+      "pricing": [
+        "Kiểm tra giá Loreweave hoặc áo unique tương tự dựa trên biến động Divine Orb"
+      ],
+      "timing": [
+        "Mua khi tích đủ currency từ việc farm map"
+      ],
+      "scams": [
+        "Cẩn thận các bài đăng giá ảo trên trade site"
+      ],
+      "alternatives": [
+        {
+          "when": "khi giá quá cao",
+          "action": "Mua áo roll thấp rồi dùng Divine Orb tùy theo mức độ rủi ro tài chính"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-nhan-endgame-lay-khang-va-mau-moi-build",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Nhẫn Endgame lấy Kháng và Máu (Mọi build)",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "50 đến 150 Chaos Orb"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Dùng Weighted Sum hoặc Pseudo filter để tính tổng giá trị kháng và máu"
+        }
+      ],
+      "keywords": "ring, maximum life, elemental resistance",
+      "mustMods": [
+        "+# to Maximum Life",
+        "+#% to total Elemental Resistance"
+      ],
+      "niceMods": [
+        "Added Damage to Attacks",
+        "Cast Speed"
+      ],
+      "minRolls": [
+        "70 life",
+        "90% total resistance"
+      ],
+      "avoid": [
+        "nhẫn thiếu hụt chỉ số sức mạnh hoặc trí tuệ nếu build yêu cầu"
+      ],
+      "pricing": [
+        "Sử dụng poe.ninja hoặc tìm kiếm tương tự trên trade để định giá chính xác"
+      ],
+      "timing": [
+        "Mua khi chuyển sang giai đoạn tối ưu hóa đồ endgame"
+      ],
+      "scams": [
+        "Kiểm tra các dòng open prefix/suffix để có thể craft thêm hộ"
+      ],
+      "alternatives": [
+        {
+          "when": "hết hàng",
+          "action": "Mua base nhẫn thạch anh hoặc ngọc bích rồi dùng Deafening Essence để tự quay"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.058Z"
+    },
+    {
+      "id": "poe1-buy-mua-gang-tay-caster-attack-cap-cao-cho-smite-of-divine-judgement",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Găng tay Caster/Attack cấp cao cho Smite of Divine Judgement",
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "builds": [
+        "Smite of Divine Judgement"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "1 đến 5 Divine Orb"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Lọc các dòng sát thương nguyên tố chớp giật và tốc độ đánh"
+        }
+      ],
+      "keywords": "gloves, lightning damage, attack speed, maximum life",
+      "mustMods": [
+        "Adds # to # Lightning Damage to Attacks",
+        "Increased Attack Speed"
+      ],
+      "niceMods": [
+        "Maximum Life",
+        "Suppress Spell Damage"
+      ],
+      "minRolls": [
+        "Tier cao cho sát thương cộng thêm"
+      ],
+      "avoid": [
+        "găng tay có dòng lai giữa phép và cận chiến không phù hợp"
+      ],
+      "pricing": [
+        "So sánh giá trên trade site theo chuẩn Divine Orb hiện hành"
+      ],
+      "timing": [
+        "Mua cuối tuần khi thị trường có nhiều người bán đồ craft"
+      ],
+      "scams": [
+        "Tránh mua nhầm găng tay có dòng implicit của Boss mà không có affix tốt"
+      ],
+      "alternatives": [
+        {
+          "when": "quá đắt",
+          "action": "Sử dụng dịch vụ craft trên TFT Discord hoặc dùng Essence of Scorn"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.059Z"
+    },
+    {
+      "id": "poe1-buy-mua-khien-nang-luong-mau-cho-necromancer-spectre",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Khiên năng lượng/máu cho Necromancer Spectre",
+      "itemSlot": "other",
+      "stage": "endgame",
+      "builds": [
+        "Forged Frostbearer Spectres Necromancer",
+        "Wretched Defiler Spectre Necromancer"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "50 đến 200 Chaos Orb"
+      },
+      "channels": [
+        {
+          "name": "Trade site",
+          "how": "Lọc các dòng tăng cấp minion hoặc độ sống sót cho minion trên khiên"
+        }
+      ],
+      "keywords": "shield, +to level of socketed minion gems, life, resistance",
+      "mustMods": [
+        "+1 to Level of All Minion Skill Gems"
+      ],
+      "niceMods": [
+        "Minions deal #% increased Damage",
+        "Maximum Life"
+      ],
+      "minRolls": [
+        "+1 minion skill gems"
+      ],
+      "avoid": [
+        "khiên thuần khiên năng lượng nếu build đi máu"
+      ],
+      "pricing": [
+        "So sánh giá dựa trên các dòng hỗ trợ minion đi kèm"
+      ],
+      "timing": [
+        "Mua khi nâng cấp đội hình Spectre ở cấp độ cao"
+      ],
+      "scams": [
+        "Chú ý kiểm tra yêu cầu chỉ số (Attribute requirements) của khiên"
+      ],
+      "alternatives": [
+        {
+          "when": "khi không đủ tiền mua khiên hoàn chỉnh",
+          "action": "Mua khiên base +1 minion rồi tự craft thêm máu và kháng"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2026-12-29T04:29:29.059Z"
+    },
+    {
       "id": "poe1-buy-nhan-rare-khang-va-mau-giai-doan-dau-map",
       "gameId": "poe1",
       "leagueVersion": "3.30 Covens of Umbra",
@@ -1322,504 +1763,6 @@
       "sourceRef": "https://www.pathofexile.com/",
       "isCustom": false,
       "updatedAt": "2026-12-27T02:10:29.220Z"
-    },
-    {
-      "id": "poe1-buy-that-lung-unique-mageblood-endgame",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Thắt lưng Unique Mageblood Endgame",
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "builds": [
-        "Mọi build",
-        "Righteous Fire",
-        "Ice Nova",
-        "Cyclone / Cyclone of Tumult"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Giá từ 200 - 300+ Divine Orb (tra cứu tỷ giá chính xác trên poe.ninja tại thời điểm mua)"
-      },
-      "channels": [
-        {
-          "name": "Trade site search",
-          "how": "Tìm kiếm tên Mageblood Heavy Belt với filter 4 Magic Utility Flask Effects Leftmost Flasks Are Constantly Applied"
-        },
-        {
-          "name": "Whisper seller",
-          "how": "Whisper trực tiếp cho người bán và thực hiện giao dịch qua cửa sổ trade"
-        }
-      ],
-      "keywords": "Mageblood, Heavy Belt, Leftmost Magic Utility Flasks are constantly applied",
-      "mustMods": [
-        "Magic Utility Flasks apply to you constantly"
-      ],
-      "niceMods": [
-        "4 Flasks applied",
-        "+# to Strength",
-        "+#% to Fire Resistance"
-      ],
-      "minRolls": [
-        "4 Magic Utility Flasks constantly applied"
-      ],
-      "avoid": [
-        "Mageblood chỉ roll 2 hoặc 3 Flasks (cần tốn thêm Divine Orb / Sacred Orb để reroll lên 4 flasks)"
-      ],
-      "pricing": [
-        "Mageblood là món đồ cao cấp giá trị lớn; rủi ro reroll bằng Divine Orb rất đắt đỏ (1 Divine Orb = 204.2 Chaos) nên hãy mua thẳng bản 4-flask"
-      ],
-      "timing": [
-        "Săn mua từ cuối tuần thứ 2 của league trở đi khi nguồn cung từ endgame farm bắt đầu dồi dào"
-      ],
-      "scams": [
-        "Đếm kỹ từng Divine Orb khi xếp vào cửa sổ trade và kiểm tra đúng tên item Mageblood trước khi bấm Accept"
-      ],
-      "alternatives": [
-        {
-          "when": "Chưa đủ ngân sách mua Mageblood",
-          "action": "Dùng thắt lưng Rare T1 Life / Resistance / Elemental Damage with Attack Skills hoặc Headhunter"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-27T02:10:29.220Z"
-    },
-    {
-      "id": "poe1-buy-vu-khi-caster-wand-staff-endgame-cho-ice-nova",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Vũ khí Caster Wand / Staff Endgame cho Ice Nova",
-      "itemSlot": "weapon",
-      "stage": "endgame",
-      "builds": [
-        "Ice Nova",
-        "Caster",
-        "Energy Shield"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Khoảng 10-30 Divine Orb (1 Divine Orb = 204.20 Chaos Orb)"
-      },
-      "channels": [
-        {
-          "name": "Trade site weighted sum search",
-          "how": "Sử dụng tính năng Weighted Sum để đặt trọng số cho Spell Damage, Cast Speed, Critical Strike Multiplier for Spells và +1 All Spell Skill Gems"
-        }
-      ],
-      "keywords": "+# to Level of all Spell Skill Gems, Cast Speed, Critical Strike Multiplier for Spells",
-      "mustMods": [
-        "+# to Level of all Spell Skill Gems",
-        "#% increased Cast Speed"
-      ],
-      "niceMods": [
-        "+#% to Critical Strike Multiplier for Spells",
-        "Adds # to # Cold Damage to Spells"
-      ],
-      "minRolls": [
-        "+1 Spell Gems",
-        "+15% Cast Speed",
-        "+30% Spell Crit Multiplier"
-      ],
-      "avoid": [
-        "Vũ khí có các affix dead cho build caster như Local Attack Speed hoặc Physical Damage to Attacks"
-      ],
-      "pricing": [
-        "Sử dụng Weighted Sum giúp tìm ra món vũ khí mang lại lượng DPS tăng trưởng cao nhất trên mỗi Divine Orb bỏ ra"
-      ],
-      "timing": [
-        "Đầu tư ở giai đoạn endgame khi bạn cần tối đa hóa sát thương để chinh phục T16+ Maps và Endgame Bosses"
-      ],
-      "scams": [
-        "Xác minh kỹ mod Cast Speed thuộc dạng Caster chứ không phải Local Attack Speed"
-      ],
-      "alternatives": [
-        {
-          "when": "Vũ khí hoàn chỉnh quá đắt",
-          "action": "Mua base Wand/Staff có Fractured mod T1 Cast Speed hoặc T1 Spell Damage rồi tự dùng Essence craft"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-27T02:10:29.220Z"
-    },
-    {
-      "id": "poe1-buy-essence-catalyst-cao-cap-cho-endgame-crafting",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Essence & Catalyst Cao Cấp cho Endgame Crafting",
-      "itemSlot": "other",
-      "stage": "endgame",
-      "builds": [
-        "Mọi build",
-        "RF / Fire DoT",
-        "Melee",
-        "Caster"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Giao dịch theo số lượng lớn (Bulk): Deafening Essence of Scorn (~30.22 Chaos/viên), Deafening Essence of Contempt (~17.39 Chaos/viên), Dextral Catalyst (~183.80"
-      },
-      "channels": [
-        {
-          "name": "Faustus Currency Exchange",
-          "how": "Đặt lệnh đổi tự động đồ stackable (essence, catalyst, currency) không cần whisper người bán"
-        },
-        {
-          "name": "Trade site Bulk Item Exchange",
-          "how": "Chuyển sang tab Bulk Item Exchange trên trade site để mua sỉ số lượng lớn từ các thợ farm"
-        }
-      ],
-      "keywords": "Deafening Essence of Scorn, Deafening Essence of Contempt, Dextral Catalyst, Veiled Exalted Orb",
-      "mustMods": [
-        "Deafening Essence Tier"
-      ],
-      "niceMods": [
-        "Số lượng bán sỉ (Bulk quantity) từ 20+ viên trở lên"
-      ],
-      "minRolls": [
-        "Deafening tier (Tier 7)"
-      ],
-      "avoid": [
-        "Mua lẻ tẻ từng viên vừa mất thời gian whisper vừa tiêu tốn phí Gold giao dịch của Faustus"
-      ],
-      "pricing": [
-        "So sánh tỷ giá chính xác trên poe.ninja (ví dụ Deafening Essence of Scorn ~0.15 Divine, Contempt ~0.09 Divine) để mua đúng giá thị trường"
-      ],
-      "timing": [
-        "Gom mua sỉ khi bạn chuẩn bị sẵn base đồ tốt để tiến hành craft trang bị endgame"
-      ],
-      "scams": [
-        "Khi mua bulk qua trade trực tiếp, hãy kiểm tra số lượng stack trong từng ô cửa sổ trade trước khi xác nhận"
-      ],
-      "alternatives": [
-        {
-          "when": "Loại Essence cần mua bị khan hàng",
-          "action": "Dùng Harvest Lifeforce (Primal / Vivid / Wild Crystallised Lifeforce) để chuyển đổi từ loại Essence khác sang loại cần dùng"
-        }
-      ],
-      "patchNote": "Patch 3.27 bổ sung tính năng Faustus Asynchronous Trading và Currency Exchange cho các vật phẩm stackable",
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-27T02:10:29.221Z"
-    },
-    {
-      "id": "poe1-buy-skill-gem-level-20-corrupted-gia-re-giai-doan-dau-map",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Skill Gem Level 20 Corrupted giá rẻ giai đoạn đầu Map",
-      "itemSlot": "other",
-      "stage": "early",
-      "builds": [
-        "Ice Nova",
-        "Toxic Rain",
-        "Penance Brand Ignite",
-        "Rolling Magma Mines",
-        "Caster"
-      ],
-      "budget": {
-        "tier": "low",
-        "text": "Khoảng vài Chaos Orb đến dưới 0.5 Divine Orb (1 Divine Orb tương đương 209.70 Chaos Orb theo poe.ninja); người chơi có thể lọc trực tiếp trên trade site theo mứ"
-      },
-      "channels": [
-        {
-          "name": "pathofexile.com/trade",
-          "how": "Vào mục Misc, điền Gem Level tối thiểu 20, bật Corrupted = 'Yes' để tìm các gem hỏng khi người chơi khác nỗ lực vaal lên level 21."
-        },
-        {
-          "name": "Instant Buyout (Faustus)",
-          "how": "Tích chọn 'instant buyout only' ở góc trên để mua ngay lập tức từ Merchant Tab của Faustus mà không cần whisper."
-        }
-      ],
-      "keywords": "Level / Tier, Quality, Corrupted, Gem Name",
-      "mustMods": [
-        "+# to Level of Socketed Gems (nếu là đồ gắn)",
-        "Gem Level: 20"
-      ],
-      "niceMods": [
-        "+#% to Quality"
-      ],
-      "minRolls": [
-        "Level 20",
-        "Quality 0% - 20%"
-      ],
-      "avoid": [
-        "Mua nhầm gem level thấp bị định giá cao",
-        "Gem Corrupted bị giảm cấp độ xuống level 19"
-      ],
-      "pricing": [
-        "Lọc Corrupted = 'Yes' giá thường rẻ hơn nhiều so với gem uncorrupted do người bán thanh lý các bản ép xịt level 21",
-        "So sánh giá giữa bản 0% Quality và 20% Quality để tối ưu chi phí đầu mùa"
-      ],
-      "timing": [
-        "Ngày 2-4 của league khi người chơi bắt đầu ép cấp gem 20 lên 21 hàng loạt, nguồn cung gem 20 corrupted xịt dồi dào và rẻ nhất"
-      ],
-      "scams": [
-        "Kiểm tra kỹ tên gem xem có đúng bản thường hay bản Transfigured mong muốn, tránh click nhầm tên tương tự"
-      ],
-      "alternatives": [
-        {
-          "when": "Giá gem level 20 còn cao hoặc khan hàng",
-          "action": "Mua gem Level 1 từ NPC Lily Roth trong game và tự cày level trong map"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-26T02:47:06.723Z"
-    },
-    {
-      "id": "poe1-buy-giay-rare-khoi-diem-khang-nguyen-to-va-toc-do-chay",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Giày Rare khởi điểm kháng nguyên tố và tốc độ chạy",
-      "itemSlot": "boots",
-      "stage": "early",
-      "builds": [
-        "Mọi build",
-        "Righteous Fire",
-        "Toxic Rain",
-        "Cyclone / Cyclone of Tumult"
-      ],
-      "budget": {
-        "tier": "low",
-        "text": "Khoảng 5 - 30 Chaos Orb; ước lượng bằng cách đặt trần giá Max Listing Price trên trade site theo ngân sách Chaos Orb đang sở hữu."
-      },
-      "channels": [
-        {
-          "name": "pathofexile.com/trade",
-          "how": "Dùng bộ lọc 'Add Stat Filter' với pseudo mod '+#% total Elemental Resistance' và '#% increased Movement Speed', bật 'Online Only'."
-        },
-        {
-          "name": "Instant Buyout (Faustus)",
-          "how": "Bật instant buyout only để nhận đồ ngay qua hòm đồ của Faustus trong hideout."
-        }
-      ],
-      "keywords": "increased Movement Speed, total Elemental Resistance, maximum Life, Boots",
-      "mustMods": [
-        "#% increased Movement Speed",
-        "+# to maximum Life"
-      ],
-      "niceMods": [
-        "+#% total Elemental Resistance",
-        "+#% to Chaos Resistance"
-      ],
-      "minRolls": [
-        "20% increased Movement Speed",
-        "50 to maximum Life",
-        "60% total Elemental Resistance"
-      ],
-      "avoid": [
-        "Giày không có hậu tố trống (open suffix) khiến không craft thêm được chỉ số kháng thiếu",
-        "Giày yêu cầu chỉ số thuộc tính (Attribute Requirements) vượt quá khả năng của nhân vật"
-      ],
-      "pricing": [
-        "Dùng bộ lọc COUNT thay vì AND cho các dòng kháng để mở rộng kết quả tìm kiếm với giá rẻ",
-        "Đặt mức trần giá tối đa (Maximum listing price) để loại bỏ kết quả quá ngân sách"
-      ],
-      "timing": [
-        "Mua ngay khi vừa hoàn thành Campaign để cap kháng 75% trước khi bước vào Map Tier thấp"
-      ],
-      "scams": [
-        "Kiểm tra kỹ đúng dòng Movement Speed thay vì nhầm với dòng bùa chú hoặc mod bẫy khi giao dịch trực tiếp"
-      ],
-      "alternatives": [
-        {
-          "when": "Giày có sẵn 30% Movement Speed quá đắt",
-          "action": "Tìm giày có 2 dòng kháng cao và Life với tiền tố trống (open prefix), sau đó tự dùng Crafting Bench gắn mod Movement Speed"
-        }
-      ],
-      "patchNote": "Bản 3.30 thay đổi cơ chế rớt đồ từ quái vật khó, giúp đồ rare cơ bản có lượng chỉ số tốt hơn khi đánh quái cấp cao.",
-      "sourceRef": "https://www.pathofexile.com/forum/view-thread/4016748",
-      "isCustom": false,
-      "updatedAt": "2026-12-26T02:47:06.723Z"
-    },
-    {
-      "id": "poe1-buy-ao-giap-6-link-corrupted-chi-so-co-ban-giai-phong-dps",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Áo giáp 6-Link Corrupted chỉ số cơ bản giải phóng DPS",
-      "itemSlot": "body",
-      "stage": "early",
-      "builds": [
-        "Mọi build",
-        "Explosive Arrow Ballista",
-        "Dominating Blow",
-        "Storm Burst of Repulsion Totem"
-      ],
-      "budget": {
-        "tier": "low",
-        "text": "Khoảng 15 - 40 Chaos Orb; so sánh giá theo lượng Chaos Orb trực tiếp trên trade site."
-      },
-      "channels": [
-        {
-          "name": "pathofexile.com/trade",
-          "how": "Vào mục 'Socket Filters', chỉnh Sockets min 6, Links min 6, chọn Corrupted = 'Yes'."
-        }
-      ],
-      "keywords": "6-link, Body Armour, Sockets, Links, Corrupted",
-      "mustMods": [
-        "6 Linked Sockets"
-      ],
-      "niceMods": [
-        "+# to maximum Life",
-        "+#% total Elemental Resistance"
-      ],
-      "minRolls": [
-        "Links: 6",
-        "Sockets: 6"
-      ],
-      "avoid": [
-        "Màu ngọc socket không phù hợp với gem setup chính (đồ Corrupted tốn rất nhiều tài nguyên để đổi màu socket)",
-        "Áo có chỉ số yêu cầu quá cao so với class đang chơi"
-      ],
-      "pricing": [
-        "Lọc đúng màu socket cần dùng ngay trên bộ lọc Socket Filters (đặt cụ thể số lượng Red, Green, Blue) để tránh phải đổi màu đồ corrupted",
-        "Sắp xếp giá từ thấp đến cao"
-      ],
-      "timing": [
-        "Mua ngay trong 1-3 ngày đầu khi cần kích hoạt gem link 6 để leo Map vàng/đỏ"
-      ],
-      "scams": [
-        "Kiểm tra kỹ bảng socket trong cửa sổ trade xem các lỗ có thực sự nối liền thành 6 link không, tránh bị tráo áo 4+2 link"
-      ],
-      "alternatives": [
-        {
-          "when": "Chưa đủ Chaos Orb mua áo 6-link rare",
-          "action": "Dùng tạm áo Tabula Rasa hoặc áo 5-link có chỉ số Life và Resistance cao"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-26T02:47:06.724Z"
-    },
-    {
-      "id": "poe1-buy-ao-giap-unique-loreweave-chi-so-toi-da-khang-max-resistances",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Áo giáp Unique Loreweave chỉ số tối đa kháng (Max Resistances)",
-      "itemSlot": "body",
-      "stage": "mid",
-      "builds": [
-        "Righteous Fire",
-        "RF / Fire DoT",
-        "Mọi build"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Tùy thuộc vào roll; roll thấp có giá vài chục Chaos Orb đến 1 Divine Orb, bản roll cao 78% Maximum Resistances có thể chênh lệch vượt quá vài Divine Orb (1 Divi"
-      },
-      "channels": [
-        {
-          "name": "pathofexile.com/trade",
-          "how": "Nhập tên 'Loreweave' vào ô tìm kiếm, thêm Stat Filter cho dòng 'Your Maximum Resistances are #%' để lọc roll cụ thể."
-        },
-        {
-          "name": "Instant Buyout (Faustus)",
-          "how": "Lọc Instant Buyout để mua ngay từ Merchant Tab của người bán mà không phải chờ đợi."
-        }
-      ],
-      "keywords": "Loreweave, Elegant Ringmail, Your Maximum Resistances are",
-      "mustMods": [
-        "Your Maximum Resistances are #%"
-      ],
-      "niceMods": [
-        "+#% to all Elemental Resistances",
-        "+# to maximum Life",
-        "#% increased Global Critical Strike Chance"
-      ],
-      "minRolls": [
-        "Your Maximum Resistances are 77% hoặc 78%"
-      ],
-      "avoid": [
-        "Mua bản roll thấp (76% hoặc thấp hơn) với giá cao",
-        "Mua bản roll thấp với ý định tự dùng Divine Orb reroll vì chi phí Divine Orb hiện tại rất đắt đỏ (1 Divine = 209.70 Chaos)"
-      ],
-      "pricing": [
-        "Kiểm tra khoảng giá giữa roll thấp nhất và cao nhất trước khi mua; Loreweave có dải roll affixes cực rộng nên chênh lệch giá có thể lên tới vài Divine Orb",
-        "Không dùng Divine Orb cờ bạc reroll chỉ số nếu không thực sự dư giả"
-      ],
-      "timing": [
-        "Tuần đầu đến giữa mùa giải khi các build phòng thủ như Righteous Fire cần cap max res"
-      ],
-      "scams": [
-        "Xem kỹ chỉ số 'Your Maximum Resistances are' trên món đồ trong cửa sổ trade trước khi bấm Accept, tránh bị tráo bản 75-76% vào slot"
-      ],
-      "alternatives": [
-        {
-          "when": "Bản 78% quá đắt vượt ngân sách",
-          "action": "Mua bản 77% với giá rẻ hơn đáng kể để tiết kiệm ngân sách Divine Orb cho các vị trí khác"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-26T02:47:06.724Z"
-    },
-    {
-      "id": "poe1-buy-transfigured-gems-hoac-gem-level-21-uncorrupted-corrupted-chuan",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Transfigured Gems hoặc Gem Level 21 Uncorrupted/Corrupted chuẩn",
-      "itemSlot": "other",
-      "stage": "mid",
-      "builds": [
-        "Storm Burst of Repulsion Totem",
-        "Cyclone / Cyclone of Tumult",
-        "Penance Brand Ignite",
-        "Ice Nova"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Khoảng 50 Chaos Orb đến 2-3 Divine Orb tùy độ hot của Transfigured Gem (1 Divine = 209.70 Chaos Orb)."
-      },
-      "channels": [
-        {
-          "name": "pathofexile.com/trade",
-          "how": "Gõ chính xác tên Transfigured Gem (ví dụ Cyclone of Tumult, Storm Burst of Repulsion) vào ô tìm kiếm chính, chỉnh Quality min 20."
-        },
-        {
-          "name": "Live Search",
-          "how": "Bật Live Search trên trade site để săn các viên gem vừa được người chơi list lên với giá hời."
-        }
-      ],
-      "keywords": "Cyclone of Tumult, Storm Burst of Repulsion, Transfigured, Quality, Level",
-      "mustMods": [
-        "Gem Level: 20 hoặc 21"
-      ],
-      "niceMods": [
-        "Quality: 20%"
-      ],
-      "minRolls": [
-        "Level 20 (hoặc 21)",
-        "Quality 20%"
-      ],
-      "avoid": [
-        "Gõ nhầm tên gem bản thường thay vì Transfigured version",
-        "Mua gem đã corrupted ở level 20 không còn khả năng nâng lên 21 nếu mục tiêu là tự đập hoặc cần gem sạch"
-      ],
-      "pricing": [
-        "Nếu không muốn mua đồ corrupted, bắt buộc phải chọn trường Corrupted = 'No' trên trang trade",
-        "So sánh giá giữa gem level 21/0% quality và 20/20% quality xem cái nào mang lại DPS cao hơn cho build"
-      ],
-      "timing": [
-        "Giữa tuần 1 hoặc tuần 2 của league khi các lab runner bắt đầu cung cấp số lượng lớn Transfigured gem ra thị trường"
-      ],
-      "scams": [
-        "Đọc kỹ tên gem hiển thị, người bán có thể để gem thường có icon gần giống nhằm đánh lừa người mua vội"
-      ],
-      "alternatives": [
-        {
-          "when": "Gem 21/20 quá đắt đỏ",
-          "action": "Mua bản Level 20 / Quality 20% đã corrupted với giá rẻ hơn nhiều để dùng tạm trước khi lên 21"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-26T02:47:06.724Z"
     }
   ],
   "added": 8,
@@ -1829,7 +1772,7 @@
     "https://www.pathofexile.com/game",
     "https://poe.com/"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "poe",
-  "updatedAt": "2026-12-28T16:11:16.966Z"
+  "updatedAt": "2026-12-29T04:29:29.060Z"
 }

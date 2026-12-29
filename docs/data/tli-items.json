@@ -1,8 +1,18 @@
 {
   "kind": "ai",
-  "season": "Torchlight: Infinite Torchlight: Infinite × Assassin’s Creed crossover Season",
-  "items": [],
-  "notes": "Các nguồn được cung cấp chỉ chứa thông tin về sự kiện crossover Season Preview giữa Torchlight: Infinite và Assassin's Creed, thông tin chung về dòng game Torchlight (Wikipedia, Steam) và chương trình giáo dục Torchlight Curriculum, hoàn toàn không có dữ liệu chi tiết về danh sách 10-25 vật phẩm farm/bán, giá Flame Elementium (FE) hay địa điểm farm cụ thể trong mùa giải này.",
+  "season": "Torchlight: Infinite SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+  "items": [
+    {
+      "name": "iCalendar file",
+      "category": "Compass",
+      "price": "",
+      "trend": "unknown",
+      "source": "https://torchlight.xd.com/",
+      "where": "Season Preview page",
+      "why": "Giúp đồng bộ lịch ra mắt mùa giải và nhận thông báo trước 10 phút."
+    }
+  ],
+  "notes": "Các nguồn cấp dữ liệu hiện tại tập trung vào thông tin về lịch trình Season Preview hợp tác giữa Torchlight: Infinite và Assassin's Creed bắt đầu vào ngày 8 tháng 1 lúc 9 AM PST và ra mắt mùa mới vào ngày 14 tháng 6 PM PST thay vì chi tiết bảng giá vật phẩm hay địa điểm farm cụ thể.",
   "sources": [
     "https://torchlight.xd.com/",
     "https://en.wikipedia.org/wiki/Torchlight",
@@ -11,5 +21,5 @@
   ],
   "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-28T16:38:31.714Z"
+  "updatedAt": "2026-12-29T04:46:00.562Z"
 }

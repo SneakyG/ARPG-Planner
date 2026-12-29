@@ -4,61 +4,59 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-28T22:32:43.234Z",
-      "info": "556 món",
-      "ms": 1914
+      "at": "2026-12-29T04:23:51.696Z",
+      "info": "554 món",
+      "ms": 1732
     },
     "poe:season": {
       "ok": false,
-      "at": "2026-12-28T15:59:18.967Z",
+      "at": "2026-12-29T04:23:53.448Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-28T16:02:17.385Z",
-      "info": "10 build",
-      "ms": 178417
+      "at": "2026-12-29T04:26:57.800Z",
+      "info": "8 build",
+      "ms": 184351
     },
     "poe:farm": {
       "ok": false,
-      "at": "2026-12-28T16:02:51.015Z",
+      "at": "2026-12-29T04:27:31.430Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-28T16:27:16.938Z",
-      "info": "tạo 6, lỗi 1 (3-30-covens-of-umbra-cyclone-cyclone-of-tumult: Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json).)",
-      "ms": 877921
+      "at": "2026-12-29T04:32:19.874Z",
+      "info": "tạo 2, lỗi 2 (3-30-covens-of-umbra-t-righteous-fire-chieftain: Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json).; 3-30-covens-of-umbra-t-cyclone-of-tumult-slayer: Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json).)",
+      "ms": 73843
     },
     "tli:season": {
       "ok": true,
-      "at": "2026-12-28T16:33:36.177Z",
-      "info": "Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "ms": 13812
+      "at": "2026-12-29T04:45:03.842Z",
+      "info": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "ms": 4541
     },
     "tli:builds": {
-      "ok": true,
-      "at": "2026-12-28T16:35:32.380Z",
-      "info": "8 build",
-      "ms": 108204
+      "ok": false,
+      "at": "2026-12-29T04:45:25.652Z",
+      "error": "AI chỉ trả về 0 build. Giữ danh sách build cũ."
     },
     "tli:farm": {
-      "ok": true,
-      "at": "2026-12-28T16:38:08.697Z",
-      "info": "",
-      "ms": 77954
+      "ok": false,
+      "at": "2026-12-29T04:45:50.278Z",
+      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
     },
     "tli:items": {
       "ok": true,
-      "at": "2026-12-28T16:38:31.714Z",
-      "info": "0 món",
-      "ms": 15013
+      "at": "2026-12-29T04:46:00.562Z",
+      "info": "1 món",
+      "ms": 2283
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-28T16:43:38.564Z",
-      "info": "tạo 4, lỗi 0",
-      "ms": 216833
+      "at": "2026-12-29T04:46:55.602Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 2
     },
     "poe:cleanup": {
       "ok": true,
@@ -67,7 +65,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-28T16:38:40.307Z",
+      "at": "2026-12-29T04:46:09.606Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -77,128 +75,128 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-28T22:32:44.915Z",
-      "info": "604 món",
-      "ms": 1523
+      "at": "2026-12-29T04:32:31.045Z",
+      "info": "605 món",
+      "ms": 277
     },
     "poe2:season": {
       "ok": false,
-      "at": "2026-12-28T16:27:32.584Z",
+      "at": "2026-12-29T04:32:31.540Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-28T16:28:02.127Z",
-      "info": "8 build",
-      "ms": 29543
+      "at": "2026-12-29T04:34:50.046Z",
+      "info": "12 build",
+      "ms": 138506
     },
     "poe2:farm": {
       "ok": false,
-      "at": "2026-12-28T16:28:37.215Z",
+      "at": "2026-12-29T04:41:38.943Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-28T16:33:12.615Z",
-      "info": "tạo 3, lỗi 0",
-      "ms": 135382
+      "at": "2026-12-29T04:44:49.104Z",
+      "info": "tạo 2, lỗi 0",
+      "ms": 118573
     },
     "poe:craft": {
       "ok": true,
-      "at": "2026-12-28T16:07:15.467Z",
-      "info": "13 mục mới, tổng 30",
-      "ms": 256447
+      "at": "2026-12-29T04:28:35.941Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 56506
     },
     "poe2:craft": {
       "ok": true,
-      "at": "2026-12-28T16:29:30.770Z",
+      "at": "2026-12-29T04:42:09.932Z",
       "info": "8 mục mới, tổng 30",
-      "ms": 45551
+      "ms": 22985
     },
     "tli:craft": {
-      "ok": false,
-      "at": "2026-12-28T16:38:47.618Z",
-      "error": "AI chỉ trả về 0 công thức craft hợp lệ, thiếu giai đoạn early, mid, endgame. Giữ dữ liệu cũ."
+      "ok": true,
+      "at": "2026-12-29T04:46:18.911Z",
+      "info": "5 mục mới, tổng 5",
+      "ms": 9305
     },
     "poe2:trade": {
-      "ok": true,
-      "at": "2026-12-28T16:30:31.174Z",
-      "info": "9 mục mới, tổng 30",
-      "ms": 52400
+      "ok": false,
+      "at": "2026-12-29T04:42:24.937Z",
+      "error": "AI chỉ trả về 4 hướng dẫn mua đồ hợp lệ. Giữ dữ liệu cũ."
     },
     "poe2:target": {
       "ok": true,
-      "at": "2026-12-28T16:30:49.229Z",
-      "info": "8 mục mới, tổng 30",
-      "ms": 10050
+      "at": "2026-12-29T04:42:42.528Z",
+      "info": "11 mục mới, tổng 30",
+      "ms": 9587
     },
     "poe:trade": {
       "ok": true,
-      "at": "2026-12-28T16:11:16.966Z",
+      "at": "2026-12-29T04:29:29.060Z",
       "info": "8 mục mới, tổng 30",
-      "ms": 233494
+      "ms": 45114
     },
     "poe:target": {
       "ok": true,
-      "at": "2026-12-28T16:12:31.014Z",
-      "info": "10 mục mới, tổng 30",
-      "ms": 66047
+      "at": "2026-12-29T04:30:58.027Z",
+      "info": "16 mục mới, tổng 30",
+      "ms": 80963
     },
     "tli:trade": {
       "ok": false,
-      "at": "2026-12-28T16:39:29.730Z",
-      "error": "AI chỉ trả về 0 hướng dẫn mua đồ hợp lệ, thiếu giai đoạn early, mid, endgame. Giữ dữ liệu cũ."
+      "at": "2026-12-29T04:46:32.117Z",
+      "error": "AI chỉ trả về 3 hướng dẫn mua đồ hợp lệ. Giữ dữ liệu cũ."
     },
     "tli:target": {
       "ok": true,
-      "at": "2026-12-28T16:39:53.728Z",
+      "at": "2026-12-29T04:46:47.600Z",
       "info": "8 mục mới, tổng 8",
-      "ms": 15994
+      "ms": 7481
     },
     "poe:ninja": {
       "ok": true,
-      "at": "2026-12-28T22:32:43.392Z",
-      "info": "1389 Unique, 14/17 build có gợi ý",
-      "ms": 157
+      "at": "2026-12-29T04:32:30.767Z",
+      "info": "1389 Unique, 11/18 build có gợi ý · lỗi: mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/builds/pohx-right; mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/profile/fgkorbyn2",
+      "ms": 2892
     },
     "poe2:ninja": {
       "ok": true,
-      "at": "2026-12-28T22:32:45.044Z",
-      "info": "495 Unique, 12/16 build có gợi ý",
-      "ms": 128
+      "at": "2026-12-29T04:44:59.301Z",
+      "info": "495 Unique, 16/20 build có gợi ý",
+      "ms": 2196
     },
     "poe:trend": {
-      "ok": false,
-      "at": "2026-12-28T16:02:41.947Z",
-      "error": "Expected double-quoted property name in JSON at position 3544 (line 127 column 7)"
+      "ok": true,
+      "at": "2026-12-29T04:27:21.680Z",
+      "info": "10 build",
+      "ms": 15877
     },
     "poe2:trend": {
-      "ok": true,
-      "at": "2026-12-28T16:28:28.395Z",
-      "info": "8 build",
-      "ms": 18264
+      "ok": false,
+      "at": "2026-12-29T04:41:29.635Z",
+      "error": "Không model Gemini nào trả lời được → gemini-3.8-flash: quá thời gian · gemini-3.6-flash: hết quota (429) · gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. · gemini-3.1-flash-lite: quá thời gian"
     },
     "tli:trend": {
       "ok": false,
-      "at": "2026-12-28T16:36:42.739Z",
+      "at": "2026-12-29T04:45:35.093Z",
       "error": "AI chỉ trả về 0 build Trend hợp lệ. Giữ danh sách Trend cũ."
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-28T22:32:45.044Z",
+  "updatedAt": "2026-12-29T04:47:03.603Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-28T16:43:46.568Z",
+      "updatedAt": "2026-12-29T04:47:03.603Z",
       "pricesAt": "2026-12-28T22:32:45.044Z",
       "craftAt": "2026-12-25T03:45:04.133Z"
     },
     "poe": {
-      "updatedAt": "2026-12-28T16:43:46.568Z",
+      "updatedAt": "2026-12-29T04:47:03.603Z",
       "pricesAt": "2026-12-28T22:32:45.044Z",
       "craftAt": "2026-12-24T04:39:38.604Z"
     },
     "tli": {
-      "updatedAt": "2026-12-28T16:43:46.568Z",
+      "updatedAt": "2026-12-29T04:47:03.603Z",
       "pricesAt": "2026-12-28T22:32:45.044Z"
     }
   },

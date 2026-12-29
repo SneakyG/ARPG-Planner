@@ -3,7 +3,7 @@
   "league": "Conquerors of Wraeclast",
   "unit": "exalted",
   "source": "https://poe.ninja/poe2/economy",
-  "snapshotAt": "2026-12-28T22:32:45.043Z",
+  "snapshotAt": "2026-12-29T04:44:59.300Z",
   "index": {
     "Runeseeker's Call": {
       "slot": "weapon",
@@ -337,7 +337,14 @@
       "price": 0.889991,
       "div": 0.00257,
       "listings": 5175,
-      "change": 8
+      "change": 8,
+      "mods": [
+        "+(5-10)% to Critical Damage Bonus",
+        "Adds (21-26) to (25-31) Physical Damage",
+        "(10-15)% increased Attack Speed",
+        "Breaks Armour equal to 40% of damage from Hits with this weapon",
+        "Fully Armour Broken enemies you kill with Hits Shatter"
+      ]
     },
     "Shyaba": {
       "slot": "weapon",
@@ -1468,7 +1475,15 @@
       "price": 15.983937,
       "div": 0.04629,
       "listings": 4566,
-      "change": 27
+      "change": 27,
+      "mods": [
+        "You are Immune to Bleeding",
+        "(100-150)% increased Evasion Rating",
+        "Gain (10-20)% of Damage as Extra Cold Damage",
+        "+(30-40) to Dexterity",
+        "25% increased Freeze Duration on Enemies",
+        "Evasion Rating is doubled if you have not been Hit Recently"
+      ]
     },
     "Sunsplinter": {
       "slot": "offhand",
@@ -1721,7 +1736,15 @@
       "price": 2.9626740000000003,
       "div": 0.00858,
       "listings": 7044,
-      "change": -88
+      "change": -88,
+      "mods": [
+        "10% increased Movement Speed",
+        "(100-150)% increased Armour and Evasion",
+        "+(115-155) to maximum Life",
+        "+(11-17)% to Chaos Resistance",
+        "Targets you Fully Armour Break count as on Full Life",
+        "Critical Hits Break (500-749) Armour"
+      ]
     },
     "Kaom's Roots": {
       "slot": "boots",
@@ -1939,7 +1962,14 @@
       "price": 3.950232,
       "div": 0.01144,
       "listings": 6286,
-      "change": -32
+      "change": -32,
+      "mods": [
+        "Grants (10-15)% of this item's Armour to Allies in your Presence",
+        "(500-598)% increased Armour",
+        "-(10-5)% to all Maximum Elemental Resistances",
+        "+(200-300) to Stun Threshold",
+        "Take no Extra Damage from Critical Hits"
+      ]
     },
     "Cloak of Flame": {
       "slot": "body",
@@ -1975,7 +2005,17 @@
       "price": 9.899751,
       "div": 0.02867,
       "listings": 7255,
-      "change": -15
+      "change": -15,
+      "mods": [
+        "+1 to Level of all Corrupted Skill Gems",
+        "Only Soul Cores can be Socketed in this item",
+        "This item gains bonuses from Socketed Soul Cores as though it was also a Helmet",
+        "This item gains bonuses from Socketed Soul Cores as though it was also a Shield",
+        "This item gains bonuses from Socketed Soul Cores as though it was also Boots",
+        "This item gains bonuses from Socketed Soul Cores as though it was also Gloves",
+        "Has no Attribute Requirements",
+        "(201-298)% increased Evasion Rating"
+      ]
     },
     "Aurseize": {
       "slot": "gloves",
@@ -2086,7 +2126,12 @@
       "price": 4.999944,
       "div": 0.01448,
       "listings": 1610,
-      "change": -14
+      "change": -14,
+      "mods": [
+        "+100 to maximum Energy Shield",
+        "+(29-37)% to Chaos Resistance",
+        "35% of Maximum Life Converted to Energy Shield"
+      ]
     },
     "Ghostmarch": {
       "slot": "boots",
@@ -2413,7 +2458,13 @@
       "price": 0.8287199999999999,
       "div": 0.0024,
       "listings": 9919,
-      "change": -29
+      "change": -29,
+      "mods": [
+        "+(60-100) to maximum Mana",
+        "(10-20)% increased Rarity of Items found",
+        "Gain (10-15)% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+      ]
     },
     "Horns of Brynden": {
       "slot": "helmet",
@@ -2606,7 +2657,14 @@
       "price": 1.0013699999999999,
       "div": 0.0029,
       "listings": 8518,
-      "change": -14
+      "change": -14,
+      "mods": [
+        "10% increased Movement Speed",
+        "+(20-30) to maximum Energy Shield",
+        "+(5-10) to Intelligence",
+        "(20-30)% reduced Energy Shield Recharge Rate",
+        "100% faster start of Energy Shield Recharge"
+      ]
     },
     "Crown of the Pale King": {
       "slot": "helmet",
@@ -2986,7 +3044,13 @@
       "price": 0.8770620000000001,
       "div": 0.00254,
       "listings": 9962,
-      "change": 2
+      "change": 2,
+      "mods": [
+        "+(20-30) to maximum Energy Shield",
+        "100% increased Spell Damage",
+        "+(10-15) to Intelligence",
+        "Spells have +0.1 seconds to Total Cast Time"
+      ]
     },
     "Northpaw": {
       "slot": "gloves",
@@ -3047,7 +3111,14 @@
       "price": 0.8287199999999999,
       "div": 0.0024,
       "listings": 5788,
-      "change": -3
+      "change": -3,
+      "mods": [
+        "(10-20)% increased Movement Speed",
+        "+(40-60) to maximum Life",
+        "+(60-80) to Stun Threshold",
+        "+25% to Thorns Critical Hit Chance",
+        "(10-15) to (20-25) Physical Thorns damage"
+      ]
     },
     "Bristleboar": {
       "slot": "body",
@@ -3368,7 +3439,14 @@
       "price": 0.8287199999999999,
       "div": 0.0024,
       "listings": 6932,
-      "change": -3
+      "change": -3,
+      "mods": [
+        "(50-80)% increased Energy Shield",
+        "(10-15)% increased Rarity of Items found",
+        "(20-30)% increased Critical Hit Chance",
+        "+(10-20)% to Lightning Resistance",
+        "Eldritch Battery"
+      ]
     },
     "Bronzebeard": {
       "slot": "helmet",
@@ -3656,7 +3734,10 @@
       "price": 19018.586,
       "div": 53.74,
       "listings": 316,
-      "change": -9
+      "change": -9,
+      "mods": [
+        "Reflects opposite Ring"
+      ]
     },
     "Safrin's Resolve": {
       "slot": "ring",
@@ -3942,7 +4023,17 @@
       "price": 10.001214,
       "div": 0.02826,
       "listings": 3086,
-      "change": 69
+      "change": 69,
+      "mods": [
+        "(7-10)% increased Cast Speed",
+        "(20-30)% increased Spell Damage",
+        "(10-15)% increased Cast Speed",
+        "Left ring slot: Projectiles from Spells cannot Chain",
+        "Left ring slot: Projectiles from Spells Fork",
+        "Right ring slot: Projectiles from Spells Chain +1 times",
+        "Right ring slot: Projectiles from Spells cannot Fork",
+        "Projectiles from Spells cannot Pierce"
+      ]
     },
     "Strugglescream": {
       "slot": "amulet",
@@ -4057,7 +4148,14 @@
       "price": 3.0010719999999997,
       "div": 0.00848,
       "listings": 2524,
-      "change": -37
+      "change": -37,
+      "mods": [
+        "Adds 1 to 4 Physical Damage to Attacks",
+        "+(20-30) to Strength",
+        "Skills Gain 10% of Mana Cost as Extra Life Cost",
+        "(24-35) to (36-53) Physical Thorns damage",
+        "(15-24)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks"
+      ]
     },
     "Choir of the Storm": {
       "slot": "amulet",
@@ -4165,7 +4263,17 @@
       "price": 1.001537,
       "div": 0.00283,
       "listings": 10000,
-      "change": -58
+      "change": -58,
+      "mods": [
+        "Has (1-2) Charm Slots",
+        "Flasks gain (0.25-0.33) charges per Second",
+        "(50-94)% increased effect of Socketed Augment Items",
+        "This item gains bonuses from Socketed Items as though it was a Shield",
+        "This item gains bonuses from Socketed Items as though it was Gloves",
+        "This item gains bonuses from Socketed Items as though it was Boots",
+        "This item gains bonuses from Socketed Items as though it was a Helmet",
+        "This item gains bonuses from Socketed Items as though it was a Body Armour"
+      ]
     },
     "Eye of Chayula": {
       "slot": "amulet",
@@ -4283,7 +4391,17 @@
       "price": 1.001537,
       "div": 0.00283,
       "listings": 10000,
-      "change": -58
+      "change": -58,
+      "mods": [
+        "Has (1-2) Charm Slots",
+        "20% of Flask Recovery applied Instantly",
+        "(1-20)% increased Charm Charges gained",
+        "(1-20)% reduced Charm Charges gained",
+        "(1-10)% increased Charm Charges used",
+        "(1-10)% reduced Charm Charges used",
+        "(20-30)% increased bonuses gained from left Equipped Ring",
+        "(20-30)% increased bonuses gained from right Equipped Ring"
+      ]
     },
     "Dreadroar": {
       "slot": "amulet",
@@ -4557,7 +4675,15 @@
       "price": 606.7299999999999,
       "div": 1.7,
       "listings": 4337,
-      "change": -15
+      "change": -15,
+      "mods": [
+        "No Mana Recovery",
+        "Gains (2-5) Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
+        "(200-378)% increased maximum Charges",
+        "Requires no charge to use",
+        "Requires no charge to use\nCannot be used more than once per second",
+        "Consumes all charges when used to grant Bloodwell for (8-12) seconds"
+      ]
     },
     "Lavianga's Spirits": {
       "slot": "flask",
@@ -4588,7 +4714,11 @@
       "price": 35.761379999999996,
       "div": 0.1002,
       "listings": 954,
-      "change": 175
+      "change": 175,
+      "mods": [
+        "(100-150)% increased Charges per use",
+        "Lose 50% of current Runic Ward when Effect ends to gain\n200% of that amount as Guard for 10 seconds"
+      ]
     },
     "Melting Maelstrom": {
       "slot": "flask",
@@ -4769,34 +4899,39 @@
       "price": 0.8851119999999999,
       "div": 0.00248,
       "listings": 9167,
-      "change": -26
+      "change": -26,
+      "mods": [
+        "Used when you take Lightning damage from a Hit",
+        "(30-40)% increased Charges gained",
+        "Grants a Frenzy Charge on use"
+      ]
     },
     "Voices": {
       "slot": "jewel",
       "base": "Sapphire",
       "level": 0,
-      "price": 244440.3,
-      "div": 699,
-      "listings": 41,
-      "change": 59
+      "price": 258130.25999999998,
+      "div": 707.4,
+      "listings": 33,
+      "change": 65
     },
     "Grand Spectrum": {
       "slot": "jewel",
       "base": "Ruby",
       "level": 0,
-      "price": 14652.429999999998,
-      "div": 41.9,
-      "listings": 89,
-      "change": 133
+      "price": 14231.099999999999,
+      "div": 39,
+      "listings": 124,
+      "change": 39
     },
     "Pale Sovereign's Demand": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 10840.699999999999,
-      "div": 31,
+      "price": 11793.568,
+      "div": 32.32,
       "listings": 10000,
-      "change": 63,
+      "change": 35,
       "mods": [
         "Grants Lesser Aegis Affinity",
         "Grants Lesser Agility Affinity",
@@ -4812,10 +4947,10 @@
       "slot": "jewel",
       "base": "Time-Lost Diamond",
       "level": 0,
-      "price": 1133.028,
-      "div": 3.24,
-      "listings": 3850,
-      "change": -35,
+      "price": 1601.9109999999998,
+      "div": 4.39,
+      "listings": 2751,
+      "change": 6,
       "mods": [
         "Small Passive Skills in Radius also grant +(2-4)% to Fire Resistance",
         "Notable Passive Skills in Radius also grant Gain (2-3)% of Damage as Extra Cold Damage",
@@ -4831,38 +4966,57 @@
       "slot": "jewel",
       "base": "Timeless Jewel",
       "level": 0,
-      "price": 807.807,
-      "div": 2.31,
-      "listings": 5884,
-      "change": 131
+      "price": 580.191,
+      "div": 1.59,
+      "listings": 6394,
+      "change": 22,
+      "mods": [
+        "Glorifying the defilement of (4757-25862) souls in tribute to Amanamu\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (331-30929) souls in tribute to Kurgal\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (163-30805) souls in tribute to Ulaman\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (222-30522) souls in tribute to Tecrod\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (162-30669) souls in tribute to Kulemak\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Historic",
+        "Conquered Attribute Passive Skills also grant +6 to Dexterity",
+        "Conquered Attribute Passive Skills also grant +(2-3) to Tribute"
+      ]
     },
     "Controlled Metamorphosis": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 349.7,
-      "div": 1,
-      "listings": 2546,
-      "change": 293
+      "price": 441.52899999999994,
+      "div": 1.21,
+      "listings": 2420,
+      "change": 21
     },
     "Megalomaniac": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 349.7,
+      "price": 364.9,
       "div": 1,
       "listings": 10000,
       "change": 0,
       "mods": []
     },
+    "The Adorned": {
+      "slot": "jewel",
+      "base": "Diamond",
+      "level": 0,
+      "price": 364.9,
+      "div": 1,
+      "listings": 1299,
+      "change": 154
+    },
     "Heart of the Well": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 347.11222,
-      "div": 0.9926,
+      "price": 290.02252,
+      "div": 0.7948,
       "listings": 10000,
-      "change": 48,
+      "change": 56,
       "mods": [
         "Gain (9-12)% of Damage as Extra Fire Damage",
         "Damaging Ailments deal damage (2-4)% faster",
@@ -4874,50 +5028,51 @@
         "+1% to all Maximum Elemental Resistances"
       ]
     },
-    "The Adorned": {
-      "slot": "jewel",
-      "base": "Diamond",
-      "level": 0,
-      "price": 323.75226,
-      "div": 0.9258,
-      "listings": 1164,
-      "change": 230
-    },
     "Heroic Tragedy": {
       "slot": "jewel",
       "base": "Timeless Jewel",
       "level": 0,
-      "price": 161.87613,
-      "div": 0.4629,
-      "listings": 9941,
-      "change": 82
+      "price": 193.36051,
+      "div": 0.5299,
+      "listings": 10000,
+      "change": 92
     },
     "Flesh Crucible": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 80.92058,
-      "div": 0.2314,
-      "listings": 4891,
-      "change": 112
+      "price": 96.6985,
+      "div": 0.265,
+      "listings": 5002,
+      "change": 124
     },
     "From Nothing": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 16.187613,
-      "div": 0.04629,
-      "listings": 9350,
-      "change": 27
+      "price": 19.336051,
+      "div": 0.05299,
+      "listings": 9672,
+      "change": 35,
+      "mods": [
+        "Passives in Radius of Conduit can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Ritual Cadence can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Arcane Archery can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Eternal Youth can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Giant's Blood can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Heartstopper can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Iron Reflexes can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Lord of the Wilds can be Allocated\nwithout being connected to your tree"
+      ]
     },
     "Prism of Belief": {
       "slot": "jewel",
       "base": "Diamond",
       "level": 0,
-      "price": 1.000142,
-      "div": 0.00286,
+      "price": 0.9998259999999999,
+      "div": 0.00274,
       "listings": 10000,
-      "change": -15,
+      "change": -17,
       "mods": [
         "+(1-2) to Level of all Electrocution Trap Skills",
         "+1 to Level of all Iron Ward Skills",
@@ -5320,6 +5475,124 @@
         }
       ]
     },
+    "1-0-conquerors-of-wraeclast-thorns-ritualist": {
+      "name": "Thorns Ritualist",
+      "scannedAt": "2026-12-29T04:44:58.232Z",
+      "items": [
+        {
+          "name": "Sculpted Suffering",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Brass Dome",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Briarpatch",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Prized Pain",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Tangletongue",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Tyranny's Grip",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Honoured Dead",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Cradle of Blood",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Pale Sovereign's Demand",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Undying Hate",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Kalandra's Touch",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Lavianga's Spirits",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Rite of Passage",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Fall of the Axe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Megalomaniac",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "From Nothing",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
     "1-0-conquerors-of-wraeclast-lightning-spear-amazon": {
       "name": "Lightning Spear Amazon",
       "scannedAt": "2026-12-28T15:57:13.793Z",
@@ -5422,6 +5695,216 @@
         },
         {
           "name": "Nascent Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
+    "1-0-conquerors-of-wraeclast-essence-drain-lich": {
+      "name": "Essence Drain Lich",
+      "scannedAt": "2026-12-29T04:44:58.486Z",
+      "items": [
+        {
+          "name": "Ghostwrithe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Atziri's Disdain",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Doedre's Tenure",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Visage of Ayah",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Ventor's Gamble",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Snakepit",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Darkness Enthroned",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Ingenuity",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Olroth's Resolve",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Rite of Passage",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Megalomaniac",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "From Nothing",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Prism of Belief",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
+    "1-0-conquerors-of-wraeclast-ice-shot-deadeye": {
+      "name": "Ice Shot Deadeye",
+      "scannedAt": "2026-12-29T04:44:58.968Z",
+      "items": [
+        {
+          "name": "Hyrri's Ire",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Cadiro's Gambit",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Fall of the Axe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Valako's Roar",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
+    "1-0-conquerors-of-wraeclast-arc-stormweaver": {
+      "name": "Arc Stormweaver",
+      "scannedAt": "2026-12-29T04:44:59.300Z",
+      "items": [
+        {
+          "name": "Atziri's Splendour",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Luminous Pace",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Doedre's Tenure",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Ingenuity",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Lavianga's Spirits",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Rite of Passage",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Nascent Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Megalomaniac",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "From Nothing",
           "from": [
             "maxroll.gg"
           ]
@@ -5555,5 +6038,5 @@
   },
   "errors": [],
   "game": "poe2",
-  "updatedAt": "2026-12-28T22:32:45.043Z"
+  "updatedAt": "2026-12-29T04:44:59.300Z"
 }
