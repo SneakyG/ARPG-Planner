@@ -3,6 +3,602 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-craft-gay-phep-early-game-cho-gemma-2-frost-core-ice-shards",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Gậy Phép Early Game cho Gemma 2 Frost Core / Ice Shards",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Gemma 2 Frost Core / Ice Shards",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Caster Wand / Staff Base",
+        "ilvl": "80+",
+        "notes": "Cần iLvl vừa đủ để craft mod cơ bản giai đoạn đầu game Netherrealm"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Added Cold Damage to Spells",
+        "Spell Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** và **Flame Sand** ghép mod Basic 'Spell Damage' đến khi đạt tier mong muốn.",
+          "fallback": "Nếu ra mod rác, tiếp tục tẩy và roll lại bằng **Precious Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Thêm mod Basic 'Added Cold Damage to Spells' bằng **Precious Ember** và **Flame Sand**.",
+          "fallback": "Tẩy mod bằng craft cơ bản tại Arms Dealer và roll lại."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Enchant** tại Arms Dealer để bổ sung mod phụ trợ phù hợp.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn Flame Sand ở giai đoạn đầu mùa",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-ao-giap-nang-luong-early-game-cho-energy-shield-builds",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Áo Giáp Năng Lượng Early Game cho Energy Shield Builds",
+      "itemSlot": "body",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Energy Shield",
+        "Youga 3 Splitting Lightning Bolt",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Energy Shield Body Armor Base",
+        "ilvl": "75+",
+        "notes": "Cung cấp nền tảng Energy Shield vững chắc để bắt đầu farm Netherrealm"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember",
+        "Energy Core"
+      ],
+      "targetMods": [
+        "maximum Energy Shield",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** craft mod Basic 'maximum Energy Shield'.",
+          "fallback": "Tẩy mod và dùng **Precious Ember** roll lại."
+        },
+        {
+          "step": 2,
+          "action": "Craft tiếp mod Basic 'Elemental Resistance' bằng **Precious Ember** và **Flame Sand**.",
+          "fallback": "Roll lại đến khi đạt chỉ số kháng mong muốn."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Energy Core** nâng cấp Energy Slot để gắn Skill Gem.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Số lượng Energy Slot mở rộng ngẫu nhiên",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-giay-toc-do-di-chuyen-early-game-cho-moi-build",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Giày Tốc Độ Di Chuyển Early Game cho Mọi Build",
+      "itemSlot": "boots",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Boots Base",
+        "ilvl": "70+",
+        "notes": "Tối ưu tốc độ di chuyển để map nhanh hơn"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Movement Speed",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** và **Flame Sand** roll đạt mod Basic 'Movement Speed'.",
+          "fallback": "Tiếp tục dùng **Precious Ember** tẩy và craft lại."
+        },
+        {
+          "step": 2,
+          "action": "Thêm mod Basic 'maximum Life' bằng **Precious Ember**.",
+          "fallback": "Tẩy mod rác và roll lại."
+        },
+        {
+          "step": 3,
+          "action": "Thêm mod bổ sung qua hệ thống **Enchant**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tiêu tốn tài nguyên roll đầu game",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-vu-khi-tan-cong-mid-game-cho-erika-1-corrosive-throw",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Vũ Khí Tấn Công Mid Game cho Erika 1 Corrosive Throw",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Erika 1 Corrosive Throw",
+        "Attack"
+      ],
+      "baseItem": {
+        "name": "One-Handed Weapon Base",
+        "ilvl": "85+",
+        "notes": "Tăng base Physical Damage để chuyển đổi thành Corrosive Damage"
+      },
+      "materials": [
+        "Flame Sand",
+        "Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember"
+      ],
+      "targetMods": [
+        "Added Physical Damage",
+        "Attack Speed",
+        "Critical Strike Rating"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** craft 2 mod Basic gồm 'Added Physical Damage' và 'Attack Speed'.",
+          "fallback": "Nếu chỉ số thấp, dùng **Truth Ember** để roll lại giá trị mod."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** và **Flame Elementium** để craft mod Advanced 'Critical Strike Rating'.",
+          "fallback": "Nếu ra mod Advanced rác, dùng craft tẩy mod tại Arms Dealer và ép lại Matchless Ember."
+        },
+        {
+          "step": 3,
+          "action": "Hoàn thiện vũ khí bằng **Enchant** mod phù hợp.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tiêu tốn Flame Elementium nếu roll Matchless Ember thất bại nhiều lần",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-vong-co-tang-dot-cho-youga-2-selena-1-wilting-beam",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Vòng Cổ Tăng DoT cho Youga 2 & Selena 1 Wilting Beam",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Youga 2 Spacetime Elapse DoT",
+        "Selena 1 Wilting Beam",
+        "DoT"
+      ],
+      "baseItem": {
+        "name": "Amulet Base",
+        "ilvl": "85+",
+        "notes": "Tăng mạnh Damage over Time và DoT Speed"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember"
+      ],
+      "targetMods": [
+        "Damage over Time",
+        "DoT Speed",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Precious Ember** để craft mod Basic 'maximum Life'.",
+          "fallback": "Roll lại Precious Ember đến khi đạt tier cao."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** craft mod Advanced 'Damage over Time'.",
+          "fallback": "Dùng **Truth Ember** chỉnh giá trị hoặc tẩy mod ép lại."
+        },
+        {
+          "step": 3,
+          "action": "Ép tiếp mod Advanced 'DoT Speed' bằng **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Nếu bị ghi đè mod rác, tẩy mod Advanced và làm lại từ step 2."
+        }
+      ],
+      "risk": "Thất bại khi ép mod Advanced thứ 2",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-nhan-phep-thuat-mid-game-cho-selena-1-howling-gale",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Nhẫn Phép Thuật Mid Game cho Selena 1 Howling Gale",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Selena 1 Howling Gale",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Ring Base",
+        "ilvl": "85+",
+        "notes": "Bổ sung Elemental Resistance và Spell Damage"
+      },
+      "materials": [
+        "Flame Sand",
+        "Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember"
+      ],
+      "targetMods": [
+        "Spell Damage",
+        "maximum Energy Shield",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** craft 2 mod Basic 'Spell Damage' và 'maximum Energy Shield'.",
+          "fallback": "Tẩy và roll lại bằng **Precious Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** cùng **Flame Elementium** nâng cấp mod Advanced 'Elemental Resistance'.",
+          "fallback": "Tẩy mod Advanced rác và dùng **Matchless Ember** thử lại."
+        },
+        {
+          "step": 3,
+          "action": "Tối ưu hóa chỉ số các mod bằng **Truth Ember**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn kém Matchless Ember",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-mu-phong-thu-mid-game-cho-rehan-2-rosa-2",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Mũ Phòng Thủ Mid Game cho Rehan 2 & Rosa 2",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Rehan 2 Seething Silhouette",
+        "Rosa 2 Frost Spike",
+        "Melee"
+      ],
+      "baseItem": {
+        "name": "Armored Helmet Base",
+        "ilvl": "85+",
+        "notes": "Tăng Armor và Life để trụ vững ở Netherrealm Timemark cao"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Precious Ember",
+        "Matchless Ember",
+        "Fossil"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "Armor",
+        "Cold Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Fossil** phù hợp kết hợp **Precious Ember** để tăng tỉ lệ ra mod Basic 'maximum Life'.",
+          "fallback": "Roll lại Precious Ember nếu không đạt chỉ số."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** và **Flame Elementium** craft mod Advanced 'Armor'.",
+          "fallback": "Tẩy mod Advanced nếu bị xui ra dòng phụ kém."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Enchant** bổ sung thêm chỉ số sát thương hoặc kháng.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn Fossil và Flame Elementium",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-vu-khi-priceless-endgame-voi-mod-ultimate-cho-gemma-2-rosa-2",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Vũ Khí Priceless Endgame với Mod Ultimate cho Gemma 2 / Rosa 2",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Gemma 2 Frost Core / Ice Shards",
+        "Rosa 2 Frost Spike",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Priceless Wand / Staff Base (2 Base affixes)",
+        "ilvl": "100",
+        "notes": "Cần đồ Priceless iLvl 100 rớt từ stage Lv. 86+ mới có thể craft mod Ultimate"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Ultimate Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Added Cold Damage to Spells",
+        "Spell Critical Strike Rating",
+        "Cold Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chuẩn bị phôi đồ **Priceless** (iLvl 100, có 1-2 Base affixes). Dùng **Matchless Ember** ép tối đa 2 mod Advanced chất lượng cao.",
+          "fallback": "Nếu ra mod Advanced rác, tẩy mod tại Arms Dealer và dùng **Matchless Ember** ép lại."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Ultimate Ember** và **Flame Elementium** để craft tối đa 2 mod Ultimate cực mạnh.",
+          "fallback": "Nếu roll ra mod Ultimate không phù hợp, tẩy mod Ultimate và ép lại bằng **Ultimate Ember**."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Truth Ember** để tối đa hóa (max roll) giá trị các dòng mod.",
+          "fallback": ""
+        },
+        {
+          "step": 4,
+          "action": "Thực hiện **Corrosion** tại Arms Dealer để nhận biến đổi đặc biệt cuối cùng.",
+          "fallback": "Nếu đồ bị Corrode thất bại/hỏng dòng, món đồ sẽ bị khóa và không thể craft tiếp."
+        }
+      ],
+      "risk": "Rủi ro Corrode làm hỏng đồ endgame; chi phí Ultimate Ember rất đắt",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Đồ Priceless chỉ xuất hiện ở Lv. 86 stages trở lên và là loại đồ duy nhất nhận được Ultimate affixes qua crafting. Dream affix đã bị bỏ từ SS13.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-ao-giap-priceless-endgame-cho-youga-2-spacetime-elapse-dot",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Áo Giáp Priceless Endgame cho Youga 2 Spacetime Elapse DoT",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Youga 2 Spacetime Elapse DoT",
+        "Youga 3 Splitting Lightning Bolt",
+        "Energy Shield",
+        "DoT"
+      ],
+      "baseItem": {
+        "name": "Priceless Energy Shield Body Armor Base",
+        "ilvl": "100",
+        "notes": "Đồ Priceless iLvl 100 cho phép nhận 2 mod Ultimate và 2 mod Advanced"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Ultimate Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "maximum Energy Shield",
+        "Damage over Time",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chọn phôi **Priceless** iLvl 100 có Base affixes chuẩn. Dùng **Matchless Ember** ép 2 mod Advanced 'maximum Energy Shield' và 'Damage over Time'.",
+          "fallback": "Tẩy mod Advanced rác tại Arms Dealer rồi roll lại bằng **Matchless Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Tiến hành craft 2 mod Ultimate phòng thủ và sát thương bằng **Ultimate Ember** và **Flame Elementium**.",
+          "fallback": "Tẩy mod Ultimate rác và ép lại bằng **Ultimate Ember**."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Truth Ember** tinh chỉnh giá trị mod đạt ngưỡng tối đa.",
+          "fallback": ""
+        },
+        {
+          "step": 4,
+          "action": "Dùng **Corrosion** để có cơ hội đột biến chỉ số.",
+          "fallback": "Nếu Corrode ra dòng xấu, dừng craft vì đồ đã bị Corrode không thể sửa lại."
+        }
+      ],
+      "risk": "Thất bại khi Corrode khiến trang bị không thể sửa đổi tiếp",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị loại bỏ từ bản SS13; cơ chế Priceless gear là nguồn nâng cấp Ultimate affix duy nhất.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.787Z"
+    },
+    {
+      "id": "torchlight-craft-gang-tay-priceless-endgame-cho-rehan-2-erika-1",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Găng Tay Priceless Endgame cho Rehan 2 & Erika 1",
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Rehan 2 Seething Silhouette",
+        "Erika 1 Corrosive Throw",
+        "Attack",
+        "Melee"
+      ],
+      "baseItem": {
+        "name": "Priceless Attack Gloves Base",
+        "ilvl": "100",
+        "notes": "Cần phôi Priceless iLvl 100 rơi từ map Lv.86+"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Ultimate Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Attack Speed",
+        "Critical Strike Rating",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Matchless Ember** craft 2 mod Advanced 'Attack Speed' và 'Critical Strike Rating' trên phôi **Priceless**.",
+          "fallback": "Tẩy mod Advanced và làm lại nếu tier quá thấp."
+        },
+        {
+          "step": 2,
+          "action": "Sử dụng **Ultimate Ember** để craft các dòng mod Ultimate bổ trợ sát thương/phòng thủ.",
+          "fallback": "Tẩy mod Ultimate ngẫu nhiên hỏng và craft lại bằng **Ultimate Ember**."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Truth Ember** tối ưu giá trị dòng.",
+          "fallback": ""
+        },
+        {
+          "step": 4,
+          "action": "Cuối cùng dùng **Corrosion** tại Arms Dealer để có cơ hội nhận dòng đột biến độc quyền.",
+          "fallback": "Nếu Corrode thất bại, giữ nguyên chỉ số hiện tại (không thể craft thêm)."
+        }
+      ],
+      "risk": "Đồ bị Corrode khóa vĩnh viễn không thể chỉnh sửa",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Netherrealm Compass như Militant Compass (+50% chance) và Priceless Militant Compass (+100% chance) giúp tăng tỉ lệ rớt đồ Priceless.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.788Z"
+    },
+    {
+      "id": "torchlight-craft-vong-co-priceless-endgame-cho-selena-1-howling-gale-wilting-beam",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Craft Vòng Cổ Priceless Endgame cho Selena 1 Howling Gale & Wilting Beam",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Selena 1 Howling Gale",
+        "Selena 1 Wilting Beam",
+        "Caster",
+        "DoT"
+      ],
+      "baseItem": {
+        "name": "Priceless Amulet Base",
+        "ilvl": "100",
+        "notes": "Cần phôi Priceless iLvl 100 thu thập từ Netherrealm Lv. 86+"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Ultimate Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Spell Damage",
+        "DoT Speed",
+        "maximum Energy Shield"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Ép 2 mod Advanced 'Spell Damage' và 'DoT Speed' bằng **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Tẩy mod Advanced tại Arms Dealer nếu ra dòng không mong muốn."
+        },
+        {
+          "step": 2,
+          "action": "Ép thêm 2 mod Ultimate bằng **Ultimate Ember**.",
+          "fallback": "Tẩy mod Ultimate hỏng và dùng **Ultimate Ember** craft lại."
+        },
+        {
+          "step": 3,
+          "action": "Roll giá trị hoàn hảo cho toàn bộ mod bằng **Truth Ember**.",
+          "fallback": ""
+        },
+        {
+          "step": 4,
+          "action": "Sử dụng **Corrosion** để nâng tầm trang bị.",
+          "fallback": "Đồ sau khi Corrode không thể craft tiếp, chấp nhận kết quả."
+        }
+      ],
+      "risk": "Rủi ro Corrode làm mất tác dụng hoặc khóa trang bị",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-30T03:35:06.788Z"
+    },
+    {
       "id": "torchlight-early-game-weapon-for-erika-1-corrosive-throw",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -219,15 +815,15 @@
       "updatedAt": "2026-12-29T04:46:18.910Z"
     }
   ],
-  "added": 5,
+  "added": 11,
   "sources": [
     "https://tlidb.com/en/Priceless",
     "https://torchlight.xd.com/",
-    "https://en.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://en.wikipedia.org/wiki/Torchlight",
     "https://torchlightcurriculum.com/torchlight/"
   ],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.6-flash",
   "game": "tli",
-  "updatedAt": "2026-12-29T04:46:18.911Z"
+  "updatedAt": "2026-12-30T03:35:06.788Z"
 }

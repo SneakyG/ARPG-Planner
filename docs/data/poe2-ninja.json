@@ -3,7 +3,7 @@
   "league": "Conquerors of Wraeclast",
   "unit": "exalted",
   "source": "https://poe.ninja/poe2/economy",
-  "snapshotAt": "2026-12-29T23:42:41.739Z",
+  "snapshotAt": "2026-12-30T03:29:16.358Z",
   "index": {
     "Runeseeker's Call": {
       "slot": "weapon",
@@ -1363,15 +1363,7 @@
       "price": 22.619025,
       "div": 0.06105,
       "listings": 4932,
-      "change": 65,
-      "mods": [
-        "You are Immune to Bleeding",
-        "(100-150)% increased Evasion Rating",
-        "Gain (10-20)% of Damage as Extra Cold Damage",
-        "+(30-40) to Dexterity",
-        "25% increased Freeze Duration on Enemies",
-        "Evasion Rating is doubled if you have not been Hit Recently"
-      ]
+      "change": 65
     },
     "Fidelio": {
       "slot": "helmet",
@@ -1727,17 +1719,7 @@
       "price": 4.901715,
       "div": 0.01323,
       "listings": 7792,
-      "change": -31,
-      "mods": [
-        "+1 to Level of all Corrupted Skill Gems",
-        "Only Soul Cores can be Socketed in this item",
-        "This item gains bonuses from Socketed Soul Cores as though it was also a Helmet",
-        "This item gains bonuses from Socketed Soul Cores as though it was also a Shield",
-        "This item gains bonuses from Socketed Soul Cores as though it was also Boots",
-        "This item gains bonuses from Socketed Soul Cores as though it was also Gloves",
-        "Has no Attribute Requirements",
-        "(201-298)% increased Evasion Rating"
-      ]
+      "change": -31
     },
     "Rathpith Globe": {
       "slot": "offhand",
@@ -1782,15 +1764,7 @@
       "price": 1.00035,
       "div": 0.0027,
       "listings": 7269,
-      "change": -93,
-      "mods": [
-        "10% increased Movement Speed",
-        "(100-150)% increased Armour and Evasion",
-        "+(115-155) to maximum Life",
-        "+(11-17)% to Chaos Resistance",
-        "Targets you Fully Armour Break count as on Full Life",
-        "Critical Hits Break (500-749) Armour"
-      ]
+      "change": -93
     },
     "Aegis Aurora": {
       "slot": "offhand",
@@ -1883,7 +1857,14 @@
       "price": 8.89941,
       "div": 0.02402,
       "listings": 4768,
-      "change": -35
+      "change": -35,
+      "mods": [
+        "(50-70)% increased Evasion and Energy Shield",
+        "Adds 1 to (30-50) Lightning damage to Attacks",
+        "+(15-25) to Intelligence",
+        "+(25-35)% to Lightning Resistance",
+        "Life Leech is Converted to Energy Shield Leech"
+      ]
     },
     "Starkonja's Head": {
       "slot": "helmet",
@@ -2051,7 +2032,14 @@
       "price": 1.01517,
       "div": 0.00274,
       "listings": 6039,
-      "change": -72
+      "change": -72,
+      "mods": [
+        "(150-200)% increased Armour and Energy Shield",
+        "+(20-30) to Strength and Intelligence",
+        "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+        "Enemies in your Presence are Blinded",
+        "The Bodach haunts your Presence"
+      ]
     },
     "The Auspex": {
       "slot": "body",
@@ -2221,12 +2209,7 @@
       "price": 5.07585,
       "div": 0.0137,
       "listings": 1565,
-      "change": -16,
-      "mods": [
-        "+100 to maximum Energy Shield",
-        "+(29-37)% to Chaos Resistance",
-        "35% of Maximum Life Converted to Energy Shield"
-      ]
+      "change": -16
     },
     "Candlemaker": {
       "slot": "gloves",
@@ -2262,13 +2245,7 @@
       "price": 0.27416999999999997,
       "div": 0.00074,
       "listings": 9830,
-      "change": -77,
-      "mods": [
-        "+(60-100) to maximum Mana",
-        "(10-20)% increased Rarity of Items found",
-        "Gain (10-15)% of maximum Life as Extra maximum Energy Shield",
-        "10% of Damage taken bypasses Energy Shield"
-      ]
+      "change": -77
     },
     "Scold's Bridle": {
       "slot": "helmet",
@@ -2504,7 +2481,14 @@
       "price": 9.999795,
       "div": 0.02699,
       "listings": 4996,
-      "change": 176
+      "change": 176,
+      "mods": [
+        "(150-240)% increased Armour and Evasion",
+        "+(25-35) to Dexterity",
+        "Gain (15-30)% of Evasion Rating as extra Armour",
+        "You are Blind",
+        "The Effect of Blind on you is reversed"
+      ]
     },
     "Ashrend": {
       "slot": "body",
@@ -2910,14 +2894,7 @@
       "price": 0.915135,
       "div": 0.00247,
       "listings": 8871,
-      "change": -24,
-      "mods": [
-        "10% increased Movement Speed",
-        "+(20-30) to maximum Energy Shield",
-        "+(5-10) to Intelligence",
-        "(20-30)% reduced Energy Shield Recharge Rate",
-        "100% faster start of Energy Shield Recharge"
-      ]
+      "change": -24
     },
     "Lochtonial Caress": {
       "slot": "gloves",
@@ -3039,13 +3016,7 @@
       "price": 0.915135,
       "div": 0.00247,
       "listings": 9861,
-      "change": -24,
-      "mods": [
-        "+(20-30) to maximum Energy Shield",
-        "100% increased Spell Damage",
-        "+(10-15) to Intelligence",
-        "Spells have +0.1 seconds to Total Cast Time"
-      ]
+      "change": -24
     },
     "Silverthorne": {
       "slot": "offhand",
@@ -3277,14 +3248,7 @@
       "price": 0.91143,
       "div": 0.00246,
       "listings": 7273,
-      "change": -11,
-      "mods": [
-        "(50-80)% increased Energy Shield",
-        "(10-15)% increased Rarity of Items found",
-        "(20-30)% increased Critical Hit Chance",
-        "+(10-20)% to Lightning Resistance",
-        "Eldritch Battery"
-      ]
+      "change": -11
     },
     "Deidbell": {
       "slot": "helmet",
@@ -3960,7 +3924,17 @@
       "price": 21.529947000000003,
       "div": 0.05897,
       "listings": 10000,
-      "change": 1655
+      "change": 1655,
+      "mods": [
+        "Inflict Abyssal Wasting on Hit",
+        "(5-10)% increased maximum Mana",
+        "(30-40)% increased Evasion Rating",
+        "(5-10)% increased maximum Life",
+        "(30-39)% increased maximum Energy Shield",
+        "Gain (9-12)% of Damage as Extra Fire Damage",
+        "(30-40)% increased Armour",
+        "(16-25)% faster start of Energy Shield Recharge"
+      ]
     },
     "Blackflame": {
       "slot": "ring",
@@ -4050,17 +4024,7 @@
       "price": 7.999341,
       "div": 0.02191,
       "listings": 3115,
-      "change": -7,
-      "mods": [
-        "(7-10)% increased Cast Speed",
-        "(20-30)% increased Spell Damage",
-        "(10-15)% increased Cast Speed",
-        "Left ring slot: Projectiles from Spells cannot Chain",
-        "Left ring slot: Projectiles from Spells Fork",
-        "Right ring slot: Projectiles from Spells Chain +1 times",
-        "Right ring slot: Projectiles from Spells cannot Fork",
-        "Projectiles from Spells cannot Pierce"
-      ]
+      "change": -7
     },
     "Shavronne's Satchel": {
       "slot": "belt",
@@ -4175,17 +4139,7 @@
       "price": 2.000748,
       "div": 0.00548,
       "listings": 10000,
-      "change": -18,
-      "mods": [
-        "Has (1-2) Charm Slots",
-        "20% of Flask Recovery applied Instantly",
-        "(1-20)% increased Charm Charges gained",
-        "(1-20)% reduced Charm Charges gained",
-        "(1-10)% increased Charm Charges used",
-        "(1-10)% reduced Charm Charges used",
-        "(20-30)% increased bonuses gained from left Equipped Ring",
-        "(20-30)% increased bonuses gained from right Equipped Ring"
-      ]
+      "change": -18
     },
     "Veilpiercer": {
       "slot": "ring",
@@ -4212,17 +4166,7 @@
       "price": 1.89852,
       "div": 0.0052,
       "listings": 10000,
-      "change": 55,
-      "mods": [
-        "Has (1-2) Charm Slots",
-        "Flasks gain (0.25-0.33) charges per Second",
-        "(50-94)% increased effect of Socketed Augment Items",
-        "This item gains bonuses from Socketed Items as though it was a Shield",
-        "This item gains bonuses from Socketed Items as though it was Gloves",
-        "This item gains bonuses from Socketed Items as though it was Boots",
-        "This item gains bonuses from Socketed Items as though it was a Helmet",
-        "This item gains bonuses from Socketed Items as though it was a Body Armour"
-      ]
+      "change": 55
     },
     "Idol of Uldurn": {
       "slot": "amulet",
@@ -4714,11 +4658,7 @@
       "price": 22.010505,
       "div": 0.05973,
       "listings": 963,
-      "change": -24,
-      "mods": [
-        "(100-150)% increased Charges per use",
-        "Lose 50% of current Runic Ward when Effect ends to gain\n200% of that amount as Guard for 10 seconds"
-      ]
+      "change": -24
     },
     "Melting Maelstrom": {
       "slot": "flask",
@@ -4803,7 +4743,11 @@
       "price": 242.1045,
       "div": 0.657,
       "listings": 515,
-      "change": 22
+      "change": 22,
+      "mods": [
+        "Used when you become Stunned",
+        "Defend with 200% of Armour during effect"
+      ]
     },
     "Nascent Hope": {
       "slot": "flask",
@@ -4858,7 +4802,12 @@
       "price": 4.00191,
       "div": 0.01086,
       "listings": 4960,
-      "change": -18
+      "change": -18,
+      "mods": [
+        "Used when you start Bleeding",
+        "Gains (0.15-0.2) Charges per Second",
+        "Creates Consecrated Ground on use"
+      ]
     },
     "Ngamahu's Chosen": {
       "slot": "flask",
@@ -4881,7 +4830,12 @@
       "price": 0.998635,
       "div": 0.00271,
       "listings": 7111,
-      "change": -18
+      "change": -18,
+      "mods": [
+        "Used when you become Poisoned",
+        "Recover Life equal to (40-60)% of Mana Flask's Recovery Amount when used",
+        "Recover Mana equal to (15-20)% of Life Flask's Recovery Amount when used"
+      ]
     },
     "Breath of the Mountains": {
       "slot": "flask",
@@ -4899,12 +4853,7 @@
       "price": 0.910195,
       "div": 0.00247,
       "listings": 9001,
-      "change": -25,
-      "mods": [
-        "Used when you take Lightning damage from a Hit",
-        "(30-40)% increased Charges gained",
-        "Grants a Frenzy Charge on use"
-      ]
+      "change": -25
     },
     "Voices": {
       "slot": "jewel",
@@ -5473,124 +5422,6 @@
         }
       ]
     },
-    "1-0-conquerors-of-wraeclast-thorns-ritualist": {
-      "name": "Thorns Ritualist",
-      "scannedAt": "2026-12-29T04:44:58.232Z",
-      "items": [
-        {
-          "name": "Sculpted Suffering",
-          "from": [
-            "hướng dẫn AI trên trang",
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "The Brass Dome",
-          "from": [
-            "hướng dẫn AI trên trang",
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Briarpatch",
-          "from": [
-            "hướng dẫn AI trên trang",
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Prized Pain",
-          "from": [
-            "hướng dẫn AI trên trang",
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Tangletongue",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Tyranny's Grip",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "The Honoured Dead",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Headhunter",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Cradle of Blood",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Pale Sovereign's Demand",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Undying Hate",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Heart of the Well",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Kalandra's Touch",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Lavianga's Spirits",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Rite of Passage",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "The Fall of the Axe",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Megalomaniac",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "From Nothing",
-          "from": [
-            "maxroll.gg"
-          ]
-        }
-      ]
-    },
     "1-0-conquerors-of-wraeclast-lightning-spear-amazon": {
       "name": "Lightning Spear Amazon",
       "scannedAt": "2026-12-29T17:18:51.871Z",
@@ -5699,30 +5530,52 @@
         }
       ]
     },
-    "1-0-conquerors-of-wraeclast-essence-drain-lich": {
-      "name": "Essence Drain Lich",
-      "scannedAt": "2026-12-29T04:44:58.486Z",
+    "1-0-conquerors-of-wraeclast-thorns-ritualist": {
+      "name": "Thorns Ritualist",
+      "scannedAt": "2026-12-30T03:29:15.864Z",
       "items": [
         {
-          "name": "Ghostwrithe",
+          "name": "Sculpted Suffering",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Brass Dome",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Briarpatch",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Prized Pain",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Tyranny's Grip",
           "from": [
             "maxroll.gg"
           ]
         },
         {
-          "name": "Atziri's Disdain",
+          "name": "Essentia Sanguis",
           "from": [
             "maxroll.gg"
           ]
         },
         {
-          "name": "Doedre's Tenure",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Visage of Ayah",
+          "name": "Mageblood",
           "from": [
             "maxroll.gg"
           ]
@@ -5734,139 +5587,7 @@
           ]
         },
         {
-          "name": "Ventor's Gamble",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Snakepit",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Darkness Enthroned",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Ingenuity",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Olroth's Resolve",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Rite of Passage",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Megalomaniac",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Heart of the Well",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "From Nothing",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Prism of Belief",
-          "from": [
-            "maxroll.gg"
-          ]
-        }
-      ]
-    },
-    "1-0-conquerors-of-wraeclast-ice-shot-deadeye": {
-      "name": "Ice Shot Deadeye",
-      "scannedAt": "2026-12-29T04:44:58.968Z",
-      "items": [
-        {
-          "name": "Hyrri's Ire",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Cadiro's Gambit",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Headhunter",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "The Fall of the Axe",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Valako's Roar",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Heart of the Well",
-          "from": [
-            "maxroll.gg"
-          ]
-        }
-      ]
-    },
-    "1-0-conquerors-of-wraeclast-arc-stormweaver": {
-      "name": "Arc Stormweaver",
-      "scannedAt": "2026-12-29T04:44:59.300Z",
-      "items": [
-        {
-          "name": "Atziri's Splendour",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Luminous Pace",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Doedre's Tenure",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Headhunter",
-          "from": [
-            "maxroll.gg"
-          ]
-        },
-        {
-          "name": "Ingenuity",
+          "name": "Cradle of Blood",
           "from": [
             "maxroll.gg"
           ]
@@ -5884,7 +5605,43 @@
           ]
         },
         {
+          "name": "The Fall of the Axe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "For Utopia",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
           "name": "Nascent Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Sanguis Heroum",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Arakaali's Gift",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Pale Sovereign's Demand",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Undying Hate",
           "from": [
             "maxroll.gg"
           ]
@@ -5902,7 +5659,45 @@
           ]
         },
         {
+          "name": "Kalandra's Touch",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
           "name": "From Nothing",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
+    "1-0-conquerors-of-wraeclast-shrapnel-and-dart-trap-infiltrator": {
+      "name": "Shrapnel and Dart Trap Infiltrator",
+      "scannedAt": "2026-12-30T03:29:16.172Z",
+      "items": [
+        {
+          "name": "Decree of Acuity",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Grip of Kulemak",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Vestige of Darkness",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Mageblood",
           "from": [
             "maxroll.gg"
           ]
@@ -6021,9 +5816,9 @@
       "scannedAt": "2026-12-29T17:18:52.509Z",
       "items": []
     },
-    "1-0-conquerors-of-wraeclast-t-deadeye-ranger": {
-      "name": "Deadeye Ranger",
-      "scannedAt": "2026-12-29T17:18:52.681Z",
+    "1-0-conquerors-of-wraeclast-t-ice-shot-deadeye": {
+      "name": "Ice Shot Deadeye",
+      "scannedAt": "2026-12-30T03:29:16.358Z",
       "items": [
         {
           "name": "Cadiro's Gambit",
@@ -6036,5 +5831,5 @@
   },
   "errors": [],
   "game": "poe2",
-  "updatedAt": "2026-12-29T23:42:41.739Z"
+  "updatedAt": "2026-12-30T03:29:16.358Z"
 }
