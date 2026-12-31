@@ -6,33 +6,31 @@
       "label": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
       "patch": "SS15",
       "name": "Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "updatedAt": "2026-12-28T16:35:32.379Z",
+      "updatedAt": "2026-12-31T03:26:44.431Z",
       "builds": [
         {
           "rank": 1,
-          "name": "Selena 1 Howling Gale",
+          "name": "Selena 1 - Howling Gale",
           "search_en": "Selena 1 Howling Gale",
-          "class": "Selena 1 — Sing with the Tide",
+          "class": "Selena 1 - Sing with the Tide",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
           "difficulty": "Dễ",
           "clear": 4,
           "boss": 4,
-          "tank": 4,
-          "why": "Lựa chọn hàng đầu cho league start nhờ độ khó Dễ, ngân sách Thấp và xếp ở Tier S.",
+          "tank": 3,
+          "why": "Build S-tier có lối chơi đơn giản, khả năng làm chậm và đóng băng tốt, rất thích hợp khởi đầu mùa giải không cần vốn.",
           "skill": "Howling Gale",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Lối chơi dễ tiếp cận",
-            "Ngân sách đầu tư ban đầu thấp",
-            "Khả năng đóng băng an toàn"
+            "Lối chơi đơn giản và dễ vận hành",
+            "Khả năng đóng băng quái tốt"
           ],
           "cons": [
-            "Sát thương về sau phụ thuộc đồ",
-            "Tốc độ clear không tối ưu nhất"
+            "Cần trang bị tốt hơn ở endgame sâu"
           ],
           "upgrades": {},
           "tags": [
@@ -42,7 +40,7 @@
           "pactspirits": [],
           "guides": [
             {
-              "title": "Selena 1 Sing with the Tide Overview",
+              "title": "Selena 1 Sing with the Tide Guide",
               "url": "https://tlifaq.pages.dev/hero/selena_01/"
             }
           ],
@@ -55,69 +53,27 @@
         },
         {
           "rank": 2,
-          "name": "Gemma 2 Frost Core / Ice Shards",
-          "search_en": "Gemma 2 Frost Core Ice Shards",
-          "class": "Gemma 2 — Frostbitten Heart",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "clear": 4,
-          "boss": 3,
-          "tank": 4,
-          "why": "Build có độ khó Dễ và được buff ở SS14, cực kỳ thích hợp bắt đầu với 0 vốn.",
-          "skill": "Frost Core",
-          "price": null,
-          "priceTrend": "",
-          "priceTrendNote": "",
-          "pros": [
-            "Rất dễ chơi cho tân thủ",
-            "Chi phí khởi điểm rất thấp",
-            "Được buff trong mùa SS14"
-          ],
-          "cons": [
-            "Xếp ở Tier A",
-            "Cần nâng cấp để đánh boss mạnh"
-          ],
-          "upgrades": {},
-          "tags": [
-            "spell",
-            "cold"
-          ],
-          "pactspirits": [],
-          "guides": [],
-          "stage": "",
-          "share": "",
-          "shareOf": "",
-          "move": "",
-          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-gemma-2-frost-core-ice-shards",
-          "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
-        },
-        {
-          "rank": 3,
-          "name": "Erika 1 Corrosive Throw",
+          "name": "Erika 1 - Corrosive Throw",
           "search_en": "Erika 1 Corrosive Throw",
-          "class": "Erika 1 — Wind Stalker",
+          "class": "Erika 1 - Wind Stalker",
           "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
           "difficulty": "Trung bình",
           "clear": 5,
-          "boss": 4,
+          "boss": 3,
           "tank": 3,
-          "why": "Đạt Tier S với ngân sách Thấp, tốc độ clear Netherrealm nhanh chóng.",
+          "why": "Lựa chọn Tier S hàng đầu cho League Start với tốc độ di chuyển và clear Netherrealm cực nhanh ở mức ngân sách thấp.",
           "skill": "Corrosive Throw",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Tốc độ clear map rất cao",
-            "Ngân sách khởi điểm thấp",
-            "Tier S mạnh mẽ"
+            "Tốc độ di chuyển và clear map cực nhanh",
+            "Chi phí đầu tư ban đầu thấp"
           ],
           "cons": [
-            "Độ khó ở mức Trung bình",
-            "Khả năng chống chịu trung bình"
+            "Khả năng chống chịu ở mức trung bình"
           ],
           "upgrades": {},
           "tags": [
@@ -127,7 +83,7 @@
           "pactspirits": [],
           "guides": [
             {
-              "title": "Erika 1 Wind Stalker Overview",
+              "title": "Erika 1 Wind Stalker Guide",
               "url": "https://tlifaq.pages.dev/hero/erika_01/"
             }
           ],
@@ -139,40 +95,81 @@
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         },
         {
-          "rank": 4,
-          "name": "Youga 3 Splitting Lightning Bolt",
-          "search_en": "Youga 3 Splitting Lightning Bolt",
-          "class": "Youga 3 — The Ultimate One",
+          "rank": 3,
+          "name": "Rosa 2 - Frost Spike",
+          "search_en": "Rosa 2 Frost Spike",
+          "class": "Rosa 2 - Unsullied Blade",
           "tier": "S",
-          "playstyle": "Speed Mapper",
-          "budget": "Thấp",
+          "playstyle": "All-Rounder",
+          "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "clear": 5,
-          "boss": 3,
-          "tank": 3,
-          "why": "Nhận được buff ở SS14, nằm ở Tier S và chi phí đầu tư ban đầu thấp.",
-          "skill": "Splitting Lightning Bolt",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Hỗ trợ nâng cấp liên tục từ level 1 đến Profound, cân bằng tốt giữa khả năng phòng thủ và sát thương.",
+          "skill": "Frost Spike",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Clear quái diện rộng cực tốt",
-            "Được buff mạnh trong SS14",
-            "Yêu cầu ngân sách thấp"
+            "Tiến trình chơi mượt từ level 1 lên Profound",
+            "Độ chống chịu tốt"
           ],
           "cons": [
-            "Chỉ tối ưu ở giai đoạn Start",
-            "Độ khó thao tác trung bình"
+            "Dù bị nerf nhẹ ở SS14 nhưng vẫn yêu cầu ngân sách trung bình"
           ],
           "upgrades": {},
           "tags": [
-            "spell",
-            "lightning"
+            "attack",
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Youga 3 The Ultimate One Overview",
+              "title": "Rosa 2 Unsullied Blade Guide",
+              "url": "https://tlifaq.pages.dev/hero/rosa_02/"
+            }
+          ],
+          "stage": "",
+          "share": "",
+          "shareOf": "",
+          "move": "",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-rosa-2-frost-spike",
+          "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
+        },
+        {
+          "rank": 4,
+          "name": "Youga 3 - Hound's Fangs Physical Trauma",
+          "search_en": "Youga 3 Hound's Fangs",
+          "class": "Youga 3 - The Ultimate One",
+          "tier": "S",
+          "playstyle": "Boss Killer",
+          "budget": "Trung bình",
+          "difficulty": "Khó",
+          "clear": 4,
+          "boss": 5,
+          "tank": 3,
+          "why": "Được buff ở SS14 và thuộc S Tier, gây sát thương Physical Trauma vượt trội từ khởi đầu đến endgame.",
+          "skill": "Hound's Fangs",
+          "price": null,
+          "priceTrend": "",
+          "priceTrendNote": "",
+          "pros": [
+            "Sát thương đầu ra cực mạnh nhờ hiệu ứng Trauma",
+            "Tăng tiến sức mạnh về sau rất tốt"
+          ],
+          "cons": [
+            "Đòi hỏi thao tác và kỹ năng chơi tốt"
+          ],
+          "upgrades": {},
+          "tags": [
+            "attack",
+            "persistent"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Youga 3 The Ultimate One Guide",
               "url": "https://tlifaq.pages.dev/hero/youga_03/"
             }
           ],
@@ -180,14 +177,57 @@
           "share": "",
           "shareOf": "",
           "move": "",
-          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-youga-3-splitting-lightning-bolt",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-youga-3-hound-s-fangs-physical-",
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         },
         {
           "rank": 5,
-          "name": "Youga 2 Spacetime Elapse DoT",
-          "search_en": "Youga 2 Spacetime Elapse DoT",
-          "class": "Youga 2 — Spacetime Elapse",
+          "name": "Rehan 2 - Frost Spike Campaign to Profound",
+          "search_en": "Rehan 2 Frost Spike",
+          "class": "Rehan 2 - Seething Silhouette",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Trung bình",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 4,
+          "why": "Build có lộ trình tiến cấp rõ ràng từ Groundshaker sang Frost Spike + Spiral Strike, giúp chinh phục Campaign và Netherrealm an toàn.",
+          "skill": "Frost Spike",
+          "price": null,
+          "priceTrend": "",
+          "priceTrendNote": "",
+          "pros": [
+            "Khả năng sinh tồn và chống chịu ổn định",
+            "Lộ trình chuyển đổi skill rõ ràng"
+          ],
+          "cons": [
+            "Bị nerf ở SS14 nhưng vẫn ở vị trí S Tier"
+          ],
+          "upgrades": {},
+          "tags": [
+            "attack",
+            "cold"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Rehan 2 Seething Silhouette Guide",
+              "url": "https://tlifaq.pages.dev/hero/rehan_02/"
+            }
+          ],
+          "stage": "",
+          "share": "",
+          "shareOf": "",
+          "move": "",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-rehan-2-frost-spike-campaign-to",
+          "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
+        },
+        {
+          "rank": 6,
+          "name": "Gemma 2 - Frost Core / Ice Shards",
+          "search_en": "Gemma 2 Frost Core",
+          "class": "Gemma 2 - Frostbitten Heart",
           "tier": "A",
           "playstyle": "Speed Mapper",
           "budget": "Thấp",
@@ -195,44 +235,42 @@
           "clear": 4,
           "boss": 3,
           "tank": 3,
-          "why": "Lối chơi dễ điều khiển với lượng ngân sách thấp, phù hợp khởi đầu không cần trang bị đắt tiền.",
-          "skill": "Mind Control",
+          "why": "Được buff trong SS14, lối chơi dễ thao tác và ngân sách thấp rất phù hợp cho người chơi mới bắt đầu.",
+          "skill": "Frost Core",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Thao tác chơi rất dễ",
-            "Ngân sách ban đầu rẻ",
-            "Sát thương duy trì ổn định"
+            "Dễ vận hành, phù hợp cho người mới",
+            "Đã được buff thêm sức mạnh ở SS14"
           ],
           "cons": [
-            "Thuộc Tier A",
-            "Dồn sát thương boss chậm hơn"
+            "Khả năng dứt điểm boss endgame cần bổ sung trang bị"
           ],
           "upgrades": {},
           "tags": [
             "spell",
-            "persistent"
+            "cold"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Youga 2 Spacetime Elapse Overview",
-              "url": "https://tlifaq.pages.dev/hero/youga_02/"
+              "title": "Gemma 2 Frostbitten Heart Guide",
+              "url": "https://tlifaq.pages.dev/hero/gemma_02/"
             }
           ],
           "stage": "",
           "share": "",
           "shareOf": "",
           "move": "",
-          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-youga-2-spacetime-elapse-dot",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-gemma-2-frost-core-ice-shards",
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         },
         {
-          "rank": 6,
-          "name": "Selena 1 Wilting Beam",
+          "rank": 7,
+          "name": "Selena 1 - Wilting Beam",
           "search_en": "Selena 1 Wilting Beam",
-          "class": "Selena 1 — Sing with the Tide",
+          "class": "Selena 1 - Sing with the Tide",
           "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "Thấp",
@@ -240,30 +278,28 @@
           "clear": 4,
           "boss": 4,
           "tank": 3,
-          "why": "Build Tier S giúp cày từ league start lên đến T8 Netherrealm mượt mà với vốn ít.",
+          "why": "Dùng Erosion DoT kết hợp cơ chế Reap giúp vượt qua các mốc Netherrealm đến T8 dễ dàng với chi phí thấp.",
           "skill": "Wilting Beam",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Leo từ Start đến T8 tốt",
-            "Chi phí khởi điểm thấp",
-            "Sát thương DoT Erosion mạnh"
+            "Sát thương DoT theo thời gian ổn định",
+            "Yêu cầu tài nguyên khởi đầu thấp"
           ],
           "cons": [
-            "Độ khó thao tác trung bình",
-            "Cần làm quen cơ chế Reap"
+            "Phụ thuộc vào cơ chế gây sát thương DoT"
           ],
           "upgrades": {},
           "tags": [
             "spell",
-            "persistent",
-            "erosion"
+            "erosion",
+            "persistent"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Selena 1 Sing with the Tide Overview",
+              "title": "Selena 1 Sing with the Tide Guide",
               "url": "https://tlifaq.pages.dev/hero/selena_01/"
             }
           ],
@@ -275,102 +311,138 @@
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         },
         {
-          "rank": 7,
-          "name": "Rehan 2 Seething Silhouette",
-          "search_en": "Rehan 2 Seething Silhouette",
-          "class": "Rehan 2 — Seething Silhouette",
-          "tier": "S",
+          "rank": 8,
+          "name": "Youga 2 - Spacetime Elapse DoT",
+          "search_en": "Youga 2 Spacetime Elapse DoT",
+          "class": "Youga 2 - Spacetime Elapse",
+          "tier": "A",
           "playstyle": "All-Rounder",
-          "budget": "Trung bình",
-          "difficulty": "Trung bình",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
           "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Nằm ở Tier S và có thể sử dụng xuyên suốt từ Start đến Endgame.",
-          "skill": "Whirlwind",
+          "boss": 3,
+          "tank": 3,
+          "why": "Tối ưu ngân sách khởi điểm, điều khiển dễ dàng và rất phù hợp để farm những đồng Flame Elementium đầu tiên.",
+          "skill": "Mind Control",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Khả năng sinh tồn khá tốt",
-            "Tiềm năng endgame rất cao",
-            "Xếp ở Tier S"
+            "Dễ điều khiển và thao tác",
+            "Ngân sách đầu tư ban đầu cực thấp"
           ],
           "cons": [
-            "Ngân sách ở mức Trung bình",
-            "Bị nerf nhẹ ở SS14"
+            "Tốc độ diệt boss khó ở mức vừa phải"
           ],
           "upgrades": {},
           "tags": [
-            "attack"
+            "spell",
+            "persistent"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Rehan 2 Seething Silhouette Overview",
-              "url": "https://tlifaq.pages.dev/hero/rehan_02/"
+              "title": "Youga 2 Spacetime Elapse Guide",
+              "url": "https://tlifaq.pages.dev/hero/youga_02/"
             }
           ],
           "stage": "",
           "share": "",
           "shareOf": "",
           "move": "",
-          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-rehan-2-seething-silhouette",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-youga-2-spacetime-elapse-dot",
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         },
         {
-          "rank": 8,
-          "name": "Rosa 2 Frost Spike",
-          "search_en": "Rosa 2 Frost Spike",
-          "class": "Rosa 2 — Unsullied Blade",
-          "tier": "S",
-          "playstyle": "All-Rounder",
+          "rank": 9,
+          "name": "Thea 1 - Split Lightning Bolt",
+          "search_en": "Thea 1 Split Lightning Bolt",
+          "class": "Thea 1 - Wisdom of The Gods",
+          "tier": "A",
+          "playstyle": "Speed Mapper",
           "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "clear": 4,
-          "boss": 4,
-          "tank": 4,
-          "why": "Cho phép cày từ level 1 tiến thẳng lên Profound với sức mạnh của Tier S.",
-          "skill": "Frost Spike",
+          "clear": 5,
+          "boss": 3,
+          "tank": 3,
+          "why": "Khả năng dọn quái diện rộng tuyệt vời với Splitting Lightning Bolt và Spell Burst, linh hoạt từ League Start đến Endgame.",
+          "skill": "Splitting Lightning Bolt",
           "price": null,
           "priceTrend": "",
           "priceTrendNote": "",
           "pros": [
-            "Tăng tiến sức mạnh liên tục",
-            "Tối ưu cho cả Start và Endgame",
-            "Thuộc Tier S"
+            "Tốc độ clear map diện rộng rất cao",
+            "Linh hoạt chuyển đổi sang Endgame"
           ],
           "cons": [
-            "Bị nerf ở SS14",
-            "Đòi hỏi ngân sách Trung bình"
+            "Cần mức kinh phí trung bình để tối ưu hoá"
           ],
           "upgrades": {},
           "tags": [
-            "attack",
-            "cold"
+            "spell",
+            "lightning"
           ],
           "pactspirits": [],
           "guides": [
             {
-              "title": "Rosa 2 Unsullied Blade Overview",
-              "url": "https://tlifaq.pages.dev/hero/rosa_02/"
+              "title": "Thea 1 Wisdom of The Gods Guide",
+              "url": "https://tlifaq.pages.dev/hero/thea_01/"
             }
           ],
           "stage": "",
           "share": "",
           "shareOf": "",
           "move": "",
-          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-rosa-2-frost-spike",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-thea-1-split-lightning-bolt",
+          "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
+        },
+        {
+          "rank": 10,
+          "name": "Iris 2 - Erosion Magus",
+          "search_en": "Iris 2 Erosion Magus",
+          "class": "Iris 2 - Vigilant Breeze",
+          "tier": "A",
+          "playstyle": "All-Rounder",
+          "budget": "Trung bình",
+          "difficulty": "Trung bình",
+          "clear": 4,
+          "boss": 4,
+          "tank": 3,
+          "why": "Lối chơi triệu hồi minion Magus an toàn, giúp dọn dẹp campaign và Netherrealm ổn định đến mốc Profound.",
+          "skill": "Summon Erosion Magus",
+          "price": null,
+          "priceTrend": "",
+          "priceTrendNote": "",
+          "pros": [
+            "Lối chơi triệu hồi rảnh tay và an toàn",
+            "Độ phủ sát thương tốt từ Campaign đến Profound"
+          ],
+          "cons": [
+            "Phụ thuộc vào khả năng di chuyển của đệ Magus"
+          ],
+          "upgrades": {},
+          "tags": [
+            "summon",
+            "erosion"
+          ],
+          "pactspirits": [],
+          "guides": [
+            {
+              "title": "Iris 2 Vigilant Breeze Guide",
+              "url": "https://tlifaq.pages.dev/hero/iris_02/"
+            }
+          ],
+          "stage": "",
+          "share": "",
+          "shareOf": "",
+          "move": "",
+          "id": "ss15-torchlight-infinite-assassin-s-creed-crossover-season-iris-2-erosion-magus",
           "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season"
         }
       ],
-      "notes": "Trong mùa SS14 Tartarus, các hero như Youga 3 và Gemma 2 nhận được buff quan trọng, trong khi Rosa 2, Rehan 2 và Selena 2 bị nerf nhẹ nhưng vẫn giữ được thứ hạng cao trong tier list league starter.",
+      "notes": "Bảng xếp hạng dựa trên tổng hợp dữ liệu SS14 Tartarus cho League Start (không cần vốn ban đầu, hạ Sirius và farm currency). Các hero được buff như Youga 3, Gemma 2 mang lại lợi thế lớn khi bắt đầu mùa giải.",
       "sources": [
-        "https://tlifaq.pages.dev/",
-        "https://torchlight.xd.com/",
-        "https://en.wikipedia.org/wiki/Torchlight",
-        "https://store.steampowered.com/app/41500/Torchlight/",
-        "https://torchlightcurriculum.com/torchlight/"
+        "https://tlifaq.pages.dev/"
       ],
       "model": "gemini-3.6-flash"
     },
@@ -663,5 +735,5 @@
     }
   ],
   "game": "tli",
-  "updatedAt": "2026-12-28T16:35:32.379Z"
+  "updatedAt": "2026-12-31T03:26:44.431Z"
 }

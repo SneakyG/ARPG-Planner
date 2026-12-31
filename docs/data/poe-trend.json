@@ -6,7 +6,7 @@
       "label": "3.30 Covens of Umbra",
       "patch": "3.30",
       "name": "Covens of Umbra",
-      "updatedAt": "2026-12-30T03:02:55.544Z",
+      "updatedAt": "2026-12-31T03:04:26.607Z",
       "builds": [
         {
           "id": "3-30-covens-of-umbra-t-ethereal-knives-of-the-massacre-elementalist",
@@ -17,43 +17,49 @@
           "tier": "S",
           "playstyle": "Speed Mapper",
           "budget": "Cao",
-          "difficulty": "Trung bình",
-          "why": "Build cày tiền cực mạnh nhờ tối ưu 615% Item Rarity và shrine buff từ The Covetous Dark để dọn map juiced.",
+          "difficulty": "Khó",
+          "why": "It blinds rares to trigger shrine buffs from The Covetous Dark, moves at silly speed, and stacks Item Rarity while it does it to print currency in juiced maps.",
           "search_en": "Ethereal Knives of the Massacre Elementalist",
           "skill": "Ethereal Knives of the Massacre",
           "stage": "endgame",
           "price": null,
           "pros": [
-            "Tốc độ dọn map siêu nhanh",
-            "Chỉ số Item Rarity cực cao 615%",
-            "Khả năng in currency vượt trội"
+            "Silly speed",
+            "Stacks high Item Rarity",
+            "Prints currency"
           ],
           "cons": [
-            "Yêu cầu vốn rất cao",
-            "Không dùng để diệt boss",
-            "Bắt buộc có Headhunter"
+            "Needs high investment",
+            "Not for boss killing",
+            "Requires Headhunter"
           ],
           "upgrades": {
+            "cheap": [
+              "The Gull",
+              "Blunderbore"
+            ],
+            "mid": [
+              "The Covetous Dark",
+              "Oriath's End"
+            ],
             "high": [
               "Headhunter",
-              "The Covetous Dark",
-              "Elegant Hubris",
-              "Lost Unity"
+              "Elegant Hubris"
             ]
           },
           "priceTrend": "",
           "priceTrendNote": "",
-          "share": "5.2%",
+          "share": "5.1%",
           "shareOf": "build",
-          "move": "up",
-          "shareAt": "25/12/2026",
+          "move": "steady",
+          "shareAt": "30/12/2026",
           "guides": [
             {
-              "title": "Video hướng dẫn bởi 7Masacre",
+              "title": "Watch the video",
               "url": "https://www.youtube.com/watch?v=E35xMRYQk7M"
             },
             {
-              "title": "PoB bởi 7Masacre",
+              "title": "Open the PoB",
               "url": "https://pobb.in/h7_UWmMYUeNz"
             }
           ]
@@ -68,34 +74,45 @@
           "playstyle": "Tanker",
           "budget": "Thấp",
           "difficulty": "Dễ",
-          "why": "Lối chơi thiêu đốt trâu bò, an toàn và có hướng dẫn hoàn chỉnh từ Act 1 tới cấp 100 của Pohx.",
+          "why": "Still a Chieftain build, still tanky and still easy to trust, starting from Act 1 with clear progression.",
           "search_en": "Righteous Fire Chieftain",
           "skill": "Righteous Fire",
           "stage": "both",
           "price": null,
           "pros": [
-            "Cực kỳ trâu bò và an toàn",
-            "Dễ chơi, khởi đầu ngay Act 1",
-            "Hướng dẫn chi tiết đến cấp 100"
+            "Very tanky",
+            "Easy to trust",
+            "Starts in Act 1"
           ],
           "cons": [
-            "Tốc độ dọn map ở mức trung bình",
-            "Sát thương boss phụ thuộc kỹ năng phụ"
+            "Lower single-target DPS",
+            "Slower boss kills"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Sunder for leveling",
+              "Fire Trap"
+            ],
+            "mid": [
+              "Vaal Righteous Fire"
+            ],
+            "high": [
+              "Endgame gear by Pohx"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
-          "share": "4.4%",
+          "share": "4.5%",
           "shareOf": "build",
-          "move": "down",
-          "shareAt": "25/12/2026",
+          "move": "up",
+          "shareAt": "30/12/2026",
           "guides": [
             {
-              "title": "Video hướng dẫn bởi Pohx",
+              "title": "Watch the video",
               "url": "https://www.youtube.com/watch?v=QHdav1bFVls"
             },
             {
-              "title": "Kế hoạch build bởi Pohx",
+              "title": "Open the build plan",
               "url": "https://mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain"
             }
           ]
@@ -110,24 +127,27 @@
           "playstyle": "Speed Mapper",
           "budget": "Cao",
           "difficulty": "Trung bình",
-          "why": "Tận dụng cơ chế cộng dồn shrine buff với vuốt The Covetous Dark và Headhunter để hủy diệt bản đồ.",
+          "why": "Spin and shrine stacking build that destroys maps with Headhunter and specific claw.",
           "search_en": "Cyclone of Tumult Slayer",
           "skill": "Cyclone of Tumult",
           "stage": "endgame",
           "price": null,
           "pros": [
-            "Tốc độ dọn map bá đạo",
-            "Tối ưu hóa shrine buff mạnh mẽ",
-            "Lối chơi xoay mượt mà"
+            "Shrine stacking",
+            "Map destroyer",
+            "Smooth spin playstyle"
           ],
           "cons": [
-            "Không thích hợp làm nhân vật đầu tiên",
-            "Bắt buộc có vuốt The Covetous Dark",
-            "Cần Headhunter để phát huy sức mạnh"
+            "Not a first character",
+            "Needs The Covetous Dark claw",
+            "Better with Headhunter"
           ],
           "upgrades": {
+            "cheap": [
+              "Base gear"
+            ],
             "mid": [
-              "The Covetous Dark"
+              "The Covetous Dark claw"
             ],
             "high": [
               "Headhunter"
@@ -138,14 +158,14 @@
           "share": "3.5%",
           "shareOf": "build",
           "move": "steady",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": [
             {
-              "title": "Video hướng dẫn bởi FGKorbyn21",
+              "title": "Watch the video",
               "url": "https://www.youtube.com/watch?v=kD5CSeMjUyQ"
             },
             {
-              "title": "Kế hoạch build bởi FGKorbyn21",
+              "title": "Open the build plan",
               "url": "https://mobalytics.gg/poe/profile/fgkorbyn21/builds/3-30-shrine-stacker-cyclone-moonfall-fps-and-map-destroyer"
             }
           ]
@@ -160,38 +180,45 @@
           "playstyle": "All-Rounder",
           "budget": "Trung bình",
           "difficulty": "Dễ",
-          "why": "Build đệ triệu hồi mạnh mẽ, tiến trình chuyển đổi mượt từ Absolution sang Spectre khi mua được Wraithlord.",
+          "why": "Strong minion build transitioning smoothly from Absolution to Forged Frostbearers and Wretched Defilers.",
           "search_en": "Wretched Defiler Spectres Necromancer",
           "skill": "Raise Spectre",
           "stage": "both",
           "price": null,
           "pros": [
-            "Luyện cấp dễ dàng trong campaign",
-            "Đội quân minion tự động đánh",
-            "Nâng cấp tiến trình rõ ràng"
+            "Minion army",
+            "Smooth leveling path",
+            "Great clear"
           ],
           "cons": [
-            "Cần mua mũ Wraithlord để chuyển đổi",
-            "Phụ thuộc vào sự sống của Spectre"
+            "Needs Wraithlord",
+            "Minion AI dependence"
           ],
           "upgrades": {
             "cheap": [
-              "Wraithlord"
+              "Absolution for campaign"
+            ],
+            "mid": [
+              "Forged Frostbearers"
+            ],
+            "high": [
+              "Wraithlord",
+              "Wretched Defilers"
             ]
           },
           "priceTrend": "",
           "priceTrendNote": "",
-          "share": "3.1%",
+          "share": "3.2%",
           "shareOf": "build",
-          "move": "up",
-          "shareAt": "25/12/2026",
+          "move": "steady",
+          "shareAt": "30/12/2026",
           "guides": [
             {
-              "title": "Video hướng dẫn bởi Shayd",
+              "title": "Watch the video",
               "url": "https://www.youtube.com/watch?v=Svw_yVtQgAM"
             },
             {
-              "title": "Kế hoạch build bởi Shayd",
+              "title": "Open the build plan",
               "url": "https://maxroll.gg/poe/build-guides/wretched-defiler-spectre-necromancer-league-starter"
             }
           ]
@@ -204,27 +231,38 @@
           "class": "Elementalist",
           "tier": "A",
           "playstyle": "Speed Mapper",
-          "budget": "Trung bình",
+          "budget": "Cao",
           "difficulty": "Trung bình",
-          "why": "Phên bản EK tiêu chuẩn của Elementalist giúp dọn map nhanh chóng và hiệu quả.",
+          "why": "Standard high-damage projectile clearing variant utilizing Elementalist ascendancy.",
           "search_en": "Ethereal Knives Elementalist",
           "skill": "Ethereal Knives",
           "stage": "endgame",
           "price": null,
           "pros": [
-            "Phạm vi dọn kẻ thù rộng",
-            "Tốc độ di chuyển và farm tốt"
+            "Fast clear speed",
+            "Good scaling"
           ],
           "cons": [
-            "Cần trang bị tốt để cân bằng thủ"
+            "Squishy",
+            "High gear requirement"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Basic spell gear"
+            ],
+            "mid": [
+              "Critical strike gear"
+            ],
+            "high": [
+              "High tier wand and jewels"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
           "share": "3.1%",
           "shareOf": "build",
           "move": "steady",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": []
         },
         {
@@ -234,28 +272,39 @@
           "name": "Animate Weapon of Ranged Arms Necromancer",
           "class": "Necromancer",
           "tier": "A",
-          "playstyle": "All-Rounder",
+          "playstyle": "Boss Killer",
           "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "why": "Lối chơi minion tấn công tầm xa an toàn với lượng sát thương ổn định.",
+          "why": "Ranged weapon animation providing high single-target DPS and screen coverage.",
           "search_en": "Animate Weapon of Ranged Arms Necromancer",
           "skill": "Animate Weapon of Ranged Arms",
-          "stage": "both",
+          "stage": "endgame",
           "price": null,
           "pros": [
-            "Tấn công tầm xa an toàn",
-            "Sát thương duy trì tốt"
+            "High ranged DPS",
+            "Solid minion safety"
           ],
           "cons": [
-            "Cần thao tác triệu hồi vũ khí"
+            "Ramping time per map",
+            "Micro-management"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Basic minion items"
+            ],
+            "mid": [
+              "Linked weapon setup"
+            ],
+            "high": [
+              "Optimized animate weapons"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
-          "share": "2.7%",
+          "share": "2.8%",
           "shareOf": "build",
           "move": "steady",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": []
         },
         {
@@ -266,101 +315,130 @@
           "class": "Slayer",
           "tier": "A",
           "playstyle": "All-Rounder",
-          "budget": "Trung bình",
+          "budget": "Cao",
           "difficulty": "Trung bình",
-          "why": "Sát thương cận chiến càn quét với Shockwave kết hợp sức mạnh phục hồi sinh tồn của Slayer.",
+          "why": "Combines Slayer leech and survivability with shockwave burst damage.",
           "search_en": "Void Shockwave Slayer",
           "skill": "Void Shockwave",
           "stage": "endgame",
           "price": null,
           "pros": [
-            "Sát thương diện rộng tốt",
-            "Hút máu và sinh tồn cao"
+            "Great leech",
+            "Strong burst AoE"
           ],
           "cons": [
-            "Cần vũ khí cận chiến sát thương lớn"
+            "Gear dependent"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Starter melee weapon"
+            ],
+            "mid": [
+              "Endgame two-hander"
+            ],
+            "high": [
+              "Awakened gems"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
           "share": "2.7%",
           "shareOf": "build",
           "move": "steady",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": []
-        },
-        {
-          "id": "3-30-covens-of-umbra-t-divine-retribution-gladiator",
-          "season": "3.30 Covens of Umbra",
-          "rank": 8,
-          "name": "Divine Retribution Gladiator",
-          "class": "Gladiator",
-          "tier": "A",
-          "playstyle": "All-Rounder",
-          "budget": "Thấp",
-          "difficulty": "Dễ",
-          "why": "Tân binh mới nổi trên bảng xếp hạng, khởi đầu thuận lợi từ Act 1 lên thẳng Red Maps mà không cần dồn máu.",
-          "search_en": "Divine Retribution Gladiator",
-          "skill": "Divine Retribution",
-          "stage": "starter",
-          "price": null,
-          "pros": [
-            "Khởi đầu tốt từ Act 1 tới Red Maps",
-            "Không yêu cầu stack life",
-            "Khả năng phòng thủ phản công tốt"
-          ],
-          "cons": [
-            "Phụ thuộc cơ chế block/phản công",
-            "Cần canh thời điểm swap skill"
-          ],
-          "upgrades": {},
-          "priceTrend": "",
-          "priceTrendNote": "",
-          "share": "2.5%",
-          "shareOf": "build",
-          "move": "new",
-          "shareAt": "25/12/2026",
-          "guides": [
-            {
-              "title": "Video hướng dẫn bởi madowy",
-              "url": "https://www.youtube.com/watch?v=nOdDpCEG9RQ"
-            },
-            {
-              "title": "PoB bởi madowy",
-              "url": "https://pobb.in/vzoxxxohNTr7"
-            }
-          ]
         },
         {
           "id": "3-30-covens-of-umbra-t-storm-burst-of-repulsion-hierophant",
           "season": "3.30 Covens of Umbra",
-          "rank": 9,
+          "rank": 8,
           "name": "Storm Burst of Repulsion Hierophant",
           "class": "Hierophant",
-          "tier": "B",
-          "playstyle": "All-Rounder",
+          "tier": "A",
+          "playstyle": "Boss Killer",
           "budget": "Trung bình",
           "difficulty": "Trung bình",
-          "why": "Sát thương phép nổ diện rộng kết hợp hoàn hảo với khả năng quản lý Mana và phòng thủ của Hierophant.",
+          "why": "Utilizes totem or self-cast storm burst mechanics with knockback/repulsion utility via Hierophant.",
           "search_en": "Storm Burst of Repulsion Hierophant",
           "skill": "Storm Burst of Repulsion",
-          "stage": "both",
+          "stage": "endgame",
           "price": null,
           "pros": [
-            "Sát thương phép diện rộng dồn dập",
-            "Phòng thủ Mana/Mind over Matter tốt"
+            "Safe distancing",
+            "High boss DPS"
           ],
           "cons": [
-            "Cần đứng im niệm phép"
+            "Channelling playstyle"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Basic casting gear"
+            ],
+            "mid": [
+              "Agnostic setup"
+            ],
+            "high": [
+              "Endgame staff"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
           "share": "2.5%",
           "shareOf": "build",
           "move": "steady",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": []
+        },
+        {
+          "id": "3-30-covens-of-umbra-t-divine-retribution-gladiator",
+          "season": "3.30 Covens of Umbra",
+          "rank": 9,
+          "name": "Divine Retribution Gladiator",
+          "class": "Gladiator",
+          "tier": "S",
+          "playstyle": "All-Rounder",
+          "budget": "Thấp",
+          "difficulty": "Dễ",
+          "why": "Newcomer to the ladder, powerful melee build with no life stacking requirement that starts from Act 1.",
+          "search_en": "Divine Retribution Gladiator",
+          "skill": "Divine Retribution",
+          "stage": "both",
+          "price": null,
+          "pros": [
+            "No life stacking required",
+            "Act 1 starter guide",
+            "Takes to red maps easily"
+          ],
+          "cons": [
+            "Melee range positioning"
+          ],
+          "upgrades": {
+            "cheap": [
+              "Act 1 leveling gear"
+            ],
+            "mid": [
+              "Red map transition gear"
+            ],
+            "high": [
+              "Optimized Gladiator items"
+            ]
+          },
+          "priceTrend": "",
+          "priceTrendNote": "",
+          "share": "2.4%",
+          "shareOf": "build",
+          "move": "new",
+          "shareAt": "30/12/2026",
+          "guides": [
+            {
+              "title": "Watch the video",
+              "url": "https://www.youtube.com/watch?v=nOdDpCEG9RQ"
+            },
+            {
+              "title": "Open the PoB",
+              "url": "https://pobb.in/vzoxxxohNTr7"
+            }
+          ]
         },
         {
           "id": "3-30-covens-of-umbra-t-scorching-ray-of-immolation-chieftain",
@@ -369,39 +447,49 @@
           "name": "Scorching Ray of Immolation Chieftain",
           "class": "Chieftain",
           "tier": "B",
-          "playstyle": "Boss Killer",
-          "budget": "Trung bình",
+          "playstyle": "Tanker",
+          "budget": "Thấp",
           "difficulty": "Dễ",
-          "why": "Biến thể totem của RF Chieftain giúp tăng thêm sát thương đơn mục tiêu khi diệt boss ở cấp độ cao.",
+          "why": "Totem fire burning variant used alongside Righteous Fire, though some players dropped it recently.",
           "search_en": "Scorching Ray of Immolation Chieftain",
           "skill": "Scorching Ray of Immolation",
           "stage": "endgame",
           "price": null,
           "pros": [
-            "Tăng sát thương đơn mục tiêu cho RF",
-            "Rất trâu nhờ nội tại Chieftain"
+            "Adds single-target burn",
+            "Tanky Chieftain base"
           ],
           "cons": [
-            "Tốc độ dọn map chậm hơn RF thuần",
-            "Số lượng người chơi đang giảm bớt"
+            "Some players dropped it",
+            "Playstyle can feel slow"
           ],
-          "upgrades": {},
+          "upgrades": {
+            "cheap": [
+              "Totem support links"
+            ],
+            "mid": [
+              "Fire dot multiplier gear"
+            ],
+            "high": [
+              "Endgame Chieftain staff"
+            ]
+          },
           "priceTrend": "",
           "priceTrendNote": "",
-          "share": "2.3%",
+          "share": "2.4%",
           "shareOf": "build",
           "move": "down",
-          "shareAt": "25/12/2026",
+          "shareAt": "30/12/2026",
           "guides": []
         }
       ],
-      "notes": "Trong mùa 3.30 Covens of Umbra, việc làm lại hệ thống loot đã khiến chỉ số Item Rarity và cơ chế Shrine Buff (sử dụng vuốt The Covetous Dark và Headhunter) trở thành xu hướng tối thượng để farm currency. EK of the Massacre Elementalist vươn lên đứng đầu meta cày tiền, trong khi Divine Retribution Gladiator là tân binh khởi đầu ấn tượng.",
+      "notes": "Ethereal Knives of the Massacre builds heavily rely on high-tier items like Headhunter and The Covetous Dark, keeping currency items and uniques in high demand. Righteous Fire and Divine Retribution remain stable league starters.",
       "sources": [
         "https://vtomes.com/poe/guides/3-30-meta-builds/"
       ],
-      "model": "gemini-3.6-flash"
+      "model": "gemini-3.5-flash-lite"
     }
   ],
   "game": "poe",
-  "updatedAt": "2026-12-30T03:02:55.544Z"
+  "updatedAt": "2026-12-31T03:04:26.607Z"
 }

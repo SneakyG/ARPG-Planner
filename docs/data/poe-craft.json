@@ -3,6 +3,585 @@
   "season": "3.30 Covens of Umbra",
   "recipes": [
     {
+      "id": "poe1-boots-early-life-movement-speed",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Boots - Early Life & Movement Speed",
+      "itemSlot": "boots",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "RF / Fire DoT",
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Fractured Boots",
+        "ilvl": "60+",
+        "notes": "% Life Regen Rate is ideal, or Fire Resistance / Life if that's too expensive."
+      },
+      "materials": [
+        "20+ Screaming Essence of Greed"
+      ],
+      "targetMods": [
+        "High Life",
+        "% Increased Life Regeneration"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Mua một cặp **Fractured Boots** có sẵn thuộc tính % Life Regen Rate hoặc Fire Resistance / Life.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Screaming Essence of Greed** liên tục cho đến khi đạt được lượng Máu và chỉ số mong muốn.",
+          "fallback": "Dùng thêm Essence nếu chưa đạt chỉ số kháng hoặc máu tối thiểu."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Crafting Bench** để craft thêm Movement Speed & Onslaught (nếu chưa có Onslaught), Life hoặc Resistance.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Rủi ro thấp do dùng base fractured cố định mod, chỉ tốn essence.",
+      "estimatedCost": "Khoảng vài chục Chaos Orb tùy giá thị trường",
+      "patchNote": null,
+      "sourceRef": "https://pohx.net/crafts/boots/",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.273Z"
+    },
+    {
+      "id": "poe1-boots-mid-game-essence-resists",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Boots - Mid Game Essence & Resists",
+      "itemSlot": "boots",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "RF / Fire DoT",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Fractured Boots",
+        "ilvl": "75+",
+        "notes": "Base có dòng fractured ngon"
+      },
+      "materials": [
+        "20+ Screaming Essence of Sorrow",
+        "20+ Screaming Essence of Envy"
+      ],
+      "targetMods": [
+        "Dexterity",
+        "Chaos Resistance",
+        "Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Bắt đầu với **Fractured Boots** đã chọn sẵn từ trước.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Sử dụng **Screaming Essence of Sorrow** hoặc **Screaming Essence of Envy** để nhắm đến Dexterity hoặc Chaos Resistance cùng với mod bổ trợ.",
+          "fallback": "Dùng **Orb of Scouring** và roll lại từ đầu nếu các phụ prefix/suffix quá tệ."
+        },
+        {
+          "step": 3,
+          "action": "Craft bổ sung Movement Speed tại **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Tốn thêm số lượng essence nếu random ra các chỉ số kháng không như ý.",
+      "estimatedCost": "Khoảng 50-100 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": "https://pohx.net/crafts/boots/",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.273Z"
+    },
+    {
+      "id": "poe1-boots-endgame-eldritch-implicits",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Boots - Endgame Eldritch Implicits",
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "RF / Fire DoT"
+      ],
+      "baseItem": {
+        "name": "Endgame Fractured Boots",
+        "ilvl": "86",
+        "notes": "Base giày cấp cao chuẩn bị cho tối ưu hóa cuối game"
+      },
+      "materials": [
+        "40+ Lesser Eldritch Ember",
+        "30+ Lesser Eldritch Ichor"
+      ],
+      "targetMods": [
+        "+1 Maximum Fire Resistance",
+        "% Increased Life Regeneration Rate"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Lesser Eldritch Ember** (40+) cho đến khi đạt được implicit +1 Maximum Fire Resistance.",
+          "fallback": "Tiếp tục mua thêm Lesser Eldritch Ember và spam nếu chưa ra."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Lesser Eldritch Ichor** (30+) để roll cho ra dòng % Increased Life Regeneration Rate hoặc % Regen per Endurance Charge.",
+          "fallback": "Roll lại bằng Eldritch Ichor nếu gặp dòng phụ không liên quan."
+        }
+      ],
+      "risk": "Rủi ro cao do phụ thuộc hoàn toàn vào RNG của Eldritch currency, có thể tốn từ vài chục đến hơn 100 lần thử.",
+      "estimatedCost": "Khoảng 150-300 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": "https://pohx.net/crafts/boots/",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.273Z"
+    },
+    {
+      "id": "poe1-body-armour-early-life-resistances",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Body Armour - Early Life & Resistances",
+      "itemSlot": "body",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Astral Plate",
+        "ilvl": "65+",
+        "notes": "Base giáp tốt cho việc kháng nguyên tố"
+      },
+      "materials": [
+        "Orb of Alchemy",
+        "Orb of Binding",
+        "Crafting Bench"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "Elemental Resistances"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Orb of Binding** hoặc **Orb of Alchemy** lên base giáp trắng.",
+          "fallback": "Dùng **Orb of Chaos** nếu kết quả ra hàng hiếm có dòng quá thấp."
+        },
+        {
+          "step": 2,
+          "action": "Sử dụng **Crafting Bench** để craft thêm phần Máu hoặc Kháng thiếu.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp, cơ bản cho giai đoạn đầu map.",
+      "estimatedCost": "10-20 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.273Z"
+    },
+    {
+      "id": "poe1-body-armour-mid-game-essence-crafting",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Body Armour - Mid Game Essence Crafting",
+      "itemSlot": "body",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "RF / Fire DoT",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Astral Plate",
+        "ilvl": "80+",
+        "notes": "Đồ đạc cấp trung để bắt đầu roll chỉ số ngon"
+      },
+      "materials": [
+        "Deafening Essence of Woe",
+        "Orb of Annulment"
+      ],
+      "targetMods": [
+        "high maximum Life",
+        "Resistances"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Spam **Deafening Essence of Woe** cho tới khi nhận được lượng Máu cao và ít nhất một kháng nguyên tố tốt.",
+          "fallback": "Dùng **Orb of Annulment** nếu có 3 prefix hoặc suffix xấu chiếm chỗ."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Crafting Bench** để hoàn thiện nốt dòng chống chịu còn thiếu.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Trung bình do có thể kẹt mod rác cần dùng Orb of Annulment.",
+      "estimatedCost": "40-80 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-body-armour-endgame-eldritch-influenced",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Body Armour - Endgame Eldritch Influenced",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build",
+        "RF / Fire DoT"
+      ],
+      "baseItem": {
+        "name": "Target Base Armour",
+        "ilvl": "86",
+        "notes": "Giáp tối ưu cuối game với influence sẵn"
+      },
+      "materials": [
+        "Grand Eldritch Ember",
+        "Eldritch Chaos Orb",
+        "Eldritch Exalted Orb"
+      ],
+      "targetMods": [
+        "High tier Life",
+        "Damage / Defense Implicits"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Grand Eldritch Ember** và các loại Eldritch currency tương ứng để tác động vào prefix/suffix tuân theo quy tắc thống trị của Searing Exarch / Eater of Worlds.",
+          "fallback": "Dùng **Eldritch Chaos Orb** để roll lại nếu kết quả không vừa ý."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Eldritch Exalted Orb** để bồi thêm mod khi còn trống slot.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Cao, tốn kém tài nguyên trong bản 3.30 khi hệ thống drop và chế tạo thay đổi.",
+      "estimatedCost": "200-500 Chaos Orb",
+      "patchNote": "Trong bản 3.30, chi phí khóa và cách generate item có sự điều chỉnh theo cập nhật Core Item Drops.",
+      "sourceRef": "https://www.pathofexile.com/forum/view-thread/4016748",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-helmet-early-stat-life",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Helmet - Early Stat & Life",
+      "itemSlot": "helmet",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Respective Base Helmet",
+        "ilvl": "50+",
+        "notes": "Mũ cơ bản"
+      },
+      "materials": [
+        "Orb of Alchemy",
+        "Essence bất kỳ"
+      ],
+      "targetMods": [
+        "Life",
+        "Single Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Orb of Alchemy** lên mũ trắng hoặc dùng Essence cấp thấp để lấy chỉ số máu.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Craft thêm kháng qua **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp",
+      "estimatedCost": "5-10 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-helmet-mid-game-essence-roll",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Helmet - Mid Game Essence Roll",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Caster",
+        "RF / Fire DoT"
+      ],
+      "baseItem": {
+        "name": "Executioner Helmet",
+        "ilvl": "75+",
+        "notes": "Base giáp/năng lượng cân bằng"
+      },
+      "materials": [
+        "Deafening Essence of Contempt",
+        "Orb of Annulment"
+      ],
+      "targetMods": [
+        "Physical Damage / Life",
+        "Resistances"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Spam **Deafening Essence of Contempt** cho đến khi có chỉ số máu và kháng khá.",
+          "fallback": "Dùng **Orb of Annulment** loại bỏ mod thừa."
+        },
+        {
+          "step": 2,
+          "action": "Craft dòng thuộc tính thiếu tại **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Trung bình",
+      "estimatedCost": "30-60 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-helmet-endgame-influence-implicits",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Helmet - Endgame Influence & Implicits",
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Base Item i86",
+        "ilvl": "86",
+        "notes": "Mũ cấp cao nhất"
+      },
+      "materials": [
+        "Grand Eldritch Ember",
+        "Eldritch Chaos Orb"
+      ],
+      "targetMods": [
+        "High Tier Defenses",
+        "Special Implicits"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng các loại Eldritch Ember/Ichor để ép các dòng implicit cao cấp cho mũ.",
+          "fallback": "Dùng **Eldritch Chaos Orb** để sửa prefix/suffix khi lệch hướng."
+        },
+        {
+          "step": 2,
+          "action": "Hoàn thiện các dòng chỉ số còn thiếu bằng **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Cao",
+      "estimatedCost": "150-300 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-gloves-early-resistance-speed",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Gloves - Early Resistance & Speed",
+      "itemSlot": "gloves",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Leather Gloves",
+        "ilvl": "50+",
+        "notes": "Base dễ kiếm máu"
+      },
+      "materials": [
+        "Orb of Alchemy",
+        "Essence"
+      ],
+      "targetMods": [
+        "Life",
+        "Resistances"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Orb of Alchemy** hoặc **Essence** cấp thấp để ra kháng và máu.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Craft thêm tốc độ tấn công hoặc cast speed tại **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp",
+      "estimatedCost": "5-10 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-gloves-mid-game-damage-life",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Gloves - Mid Game Damage & Life",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Attack",
+        "Caster"
+      ],
+      "baseItem": {
+        "name": "Spiked Gloves",
+        "ilvl": "75+",
+        "notes": "Tăng sát thương tấn công sẵn có"
+      },
+      "materials": [
+        "Deafening Essence of Zeal",
+        "Orb of Annulment"
+      ],
+      "targetMods": [
+        "Attack Speed",
+        "Life",
+        "Resistances"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Deafening Essence of Zeal** liên tục để lấy tốc độ đánh cùng các chỉ số tốt.",
+          "fallback": "Dùng **Orb of Annulment** nếu full mod."
+        },
+        {
+          "step": 2,
+          "action": "Bench craft thêm máu hoặc kháng nguyên tố.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Trung bình",
+      "estimatedCost": "40-70 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-gloves-endgame-eldritch-mods",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Gloves - Endgame Eldritch Mods",
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Base i86 Spiked Gloves",
+        "ilvl": "86",
+        "notes": "Base cấp cao tối ưu sát thương"
+      },
+      "materials": [
+        "Grand Eldritch Ember",
+        "Eldritch Chaos Orb",
+        "Orb of Conflict"
+      ],
+      "targetMods": [
+        "Unnerve on Hit",
+        "Exposed to Fire/Cold/Lightning"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Grand Eldritch Ember** và Ichor để cân bằng phe phái, đạt dòng implicit mong muốn.",
+          "fallback": "Dùng **Orb of Conflict** để nâng cấp bậc implicit."
+        },
+        {
+          "step": 2,
+          "action": "Roll lại phần prefix/suffix bằng **Eldritch Chaos Orb**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Cao",
+      "estimatedCost": "200-400 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
+      "id": "poe1-jewelry-early-ring-amulet-resistances",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Jewelry - Early Ring/Amulet Resistances",
+      "itemSlot": "jewelry",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Prismatic Ring",
+        "ilvl": "50+",
+        "notes": "Kháng nguyên tố toàn diện"
+      },
+      "materials": [
+        "Orb of Alchemy",
+        "Essence of Greed"
+      ],
+      "targetMods": [
+        "Resistances",
+        "Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Essence of Greed** hoặc **Orb of Alchemy** để lấy kháng và máu cơ bản.",
+          "fallback": ""
+        },
+        {
+          "step": 2,
+          "action": "Craft chỉ số sát thương hoặc thuộc tính tại **Crafting Bench**.",
+          "fallback": ""
+        }
+      ],
+      "risk": "Thấp",
+      "estimatedCost": "5-15 Chaos Orb",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:08:56.274Z"
+    },
+    {
       "id": "poe1-early-life-move-speed-boots",
       "gameId": "poe1",
       "leagueVersion": "3.30 Covens of Umbra",
@@ -929,663 +1508,9 @@
       "sourceRef": null,
       "isCustom": false,
       "updatedAt": "2026-12-29T04:28:35.940Z"
-    },
-    {
-      "id": "poe1-boots-early-phase-life-resistance",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Early Phase) - Life & Resistance",
-      "itemSlot": "boots",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Mọi build",
-        "RF / Fire DoT"
-      ],
-      "baseItem": {
-        "name": "Fractured Boots",
-        "ilvl": "60+",
-        "notes": "Ưu tiên % Life Regen Rate hoặc Fire Resistance / Life theo hướng dẫn của Pohx"
-      },
-      "materials": [
-        "1x Fractured Boots",
-        "20x Screaming Essence of Greed"
-      ],
-      "targetMods": [
-        "Life",
-        "Fire Resistance",
-        "Movement Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Mua Fractured Boots có dòng cố định Life Regen Rate hoặc Fire Resistance / Life.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Screaming Essence of Greed** liên tục cho đến khi nhận được chỉ số Life và kháng mong muốn.",
-          "fallback": "Tiếp tục dùng Essence cho tới khi vừa ý."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** để craft Movement Speed và Life hoặc Resistance còn thiếu.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Rủi ro thấp do dùng essence giá rẻ.",
-      "estimatedCost": "vài Chaos Orb",
-      "patchNote": null,
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.464Z"
-    },
-    {
-      "id": "poe1-boots-mid-phase-essence-life-movement-speed-bench",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Mid Phase) - Essence Life & Movement Speed Bench",
-      "itemSlot": "boots",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "RF / Fire DoT",
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Fractured Boots",
-        "ilvl": "80+",
-        "notes": "Fractured % Life Regen Rate hoặc Fire Resistance"
-      },
-      "materials": [
-        "1x Fractured Boots",
-        "25x Screaming Essence of Greed",
-        "1x Crafting Bench"
-      ],
-      "targetMods": [
-        "High Life",
-        "Movement Speed & Onslaught",
-        "Resistance"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Bắt đầu với cặp giày Fractured đã chọn.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Spam **Screaming Essence of Greed** cho đến khi đạt kết quả mong muốn về lượng máu và kháng.",
-          "fallback": "Dùng thêm Essence nếu chưa đạt yêu cầu."
-        },
-        {
-          "step": 3,
-          "action": "Sử dụng **Crafting Bench** để thêm Movement Speed & Onslaught (nếu chưa có Onslaught) hoặc Life/Resistance.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Rủi ro trung bình ở bước random mod.",
-      "estimatedCost": "khoảng 30-50 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.464Z"
-    },
-    {
-      "id": "poe1-boots-endgame-phase-eldritch-implicit-max-fire-res",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Endgame Phase) - Eldritch Implicit Max Fire Res",
-      "itemSlot": "boots",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "RF / Fire DoT"
-      ],
-      "baseItem": {
-        "name": "Endgame Fractured Boots",
-        "ilvl": "86",
-        "notes": "Giày hoàn thiện cao cấp cho RF theo Pohx"
-      },
-      "materials": [
-        "1x Fractured Boots",
-        "40x Lesser Eldritch Ember",
-        "30x Lesser Eldritch Ichor"
-      ],
-      "targetMods": [
-        "+1 Maximum Fire Resistance",
-        "% Increased Life Regeneration Rate"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Hoàn thiện các chỉ số cơ bản trên giày bằng Essence và Bench craft.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Lesser Eldritch Ember** (40+) cho đến khi nhận được +1 Maximum Fire Resistance.",
-          "fallback": "Tiếp tục mua thêm Lesser Eldritch Ember và spam lại."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Lesser Eldritch Ichor** (30+) để roll ra % Increased Life Regeneration Rate hoặc % Regen per Endurance Charge.",
-          "fallback": "Dùng lại Ichor nếu chưa ra dòng regen ưng ý."
-        }
-      ],
-      "risk": "Bước Eldritch rất phụ thuộc vào RNG, có thể tốn từ vài lần đến hàng trăm lần roll.",
-      "estimatedCost": "khoảng 50-80 Chaos Orb",
-      "patchNote": "Trong 3.30, chi phí và cách sinh tài nguyên/vật phẩm thay đổi theo cập nhật item drops.",
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.464Z"
-    },
-    {
-      "id": "poe1-boots-early-alternative-chaos-resistance-essence",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Early Alternative) - Chaos Resistance Essence",
-      "itemSlot": "boots",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Normal Boots",
-        "ilvl": "50+",
-        "notes": "Base bất kỳ để lấy kháng hỗn độn giai đoạn đầu"
-      },
-      "materials": [
-        "1x Normal Boots",
-        "15x Screaming Essence of Envy"
-      ],
-      "targetMods": [
-        "Chaos Resistance",
-        "Movement Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Mua hoặc nhặt một cặp giày trắng (Normal Boots).",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Screaming Essence of Envy** để đảm bảo có dòng Chaos Resistance.",
-          "fallback": "Dùng thêm Essence nếu chỉ số phụ quá thấp."
-        },
-        {
-          "step": 3,
-          "action": "Bench craft thêm Movement Speed cơ bản.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Thấp, dễ thực hiện khi mới bắt đầu map.",
-      "estimatedCost": "10-20 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-boots-mid-alternative-dexterity-essence",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Mid Alternative) - Dexterity Essence",
-      "itemSlot": "boots",
-      "stage": "mid",
-      "difficulty": "easy",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Rare Boots",
-        "ilvl": "75+",
-        "notes": "Dùng để tiết kiệm điểm trên cây kỹ năng"
-      },
-      "materials": [
-        "1x Rare Boots",
-        "20x Screaming Essence of Sorrow"
-      ],
-      "targetMods": [
-        "Dexterity",
-        "Life",
-        "Movement Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Chuẩn bị một cặp giày đồ hiếm hoặc base thích hợp.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Screaming Essence of Sorrow** để cố định chỉ số Dexterity.",
-          "fallback": "Dùng lại essence nếu thiếu máu hoặc kháng."
-        },
-        {
-          "step": 3,
-          "action": "Bench craft thêm Movement Speed hoặc Life.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Thấp.",
-      "estimatedCost": "20-30 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-boots-endgame-alternative-exceptional-eldritch-ichor",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Boots (Endgame Alternative) - Exceptional Eldritch Ichor",
-      "itemSlot": "boots",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "RF / Fire DoT",
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "High-tier Base Boots",
-        "ilvl": "86",
-        "notes": "Dành cho việc ép implicit cấp cao"
-      },
-      "materials": [
-        "1x High-tier Base Boots",
-        "10x Exceptional Eldritch Ichor",
-        "10x Exceptional Eldritch Ember"
-      ],
-      "targetMods": [
-        "Tột đỉnh Eldritch Implicit",
-        "Increased Life Regeneration Rate"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Chuẩn bị giày đã có sẵn prefix và suffix hoàn chỉnh.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Exceptional Eldritch Ichor** để roll các dòng implicit cao cấp của Eater of Worlds.",
-          "fallback": "Dùng Orb of Conflict hoặc quay lại Lesser nếu bị lệch hướng ưu thế."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Exceptional Eldritch Ember** cân đối lại phía Searing Exarch.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Tốn kém tài nguyên cấp cao.",
-      "estimatedCost": "khoảng 300-400 Chaos Orb (tính theo giá Exceptional Ichor/Ember)",
-      "patchNote": null,
-      "sourceRef": "https://pohx.net/crafts/boots/",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-body-armour-early-phase-deafening-contempt",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Body Armour (Early Phase) - Deafening Contempt",
-      "itemSlot": "body",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Melee",
-        "Earthshatter Slayer"
-      ],
-      "baseItem": {
-        "name": "Astral Plate",
-        "ilvl": "65+",
-        "notes": "Base giáp sắt tăng kháng nguyên tố"
-      },
-      "materials": [
-        "1x Astral Plate",
-        "15x Deafening Essence of Contempt"
-      ],
-      "targetMods": [
-        "Physical Damage",
-        "Maximum Life",
-        "Resistances"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Kiểm tra base Astral Plate sạch.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Spam **Deafening Essence of Contempt** cho đến khi có chỉ số máu và kháng tạm ổn.",
-          "fallback": "Dùng Orb of Scouring nếu đồ bị full prefix/suffix rác và làm lại."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** để thêm dòng kháng hoặc thuộc tính còn thiếu.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Thấp, phù hợp giai đoạn đầu map.",
-      "estimatedCost": "15-25 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-helmet-early-phase-deafening-rage",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Helmet (Early Phase) - Deafening Rage",
-      "itemSlot": "helmet",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Melee",
-        "Earthshatter Slayer",
-        "Facebreaker Luminary"
-      ],
-      "baseItem": {
-        "name": "Porous Helmet",
-        "ilvl": "60+",
-        "notes": "Base giáp phòng thủ vật lý"
-      },
-      "materials": [
-        "1x Helmet base",
-        "15x Deafening Essence of Rage"
-      ],
-      "targetMods": [
-        "Strength",
-        "Maximum Life",
-        "Resistances"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Deafening Essence of Rage** lên mũ cho đến khi nhận được chỉ số Strength cao kèm Life.",
-          "fallback": "Dùng lại essence nếu thiếu kháng nguyên tố."
-        },
-        {
-          "step": 2,
-          "action": "Kiểm tra lại số dòng trống (tối đa 3 prefix và 3 suffix).",
-          "fallback": ""
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** để bổ sung kháng hoặc thuộc tính phòng thủ.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Thấp.",
-      "estimatedCost": "15-20 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-weapon-mid-phase-essence-of-scorn-caster",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Weapon (Mid Phase) - Essence of Scorn Caster",
-      "itemSlot": "weapon",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "Caster",
-        "Penance Brand Ignite Elementalist",
-        "Ice Nova Elementalist"
-      ],
-      "baseItem": {
-        "name": "Prophet Wand",
-        "ilvl": "82+",
-        "notes": "Base phép thuật cao cấp"
-      },
-      "materials": [
-        "1x Prophet Wand",
-        "30x Deafening Essence of Scorn",
-        "5x Orb of Annulment"
-      ],
-      "targetMods": [
-        "Critical Strike Multiplier for Spells",
-        "Spell Damage",
-        "Added Spell Elemental Damage"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Deafening Essence of Scorn** liên tục để ép dòng Spell Critical Multiplier.",
-          "fallback": "Nếu đồ đầy mod rác, dùng **Orb of Annulment** hoặc đập lại essence."
-        },
-        {
-          "step": 2,
-          "action": "Kiểm tra các dòng phụ sinh ra ngẫu nhiên xem có phù hợp không.",
-          "fallback": "Dùng Orb of Scouring nếu hỏng hoàn toàn."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** để thêm tốc độ cast hoặc sát thương phép tối đa.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Trung bình do tốn nhiều essence và orb hủy.",
-      "estimatedCost": "khoảng 50-90 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-body-armour-mid-phase-eldritch-chaos-crafting",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Body Armour (Mid Phase) - Eldritch Chaos Crafting",
-      "itemSlot": "body",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "Mọi build",
-        "Minion"
-      ],
-      "baseItem": {
-        "name": "Conquest Regalia",
-        "ilvl": "85+",
-        "notes": "Base Energy Shield cao"
-      },
-      "materials": [
-        "1x Conquest Regalia",
-        "10x Eldritch Chaos Orb",
-        "10x Exceptional Eldritch Ember"
-      ],
-      "targetMods": [
-        "High Energy Shield",
-        "Resistances",
-        "Eldritch Implicit"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Thiết lập trạng thái Searing Exarch chiếm ưu thế trên áo.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Eldritch Chaos Orb** để reroll riêng phần PREFIX (vì Exarch chiếm ưu thế) nhằm lấy chỉ số Energy Shield cao.",
-          "fallback": "Dùng Eldritch Exalted Orb nếu cần thêm mod sạch."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** để hoàn thiện các thuộc tính SUFFIX còn thiếu.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Trung bình, lưu ý cơ chế ưu thế giữa Exarch và Eater ảnh hưởng đến việc roll prefix/suffix.",
-      "estimatedCost": "khoảng 100-150 Chaos Orb",
-      "patchNote": "Tuân thủ quy tắc Eldritch currency tác động prefix khi Searing Exarch chiếm ưu thế.",
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-jewelry-mid-phase-catalyst-essence",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Jewelry (Mid Phase) - Catalyst & Essence",
-      "itemSlot": "jewelry",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Prismatic Ring",
-        "ilvl": "80+",
-        "notes": "Kháng nguyên tố toàn diện"
-      },
-      "materials": [
-        "1x Prismatic Ring",
-        "20x Dextral Catalyst",
-        "20x Deafening Essence of Greed"
-      ],
-      "targetMods": [
-        "Maximum Life",
-        "Elemental Resistances",
-        "Attributes"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Dextral Catalyst** chất lượng cao (lên tới 20%) để tăng độ hiệu quả của thuộc tính hướngdexterity/nhanh nhẹn.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Deafening Essence of Greed** để roll lấy lượng máu cao cùng kháng.",
-          "fallback": "Dùng Essence khác nếu thiếu chỉ số."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** thêm sát thương nguyên tố hoặc chỉ số thuộc tính.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Thấp đến trung bình.",
-      "estimatedCost": "40-60 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-weapon-endgame-phase-awakener-s-orb-fusion",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Weapon (Endgame Phase) - Awakener's Orb Fusion",
-      "itemSlot": "weapon",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Caster",
-        "Storm Burst of Repulsion Totem Hierophant"
-      ],
-      "baseItem": {
-        "name": "Implicit Wand Base",
-        "ilvl": "86",
-        "notes": "Đồ ép đặc biệt từ Awakener"
-      },
-      "materials": [
-        "2x Shaper/Elder/Conqueror Wands",
-        "1x Awakener's Orb",
-        "10x Orb of Scouring"
-      ],
-      "targetMods": [
-        "Dual Influence Specific Mods",
-        "High Spell Damage",
-        "Cast Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Chuẩn bị 2 món vũ khí thuộc hai dòng Influence khác nhau, mỗi món có sẵn 1 dòng thuộc tính độc quyền mong muốn.",
-          "fallback": ""
-        },
-        {
-          "step": 2,
-          "action": "Dùng **Awakener's Orb** hủy một món để ép dòng độc quyền của nó sang món còn lại.",
-          "fallback": "Nếu ra dòng phụ xấu, dùng Orb of Annulment cẩn thận hoặc đập lại từ đầu."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Crafting Bench** hoặc Harvest/Eldritch craft để hoàn thiện các prefix và suffix còn lại (tối đa 3 prefix + 3 suffix).",
-          "fallback": ""
-        }
-      ],
-      "risk": "Rủi ro rất cao, dễ hỏng đồ nếu không có Hinekora's Lock hoặc phương án cứu viện.",
-      "estimatedCost": "hơn 500-800 Chaos Orb (tính theo giá Awakener's Orb)",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.465Z"
-    },
-    {
-      "id": "poe1-helmet-endgame-phase-essence-of-horror-influence",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Helmet (Endgame Phase) - Essence of Horror & Influence",
-      "itemSlot": "helmet",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Minion",
-        "Forged Frostbearer Spectres Necromancer",
-        "Wretched Defiler Spectre Necromancer"
-      ],
-      "baseItem": {
-        "name": "Elder Base Helmet",
-        "ilvl": "86",
-        "notes": "Hỗ trợ skill minion cấp cao"
-      },
-      "materials": [
-        "1x Elder Base Helmet",
-        "25x Essence of Horror",
-        "5x Veiled Exalted Orb"
-      ],
-      "targetMods": [
-        "Essence Horror Mod (Sát thương nguyên tố/Hỗ trợ)",
-        "High Life",
-        "Minion Damage / Level"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Essence of Horror** liên tục cho tới khi nhận được dòng đặc trưng đi kèm các chỉ số phụ chấp nhận được.",
-          "fallback": "Dùng Orb of Scouring nếu kết quả quá tệ."
-        },
-        {
-          "step": 2,
-          "action": "Sử dụng **Veiled Exalted Orb** để thêm dòng mod ẩn (Veiled mod) nếu còn ô trống suffix/prefix.",
-          "fallback": "Dùng Master craft thay thế nếu không muốn rủi ro Veiled."
-        },
-        {
-          "step": 3,
-          "action": "Unveil tại Jun để lấy dòng hỗ trợ tối ưu cho minion.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Rủi ro cao do tốn Essence of Horror và phụ thuộc vào quá trình unveil.",
-      "estimatedCost": "khoảng 300-500 Chaos Orb",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:07:15.466Z"
     }
   ],
-  "added": 8,
+  "added": 13,
   "sources": [
     "https://pohx.net/crafts/boots/",
     "https://www.pathofexile.com/",
@@ -1593,5 +1518,5 @@
   ],
   "model": "gemini-3.5-flash-lite",
   "game": "poe",
-  "updatedAt": "2026-12-30T03:04:06.571Z"
+  "updatedAt": "2026-12-31T03:08:56.275Z"
 }

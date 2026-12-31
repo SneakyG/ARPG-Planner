@@ -3,6 +3,384 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-buy-mua-vu-khi-co-ban-cho-selena-1-howling-gale-early",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua vũ khí cơ bản cho Selena 1 - Howling Gale (Early)",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Selena 1 - Howling Gale"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Dùng Flame Elementium (FE) giá rẻ, kiểm tra bằng Price Filter trong Trade House."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search, áp dụng Price Filter để lọc giá phù hợp."
+        }
+      ],
+      "keywords": "Wand, Attack Speed, Physical Damage",
+      "mustMods": [
+        "Added Physical Damage",
+        "Attack Speed"
+      ],
+      "niceMods": [
+        "Critical Strike Rating"
+      ],
+      "minRolls": [
+        "Tier 4 trở lên"
+      ],
+      "avoid": [
+        "Mod tăng sát thương phép thuật cho build vật lý"
+      ],
+      "pricing": [
+        "So sánh giá qua nút Check Price trước khi mua."
+      ],
+      "timing": [
+        "Mua ngay những ngày đầu campaign khi giá nguyên liệu còn thấp."
+      ],
+      "scams": [
+        "Kiểm tra kỹ số lượng item ở góc trên bên phải màn hình hiển thị."
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng",
+          "action": "Chuyển sang mua base trắng tự craft bằng Flame Sand."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-ao-giap-phong-thu-cho-rehan-2-frost-spike-campaign-to-profound-ear",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua áo giáp phòng thủ cho Rehan 2 - Frost Spike Campaign to Profound (Early)",
+      "itemSlot": "body",
+      "stage": "early",
+      "builds": [
+        "Rehan 2 - Frost Spike Campaign to Profound"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Tập trung vào các món đồ kháng nguyên tố và máu cơ bản bằng Flame Elementium (FE)."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Basic Search tìm áo giáp có chỉ số phòng thủ."
+        }
+      ],
+      "keywords": "Armor, Max Life, Fire Resistance",
+      "mustMods": [
+        "Max Life",
+        "Resistance"
+      ],
+      "niceMods": [
+        "Armor"
+      ],
+      "minRolls": [
+        "Tier 5"
+      ],
+      "avoid": [
+        "Đồ thiếu máu"
+      ],
+      "pricing": [
+        "Kiểm tra lịch sử giao dịch để nắm mức giá chung."
+      ],
+      "timing": [
+        "Mua khi chuyển sang map tier cao hơn trong giai đoạn đầu."
+      ],
+      "scams": [
+        "Đảm bảo loại tiền tệ thanh toán là Flame Elementium."
+      ],
+      "alternatives": [
+        {
+          "when": "quá đắt",
+          "action": "Mua đồ NPC trong lúc leveling."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-gang-tay-chi-mang-cho-erika-1-corrosive-throw-mid",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua găng tay chí mạng cho Erika 1 - Corrosive Throw (Mid)",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "builds": [
+        "Erika 1 - Corrosive Throw"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Sử dụng Flame Elementium (FE) tích lũy từ Netherrealm."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Advanced Search với bộ lọc mod cụ thể cho Attack."
+        }
+      ],
+      "keywords": "Gloves, Attack Critical Strike Rating, Attack Speed",
+      "mustMods": [
+        "Attack Critical Strike Rating",
+        "Attack Speed"
+      ],
+      "niceMods": [
+        "Added Erosion Damage"
+      ],
+      "minRolls": [
+        "Tier 3"
+      ],
+      "avoid": [
+        "Mod tăng sát thương Spell"
+      ],
+      "pricing": [
+        "Sử dụng Price Filter để loại bỏ các kết quả bị đẩy giá ảo."
+      ],
+      "timing": [
+        "Mua vào giữa tuần khi thị trường ổn định."
+      ],
+      "scams": [
+        "Nhớ rằng Trade Tax sẽ được trừ trực tiếp khi nhận đồ từ mục History."
+      ],
+      "alternatives": [
+        {
+          "when": "khi hết hàng",
+          "action": "Đổi sang base găng tay khác và tự roll mod."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-giay-di-chuyen-nhanh-cho-gemma-2-frost-core-ice-shards-endgame",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua giày di chuyển nhanh cho Gemma 2 - Frost Core / Ice Shards (Endgame)",
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "builds": [
+        "Gemma 2 - Frost Core / Ice Shards"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Cần lượng lớn Flame Elementium (FE) cho đồ tier cao."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Advanced Search lọc giày có tốc độ di chuyển cao."
+        }
+      ],
+      "keywords": "Boots, Movement Speed, Cold Resistance",
+      "mustMods": [
+        "Movement Speed",
+        "Max Life"
+      ],
+      "niceMods": [
+        "Freeze Chance"
+      ],
+      "minRolls": [
+        "Tier 1 hoặc Tier 2"
+      ],
+      "avoid": [
+        "Giày thiếu Movement Speed"
+      ],
+      "pricing": [
+        "Sử dụng Price Filter liên tục để bắt đáy các món đồ rao bán gấp."
+      ],
+      "timing": [
+        "Mua vào cuối tuần khi lượng cung đồ endgame dồi dào."
+      ],
+      "scams": [
+        "Chú ý số lượng thuế trừ khi claim đồ từ History."
+      ],
+      "alternatives": [
+        {
+          "when": "quá đắt",
+          "action": "Mua giày base chưa Corrode rồi tự xử lý."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-mu-nang-luong-cho-youga-2-spacetime-elapse-dot-endgame",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua mũ năng lượng cho Youga 2 - Spacetime Elapse DoT (Endgame)",
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "builds": [
+        "Youga 2 - Spacetime Elapse DoT"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Yêu cầu ngân sách Flame Elementium (FE) lớn."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Lọc tìm mũ chuyên dụng cho DoT qua Advanced Search."
+        }
+      ],
+      "keywords": "Helmet, Erosion Damage Over Time, Energy Shield",
+      "mustMods": [
+        "Erosion Damage Over Time",
+        "Energy Shield"
+      ],
+      "niceMods": [
+        "Cooldown Recovery Speed"
+      ],
+      "minRolls": [
+        "Tier 1"
+      ],
+      "avoid": [
+        "Mod sát thương tấn công trực tiếp"
+      ],
+      "pricing": [
+        "Kiểm tra giá lịch sử trade house trước khi quyết định."
+      ],
+      "timing": [
+        "Mua vào giờ thấp điểm để tránh cạnh tranh giá."
+      ],
+      "scams": [
+        "Kiểm tra xem trang bị đã bị Corrode làm thay đổi giá trị hay chưa."
+      ],
+      "alternatives": [
+        {
+          "when": "hết hàng",
+          "action": "Chuyển sang mua base tương đương."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-phu-kien-ho-tro-cho-thea-1-split-lightning-bolt-mid",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua phụ kiện hỗ trợ cho Thea 1 - Split Lightning Bolt (Mid)",
+      "itemSlot": "other",
+      "stage": "mid",
+      "builds": [
+        "Thea 1 - Split Lightning Bolt"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Chi phí vừa phải bằng Flame Elementium (FE)."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng tính năng Price Filter để lọc vật phẩm phù hợp."
+        }
+      ],
+      "keywords": "Belt, Lightning Damage, Shield",
+      "mustMods": [
+        "Lightning Damage",
+        "Max Life"
+      ],
+      "niceMods": [
+        "Cast Speed"
+      ],
+      "minRolls": [
+        "Tier 3"
+      ],
+      "avoid": [
+        "Mod sát thương lửa hoặc độc"
+      ],
+      "pricing": [
+        "Xem xét kỹ giá tiền tệ dưới biểu tượng vật phẩm."
+      ],
+      "timing": [
+        "Mua khi bắt đầu thâm nhập vào các Netherrealm cấp cao."
+      ],
+      "scams": [
+        "Luôn kiểm tra mục History sau khi bấm mua vì đồ không bay thẳng vào túi."
+      ],
+      "alternatives": [
+        {
+          "when": "hết hàng",
+          "action": "Thay thế bằng món đồ có chỉ số kháng tương đương."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
+      "id": "torchlight-buy-mua-vu-khi-phep-thuat-cho-iris-2-erosion-magus-endgame",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua vũ khí phép thuật cho Iris 2 - Erosion Magus (Endgame)",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "builds": [
+        "Iris 2 - Erosion Magus"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Sử dụng lượng lớn Flame Elementium (FE) tích góp."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Advanced Search tìm kiếm Staff hoặc Wand phù hợp với Erosion Minion."
+        }
+      ],
+      "keywords": "Staff, Erosion Damage, Minion Damage",
+      "mustMods": [
+        "Minion Damage",
+        "Erosion Damage"
+      ],
+      "niceMods": [
+        "Cast Speed"
+      ],
+      "minRolls": [
+        "Tier 1"
+      ],
+      "avoid": [
+        "Mod tăng sát thương tấn công vật lý"
+      ],
+      "pricing": [
+        "So sánh giá kỹ lưỡng qua hệ thống tìm kiếm nâng cao."
+      ],
+      "timing": [
+        "Mua khi hoàn thành giai đoạn đầu của endgame để đẩy nhanh tiến độ."
+      ],
+      "scams": [
+        "Chú ý lượng thuế Trade Tax sẽ trừ khi nhận hàng."
+      ],
+      "alternatives": [
+        {
+          "when": "quá đắt",
+          "action": "Mua bản chưa hoàn thiện rồi tự craft tiếp."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:12.747Z"
+    },
+    {
       "id": "torchlight-buy-mua-vu-khi-khoi-dau-cho-build-dot",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -524,15 +902,11 @@
       "updatedAt": "2026-12-30T03:36:29.312Z"
     }
   ],
-  "added": 9,
+  "added": 7,
   "sources": [
-    "https://tlidb.com/en/Buy_Items",
-    "https://torchlight.xd.com/",
-    "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://en.wikipedia.org/wiki/Torchlight",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://tlidb.com/en/Buy_Items"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-30T03:36:29.312Z"
+  "updatedAt": "2026-12-31T03:32:12.748Z"
 }

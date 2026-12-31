@@ -10,39 +10,43 @@
       "targets": [
         "Ice Breaker"
       ],
-      "itemSlot": "weapon",
+      "itemSlot": "other",
       "stage": "early",
       "odds": "lucky",
-      "oddsNote": "Mystery Chest events may appear in any Netherrealm stage, and Chest Mimic has a chance to drop it",
+      "oddsNote": "Tỉ lệ ngẫu nhiên từ Mystery Chest events trong Netherrealm",
       "builds": [
-        "Gemma 2 Frost Core / Ice Shards",
-        "Rosa 2 Frost Spike"
+        "Mọi build"
       ],
       "drops": [
         {
-          "name": "Chest Mimic",
-          "how": "Explore any Netherrealm stage and encounter Mystery Chest events, watch out for Chest Mimic pretending to be something else"
+          "name": "Mystery Chest / Chest Mimic",
+          "how": "Tìm Mystery Chest events xuất hiện ngẫu nhiên trong bất kỳ Netherrealm stage, cẩn thận Chest Mimic"
         }
       ],
       "requirements": [
-        "Kháng cơ bản, clear map ổn để săn Mystery Chest trong Netherrealm"
+        "Level phù hợp Netherrealm",
+        "Đủ sát thương dọn quái nhanh"
       ],
       "tips": [
-        "Chạy nhiều Netherrealm stage để tăng số lần gặp Mystery Chest"
+        "Chơi stage Netherrealm liên tục để gặp Mystery Chest events"
       ],
       "timing": [
-        "Giai đoạn đầu mùa khi cần vũ khí độc quyền"
+        "Giai đoạn đầu mùa khi mới vào Netherrealm"
       ],
       "fallbacks": [
         {
           "when": "khi farm mãi không ra",
-          "action": "chuyển sang craft vũ khíレア tương đương"
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
         }
       ],
       "patchNote": null,
       "sourceRef": "https://tlidb.com/Gameplay",
       "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:47.599Z"
+      "updatedAt": "2026-12-31T03:32:27.383Z"
     },
     {
       "id": "torchlight-target-crimson-king-trial-god-of-war",
@@ -52,39 +56,43 @@
       "targets": [
         "Crimson King"
       ],
-      "itemSlot": "body",
+      "itemSlot": "other",
       "stage": "mid",
       "odds": "lucky",
-      "oddsNote": "Trial: God of War has a chance to drop exclusive Legendary gear",
+      "oddsNote": "Rơi từ Trial: God of War",
       "builds": [
-        "Rehan 2 Seething Silhouette",
-        "Erika 1 Corrosive Throw"
+        "Melee",
+        "Attack"
       ],
       "drops": [
         {
           "name": "Trial: God of War",
-          "how": "Find 1 Trial: God of War in any Netherrealm stage and defeat as many monsters as possible before timer runs out"
+          "how": "Tìm Trial: God of War trong bất kỳ Netherrealm stage, đánh bại càng nhiều quái trước khi hết giờ"
         }
       ],
       "requirements": [
-        "DPS tốt để tiêu diệt nhiều quái trong thời gian giới hạn"
+        "Clear speed tốt để dọn quái trong thời gian ngắn"
       ],
       "tips": [
-        "Tối ưu hóa sát thương diện rộng (AoE) để tăng reward level trong Trial"
+        "Tập trung tăng sát thương diện rộng và tốc độ di chuyển"
       ],
       "timing": [
-        "Giai đoạn giữa mùa"
+        "Giai đoạn giữa mùa khi đã ổn định trang bị"
       ],
       "fallbacks": [
         {
           "when": "khi farm mãi không ra",
-          "action": "sử dụng đồ phòng thủ thay thế hoặc craft tại Arms Dealer"
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
         }
       ],
       "patchNote": null,
       "sourceRef": "https://tlidb.com/Gameplay",
       "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:47.599Z"
+      "updatedAt": "2026-12-31T03:32:27.383Z"
     },
     {
       "id": "torchlight-target-forlorn-crystal-trial-god-of-might",
@@ -94,24 +102,24 @@
       "targets": [
         "Forlorn Crystal"
       ],
-      "itemSlot": "jewelry",
+      "itemSlot": "other",
       "stage": "mid",
       "odds": "lucky",
-      "oddsNote": "Trial: God of Might has a chance to drop exclusive Legendary gear",
+      "oddsNote": "Rơi từ Trial: God of Might",
       "builds": [
         "Mọi build"
       ],
       "drops": [
         {
           "name": "Trial: God of Might",
-          "how": "Find 1 Trial: God of Might in any Netherrealm stage and survive as long as possible"
+          "how": "Tìm Trial: God of Might trong bất kỳ Netherrealm stage và sống sót lâu nhất có thể"
         }
       ],
       "requirements": [
-        "Khả năng sinh tồn cao, kháng nguyên tố tốt"
+        "Khả năng sinh tồn (defense, hồi phục) cao"
       ],
       "tips": [
-        "Build phòng thủ vững chắc để kéo dài thời gian sinh tồn"
+        "Kích hoạt Trial of Might qua Void Chart hoặc tính năng Netherrealm"
       ],
       "timing": [
         "Giai đoạn giữa mùa"
@@ -119,13 +127,17 @@
       "fallbacks": [
         {
           "when": "khi farm mãi không ra",
-          "action": "mua hoặc thay thế bằng trang sức có chỉ số phù hợp"
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
         }
       ],
       "patchNote": null,
       "sourceRef": "https://tlidb.com/Gameplay",
       "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:47.599Z"
+      "updatedAt": "2026-12-31T03:32:27.383Z"
     },
     {
       "id": "torchlight-target-surging-inspiration-trial-god-of-machines",
@@ -135,39 +147,43 @@
       "targets": [
         "Surging Inspiration"
       ],
-      "itemSlot": "helmet",
+      "itemSlot": "other",
       "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Drop tỉ lệ thấp từ Trial: God of Machines",
+      "odds": "lucky",
+      "oddsNote": "Rơi khi bảo vệ mechanical core trong Trial: God of Machines",
       "builds": [
-        "Youga 3 Splitting Lightning Bolt",
-        "Selena 1 Wilting Beam"
+        "Caster",
+        "Minion"
       ],
       "drops": [
         {
           "name": "Trial: God of Machines",
-          "how": "Find 1 Trial: God of Machines in any Netherrealm stage and protect the mechanical core across multiple waves"
+          "how": "Tìm Trial: God of Machines trong Netherrealm stage, đánh bại các đợt quái để bảo vệ mechanical core"
         }
       ],
       "requirements": [
-        "DPS cực cao và khả năng kiểm soát đám đông tốt để bảo vệ lõi cơ khí"
+        "Single-target và AoE tốt để bảo vệ lõi cơ khí qua nhiều wave"
       ],
       "tips": [
-        "Trang bị kỹ năng dọn quái nhanh để qua nhiều wave nhất có thể"
+        "Tối ưu hóa bảng talent Netherrealm để tăng số lượng wave"
       ],
       "timing": [
-        "Giai đoạn cuối mùa"
+        "Giai đoạn endgame"
       ],
       "fallbacks": [
         {
           "when": "khi farm mãi không ra",
-          "action": "chuyển sang craft trang bị có affix tương đương"
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
         }
       ],
       "patchNote": null,
       "sourceRef": "https://tlidb.com/Gameplay",
       "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:47.599Z"
+      "updatedAt": "2026-12-31T03:32:27.383Z"
     },
     {
       "id": "torchlight-target-thunder-jawbone-trial-goddess-of-hunting",
@@ -177,39 +193,87 @@
       "targets": [
         "Thunder Jawbone"
       ],
-      "itemSlot": "gloves",
+      "itemSlot": "other",
       "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Drop tùy thuộc vào Trial Rarity được chọn trước khi đánh Boss",
+      "odds": "lucky",
+      "oddsNote": "Rơi từ Trial: Goddess of Hunting với độ khó Rarity cao",
       "builds": [
-        "Selena 1 Howling Gale",
-        "Youga 2 Spacetime Elapse DoT"
+        "Mọi build"
       ],
       "drops": [
         {
           "name": "Trial: Goddess of Hunting",
-          "how": "Find 1 Trial: Goddess of Hunting in any Netherrealm stage, select blessing and test, then defeat the Netherrealm Boss"
+          "how": "Chọn blessing và test từ Goddess of Hunting trong Netherrealm stage rồi tiêu diệt Netherrealm Boss"
         }
       ],
       "requirements": [
-        "Single-target DPS cực mạnh để hạ gục Netherrealm Boss ở độ khó cao"
+        "Đủ DPS để hạ Netherrealm Boss ở độ khó cao"
       ],
       "tips": [
-        "Chọn trial Rarity cao nhất có thể để tối ưu hóa phần thưởng"
+        "Chọn trial Rarity cao nhất có thể để gia tăng phần thưởng"
       ],
       "timing": [
-        "Giai đoạn cuối mùa"
+        "Giai đoạn endgame"
       ],
       "fallbacks": [
         {
           "when": "khi farm mãi không ra",
-          "action": "dùng găng tay Rare cao cấp thay thế"
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
         }
       ],
       "patchNote": null,
       "sourceRef": "https://tlidb.com/Gameplay",
       "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:47.599Z"
+      "updatedAt": "2026-12-31T03:32:27.383Z"
+    },
+    {
+      "id": "torchlight-target-precious-legendary-gear-cradle-of-renewal",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Precious Legendary Gear - Cradle of Renewal",
+      "targets": [
+        "Chest of Legends"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "easy",
+      "oddsNote": "Đảm bảo 100% chứa ít nhất 1 món Precious hoặc above Legendary gear khi dùng Sprout of Legends",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Cradle of Renewal",
+          "how": "Sử dụng vật phẩm Sprout of Legends để kích hoạt Cradle of Renewal tại Netherrealm Mentor"
+        }
+      ],
+      "requirements": [
+        "Có vật phẩm Sprout of Legends thu thập từ Netherrealm"
+      ],
+      "tips": [
+        "Tích lũy Sprout of Legends để mở nhiều Chest of Legends cùng lúc"
+      ],
+      "timing": [
+        "Giai đoạn endgame"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": ""
+        },
+        {
+          "when": "chuyển sang craft, hoặc món thay thế tương đương",
+          "action": ""
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:32:27.383Z"
     },
     {
       "id": "torchlight-target-twin-reflection-zenoth-the-lightless",
@@ -335,16 +399,12 @@
       "updatedAt": "2026-12-29T04:46:47.599Z"
     }
   ],
-  "added": 8,
+  "added": 6,
   "sources": [
     "https://tlidb.com/Gameplay",
-    "https://tlidb.com/Netherrealm",
-    "https://torchlight.xd.com/",
-    "https://en.wikipedia.org/wiki/Torchlight",
-    "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://tlidb.com/Netherrealm"
   ],
   "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-29T04:46:47.600Z"
+  "updatedAt": "2026-12-31T03:32:27.384Z"
 }

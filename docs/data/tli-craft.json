@@ -3,6 +3,523 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-priceless-body-armor-early-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Body Armor Early Craft",
+      "itemSlot": "body",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Selena 1 - Howling Gale",
+        "Erika 1 - Corrosive Throw"
+      ],
+      "baseItem": {
+        "name": "Non-Legendary Gear",
+        "ilvl": "Item Lv. 100",
+        "notes": "Yêu cầu đồ rơi ở Lv. 86 stages trở lên để có thể là Priceless gear với 1 - 2 Base affixes"
+      },
+      "materials": [
+        "1x Militant Compass",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Basic Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Militant Compass** vào Netherrealm slot để tăng 50% cơ hội rơi đồ Priceless trong Netherrealm stages.",
+          "fallback": "Sử dụng Priceless Militant Compass nếu có để tăng 100% cơ hội."
+        },
+        {
+          "step": 2,
+          "action": "Thu thập đồ non-Legendary iLvl 100 và dùng **Precious Ember** để craft affix Basic tại Arms Dealer.",
+          "fallback": "Dùng Truth Ember để roll lại giá trị nếu kết quả chưa đạt ý muốn."
+        }
+      ],
+      "risk": "Rủi ro nhận được ít Base affix hơn mong muốn.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-body-armor-mid-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Body Armor Mid Craft",
+      "itemSlot": "body",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Rosa 2 - Frost Spike",
+        "Youga 3 - Hound's Fangs Physical Trauma"
+      ],
+      "baseItem": {
+        "name": "Priceless Gear",
+        "ilvl": "Item Lv. 100",
+        "notes": "Drop từ Lv. 86 stages trở lên với sự hỗ trợ của Gear Talent Constellation"
+      },
+      "materials": [
+        "Matchless Ember",
+        "Flame Sand"
+      ],
+      "targetMods": [
+        "Advanced Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Trang bị Gear Talent Constellation để tăng cơ hội rớt Priceless gear và tối ưu hóa số lượng Base affix.",
+          "fallback": "Tận dụng hiệu ứng từ Medium Node Gear Talent Constellation tăng tỷ lệ ra 2 Base affix."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Matchless Ember** tại Arms Dealer để thêm Advanced affix cho trang phục.",
+          "fallback": "Dùng Truth Ember để điều chỉnh lại giá trị các dòng hiện tại."
+        }
+      ],
+      "risk": "Giới hạn tối đa 2 Advanced affix mỗi món đồ.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-body-armor-endgame-ultimate-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Body Armor Endgame Ultimate Craft",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Rehan 2 - Frost Spike Campaign to Profound",
+        "Gemma 2 - Frost Core / Ice Shards"
+      ],
+      "baseItem": {
+        "name": "Priceless Gear",
+        "ilvl": "Item Lv. 100",
+        "notes": "Chỉ Priceless gear mới có thể nhận được Ultimate affixes thông qua crafting."
+      },
+      "materials": [
+        "Ultimate Ember",
+        "Flame Elementium"
+      ],
+      "targetMods": [
+        "Ultimate Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Đảm bảo trang bị là đồ Priceless (non-Legendary, iLvl 100) lấy từ các stage cấp 86 trở lên.",
+          "fallback": "Sử dụng Obstinate Rigid - Machine Machine Talent Constellation trong Trial: God of Machines để farm thêm đồ Priceless."
+        },
+        {
+          "step": 2,
+          "action": "Thực hiện craft Ultimate affix tại Arms Dealer bằng **Ultimate Ember** và **Flame Elementium**.",
+          "fallback": "Tuyệt đối không Corrode trang bị trước khi hoàn tất các dòng Ultimate mong muốn vì đồ đã Corrode không craft tiếp được."
+        }
+      ],
+      "risk": "Đồ đã Corrode sẽ không thể tiếp tục craft.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị bỏ từ SS13, không thể sử dụng trong bản hiện tại.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-weapon-early-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Weapon Early Craft",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Selena 1 - Wilting Beam",
+        "Youga 2 - Spacetime Elapse DoT"
+      ],
+      "baseItem": {
+        "name": "Non-Legendary Weapon",
+        "ilvl": "Item Lv. 100",
+        "notes": "Drop từ Netherrealm stages với compass hỗ trợ"
+      },
+      "materials": [
+        "Priceless Militant Compass",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Basic Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Kích hoạt **Priceless Militant Compass** trong Netherrealm để tăng 100% cơ hội nhận non-Legendary gear là Priceless.",
+          "fallback": "Dùng Militant Compass thường nếu không có bản nâng cấp."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Precious Ember** để gắn Basic affix tại Arms Dealer.",
+          "fallback": "Sử dụng Truth Ember để roll lại giá trị nếu chỉ số quá thấp."
+        }
+      ],
+      "risk": "Quái vật trong stage sẽ có +70% additional Max Life khi dùng Priceless Militant Compass.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-weapon-mid-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Weapon Mid Craft",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Thea 1 - Split Lightning Bolt",
+        "Iris 2 - Erosion Magus"
+      ],
+      "baseItem": {
+        "name": "Priceless Weapon",
+        "ilvl": "Item Lv. 100",
+        "notes": "Yêu cầu cấu hình Gear Talent Constellation để tối ưu hóa Base affix"
+      },
+      "materials": [
+        "Matchless Ember",
+        "Flame Sand"
+      ],
+      "targetMods": [
+        "Advanced Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Cấu hình Talent tăng tỷ lệ rớt đồ Priceless có 2 Base affix lên 1000% (chấp nhận -25% additional non-Legendary gear Drop Quantity).",
+          "fallback": "Dùng mức tăng 30% nếu không muốn chịu giảm lượng đồ rớt."
+        },
+        {
+          "step": 2,
+          "action": "Tiến hành craft Advanced affix tại Arms Dealer bằng **Matchless Ember**.",
+          "fallback": "Dùng Truth Ember để chỉnh sửa lại giá trị affix."
+        }
+      ],
+      "risk": "Mất đi lượng lớn số lượng đồ rơi do hiệu ứng giảm Drop Quantity từ talent.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-weapon-endgame-ultimate-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Weapon Endgame Ultimate Craft",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Selena 1 - Howling Gale",
+        "Erika 1 - Corrosive Throw"
+      ],
+      "baseItem": {
+        "name": "Priceless Weapon",
+        "ilvl": "Item Lv. 100",
+        "notes": "Vũ khí cấp cao chuyên dụng để nhận Ultimate affixes"
+      },
+      "materials": [
+        "Ultimate Ember",
+        "Flame Elementium"
+      ],
+      "targetMods": [
+        "Ultimate Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Thu thập vũ khí Priceless iLvl 100 từ các stage từ Lv. 86 trở lên.",
+          "fallback": "Tận dụng Trial: God of Machines với Machine Talent Constellation để farm thêm."
+        },
+        {
+          "step": 2,
+          "action": "Sử dụng **Ultimate Ember** và **Flame Elementium** tại Arms Dealer để ép Ultimate affix.",
+          "fallback": "Dùng Truth Ember để tinh chỉnh nếu roll hỏng giá trị."
+        }
+      ],
+      "risk": "Giới hạn tối đa 2 Advanced + 2 Ultimate affixes trên một món đồ.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix đã bị loại bỏ từ các bản trước.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.259Z"
+    },
+    {
+      "id": "torchlight-priceless-helmet-early-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Helmet Early Craft",
+      "itemSlot": "helmet",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Rosa 2 - Frost Spike",
+        "Gemma 2 - Frost Core / Ice Shards"
+      ],
+      "baseItem": {
+        "name": "Non-Legendary Helmet",
+        "ilvl": "Item Lv. 100",
+        "notes": "Drop chuẩn từ stage Lv. 86+"
+      },
+      "materials": [
+        "Militant Compass",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Basic Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Lắp **Militant Compass** vào Netherrealm slot để tăng cơ hội tìm kiếm đồ Priceless.",
+          "fallback": "Chạy stage thông thường nếu hết Compass."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Precious Ember** tại Arms Dealer để thêm Basic affix.",
+          "fallback": "Dùng Truth Ember để tối ưu hóa chỉ số hiện có."
+        }
+      ],
+      "risk": "Quái có thêm +30% additional Max Life.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
+      "id": "torchlight-priceless-helmet-mid-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Helmet Mid Craft",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Youga 3 - Hound's Fangs Physical Trauma",
+        "Rehan 2 - Frost Spike Campaign to Profound"
+      ],
+      "baseItem": {
+        "name": "Priceless Helmet",
+        "ilvl": "Item Lv. 100",
+        "notes": "Yêu cầu kích hoạt Gear Talent Constellation"
+      },
+      "materials": [
+        "Matchless Ember",
+        "Flame Sand"
+      ],
+      "targetMods": [
+        "Advanced Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Kích hoạt các Medium Node trong Gear Talent Constellation để tăng khả năng nhận 2 Base affix.",
+          "fallback": "Sử dụng Micro Node nếu điểm Talent hạn chế."
+        },
+        {
+          "step": 2,
+          "action": "Tiến hành craft Advanced affix bằng **Matchless Ember** tại Arms Dealer.",
+          "fallback": "Roll lại bằng Truth Ember khi chỉ số chưa đạt yêu cầu."
+        }
+      ],
+      "risk": "Tốn nhiều tài nguyên nếu liên tục roll hỏng giá trị.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
+      "id": "torchlight-priceless-helmet-endgame-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Helmet Endgame Craft",
+      "itemSlot": "helmet",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Selena 1 - Wilting Beam",
+        "Youga 2 - Spacetime Elapse DoT"
+      ],
+      "baseItem": {
+        "name": "Priceless Helmet",
+        "ilvl": "Item Lv. 100",
+        "notes": "Món đồ nền tảng để gắn Ultimate affix"
+      },
+      "materials": [
+        "Ultimate Ember",
+        "Flame Elementium"
+      ],
+      "targetMods": [
+        "Ultimate Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Săn tìm Priceless helmet iLvl 100 thông qua Trial: God of Machines với Machine Talent Constellation hỗ trợ.",
+          "fallback": "Sử dụng Priceless Militant Compass trong Netherrealm thông thường."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Ultimate Ember** và **Flame Elementium** để thêm Ultimate affix tại Arms Dealer.",
+          "fallback": "Dừng lại trước khi thực hiện Corrosion nếu muốn tiếp tục chỉnh sửa."
+        }
+      ],
+      "risk": "Không thể can thiệp craft sau khi đã Corrode.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Dream affix không còn tồn tại.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
+      "id": "torchlight-priceless-jewelry-early-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Jewelry Early Craft",
+      "itemSlot": "jewelry",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Thea 1 - Split Lightning Bolt",
+        "Iris 2 - Erosion Magus"
+      ],
+      "baseItem": {
+        "name": "Non-Legendary Jewelry",
+        "ilvl": "Item Lv. 100",
+        "notes": "Trang sức rơi ở stage Lv. 86+"
+      },
+      "materials": [
+        "Militant Compass",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Basic Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Militant Compass** để gia tăng cơ hội nhận đồ Priceless.",
+          "fallback": "Farm chay ở các bản đồ cấp cao."
+        },
+        {
+          "step": 2,
+          "action": "Craft Basic affix tại Arms Dealer bằng **Precious Ember**.",
+          "fallback": "Dùng Truth Ember để cân đối lại giá trị thuộc tính."
+        }
+      ],
+      "risk": "Tỷ lệ nhận được 1 Base affix ở giai đoạn đầu khá cao.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
+      "id": "torchlight-priceless-jewelry-mid-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Jewelry Mid Craft",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Selena 1 - Howling Gale",
+        "Erika 1 - Corrosive Throw"
+      ],
+      "baseItem": {
+        "name": "Priceless Jewelry",
+        "ilvl": "Item Lv. 100",
+        "notes": "Tối ưu hóa số lượng Base affix nhờ Talent Constellation"
+      },
+      "materials": [
+        "Matchless Ember",
+        "Flame Sand"
+      ],
+      "targetMods": [
+        "Advanced Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Kích hoạt hiệu ứng từ Gear Talent Constellation để tăng tỷ lệ sở hữu 2 Base affix.",
+          "fallback": "Chấp nhận 1 Base affix và bù đắp bằng Advanced affix."
+        },
+        {
+          "step": 2,
+          "action": "Thêm Advanced affix thông qua **Matchless Ember** tại Arms Dealer.",
+          "fallback": "Dùng Truth Ember để roll lại chỉ số."
+        }
+      ],
+      "risk": "Đạt mốc tối đa 2 Advanced affix.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
+      "id": "torchlight-priceless-jewelry-endgame-ultimate-craft",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Jewelry Endgame Ultimate Craft",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Rosa 2 - Frost Spike",
+        "Youga 3 - Hound's Fangs Physical Trauma",
+        "Rehan 2 - Frost Spike Campaign to Profound"
+      ],
+      "baseItem": {
+        "name": "Priceless Jewelry",
+        "ilvl": "Item Lv. 100",
+        "notes": "Trang sức cuối game chuẩn bị cho Ultimate affix"
+      },
+      "materials": [
+        "Ultimate Ember",
+        "Flame Elementium"
+      ],
+      "targetMods": [
+        "Ultimate Affix"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng Confusion Card [Obstinate - Machine] (Timemark 1+) hoặc Confusion Card [Rigid - Machine] (Timemark 7+) để tăng cơ hội tìm trang sức Priceless trong Trial: God of Machines.",
+          "fallback": "Dùng Priceless Militant Compass chuẩn trong Netherrealm."
+        },
+        {
+          "step": 2,
+          "action": "Sử dụng **Ultimate Ember** kèm **Flame Elementium** để thêm Ultimate affix tại Arms Dealer.",
+          "fallback": "Dùng Truth Ember nếu giá trị roll ra ở mức thấp nhất."
+        }
+      ],
+      "risk": "Không thể sử dụng thêm bất kỳ nguyên liệu craft nào sau khi món đồ đã bị Corrode.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Hệ thống Dream affix đã bị loại bỏ.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2026-12-31T03:31:44.260Z"
+    },
+    {
       "id": "torchlight-craft-gay-phep-early-game-cho-gemma-2-frost-core-ice-shards",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -815,15 +1332,11 @@
       "updatedAt": "2026-12-29T04:46:18.910Z"
     }
   ],
-  "added": 11,
+  "added": 12,
   "sources": [
-    "https://tlidb.com/en/Priceless",
-    "https://torchlight.xd.com/",
-    "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://en.wikipedia.org/wiki/Torchlight",
-    "https://torchlightcurriculum.com/torchlight/"
+    "https://tlidb.com/en/Priceless"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "tli",
-  "updatedAt": "2026-12-30T03:35:06.788Z"
+  "updatedAt": "2026-12-31T03:31:44.260Z"
 }
