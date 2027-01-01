@@ -3,6 +3,488 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-buy-mua-vu-khi-khoi-dau-cho-caster-va-wisdom-of-the-gods-splitting-lightni",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua vũ khí khởi đầu cho Caster và Wisdom of The Gods Splitting Lightning Bolt",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Wisdom of The Gods Splitting Lightning Bolt",
+        "Caster"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Không có số liệu cụ thể trong nguồn; tự ước lượng giá hiển thị phía dưới icon item tại Trade House."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Chọn món đồ mong muốn, bấm nút Buy để mua, sau đó vào mục History ở góc trên bên phải Trade House để nhận đồ."
+        }
+      ],
+      "keywords": "Weapon, Caster",
+      "mustMods": [
+        "Kiểm tra các dòng gia tăng sát thương Caster hiển thị ở trang chi tiết"
+      ],
+      "niceMods": [
+        "Các dòng bổ sung tốc độ thi triển hoặc phục hồi"
+      ],
+      "minRolls": [
+        "Kiểm tra thông số chi tiết trước khi bấm chọn mua"
+      ],
+      "avoid": [
+        "Mua sai loại currency hoặc không kiểm tra kỹ giá hiển thị bên dưới icon"
+      ],
+      "pricing": [
+        "Sử dụng Price Filter trong Trade House để lọc bỏ các món đồ không phù hợp với mức giá dự kiến."
+      ],
+      "timing": [
+        "Theo dõi biến động giá trên Trade House trong suốt quá trình leveling."
+      ],
+      "scams": [
+        "Xem xét kỹ loại currency và giá hiển thị dưới icon món đồ trước khi xác nhận Buy để tránh bị mua đắt."
+      ],
+      "alternatives": [
+        {
+          "when": "Món đồ mong muốn quá đắt hoặc hết hàng",
+          "action": "Sử dụng Price Filter để lọc lại các sản phẩm khác hoặc mua vật phẩm có giá thấp hơn."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-ao-giap-giai-doan-early-cho-seething-silhouette-groundshaker",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua áo giáp giai đoạn early cho Seething Silhouette Groundshaker",
+      "itemSlot": "body",
+      "stage": "early",
+      "builds": [
+        "Seething Silhouette Groundshaker",
+        "Melee"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Không có số liệu cụ thể trong nguồn; xem giá hiển thị bên dưới icon món đồ trên Trade House."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm trang phục trên Trade House, nhấp vào item để xem trang chi tiết và bấm Buy."
+        }
+      ],
+      "keywords": "Body Armor, Melee",
+      "mustMods": [
+        "Kiểm tra các chỉ số phòng thủ hiển thị trên trang chi tiết món đồ"
+      ],
+      "niceMods": [
+        "Ưu tiên các dòng chỉ số gia tăng sức mạnh cho build cận chiến"
+      ],
+      "minRolls": [
+        "Xem thông tin roll cụ thể trên trang chi tiết item"
+      ],
+      "avoid": [
+        "Không nhận nhầm món đồ khi chưa kiểm tra khấu trừ Trade Tax tại tab History"
+      ],
+      "pricing": [
+        "So sánh giá giữa các người bán bằng công cụ Price Filter trong Trade House."
+      ],
+      "timing": [
+        "Nên mua sớm khi mới bước vào giai đoạn đầu game để tối ưu khả năng sinh tồn."
+      ],
+      "scams": [
+        "Nhìn kỹ biểu tượng loại tiền tệ (currency type) và mức giá phía dưới icon trước khi bấm nút Buy."
+      ],
+      "alternatives": [
+        {
+          "when": "Giá vượt quá ngân sách hiện có",
+          "action": "Chờ giá hạ hoặc tìm kiếm các lựa chọn áo giáp khác bằng Price Filter."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-trang-suc-khoi-dau-cho-moi-build",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua trang sức khởi đầu cho Mọi build",
+      "itemSlot": "jewelry",
+      "stage": "early",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Tự ước lượng dựa vào lượng Flame Elementium hoặc currency hiển thị bên dưới icon."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Mở Trade House, tìm kiếm trang sức, chọn món đồ và bấm Buy để mua."
+        }
+      ],
+      "keywords": "Jewelry, Accessory",
+      "mustMods": [
+        "Chỉ số phòng thủ hoặc sát thương phù hợp cho giai đoạn đầu game"
+      ],
+      "niceMods": [
+        "Các dòng phụ trợ tăng cường khả năng hồi phục"
+      ],
+      "minRolls": [
+        "Kiểm tra kỹ thông số hiển thị trong giao diện chi tiết món đồ"
+      ],
+      "avoid": [
+        "Tránh nhầm lẫn về số lượng vật phẩm hiển thị trước và sau khi tính Trade Tax"
+      ],
+      "pricing": [
+        "Kích hoạt Price Filter để loại bỏ các món trang sức có giá quá cao."
+      ],
+      "timing": [
+        "Mua ngay khi mở khóa Trade House để bổ sung chỉ số thiếu hụt khi đi map."
+      ],
+      "scams": [
+        "Kiểm tra chính xác giá cả và loại tiền tệ được yêu cầu bên dưới biểu tượng item."
+      ],
+      "alternatives": [
+        {
+          "when": "Không tìm được trang sức vừa túi tiền",
+          "action": "Đổi sang lọc các dòng chỉ số khác bằng Price Filter."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-mu-bao-ve-mid-game-cho-spacetime-elapse-dot",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua mũ bảo vệ mid-game cho Spacetime Elapse DoT",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "builds": [
+        "Spacetime Elapse DoT",
+        "DoT"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Không có dữ liệu giá cụ thể trong nguồn; kiểm tra giá hiển thị dưới icon vật phẩm."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Nhấp vào item trong giao diện hiển thị để chuyển tới trang chi tiết, bấm Buy và nhận vật phẩm trong mục History."
+        }
+      ],
+      "keywords": "Helmet, DoT",
+      "mustMods": [
+        "Chỉ số hỗ trợ sát thương DoT hiển thị ở trang chi tiết vật phẩm"
+      ],
+      "niceMods": [
+        "Chỉ số kháng hoặc phòng thủ gia tăng"
+      ],
+      "minRolls": [
+        "Đối chiếu chỉ số tối thiểu trên màn hình xem trước của item"
+      ],
+      "avoid": [
+        "Mua vội vã mà quên kiểm tra loại currency yêu cầu"
+      ],
+      "pricing": [
+        "Dùng Price Filter để lọc danh sách các mũ mid-game có mức giá cạnh tranh."
+      ],
+      "timing": [
+        "Giai đoạn mid-game là lúc nhiều người bán xả đồ, hãy canh Price Filter thường xuyên."
+      ],
+      "scams": [
+        "Đảm bảo lượng tiền tệ và loại currency khớp với dự định mua trước khi nhấn xác nhận Buy."
+      ],
+      "alternatives": [
+        {
+          "when": "Mặt hàng hiếm hoặc bị đẩy giá",
+          "action": "Tìm kiếm loại mũ thay thế cùng phân khúc bằng Price Filter."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-gang-tay-tam-trung-cho-wind-stalker-corrosive-throw",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua găng tay tầm trung cho Wind Stalker Corrosive Throw",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "builds": [
+        "Wind Stalker Corrosive Throw",
+        "Attack"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Xem giá ghi dưới icon món đồ trên Trade House để ước lượng ngân sách."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm găng tay trên Trade House, nhấp chọn item và tiến hành Buy."
+        }
+      ],
+      "keywords": "Gloves, Attack, Corrosive",
+      "mustMods": [
+        "Chỉ số gia tăng sát thương tấn công hoặc Corrosive"
+      ],
+      "niceMods": [
+        "Tốc độ đánh hoặc chỉ số phòng thủ bổ sung"
+      ],
+      "minRolls": [
+        "Kiểm tra chi tiết thông số roll của găng tay trước khi chốt đơn"
+      ],
+      "avoid": [
+        "Bỏ qua bước xem trước khấu trừ Trade Tax khi nhận đồ từ History"
+      ],
+      "pricing": [
+        "Điều chỉnh Price Filter để loại bỏ các món găng tay vượt quá mức giá mid-game."
+      ],
+      "timing": [
+        "Nên mua khi bắt đầu tiến sâu vào Netherrealm mid-game."
+      ],
+      "scams": [
+        "Cảnh giác với các niêm yết giá nhầm lẫn loại tiền tệ dưới biểu tượng sản phẩm."
+      ],
+      "alternatives": [
+        {
+          "when": "Găng tay tối ưu bị đắt",
+          "action": "Chọn găng tay cơ bản có chỉ số cần thiết và nâng cấp sau."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-giay-di-chuyen-mid-game-cho-moi-build",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua giày di chuyển mid-game cho Mọi build",
+      "itemSlot": "boots",
+      "stage": "mid",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Giá tùy thuộc vào niêm yết của thị trường Trade House, xem dưới icon item."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Vào Trade House, chọn mục Boots, xem chi tiết và nhấp nút Buy."
+        }
+      ],
+      "keywords": "Boots, Movement",
+      "mustMods": [
+        "Tốc độ di chuyển và các dòng phòng thủ căn bản"
+      ],
+      "niceMods": [
+        "Các dòng kháng bổ sung"
+      ],
+      "minRolls": [
+        "Xác nhận mức roll di chuyển đạt yêu cầu trên trang chi tiết món đồ"
+      ],
+      "avoid": [
+        "Mua phải giày có mức giá không đúng với giá trị thực do không lọc giá"
+      ],
+      "pricing": [
+        "Đặt bộ lọc Price Filter để tìm các đôi giày có giá tốt nhất."
+      ],
+      "timing": [
+        "Cập nhật Trade House giữa giai đoạn chuyển giao để tìm deal rẻ."
+      ],
+      "scams": [
+        "Kiểm tra cẩn thận lượng Flame Elementium hoặc currency yêu cầu bên dưới biểu tượng."
+      ],
+      "alternatives": [
+        {
+          "when": "Giày có tốc độ di chuyển cao quá đắt",
+          "action": "Lựa chọn giày có dòng kháng tốt với mức giá thấp hơn thông qua Price Filter."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.118Z"
+    },
+    {
+      "id": "torchlight-buy-mua-vu-khi-cao-cap-endgame-cho-frostbitten-heart-frost-core",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua vũ khí cao cấp endgame cho Frostbitten Heart Frost Core",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "builds": [
+        "Frostbitten Heart Frost Core",
+        "Caster"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Yêu cầu lượng Flame Elementium hoặc currency lớn; kiểm tra giá dưới icon món đồ."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm vũ khí endgame trên Trade House, nhấp Buy và nhận hàng tại giao diện History góc trên bên phải."
+        }
+      ],
+      "keywords": "Weapon, Frost, Caster",
+      "mustMods": [
+        "Chỉ số sát thương Frost hoặc Caster cao cấp"
+      ],
+      "niceMods": [
+        "Các dòng tăng cường DPS endgame tối đa"
+      ],
+      "minRolls": [
+        "Kiểm tra cực kỳ kỹ lưỡng các thông số roll trên màn hình chi tiết vật phẩm"
+      ],
+      "avoid": [
+        "Tránh việc chốt mua khi chưa kiểm tra trạng thái Corrode nếu có (ảnh hưởng tới hiển thị giá)"
+      ],
+      "pricing": [
+        "Sử dụng công cụ Price Filter để so sánh các vũ khí endgame hàng top."
+      ],
+      "timing": [
+        "Nên săn mua vào thời điểm thị trường có nhiều nguồn cung endgame."
+      ],
+      "scams": [
+        "Xác nhận chính xác loại tiền tệ và giá tiền dưới icon để không bị mất lãng phí currency lớn."
+      ],
+      "alternatives": [
+        {
+          "when": "Vũ khí endgame hoàn hảo có giá cực kỳ cao",
+          "action": "Tìm mua bản chưa Corrode hoặc có mức roll thấp hơn một chút qua Price Filter."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.119Z"
+    },
+    {
+      "id": "torchlight-buy-mua-ao-giap-endgame-cho-sing-with-the-tide-howling-gale",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua áo giáp endgame cho Sing with the Tide Howling Gale",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "builds": [
+        "Sing with the Tide Howling Gale"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Ngân sách lớn, tự ước lượng theo niêm yết trên thị trường Trade House."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Truy cập Trade House, tìm áo giáp endgame phù hợp, bấm Buy rồi nhận ở History."
+        }
+      ],
+      "keywords": "Body Armor, Endgame",
+      "mustMods": [
+        "Các dòng chỉ số phòng thủ và gia tăng sức mạnh tối đa cho build"
+      ],
+      "niceMods": [
+        "Dòng hỗ trợ bổ sung khả năng sinh tồn endgame"
+      ],
+      "minRolls": [
+        "Đảm bảo chỉ số đạt mức roll cao nhất có thể trên trang chi tiết"
+      ],
+      "avoid": [
+        "Không nhầm lẫn về số lượng sản phẩm sau khi trừ Trade Tax trong History"
+      ],
+      "pricing": [
+        "Dùng Price Filter để đặt khoảng giá mong muốn cho áo giáp endgame."
+      ],
+      "timing": [
+        "Theo dõi Trade House thường xuyên để canh người chơi khác xả đồ."
+      ],
+      "scams": [
+        "Kiểm tra kỹ đơn vị tiền tệ và số lượng hiển thị bên dưới icon sản phẩm trước khi mua."
+      ],
+      "alternatives": [
+        {
+          "when": "Không có áo giáp phù hợp trên thị trường",
+          "action": "Mở rộng tiêu chí tìm kiếm với Price Filter hoặc chọn áo giáp có base tương đương."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.119Z"
+    },
+    {
+      "id": "torchlight-buy-mua-trang-bi-bo-tro-endgame-cho-vigilant-breeze-magus",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mua trang bị bổ trợ endgame cho Vigilant Breeze Magus",
+      "itemSlot": "other",
+      "stage": "endgame",
+      "builds": [
+        "Vigilant Breeze Magus"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Mức giá endgame tùy thuộc niêm yết; kiểm tra giá hiển thị dưới icon."
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm vật phẩm bổ trợ tại Trade House, mở trang chi tiết để Buy và bấm nhận tại tab History."
+        }
+      ],
+      "keywords": "Endgame, Magus",
+      "mustMods": [
+        "Chỉ số tối ưu cho Vigilant Breeze Magus"
+      ],
+      "niceMods": [
+        "Chỉ số phụ gia tăng hiệu quả tối đa"
+      ],
+      "minRolls": [
+        "Đánh giá mức roll trên bảng thông tin chi tiết"
+      ],
+      "avoid": [
+        "Mua nhầm đồ giá cao do không chú ý biểu tượng currency"
+      ],
+      "pricing": [
+        "Dùng Price Filter lọc ra danh sách các món đồ endgame có giá hợp lý nhất."
+      ],
+      "timing": [
+        "Săn đồ endgame vào những lúc thị trường Trade House hoạt động nhộn nhịp."
+      ],
+      "scams": [
+        "Xem lại giá niêm yết bên dưới icon trước khi bấm nút Buy để tránh mua nhầm."
+      ],
+      "alternatives": [
+        {
+          "when": "Vật phẩm endgame bị thổi giá",
+          "action": "Tạm thời dùng phương án thay thế có chỉ số thấp hơn một cấp."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:46:06.119Z"
+    },
+    {
       "id": "torchlight-buy-mua-vu-khi-co-ban-cho-selena-1-howling-gale-early",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -902,11 +1384,13 @@
       "updatedAt": "2026-12-30T03:36:29.312Z"
     }
   ],
-  "added": 7,
+  "added": 9,
   "sources": [
-    "https://tlidb.com/en/Buy_Items"
+    "https://tlidb.com/en/Buy_Items",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlight-i.xd.com/"
   ],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.6-flash",
   "game": "tli",
-  "updatedAt": "2026-12-31T03:32:12.748Z"
+  "updatedAt": "2027-01-01T03:46:06.119Z"
 }

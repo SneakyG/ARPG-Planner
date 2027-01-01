@@ -4,58 +4,59 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2026-12-31T23:39:13.310Z",
-      "info": "545 món",
-      "ms": 1121
+      "at": "2027-01-01T03:10:53.898Z",
+      "info": "528 món",
+      "ms": 834
     },
     "poe:season": {
       "ok": false,
-      "at": "2026-12-31T03:01:28.606Z",
+      "at": "2027-01-01T03:10:55.615Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:builds": {
       "ok": true,
-      "at": "2026-12-31T03:04:06.930Z",
+      "at": "2027-01-01T03:11:32.108Z",
       "info": "10 build",
-      "ms": 158324
+      "ms": 36493
     },
     "poe:farm": {
       "ok": false,
-      "at": "2026-12-31T03:04:35.942Z",
+      "at": "2027-01-01T03:14:29.525Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:guides": {
       "ok": true,
-      "at": "2026-12-31T03:14:23.067Z",
+      "at": "2027-01-01T03:17:45.755Z",
       "info": "tạo 0, lỗi 0",
       "ms": 2
     },
     "tli:season": {
       "ok": false,
-      "at": "2026-12-31T03:25:48.137Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "at": "2027-01-01T03:35:47.491Z",
+      "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2026-12-31T03:26:44.431Z",
-      "info": "10 build",
-      "ms": 48290
+      "at": "2027-01-01T03:36:31.453Z",
+      "info": "8 build",
+      "ms": 35958
     },
     "tli:farm": {
       "ok": false,
-      "at": "2026-12-31T03:27:05.956Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "at": "2027-01-01T03:39:14.774Z",
+      "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
     },
     "tli:items": {
-      "ok": false,
-      "at": "2026-12-31T03:27:16.167Z",
-      "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
+      "ok": true,
+      "at": "2027-01-01T03:42:20.775Z",
+      "info": "0 món",
+      "ms": 177997
     },
     "tli:guides": {
       "ok": true,
-      "at": "2026-12-31T03:32:51.360Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 15972
+      "at": "2027-01-01T03:52:54.220Z",
+      "info": "tạo 3, lỗi 0",
+      "ms": 153511
     },
     "poe:cleanup": {
       "ok": true,
@@ -64,7 +65,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2026-12-31T03:27:25.019Z",
+      "at": "2027-01-01T03:42:29.838Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -74,129 +75,131 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2026-12-31T23:39:18.603Z",
-      "info": "605 món",
-      "ms": 511
+      "at": "2027-01-01T03:17:54.973Z",
+      "info": "604 món",
+      "ms": 603
     },
     "poe2:season": {
       "ok": false,
-      "at": "2026-12-31T03:14:32.529Z",
+      "at": "2027-01-01T03:17:56.040Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2026-12-31T03:15:04.105Z",
-      "info": "8 build",
-      "ms": 31576
+      "at": "2027-01-01T03:18:39.909Z",
+      "info": "10 build",
+      "ms": 43869
     },
     "poe2:farm": {
       "ok": false,
-      "at": "2026-12-31T03:15:59.772Z",
+      "at": "2027-01-01T03:19:59.799Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2026-12-31T03:25:38.508Z",
-      "info": "tạo 1, lỗi 0",
-      "ms": 55743
+      "at": "2027-01-01T03:35:07.366Z",
+      "info": "tạo 2, lỗi 0",
+      "ms": 504608
     },
     "poe:craft": {
       "ok": true,
-      "at": "2026-12-31T03:08:56.275Z",
-      "info": "13 mục mới, tổng 30",
-      "ms": 252329
+      "at": "2027-01-01T03:15:35.300Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 57771
     },
     "poe2:craft": {
-      "ok": false,
-      "at": "2026-12-31T03:20:17.160Z",
-      "error": "Expected double-quoted property name in JSON at position 532 (line 22 column 7)"
+      "ok": true,
+      "at": "2027-01-01T03:21:28.405Z",
+      "info": "7 mục mới, tổng 30",
+      "ms": 80601
     },
     "tli:craft": {
       "ok": true,
-      "at": "2026-12-31T03:31:44.261Z",
-      "info": "12 mục mới, tổng 28",
-      "ms": 259242
+      "at": "2027-01-01T03:43:47.654Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 77816
     },
     "poe2:trade": {
       "ok": true,
-      "at": "2026-12-31T03:21:36.193Z",
-      "info": "9 mục mới, tổng 30",
-      "ms": 71029
+      "at": "2027-01-01T03:24:53.304Z",
+      "info": "8 mục mới, tổng 30",
+      "ms": 196895
     },
     "poe2:target": {
       "ok": true,
-      "at": "2026-12-31T03:24:34.761Z",
+      "at": "2027-01-01T03:26:34.754Z",
       "info": "10 mục mới, tổng 30",
-      "ms": 170564
+      "ms": 93446
     },
     "poe:trade": {
-      "ok": false,
-      "at": "2026-12-31T03:13:27.368Z",
-      "error": "Expected ',' or '}' after property value in JSON at position 3962 (line 125 column 50)"
+      "ok": true,
+      "at": "2027-01-01T03:15:57.960Z",
+      "info": "8 mục mới, tổng 30",
+      "ms": 14658
     },
     "poe:target": {
       "ok": true,
-      "at": "2026-12-31T03:14:15.061Z",
+      "at": "2027-01-01T03:17:37.749Z",
       "info": "10 mục mới, tổng 30",
-      "ms": 39688
+      "ms": 91788
     },
     "tli:trade": {
       "ok": true,
-      "at": "2026-12-31T03:32:12.748Z",
-      "info": "7 mục mới, tổng 16",
-      "ms": 20483
+      "at": "2027-01-01T03:46:06.120Z",
+      "info": "9 mục mới, tổng 25",
+      "ms": 130463
     },
     "tli:target": {
       "ok": true,
-      "at": "2026-12-31T03:32:27.384Z",
-      "info": "6 mục mới, tổng 9",
-      "ms": 6631
+      "at": "2027-01-01T03:50:12.706Z",
+      "info": "10 mục mới, tổng 19",
+      "ms": 238582
     },
     "poe:ninja": {
       "ok": true,
-      "at": "2026-12-31T23:39:18.092Z",
-      "info": "1390 Unique, 14/20 build có gợi ý · lỗi: mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/builds/pohx-right; mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/profile/fgkorbyn2",
-      "ms": 4782
+      "at": "2027-01-01T03:17:54.370Z",
+      "info": "1390 Unique, 14/20 build có gợi ý",
+      "ms": 607
     },
     "poe2:ninja": {
       "ok": true,
-      "at": "2026-12-31T23:39:19.411Z",
-      "info": "495 Unique, 12/16 build có gợi ý",
-      "ms": 808
+      "at": "2027-01-01T03:35:16.723Z",
+      "info": "495 Unique, 14/18 build có gợi ý",
+      "ms": 1348
     },
     "poe:trend": {
       "ok": true,
-      "at": "2026-12-31T03:04:26.607Z",
+      "at": "2027-01-01T03:14:19.286Z",
       "info": "10 build",
-      "ms": 11674
+      "ms": 159174
     },
     "poe2:trend": {
       "ok": true,
-      "at": "2026-12-31T03:15:50.283Z",
+      "at": "2027-01-01T03:19:49.692Z",
       "info": "8 build",
-      "ms": 38173
+      "ms": 61779
     },
     "tli:trend": {
       "ok": false,
-      "at": "2026-12-31T03:26:53.179Z",
+      "at": "2027-01-01T03:37:00.100Z",
       "error": "Không có trang nào nói về meta của SS15 Torchlight: Infinite × Assassin’s Creed crossover Season. Giữ danh sách Trend cũ."
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2026-12-31T23:39:19.411Z",
+  "updatedAt": "2027-01-01T03:53:02.226Z",
   "games": {
     "poe2": {
-      "updatedAt": "2026-12-31T03:32:59.363Z",
+      "updatedAt": "2027-01-01T03:53:02.226Z",
       "pricesAt": "2026-12-31T23:39:19.411Z",
       "craftAt": "2026-12-25T03:45:04.133Z"
     },
     "poe": {
-      "updatedAt": "2026-12-31T03:32:59.363Z",
+      "updatedAt": "2027-01-01T03:53:02.226Z",
       "pricesAt": "2026-12-31T23:39:19.411Z",
       "craftAt": "2026-12-24T04:39:38.604Z"
     },
     "tli": {
-      "updatedAt": "2026-12-31T03:32:59.363Z",
+      "updatedAt": "2027-01-01T03:53:02.226Z",
       "pricesAt": "2026-12-31T23:39:19.411Z"
     }
   },

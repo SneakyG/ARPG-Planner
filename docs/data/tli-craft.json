@@ -3,6 +3,480 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-vu-khi-khoi-dau-tang-caster-dps",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Vũ khí Khởi đầu tăng Caster DPS",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Sing with the Tide Howling Gale",
+        "Frostbitten Heart Frost Core",
+        "Wisdom of The Gods Splitting Lightning Bolt"
+      ],
+      "baseItem": {
+        "name": "Caster Wand Base",
+        "ilvl": "iLvl 75+",
+        "notes": "Cơ bản cho caster ở giai đoạn đầu game"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Added Spell Damage",
+        "Spell Critical Strike Rating"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chế tạo affix Basic bằng **Precious Ember** và **Flame Sand** tại Arms Dealer cho đến khi nhận được dòng Added Spell Damage.",
+          "fallback": "Nếu ra dòng không mong muốn, tiếp tục dùng **Precious Ember** để roll lại."
+        },
+        {
+          "step": 2,
+          "action": "Tiếp tục dùng **Precious Ember** để tìm dòng Spell Critical Strike Rating.",
+          "fallback": "Tái chế hoặc dùng **Flame Sand** làm sạch để craft lại."
+        }
+      ],
+      "risk": "Tốn Flame Sand khi roll ngẫu nhiên.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-mu-phong-thu-va-nang-luong",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mũ Phòng thủ và Năng lượng",
+      "itemSlot": "helmet",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build",
+        "Energy Shield"
+      ],
+      "baseItem": {
+        "name": "Energy Shield Helmet Base",
+        "ilvl": "iLvl 70+",
+        "notes": "Cung cấp Energy Shield cơ bản"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "maximum Energy Shield",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng **Precious Ember** cùng **Flame Sand** ép affix Basic đạt dòng maximum Energy Shield.",
+          "fallback": "Roll lại bằng **Precious Ember** nếu nhận mod khác."
+        },
+        {
+          "step": 2,
+          "action": "Tiếp tục craft thêm dòng Elemental Resistance bằng **Precious Ember**.",
+          "fallback": "Sử dụng **Flame Sand** để loại bỏ mod thừa."
+        }
+      ],
+      "risk": "Số lượng dòng tối đa thấp ở giai đoạn early.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-giay-toc-do-di-chuyen",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Giày Tốc độ Di chuyển",
+      "itemSlot": "boots",
+      "stage": "early",
+      "difficulty": "easy",
+      "builds": [
+        "Mọi build"
+      ],
+      "baseItem": {
+        "name": "Armored Boots Base",
+        "ilvl": "iLvl 70+",
+        "notes": "Tăng tốc độ di chuyển và phòng thủ"
+      },
+      "materials": [
+        "Flame Sand",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Movement Speed",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** với **Flame Sand** để chế tạo dòng Movement Speed.",
+          "fallback": "Tiếp tục ép **Precious Ember** đến khi xuất hiện Movement Speed."
+        },
+        {
+          "step": 2,
+          "action": "Dùng **Precious Ember** ghép thêm dòng maximum Life.",
+          "fallback": "Nếu thất bại, dùng **Flame Sand** xóa dòng và thử lại."
+        }
+      ],
+      "risk": "Chỉ số Movement Speed thấp nếu tier không cao.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-ao-giap-trung-cap-tang-khang-va-mau",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Áo Giáp Trung Cấp Tăng Kháng và Máu",
+      "itemSlot": "body",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Seething Silhouette Groundshaker",
+        "Wind Stalker Corrosive Throw"
+      ],
+      "baseItem": {
+        "name": "Plate Armor Base",
+        "ilvl": "iLvl 85+",
+        "notes": "Phù hợp để nâng cấp ở giai đoạn Netherrealm tầm trung"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "maximum Life",
+        "Armor",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chế tạo các affix Basic bằng **Precious Ember** và **Flame Elementium** để có maximum Life.",
+          "fallback": "Dùng **Precious Ember** roll lại nếu không ra mod chuẩn."
+        },
+        {
+          "step": 2,
+          "action": "Nâng cấp affix Advanced với **Matchless Ember** và **Flame Elementium** để lấy dòng Armor bổ sung.",
+          "fallback": "Nếu ra mod lỗi, dùng **Matchless Ember** roll lại affix Advanced."
+        },
+        {
+          "step": 3,
+          "action": "Dùng **Enchant** tại Arms Dealer để thêm dòng Elemental Resistance.",
+          "fallback": "Gỡ Enchant và làm lại nếu chỉ số quá thấp."
+        }
+      ],
+      "risk": "Tốn Flame Elementium khi cố ép affix Advanced mong muốn.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-gang-tay-tan-cong-toc-do-va-sat-thuong",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Găng Tay Tấn Công Tốc Độ và Sát Thương",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Unsullied Blade Frost Spike",
+        "Wind Stalker Corrosive Throw",
+        "Attack"
+      ],
+      "baseItem": {
+        "name": "Attack Gloves Base",
+        "ilvl": "iLvl 85+",
+        "notes": "Găng tay hỗ trợ tốc độ đánh và sát thương vật lý"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Truth Ember"
+      ],
+      "targetMods": [
+        "Attack Speed",
+        "Physical Damage",
+        "Critical Strike Rating"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Ép affix Advanced với **Matchless Ember** và **Flame Elementium** đạt dòng Attack Speed.",
+          "fallback": "Tiếp tục dùng **Matchless Ember** để thay thế dòng Advanced sai."
+        },
+        {
+          "step": 2,
+          "action": "Ép dòng Physical Damage bằng **Matchless Ember**.",
+          "fallback": "Sử dụng **Flame Elementium** tái chế để thử lại."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Truth Ember** để tối ưu hóa số liệu (roll lại giá trị) của các dòng hiện có.",
+          "fallback": "Dùng thêm **Truth Ember** nếu giá trị roll rơi vào mức thấp."
+        }
+      ],
+      "risk": "Biến động giá trị khi dùng Truth Ember.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-nhan-tang-sat-thuong-dot-va-khang",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Nhẫn Tăng Sát Thương DoT và Kháng",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "difficulty": "medium",
+      "builds": [
+        "Spacetime Elapse DoT",
+        "Vigilant Breeze Magus",
+        "DoT"
+      ],
+      "baseItem": {
+        "name": "Corrosion Ring Base",
+        "ilvl": "iLvl 85+",
+        "notes": "Phù hợp cho các build gây sát thương theo thời gian"
+      },
+      "materials": [
+        "Flame Elementium",
+        "Matchless Ember",
+        "Precious Ember"
+      ],
+      "targetMods": [
+        "Damage over Time",
+        "Damage over Time Multiplier",
+        "Elemental Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Dùng **Precious Ember** cùng **Flame Elementium** chọn dòng Damage over Time.",
+          "fallback": "Roll lại bằng **Precious Ember**."
+        },
+        {
+          "step": 2,
+          "action": "Ép affix Advanced bằng **Matchless Ember** để nhận Damage over Time Multiplier.",
+          "fallback": "Dùng **Matchless Ember** thử lại khi ra sai mod."
+        },
+        {
+          "step": 3,
+          "action": "Hoàn thiện với dòng Elemental Resistance bằng **Enchant**.",
+          "fallback": "Đổi loại Enchant phù hợp kháng còn thiếu."
+        }
+      ],
+      "risk": "Cần chọn đúng base item để tối ưu mod DoT.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.652Z"
+    },
+    {
+      "id": "torchlight-vu-khi-priceless-ultimate-toc-do-va-sat-thuong-cao-cap",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Vũ Khí Priceless Ultimate Tốc Độ và Sát Thương Cao Cấp",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Sing with the Tide Howling Gale",
+        "Wisdom of The Gods Splitting Lightning Bolt"
+      ],
+      "baseItem": {
+        "name": "Priceless Wand Base",
+        "ilvl": "Item Lv. 100",
+        "notes": "Đồ Priceless non-Legendary drop ở lv 86+ stages, có 1-2 Base affixes và duy nhất loại đồ này mới nâng cấp được Ultimate affixes."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Added Spell Damage",
+        "Spell Critical Strike Rating",
+        "Spell Critical Damage",
+        "Additional Damage"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Chuẩn bị đồ **Priceless** (Item Lv. 100) dropped từ stage 86+. Kiểm tra đã có sẵn 1-2 Base affixes.",
+          "fallback": "Sử dụng Militant Compass trong Netherrealm stage để tăng tỉ lệ rớt đồ Priceless."
+        },
+        {
+          "step": 2,
+          "action": "Ép 2 dòng Advanced với **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Dùng **Matchless Ember** tẩy và ép lại nếu không trúng mod mong muốn."
+        },
+        {
+          "step": 3,
+          "action": "Sử dụng **Ultimate Ember** và **Flame Elementium** để chế tạo tối đa 2 affix Ultimate (chỉ đồ Priceless mới có thể có Ultimate affixes).",
+          "fallback": "Nếu Ultimate affix ra tier thấp, dùng **Ultimate Ember** roll lại."
+        },
+        {
+          "step": 4,
+          "action": "Dùng **Truth Ember** tinh chỉnh giá trị dòng đạt tối đa.",
+          "fallback": "Roll lại bằng **Truth Ember** nếu chỉ số chưa tiệm cận tối đa."
+        },
+        {
+          "step": 5,
+          "action": "Thực hiện **Corrosion** để tạo cơ hội nhận thêm biến đổi đặc biệt. Lưu ý: đồ đã Corrode sẽ không thể craft tiếp.",
+          "fallback": "Nếu Corrosion làm hỏng đồ, phải chuẩn bị lại phôi Priceless khác."
+        }
+      ],
+      "risk": "Rủi ro từ Corrosion làm khóa đồ không thể chế tạo tiếp; tốn lượng lớn Ultimate Ember và Flame Elementium.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": "Tỉ lệ rớt trang bị Priceless và 2 Base affixes phụ thuộc vào các điểm Talent Constellation và Militant Compass trong Netherrealm.",
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.653Z"
+    },
+    {
+      "id": "torchlight-ao-giap-priceless-ultimate-energy-shield-toan-dien",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Áo Giáp Priceless Ultimate Energy Shield Toàn Diện",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Energy Shield",
+        "Frostbitten Heart Frost Core",
+        "Vigilant Breeze Magus"
+      ],
+      "baseItem": {
+        "name": "Priceless Energy Robe Base",
+        "ilvl": "Item Lv. 100",
+        "notes": "Đồ Priceless non-Legendary Item Lv. 100 cho phép nâng cấp tối đa 2 Advanced + 2 Ultimate affixes."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Truth Ember"
+      ],
+      "targetMods": [
+        "maximum Energy Shield",
+        "Energy Shield Percent",
+        "Additional Elemental Damage Reduction",
+        "Maximum Resistance"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Sử dụng phôi **Priceless** Item Lv. 100 có 2 Base affixes chuẩn.",
+          "fallback": "Cày các màn Lv. 86+ với Priceless Militant Compass để kiếm phôi 2 Base affixes."
+        },
+        {
+          "step": 2,
+          "action": "Craft 2 affix Advanced bằng **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Roll lại Advanced affixes với **Matchless Ember** nếu không đạt yêu cầu."
+        },
+        {
+          "step": 3,
+          "action": "Craft 2 affix Ultimate bằng **Ultimate Ember** và **Flame Elementium**.",
+          "fallback": "Dùng **Ultimate Ember** thử lại cho đến khi nhận đúng 2 dòng Ultimate mong muốn."
+        },
+        {
+          "step": 4,
+          "action": "Dùng **Truth Ember** tối ưu hóa chỉ số.",
+          "fallback": "Tiếp tục dùng **Truth Ember** cho đến khi đạt max roll."
+        }
+      ],
+      "risk": "Tiêu tốn chi phí cực lớn với Ultimate Ember.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.653Z"
+    },
+    {
+      "id": "torchlight-nhan-priceless-ultimate-sat-thuong-va-phong-thu-endgame",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Nhẫn Priceless Ultimate Sát Thương và Phòng Thủ Endgame",
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "difficulty": "hard",
+      "builds": [
+        "Seething Silhouette Groundshaker",
+        "Unsullied Blade Frost Spike"
+      ],
+      "baseItem": {
+        "name": "Priceless Heavy Ring Base",
+        "ilvl": "Item Lv. 100",
+        "notes": "Trang bị Priceless Item Lv. 100 rơi từ Lv. 86+ stages."
+      },
+      "materials": [
+        "Flame Elementium",
+        "Ultimate Ember",
+        "Matchless Ember",
+        "Truth Ember",
+        "Corrosion"
+      ],
+      "targetMods": [
+        "Added Physical Damage",
+        "Critical Strike Damage",
+        "Elemental Resistance",
+        "maximum Life"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Nhặt phôi nhẫn **Priceless** Item Lv. 100 trong Netherrealm stage 86+.",
+          "fallback": "Kích hoạt node Medium Gear Talent Constellation để tăng cơ hội nhận nhẫn 2 Base affixes."
+        },
+        {
+          "step": 2,
+          "action": "Ép 2 dòng Advanced mong muốn bằng **Matchless Ember** và **Flame Elementium**.",
+          "fallback": "Dùng **Matchless Ember** roll lại nếu trúng dòng rác."
+        },
+        {
+          "step": 3,
+          "action": "Thêm tối đa 2 Ultimate affixes bằng **Ultimate Ember** và **Flame Elementium**.",
+          "fallback": "Nếu dòng Ultimate không đạt kỳ vọng, tiếp tục ép **Ultimate Ember**."
+        },
+        {
+          "step": 4,
+          "action": "Dùng **Truth Ember** để tối ưu số liệu các dòng.",
+          "fallback": "Tiếp tục dùng **Truth Ember** nếu biến số thấp."
+        },
+        {
+          "step": 5,
+          "action": "Dùng **Corrosion** để nâng cấp cuối cùng.",
+          "fallback": "Nếu Corrode thất bại, trang bị bị khóa và không thể chỉnh sửa."
+        }
+      ],
+      "risk": "Đồ bị khóa vĩnh viễn khi Corrode, không thể craft lại.",
+      "estimatedCost": "chưa có số liệu",
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Priceless",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:43:47.653Z"
+    },
+    {
       "id": "torchlight-priceless-body-armor-early-craft",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -994,349 +1468,15 @@
       "sourceRef": "https://tlidb.com/en/Priceless",
       "isCustom": false,
       "updatedAt": "2026-12-30T03:35:06.787Z"
-    },
-    {
-      "id": "torchlight-craft-gang-tay-priceless-endgame-cho-rehan-2-erika-1",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Craft Găng Tay Priceless Endgame cho Rehan 2 & Erika 1",
-      "itemSlot": "gloves",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Rehan 2 Seething Silhouette",
-        "Erika 1 Corrosive Throw",
-        "Attack",
-        "Melee"
-      ],
-      "baseItem": {
-        "name": "Priceless Attack Gloves Base",
-        "ilvl": "100",
-        "notes": "Cần phôi Priceless iLvl 100 rơi từ map Lv.86+"
-      },
-      "materials": [
-        "Flame Elementium",
-        "Matchless Ember",
-        "Ultimate Ember",
-        "Truth Ember",
-        "Corrosion"
-      ],
-      "targetMods": [
-        "Attack Speed",
-        "Critical Strike Rating",
-        "maximum Life"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Dùng **Matchless Ember** craft 2 mod Advanced 'Attack Speed' và 'Critical Strike Rating' trên phôi **Priceless**.",
-          "fallback": "Tẩy mod Advanced và làm lại nếu tier quá thấp."
-        },
-        {
-          "step": 2,
-          "action": "Sử dụng **Ultimate Ember** để craft các dòng mod Ultimate bổ trợ sát thương/phòng thủ.",
-          "fallback": "Tẩy mod Ultimate ngẫu nhiên hỏng và craft lại bằng **Ultimate Ember**."
-        },
-        {
-          "step": 3,
-          "action": "Dùng **Truth Ember** tối ưu giá trị dòng.",
-          "fallback": ""
-        },
-        {
-          "step": 4,
-          "action": "Cuối cùng dùng **Corrosion** tại Arms Dealer để có cơ hội nhận dòng đột biến độc quyền.",
-          "fallback": "Nếu Corrode thất bại, giữ nguyên chỉ số hiện tại (không thể craft thêm)."
-        }
-      ],
-      "risk": "Đồ bị Corrode khóa vĩnh viễn không thể chỉnh sửa",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": "Netherrealm Compass như Militant Compass (+50% chance) và Priceless Militant Compass (+100% chance) giúp tăng tỉ lệ rớt đồ Priceless.",
-      "sourceRef": "https://tlidb.com/en/Priceless",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:35:06.788Z"
-    },
-    {
-      "id": "torchlight-craft-vong-co-priceless-endgame-cho-selena-1-howling-gale-wilting-beam",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Craft Vòng Cổ Priceless Endgame cho Selena 1 Howling Gale & Wilting Beam",
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Selena 1 Howling Gale",
-        "Selena 1 Wilting Beam",
-        "Caster",
-        "DoT"
-      ],
-      "baseItem": {
-        "name": "Priceless Amulet Base",
-        "ilvl": "100",
-        "notes": "Cần phôi Priceless iLvl 100 thu thập từ Netherrealm Lv. 86+"
-      },
-      "materials": [
-        "Flame Elementium",
-        "Matchless Ember",
-        "Ultimate Ember",
-        "Truth Ember",
-        "Corrosion"
-      ],
-      "targetMods": [
-        "Spell Damage",
-        "DoT Speed",
-        "maximum Energy Shield"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Ép 2 mod Advanced 'Spell Damage' và 'DoT Speed' bằng **Matchless Ember** và **Flame Elementium**.",
-          "fallback": "Tẩy mod Advanced tại Arms Dealer nếu ra dòng không mong muốn."
-        },
-        {
-          "step": 2,
-          "action": "Ép thêm 2 mod Ultimate bằng **Ultimate Ember**.",
-          "fallback": "Tẩy mod Ultimate hỏng và dùng **Ultimate Ember** craft lại."
-        },
-        {
-          "step": 3,
-          "action": "Roll giá trị hoàn hảo cho toàn bộ mod bằng **Truth Ember**.",
-          "fallback": ""
-        },
-        {
-          "step": 4,
-          "action": "Sử dụng **Corrosion** để nâng tầm trang bị.",
-          "fallback": "Đồ sau khi Corrode không thể craft tiếp, chấp nhận kết quả."
-        }
-      ],
-      "risk": "Rủi ro Corrode làm mất tác dụng hoặc khóa trang bị",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": null,
-      "sourceRef": "https://tlidb.com/en/Priceless",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:35:06.788Z"
-    },
-    {
-      "id": "torchlight-early-game-weapon-for-erika-1-corrosive-throw",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Early Game Weapon for Erika 1 Corrosive Throw",
-      "itemSlot": "weapon",
-      "stage": "early",
-      "difficulty": "easy",
-      "builds": [
-        "Erika 1 Corrosive Throw"
-      ],
-      "baseItem": {
-        "name": "Dagger",
-        "ilvl": "80",
-        "notes": "High base attack speed for trigger"
-      },
-      "materials": [
-        "Flame Sand",
-        "Basic Ember"
-      ],
-      "targetMods": [
-        "Physical Damage",
-        "Attack Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Use **Flame Sand** to roll until at least 2 useful prefixes appear.",
-          "fallback": "Use **Basic Ember** to re-roll if prefixes are unusable."
-        },
-        {
-          "step": 2,
-          "action": "Use **Basic Ember** to add suffix modifiers until gear is full.",
-          "fallback": ""
-        }
-      ],
-      "risk": "Low, limited by base item tier",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:18.910Z"
-    },
-    {
-      "id": "torchlight-mid-game-helmet-for-gemma-2-frost-core",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Mid Game Helmet for Gemma 2 Frost Core",
-      "itemSlot": "helmet",
-      "stage": "mid",
-      "difficulty": "medium",
-      "builds": [
-        "Gemma 2 Frost Core / Ice Shards"
-      ],
-      "baseItem": {
-        "name": "Energy Shield Helmet",
-        "ilvl": "86",
-        "notes": "Required for higher tier affixes"
-      },
-      "materials": [
-        "Flame Elementium",
-        "Advanced Ember"
-      ],
-      "targetMods": [
-        "+1 to Level of Cold Skills",
-        "Maximum Energy Shield"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Use **Flame Elementium** to craft prefix until +1 Cold Skills is hit.",
-          "fallback": "Use **Advanced Ember** to reset if prefixes are low tier."
-        },
-        {
-          "step": 2,
-          "action": "Use **Advanced Ember** to target Energy Shield suffixes.",
-          "fallback": "Use **Truth Ember** to adjust values if rolls are low."
-        }
-      ],
-      "risk": "Medium, potential to brick prefixes",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:18.910Z"
-    },
-    {
-      "id": "torchlight-endgame-priceless-body-armor",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Endgame Priceless Body Armor",
-      "itemSlot": "body",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Mọi build"
-      ],
-      "baseItem": {
-        "name": "Priceless Base",
-        "ilvl": "100",
-        "notes": "Required for Ultimate affixes"
-      },
-      "materials": [
-        "Flame Elementium",
-        "Ultimate Ember",
-        "Matchless Ember"
-      ],
-      "targetMods": [
-        "Ultimate Affix: +% Damage",
-        "Advanced Affix: Resistance"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Use **Ultimate Ember** to craft the two mandatory Ultimate affixes.",
-          "fallback": "Use **Truth Ember** to optimize the Ultimate affix values."
-        },
-        {
-          "step": 2,
-          "action": "Use **Matchless Ember** to fill remaining slots with Advanced affixes.",
-          "fallback": "If suffix is bad, use **Flame Elementium** to reset."
-        }
-      ],
-      "risk": "High, expensive materials",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": "Priceless gear now requires Lv. 86+ stages and is essential for Ultimate affixes.",
-      "sourceRef": "https://tlidb.com/en/Priceless",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:18.910Z"
-    },
-    {
-      "id": "torchlight-endgame-weapon-for-rehan-2-seething-silhouette",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Endgame Weapon for Rehan 2 Seething Silhouette",
-      "itemSlot": "weapon",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Rehan 2 Seething Silhouette"
-      ],
-      "baseItem": {
-        "name": "Priceless Two-Handed Axe",
-        "ilvl": "100",
-        "notes": "High base physical damage"
-      },
-      "materials": [
-        "Ultimate Ember",
-        "Matchless Ember"
-      ],
-      "targetMods": [
-        "Ultimate Affix: +% Physical Damage",
-        "Advanced Affix: Attack Speed"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Use **Ultimate Ember** to roll high physical damage.",
-          "fallback": "Use **Truth Ember** to fix low rolls."
-        },
-        {
-          "step": 2,
-          "action": "Use **Matchless Ember** to add attack speed.",
-          "fallback": ""
-        }
-      ],
-      "risk": "High",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": "Must be Priceless gear to support Ultimate affixes.",
-      "sourceRef": "https://tlidb.com/en/Priceless",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:18.910Z"
-    },
-    {
-      "id": "torchlight-endgame-helmet-for-selena-1-wilting-beam",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Endgame Helmet for Selena 1 Wilting Beam",
-      "itemSlot": "helmet",
-      "stage": "endgame",
-      "difficulty": "hard",
-      "builds": [
-        "Selena 1 Wilting Beam"
-      ],
-      "baseItem": {
-        "name": "Priceless Helmet",
-        "ilvl": "100",
-        "notes": "Energy shield base"
-      },
-      "materials": [
-        "Ultimate Ember",
-        "Matchless Ember"
-      ],
-      "targetMods": [
-        "Ultimate Affix: +% Spell Damage",
-        "Advanced Affix: Energy Shield"
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "action": "Use **Ultimate Ember** to craft Ultimate spell damage.",
-          "fallback": "Use **Truth Ember** to re-roll values."
-        },
-        {
-          "step": 2,
-          "action": "Use **Matchless Ember** to fill suffixes.",
-          "fallback": ""
-        }
-      ],
-      "risk": "High",
-      "estimatedCost": "chưa có số liệu",
-      "patchNote": "Requires Priceless gear.",
-      "sourceRef": "https://tlidb.com/en/Priceless",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:46:18.910Z"
     }
   ],
-  "added": 12,
+  "added": 9,
   "sources": [
-    "https://tlidb.com/en/Priceless"
+    "https://tlidb.com/en/Priceless",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlight-i.xd.com/"
   ],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.6-flash",
   "game": "tli",
-  "updatedAt": "2026-12-31T03:31:44.260Z"
+  "updatedAt": "2027-01-01T03:43:47.653Z"
 }

@@ -3,6 +3,482 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-target-loner-s-boots-do-legendary-doc-quyen-tu-mystery-chest-chest-mimic",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Loner's Boots & đồ Legendary độc quyền từ Mystery Chest / Chest Mimic",
+      "targets": [
+        "Loner's Boots",
+        "Ice Breaker",
+        "Windbreath Convergence",
+        "False God's Skin"
+      ],
+      "itemSlot": "boots",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Có cơ hội rơi ra khi đánh bại Chest Mimic giả dạng Mystery Chest xuất hiện trong bất kỳ Netherrealm stage nào.",
+      "builds": [
+        "Mọi build",
+        "Wind Stalker Corrosive Throw",
+        "Frostbitten Heart Frost Core"
+      ],
+      "drops": [
+        {
+          "name": "Mystery Chest / Chest Mimic",
+          "how": "Tìm và mở các Mystery Chest ngẫu nhiên trong Netherrealm stage, cẩn thận tiêu diệt Chest Mimic khi nó xuất hiện."
+        }
+      ],
+      "requirements": [
+        "DPS cơ bản đủ để hạ quái và Chest Mimic khi mở hòm",
+        "Cấp độ hoàn thành cốt truyện bước vào Netherrealm stage"
+      ],
+      "tips": [
+        "Mở toàn bộ hòm Mystery Chest gặp được trong từng stage để săn Mimic",
+        "Kích hoạt chuỗi thành tựu Chest Collector trong Path of Achievements để tích lũy Jagged Primocryst"
+      ],
+      "timing": [
+        "Farm ngay từ đầu mùa giải khi vừa đặt chân vào Netherrealm để bổ sung đồ Legendary khởi đầu",
+        "Dừng lại khi đã có đủ trang bị Rare hoặc Legendary cơ bản"
+      ],
+      "fallbacks": [
+        {
+          "when": "Mở nhiều lần không gặp Chest Mimic hoặc không rơi Loner's Boots",
+          "action": "Dùng Flame Sand tại Arms Dealer để craft giày Rare có dòng tăng tốc độ di chuyển và kháng cự"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.704Z"
+    },
+    {
+      "id": "torchlight-target-dragon-breath-armor-do-legendary-doc-quyen-tu-trial-god-of-war",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Dragon Breath Armor & đồ Legendary độc quyền từ Trial: God of War",
+      "targets": [
+        "Dragon Breath Armor",
+        "Crimson King",
+        "Ghost Slaughter",
+        "Furious Heart"
+      ],
+      "itemSlot": "body",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Có cơ hội rơi ngẫu nhiên khi hoàn thành trial; hạ càng nhiều quái trước khi hết giờ sẽ tăng reward levels và kéo dài thời gian.",
+      "builds": [
+        "Seething Silhouette Groundshaker",
+        "Melee",
+        "Attack"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Kích hoạt 1 Trial: God of War trong Netherrealm stage, nhanh chóng tiêu diệt tối đa số quái vật trước khi hết giờ đếm ngược."
+        }
+      ],
+      "requirements": [
+        "Clear speed AoE nhanh để gia hạn thêm thời gian",
+        "DPS đòn đánh đủ mạnh để dọn quái kịp thời"
+      ],
+      "tips": [
+        "Tập trung dồn sát thương vào các cụm quái đông nhằm nâng cao cấp độ phần thưởng",
+        "Hoàn thành các mốc thành tựu Trial of War I-VI để nhận thêm tài nguyên thưởng"
+      ],
+      "timing": [
+        "Nên farm ngay từ đầu mùa để lấy giáp ngực và trang bị hỗ trợ build Attack/Melee",
+        "Dừng khi đã chuyển sang sử dụng đồ Rare craft affixes bậc cao T1/T2"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa rơi Dragon Breath Armor",
+          "action": "Sử dụng Targeted Processing và Enchanting để tự chế tạo body armor Rare với affixes phòng thủ mong muốn"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.704Z"
+    },
+    {
+      "id": "torchlight-target-flame-sand-netherrealm-resonance-tu-netherrealm-stages",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Flame Sand & Netherrealm resonance từ Netherrealm Stages",
+      "targets": [
+        "Flame Sand",
+        "Netherrealm resonance"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Rơi phổ biến khắp nơi (drops everywhere) trong toàn bộ Netherrealm.",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Netherrealm stage thông thường",
+          "how": "Chạy và hoàn thành các Netherrealm stage, đánh quái và nhặt vật phẩm rơi rớt trên đường."
+        }
+      ],
+      "requirements": [
+        "DPS cơ bản vượt stage",
+        "Kháng phòng thủ đủ để không bị tiêu diệt giữa đường"
+      ],
+      "tips": [
+        "Sử dụng Netherrealm resonance thêm Base Affixes vào map nhằm gia tăng mật độ quái và phần thưởng",
+        "Thu thập thẻ ký ức Maud's Trick để đổi thêm Flame Elementium tại Spacetime Wanderer"
+      ],
+      "timing": [
+        "Farm liên tục ở giai đoạn early game để tích trữ nguyên liệu chế tác đồ ban đầu",
+        "Dừng nhặt thủ công khi nhân vật đã đủ giàu và chuyển sang farm nội dung Deep Space"
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu hụt Flame Sand để mod trang bị",
+          "action": "Chạy lặp lại các plane cơ bản như Blistering Lava Sea để vừa tích Cinders vừa nhặt nguyên vật liệu"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.704Z"
+    },
+    {
+      "id": "torchlight-target-necklace-of-firebird-do-legendary-doc-quyen-tu-trial-god-of-machines",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Necklace of Firebird & đồ Legendary độc quyền từ Trial: God of Machines",
+      "targets": [
+        "Necklace of Firebird",
+        "Surging Inspiration",
+        "Mistaken Authority",
+        "Decayed Mind"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Chế độ có cơ hội rơi đồ Legendary độc quyền; vượt qua càng nhiều đợt quái bảo vệ mechanical core thì phần thưởng càng dồi dào.",
+      "builds": [
+        "Vigilant Breeze Magus",
+        "Minion",
+        "Caster",
+        "Sing with the Tide Howling Gale"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Machines",
+          "how": "Kích hoạt 1 Trial: God of Machines trong Netherrealm stage, tiêu diệt các đợt quái vật để bảo vệ mechanical core."
+        }
+      ],
+      "requirements": [
+        "Khả năng phòng thủ điểm cố định tốt",
+        "DPS đủ để quét sạch từng đợt quái trước khi chúng đánh vỡ mechanical core"
+      ],
+      "tips": [
+        "Đứng gần lõi cơ khí mechanical core để chắn đòn và dọn quái áp sát",
+        "Bổ sung Base Affixes vào stage bằng Netherrealm resonance để đẩy cao mật độ phần thưởng"
+      ],
+      "timing": [
+        "Farm vào giai đoạn giữa mùa khi đã mở các plane như Steel Forge hoặc Thunder Wastes",
+        "Dừng khi đã sở hữu Necklace of Firebird hoặc phụ kiện phù hợp cho build"
+      ],
+      "fallbacks": [
+        {
+          "when": "Không rơi Necklace of Firebird",
+          "action": "Thu thập Fluorescent Memories Calamity's Devotion để đổi lấy 1 Priceless Ring từ Spacetime Wanderer"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.704Z"
+    },
+    {
+      "id": "torchlight-target-shadow-of-thunderlight-s-footsteps-starlit-body-tu-trial-goddess-of-hu",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Shadow of Thunderlight's Footsteps & Starlit Body từ Trial: Goddess of Hunting",
+      "targets": [
+        "Shadow of Thunderlight's Footsteps",
+        "Starlit Body",
+        "Thunder Jawbone",
+        "Skin of Malice"
+      ],
+      "itemSlot": "boots",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Độ hiếm Rarity của trial được chọn càng cao thì phần thưởng từ Netherrealm Boss càng phong phú.",
+      "builds": [
+        "Wisdom of The Gods Splitting Lightning Bolt",
+        "Wind Stalker Corrosive Throw",
+        "Attack"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Chọn blessing và test mong muốn từ Goddess of Hunting trong stage, sau đó thách đấu và tiêu diệt Netherrealm Boss."
+        }
+      ],
+      "requirements": [
+        "Single-target DPS ổn định để hạ boss nhanh",
+        "Khả năng chống chịu trước các hiệu ứng thử thách (test) độ hiếm cao"
+      ],
+      "tips": [
+        "Lựa chọn mức trial Rarity cao nhất trong ngưỡng nhân vật có thể xử lý an toàn để tối ưu phần thưởng rơi",
+        "Thu thập Cinders từ Plane Watchers để mở khóa các plane cấp cao hơn phục vụ farm boss"
+      ],
+      "timing": [
+        "Nên farm ở giữa mùa khi build bắt đầu định hình sức mạnh đánh Boss",
+        "Dừng khi đã có được trang bị chân hoặc áo giáp độc quyền từ Goddess of Hunting"
+      ],
+      "fallbacks": [
+        {
+          "when": "Gặp khó khăn khi chọn test Rarity cao",
+          "action": "Dùng Elixir of Oblivion phân bổ lại talent node tối ưu DPS hoặc giảm Rarity thử thách xuống"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.704Z"
+    },
+    {
+      "id": "torchlight-target-polygonal-enclosure-divine-ember-tu-trial-god-of-might",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Polygonal Enclosure & Divine Ember từ Trial: God of Might",
+      "targets": [
+        "Polygonal Enclosure",
+        "Divine Ember",
+        "Forlorn Crystal",
+        "Last Words of Chaos"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Sống sót trong trial càng lâu thì phần thưởng rơi ra càng dồi dào, bao gồm cơ hội nhận đồ Legendary độc quyền và Divine Ember.",
+      "builds": [
+        "Unsullied Blade Frost Spike",
+        "Spacetime Elapse DoT",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Might",
+          "how": "Kích hoạt Trial: God of Might trong Netherrealm stage và duy trì khả năng sống sót lâu nhất có thể."
+        }
+      ],
+      "requirements": [
+        "Khả năng phục hồi, chống chịu cao và né tránh linh hoạt",
+        "Clear speed mức khá để giảm bớt mật độ quái bao vây"
+      ],
+      "tips": [
+        "Chủ động di chuyển né các đòn tấn công lớn để kéo dài tối đa thời gian sinh tồn",
+        "Kích hoạt lặp lại nhiều lần để hoàn thành các cột mốc Trial of Might trong Path of Achievements"
+      ],
+      "timing": [
+        "Farm giữa mùa giải khi cần tích lũy Divine Ember và bổ sung các mảnh phòng ngự độc quyền",
+        "Dừng khi đã đủ trang bị phòng thủ hoặc đạt mốc thành tựu mong muốn"
+      ],
+      "fallbacks": [
+        {
+          "when": "Không sống sót đủ lâu để đạt mốc thưởng cao",
+          "action": "Tận dụng Empowering và Enchanting nâng cấp đồ hiện tại lên affixes T9-T11 để tăng lượng máu và giáp"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.705Z"
+    },
+    {
+      "id": "torchlight-target-precious-legendary-gear-tu-sprout-of-legends-va-cradle-of-renewal",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Precious Legendary Gear từ Sprout of Legends và Cradle of Renewal",
+      "targets": [
+        "Sprout of Legends"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "easy",
+      "oddsNote": "Mỗi Sprout of Legends đặt vào Cradle of Renewal đảm bảo 100% sinh ra 1 Chest of Legends chứa 1 món Legendary bậc Precious trở lên.",
+      "builds": [
+        "Mọi build",
+        "Frostbitten Heart Frost Core",
+        "Vigilant Breeze Magus"
+      ],
+      "drops": [
+        {
+          "name": "Cradle of Renewal tại Netherrealm Mentor",
+          "how": "Thu thập Sprout of Legends rơi trong Netherrealm, mang đặt vào Cradle of Renewal ở Netherrealm Mentor để mở Chest of Legends."
+        }
+      ],
+      "requirements": [
+        "Đã mở khóa các Plane cấp cao (Voidlands 24 Cinders) và tiến tới Realm Lord",
+        "DPS endgame dọn stage nhanh để tối ưu tốc độ rơi Sprout of Legends"
+      ],
+      "tips": [
+        "Tích lũy số lượng lớn Sprout of Legends trước khi kích hoạt mở hàng loạt tại Cradle of Renewal",
+        "Dùng Winding Key hoàn trả talent node trên Netherrealm Void Chart nếu cần chuyển hướng tối ưu tài nguyên"
+      ],
+      "timing": [
+        "Farm ở giai đoạn cuối mùa giải khi build cần các trang bị Precious Legendary để hoàn thiện sức mạnh tối đa",
+        "Dừng khi đã tìm được món Legendary Precious có affixes đạt chuẩn"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt được Sprout of Legends",
+          "action": "Thu thập Fluorescent Memories Supernova Explosion hoặc Unfettered Constellation để đổi Legendary gear tại Spacetime Wanderer"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.705Z"
+    },
+    {
+      "id": "torchlight-target-nguyen-lieu-deep-space-tu-deep-space-resonance",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Nguyên liệu Deep Space từ Deep Space Resonance",
+      "targets": [
+        "Deep Space Resonance"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Rơi trong Netherrealm; sử dụng để thêm các Base Affixes cực kỳ nguy hiểm nhưng gia tăng phần thưởng vượt trội.",
+      "builds": [
+        "Mọi build",
+        "Sing with the Tide Howling Gale",
+        "Wisdom of The Gods Splitting Lightning Bolt"
+      ],
+      "drops": [
+        {
+          "name": "Netherrealm stages (Deep Space)",
+          "how": "Dùng Deep Space Resonance để bổ sung Base Affixes vào Netherrealm stages (Deep Space) rồi hoàn thành map."
+        }
+      ],
+      "requirements": [
+        "DPS endgame cực mạnh để dọn quái có affixes nguy hiểm",
+        "Chống chịu tối đa nhằm hạn chế bị sốc sát thương trong Deep Space"
+      ],
+      "tips": [
+        "Chuẩn bị kỹ lưỡng trang bị Super Rare hoặc Legendary được ép affixes cao trước khi vào Deep Space",
+        "Đổi các thẻ ký ức như Tomorrow's Direction lấy Compass để kết hợp gia tăng lợi tức cho map"
+      ],
+      "timing": [
+        "Chỉ nên bắt đầu farm khi nhân vật đã đạt ngưỡng sức mạnh endgame hoàn chỉnh",
+        "Dừng khi đã đủ tài nguyên và chinh phục thành công Void Rift hoặc Realm Lord"
+      ],
+      "fallbacks": [
+        {
+          "when": "Map Deep Space quá khó dẫn đến thất bại liên tục",
+          "action": "Quay về map Netherrealm thông thường sử dụng Netherrealm resonance để farm lại độ ổn định"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.705Z"
+    },
+    {
+      "id": "torchlight-target-twin-reflection-nhan-ban-trang-bi-tai-zenoth-the-lightless",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Twin Reflection & nhân bản trang bị tại Zenoth the Lightless",
+      "targets": [
+        "Twin Reflection"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Vật phẩm hiếm rơi trong Netherrealm hoặc đổi qua chuỗi thẻ ký ức Gaze Upon the Reflection tại Spacetime Wanderer.",
+      "builds": [
+        "Mọi build",
+        "Seething Silhouette Groundshaker",
+        "Frostbitten Heart Frost Core"
+      ],
+      "drops": [
+        {
+          "name": "Zenoth the Lightless / Spacetime Wanderer",
+          "how": "Thu thập Twin Reflection từ Netherrealm hoặc đổi Fluorescent Memories 'Gaze Upon the Reflection' tại Spacetime Wanderer, sau đó mang tới Zenoth the Lightless để sao chép trang bị."
+        }
+      ],
+      "requirements": [
+        "Có sẵn một trang bị hoàn hảo (god-roll) cần nhân bản",
+        "Hoàn thành toàn bộ hệ thống mở khóa Netherrealm"
+      ],
+      "tips": [
+        "Farm và gom nhặt các thẻ Fluorescent Memories Unhatched Shadow để đổi lấy Gaze Upon the Reflection",
+        "Chỉ sử dụng Twin Reflection cho các món trang bị Super Rare hoặc Legendary sở hữu nhiều affixes bậc T1 quý giá"
+      ],
+      "timing": [
+        "Chỉ farm và sử dụng vào giai đoạn min-max tối thượng cuối mùa giải",
+        "Dừng khi đã nhân bản thành công các món trang bị chủ lực của build"
+      ],
+      "fallbacks": [
+        {
+          "when": "Không kiếm đủ thẻ hoặc Twin Reflection",
+          "action": "Tự craft trang bị thứ hai bằng Targeted Processing và Prototype Crafting với Flame Sand tại Arms Dealer"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.705Z"
+    },
+    {
+      "id": "torchlight-target-priceless-ring-va-ultimate-legendary-tu-fluorescent-memories-tai-space",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Priceless Ring và Ultimate Legendary từ Fluorescent Memories tại Spacetime Wanderer",
+      "targets": [
+        "Calamity's Devotion",
+        "Defile the Stars"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Cần tích lũy đủ số lượng Fluorescent Memories hiếm để đổi 1 Priceless Ring ngẫu nhiên Curse Base Affixes hoặc Ultimate Legendary bị Darkest Corrosion.",
+      "builds": [
+        "Spacetime Elapse DoT",
+        "Wind Stalker Corrosive Throw",
+        "DoT"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer / Trader",
+          "how": "Thu thập các thẻ ký ức Calamity's Devotion hoặc Defile the Stars rơi khắp Netherrealm, sau đó giao dịch với Spacetime Wanderer để nhận đồ tương ứng."
+        }
+      ],
+      "requirements": [
+        "Clear speed cao để hoàn thành liên tục các stage Netherrealm cấp cao",
+        "Build tận dụng tốt cơ chế nguyền rủa Curse hoặc trang bị Darkest Corrosion"
+      ],
+      "tips": [
+        "Tập trung chạy các Plane cao tầng như Voidlands (24 Cinders) để tối đa lượng thẻ ký ức rơi",
+        "Dùng Winding Point chỉnh lại Void Chart ưu tiên tăng tỉ lệ rơi vật phẩm"
+      ],
+      "timing": [
+        "Farm ở giai đoạn cuối mùa khi cần tìm kiếm nhẫn Priceless hoặc đồ Ultimate Legendary bị ăn mòn",
+        "Dừng khi đã đổi được món trang bị có Curse Base Affixes phù hợp"
+      ],
+      "fallbacks": [
+        {
+          "when": "Tích lũy thẻ Calamity's Devotion quá lâu",
+          "action": "Tận dụng các thẻ Maud's Trick, Lost Secrets hoặc Hundredfold Windfall đổi Flame Elementium để chuyển hướng đầu tư affixes khác"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-01T03:50:12.705Z"
+    },
+    {
       "id": "torchlight-target-ice-breaker-chest-mimic",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -399,12 +875,14 @@
       "updatedAt": "2026-12-29T04:46:47.599Z"
     }
   ],
-  "added": 6,
+  "added": 10,
   "sources": [
     "https://tlidb.com/Gameplay",
-    "https://tlidb.com/Netherrealm"
+    "https://tlidb.com/Netherrealm",
+    "https://store.steampowered.com/app/41500/Torchlight/",
+    "https://torchlight-i.xd.com/"
   ],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "game": "tli",
-  "updatedAt": "2026-12-31T03:32:27.384Z"
+  "updatedAt": "2027-01-01T03:50:12.706Z"
 }

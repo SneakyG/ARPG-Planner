@@ -3,7 +3,7 @@
   "league": "Conquerors of Wraeclast",
   "unit": "exalted",
   "source": "https://poe.ninja/poe2/economy",
-  "snapshotAt": "2026-12-31T23:39:19.409Z",
+  "snapshotAt": "2027-01-01T03:35:16.722Z",
   "index": {
     "Runeseeker's Call": {
       "slot": "weapon",
@@ -66,7 +66,16 @@
       "price": 743.4780000000001,
       "div": 2.22,
       "listings": 475,
-      "change": 685
+      "change": 685,
+      "mods": [
+        "50% reduced Spirit",
+        "Gain 25% of Damage as Extra Cold Damage",
+        "Allies in your Presence deal (15-23) to (28-35) added Attack Cold Damage",
+        "50% of your Base Life Regeneration is granted to Allies in your Presence",
+        "+(20-30) to Intelligence",
+        "25% increased Light Radius",
+        "Grants effect of Guided Freezing Shrine"
+      ]
     },
     "Guiding Palm of the Heart": {
       "slot": "weapon",
@@ -75,7 +84,16 @@
       "price": 549.2359999999999,
       "div": 1.64,
       "listings": 582,
-      "change": 421
+      "change": 421,
+      "mods": [
+        "50% reduced Spirit",
+        "Gain 25% of Damage as Extra Fire Damage",
+        "Allies in your Presence deal (15-23) to (28-35) added Attack Fire Damage",
+        "50% of your Base Life Regeneration is granted to Allies in your Presence",
+        "+(20-30) to Strength",
+        "25% increased Light Radius",
+        "Grants effect of Guided Meteoric Shrine"
+      ]
     },
     "Belmund's Bane": {
       "slot": "weapon",
@@ -93,7 +111,16 @@
       "price": 428.67199999999997,
       "div": 1.28,
       "listings": 624,
-      "change": 353
+      "change": 353,
+      "mods": [
+        "50% reduced Spirit",
+        "Gain 25% of Damage as Extra Lightning Damage",
+        "Allies in your Presence deal 1 to (56-70) added Attack Lightning Damage",
+        "50% of your Base Life Regeneration is granted to Allies in your Presence",
+        "+(20-30) to Dexterity",
+        "25% increased Light Radius",
+        "Grants effect of Guided Tempest Shrine"
+      ]
     },
     "Tidebreaker": {
       "slot": "weapon",
@@ -374,7 +401,14 @@
       "price": 1.23913,
       "div": 0.0037,
       "listings": 6136,
-      "change": 23
+      "change": 23,
+      "mods": [
+        "+(5-10)% to Critical Damage Bonus",
+        "Adds (21-26) to (25-31) Physical Damage",
+        "(10-15)% increased Attack Speed",
+        "Breaks Armour equal to 40% of damage from Hits with this weapon",
+        "Fully Armour Broken enemies you kill with Hits Shatter"
+      ]
     },
     "Quill Rain": {
       "slot": "weapon",
@@ -401,7 +435,14 @@
       "price": 90.82488,
       "div": 0.2712,
       "listings": 1614,
-      "change": -18
+      "change": -18,
+      "mods": [
+        "50% reduced Spirit",
+        "Gain (40-60)% of Damage as Extra Fire Damage",
+        "Allies in your Presence Regenerate (2-3)% of their Maximum Life per second",
+        "Allies in your Presence Gain (20-30)% of Damage as Extra Fire Damage",
+        "Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance"
+      ]
     },
     "Marohi Erqi": {
       "slot": "weapon",
@@ -428,7 +469,15 @@
       "price": 1.23913,
       "div": 0.0037,
       "listings": 9368,
-      "change": 23
+      "change": 23,
+      "mods": [
+        "Final Strikes can be performed twice in succession",
+        "Adds (14-18) to (30-36) Physical Damage",
+        "+(4-5.99)% to Critical Hit Chance",
+        "+(15-25) to Intelligence",
+        "Bifurcates Critical Hits",
+        "10% of Skill Mana Costs Converted to Life Costs"
+      ]
     },
     "Splinterheart": {
       "slot": "weapon",
@@ -594,7 +643,16 @@
       "price": 36.33665,
       "div": 0.1085,
       "listings": 10705,
-      "change": 167
+      "change": 167,
+      "mods": [
+        "Targets can be affected by +1 of your Poisons at the same time",
+        "Adds (152-195) to (449-516) Fire Damage",
+        "(13-18)% increased Attack Speed",
+        "Ignites inflicted with this Weapon Spread to other\nEnemies that stay within 2 metres for 0.5 seconds",
+        "Modifiers which make Ignite deal damage faster also affect how quickly it Spreads",
+        "Ignites you inflict deal Damage (50-98)% faster",
+        "Avatar of Fire"
+      ]
     },
     "The Blood Thorn": {
       "slot": "weapon",
@@ -1448,7 +1506,14 @@
       "price": 14.749620000000002,
       "div": 0.04395,
       "listings": 4733,
-      "change": 9
+      "change": 9,
+      "mods": [
+        "(50-70)% increased Evasion and Energy Shield",
+        "Adds 1 to (30-50) Lightning damage to Attacks",
+        "+(15-25) to Intelligence",
+        "+(25-35)% to Lightning Resistance",
+        "Life Leech is Converted to Energy Shield Leech"
+      ]
     },
     "Perfidy": {
       "slot": "body",
@@ -1854,7 +1919,14 @@
       "price": 4.215136,
       "div": 0.01256,
       "listings": 6190,
-      "change": -21
+      "change": -21,
+      "mods": [
+        "Grants (10-15)% of this item's Armour to Allies in your Presence",
+        "(500-598)% increased Armour",
+        "-(10-5)% to all Maximum Elemental Resistances",
+        "+(200-300) to Stun Threshold",
+        "Take no Extra Damage from Critical Hits"
+      ]
     },
     "Icetomb": {
       "slot": "body",
@@ -2748,7 +2820,13 @@
       "price": 0.22485200000000002,
       "div": 0.00067,
       "listings": 4517,
-      "change": -76
+      "change": -76,
+      "mods": [
+        "(10-15)% increased Block chance",
+        "(60-98)% increased Armour",
+        "Accuracy Rating is Doubled",
+        "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
+      ]
     },
     "Radiant Grief": {
       "slot": "helmet",
@@ -3601,10 +3679,10 @@
       "slot": "belt",
       "base": "Utility Belt",
       "level": 55,
-      "price": 208560,
-      "div": 600,
-      "listings": 3810,
-      "change": 46,
+      "price": 206522,
+      "div": 620,
+      "listings": 4769,
+      "change": 41,
       "mods": [
         "Has (1-2) Charm Slots",
         "20% of Flask Recovery applied Instantly",
@@ -3616,14 +3694,23 @@
         "Legacy of Sulphur"
       ]
     },
+    "The Gnashing Sash": {
+      "slot": "belt",
+      "base": "Wide Belt",
+      "level": 60,
+      "price": 164784.57,
+      "div": 494.7,
+      "listings": 18,
+      "change": 131
+    },
     "Headhunter": {
       "slot": "belt",
       "base": "Heavy Belt",
       "level": 50,
-      "price": 103584.8,
-      "div": 298,
-      "listings": 353,
-      "change": 3,
+      "price": 95233.29,
+      "div": 285.9,
+      "listings": 559,
+      "change": 2,
       "mods": [
         "Has (1-2) Charm Slots",
         "(20-30)% increased Stun Threshold",
@@ -3633,122 +3720,116 @@
         "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
       ]
     },
-    "The Gnashing Sash": {
-      "slot": "belt",
-      "base": "Wide Belt",
-      "level": 60,
-      "price": 61803.280000000006,
-      "div": 177.8,
-      "listings": 15,
-      "change": -48
-    },
     "Kalandra's Touch": {
       "slot": "ring",
       "base": "Ring",
       "level": 0,
-      "price": 23407.384000000002,
-      "div": 67.34,
-      "listings": 409,
-      "change": 12
-    },
-    "Safrin's Resolve": {
-      "slot": "ring",
-      "base": "Ring",
-      "level": 40,
-      "price": 6952,
-      "div": 20,
-      "listings": 67,
-      "change": 300
+      "price": 23983.2,
+      "div": 72,
+      "listings": 278,
+      "change": 44,
+      "mods": [
+        "Reflects opposite Ring"
+      ]
     },
     "Bursting Decay": {
       "slot": "ring",
       "base": "Unset Ring",
       "level": 60,
-      "price": 3128.4,
-      "div": 9,
-      "listings": 47,
-      "change": 80
+      "price": 6562.070000000001,
+      "div": 19.7,
+      "listings": 8,
+      "change": 228
+    },
+    "Safrin's Resolve": {
+      "slot": "ring",
+      "base": "Ring",
+      "level": 40,
+      "price": 5662.700000000001,
+      "div": 17,
+      "listings": 106,
+      "change": 158
     },
     "The Taming": {
       "slot": "ring",
       "base": "Prismatic Ring",
       "level": 42,
-      "price": 910.7120000000001,
-      "div": 2.62,
-      "listings": 2059,
-      "change": 31
-    },
-    "Astramentis": {
-      "slot": "amulet",
-      "base": "Stellar Amulet",
-      "level": 24,
-      "price": 417.12,
-      "div": 1.2,
-      "listings": 4382,
-      "change": -8
+      "price": 729.489,
+      "div": 2.19,
+      "listings": 2073,
+      "change": -26
     },
     "Eshtera's Path": {
       "slot": "ring",
       "base": "Ring",
       "level": 40,
-      "price": 347.6,
+      "price": 333.1,
       "div": 1,
-      "listings": 255,
+      "listings": 260,
       "change": -80
+    },
+    "Astramentis": {
+      "slot": "amulet",
+      "base": "Stellar Amulet",
+      "level": 24,
+      "price": 328.27005,
+      "div": 0.9855,
+      "listings": 5215,
+      "change": -38
     },
     "Waistgate": {
       "slot": "belt",
       "base": "Heavy Belt",
       "level": 50,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 9988,
-      "change": -18
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 10560,
+      "change": -4
     },
     "Zaida's Longevity": {
       "slot": "ring",
       "base": "Ring",
       "level": 40,
-      "price": 260.38716,
-      "div": 0.7491,
-      "listings": 202,
-      "change": -63
+      "price": 182.37225,
+      "div": 0.5475,
+      "listings": 228,
+      "change": -73
     },
     "Original Sin": {
       "slot": "ring",
       "base": "Amethyst Ring",
       "level": 20,
-      "price": 260.31764000000004,
-      "div": 0.7489,
-      "listings": 1097,
-      "change": 203
+      "price": 164.15168000000003,
+      "div": 0.4928,
+      "listings": 1053,
+      "change": -8
+    },
+    "Strugglescream": {
+      "slot": "amulet",
+      "base": "Stellar Amulet",
+      "level": 52,
+      "price": 91.20278,
+      "div": 0.2738,
+      "listings": 354,
+      "change": 564
     },
     "Berek's Grip": {
       "slot": "ring",
       "base": "Two-Stone Ring",
       "level": 42,
-      "price": 130.21096,
-      "div": 0.3746,
-      "listings": 4752,
-      "change": 28
-    },
-    "Dream Fragments": {
-      "slot": "ring",
-      "base": "Sapphire Ring",
-      "level": 12,
-      "price": 104.14095999999999,
-      "div": 0.2996,
-      "listings": 2437,
-      "change": 138
+      "price": 72.94890000000001,
+      "div": 0.219,
+      "listings": 5102,
+      "change": -12
     },
     "Defiance of Destiny": {
       "slot": "amulet",
       "base": "Jade Amulet",
       "level": 56,
-      "price": 104.14095999999999,
-      "div": 0.2996,
-      "listings": 7198,
-      "change": 43,
+      "price": 72.64911000000001,
+      "div": 0.2181,
+      "listings": 8316,
+      "change": 6,
       "mods": [
         "+(10-15) to Dexterity",
         "(6-10)% increased maximum Life",
@@ -3757,14 +3838,41 @@
         "Recover (20-29)% of Missing Life before being Hit by an Enemy"
       ]
     },
+    "Dream Fragments": {
+      "slot": "ring",
+      "base": "Sapphire Ring",
+      "level": 12,
+      "price": 71.11685,
+      "div": 0.2135,
+      "listings": 3211,
+      "change": -14
+    },
+    "Fireflower": {
+      "slot": "amulet",
+      "base": "Solar Amulet",
+      "level": 52,
+      "price": 68.58529,
+      "div": 0.2059,
+      "listings": 5171,
+      "change": 27
+    },
+    "Berek's Respite": {
+      "slot": "ring",
+      "base": "Two-Stone Ring",
+      "level": 42,
+      "price": 65.15436,
+      "div": 0.1956,
+      "listings": 3750,
+      "change": 137
+    },
     "Blackflame": {
       "slot": "ring",
       "base": "Amethyst Ring",
       "level": 20,
-      "price": 78.10572,
-      "div": 0.2247,
-      "listings": 7349,
-      "change": -11,
+      "price": 54.69502000000001,
+      "div": 0.1642,
+      "listings": 9110,
+      "change": 33,
       "mods": [
         "+(7-13)% to Chaos Resistance",
         "(15-30)% increased Mana Regeneration Rate",
@@ -3775,140 +3883,113 @@
         "Withered does not expire on Enemies Ignited by you"
       ]
     },
-    "Andvarius": {
-      "slot": "ring",
-      "base": "Gold Ring",
-      "level": 40,
-      "price": 67.43440000000001,
-      "div": 0.194,
-      "listings": 3177,
-      "change": -41
-    },
-    "Fireflower": {
-      "slot": "amulet",
-      "base": "Solar Amulet",
-      "level": 52,
-      "price": 59.71768000000001,
-      "div": 0.1718,
-      "listings": 5794,
-      "change": 2
-    },
-    "Byrnabas": {
-      "slot": "belt",
-      "base": "Wide Belt",
-      "level": 14,
-      "price": 52.070479999999996,
-      "div": 0.1498,
-      "listings": 8992,
-      "change": 258
-    },
-    "Eventide Petals": {
-      "slot": "amulet",
-      "base": "Veridical Chain",
-      "level": 58,
-      "price": 4.998488,
-      "div": 0.01438,
-      "listings": 7962,
-      "change": -46
-    },
-    "Xoph's Blood": {
-      "slot": "amulet",
-      "base": "Amber Amulet",
-      "level": 52,
-      "price": 52.070479999999996,
-      "div": 0.1498,
-      "listings": 7398,
-      "change": -29
-    },
     "Yoke of Suffering": {
       "slot": "amulet",
       "base": "Bloodstone Amulet",
       "level": 18,
-      "price": 52.070479999999996,
-      "div": 0.1498,
-      "listings": 12260,
-      "change": 19
-    },
-    "Coward's Legacy": {
-      "slot": "belt",
-      "base": "Mail Belt",
-      "level": 40,
-      "price": 52.070479999999996,
-      "div": 0.1498,
-      "listings": 4398,
-      "change": 79
+      "price": 54.69502000000001,
+      "div": 0.1642,
+      "listings": 12671,
+      "change": 33
     },
     "Hinekora's Will": {
       "slot": "amulet",
       "base": "Stellar Amulet",
       "level": 44,
-      "price": 51.861920000000005,
-      "div": 0.1492,
-      "listings": 544,
-      "change": -11
+      "price": 54.69502000000001,
+      "div": 0.1642,
+      "listings": 552,
+      "change": 33
+    },
+    "Xoph's Blood": {
+      "slot": "amulet",
+      "base": "Amber Amulet",
+      "level": 52,
+      "price": 36.474450000000004,
+      "div": 0.1095,
+      "listings": 7788,
+      "change": -34
+    },
+    "Andvarius": {
+      "slot": "ring",
+      "base": "Gold Ring",
+      "level": 40,
+      "price": 36.474450000000004,
+      "div": 0.1095,
+      "listings": 3447,
+      "change": -12
+    },
+    "Coward's Legacy": {
+      "slot": "belt",
+      "base": "Mail Belt",
+      "level": 40,
+      "price": 36.474450000000004,
+      "div": 0.1095,
+      "listings": 5822,
+      "change": 33
     },
     "Berek's Pass": {
       "slot": "ring",
       "base": "Two-Stone Ring",
       "level": 42,
-      "price": 35.00332,
-      "div": 0.1007,
-      "listings": 3230,
-      "change": 20
-    },
-    "Ryslatha's Coil": {
-      "slot": "belt",
-      "base": "Ornate Belt",
-      "level": 31,
-      "price": 29.605092,
-      "div": 0.08517,
-      "listings": 7875,
-      "change": 103
-    },
-    "Strugglescream": {
-      "slot": "amulet",
-      "base": "Stellar Amulet",
-      "level": 52,
-      "price": 26.038716000000004,
-      "div": 0.07491,
-      "listings": 241,
-      "change": 172
-    },
-    "Berek's Respite": {
-      "slot": "ring",
-      "base": "Two-Stone Ring",
-      "level": 42,
-      "price": 26.038716000000004,
-      "div": 0.07491,
-      "listings": 3464,
-      "change": 9
+      "price": 36.474450000000004,
+      "div": 0.1095,
+      "listings": 3630,
+      "change": 33
     },
     "Solerai's Radiance": {
       "slot": "belt",
       "base": "Plate Belt",
       "level": 45,
-      "price": 26.038716000000004,
-      "div": 0.07491,
-      "listings": 12709,
-      "change": -11
+      "price": 35.341910000000006,
+      "div": 0.1061,
+      "listings": 14339,
+      "change": 157
     },
-    "Snakepit": {
-      "slot": "ring",
-      "base": "Pearl Ring",
-      "level": 32,
-      "price": 24.700456000000003,
-      "div": 0.07106,
-      "listings": 3148,
-      "change": 589
+    "Eventide Petals": {
+      "slot": "amulet",
+      "base": "Veridical Chain",
+      "level": 58,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 8271,
+      "change": -64
+    },
+    "Ryslatha's Coil": {
+      "slot": "belt",
+      "base": "Ornate Belt",
+      "level": 31,
+      "price": 29.998986000000002,
+      "div": 0.09006,
+      "listings": 9400,
+      "change": 485
+    },
+    "Byrnabas": {
+      "slot": "belt",
+      "base": "Wide Belt",
+      "level": 14,
+      "price": 18.237225000000002,
+      "div": 0.05475,
+      "listings": 10405,
+      "change": -34
+    },
+    "Immaculate Adherence": {
+      "slot": "amulet",
+      "base": "Solar Amulet",
+      "level": 30,
+      "price": 11.998262000000002,
+      "div": 0.03602,
+      "listings": 1136,
+      "change": -11
     },
     "Surefooted Sigil": {
       "slot": "amulet",
       "base": "Jade Amulet",
       "level": 8,
-      "price": 18.624408000000003,
-      "div": 0.05358,
-      "listings": 9065,
-      "change": 28,
+      "price": 9.999662,
+      "div": 0.03002,
+      "listings": 6842,
+      "change": -27,
       "mods": [
         "+(10-15) to Dexterity",
         "+(40-60) to maximum Life",
@@ -3918,123 +3999,120 @@
         "Skills which leap into the air grant Agility when you land"
       ]
     },
-    "Immaculate Adherence": {
-      "slot": "amulet",
-      "base": "Solar Amulet",
-      "level": 30,
-      "price": 14.800808000000002,
-      "div": 0.04258,
-      "listings": 1107,
-      "change": 2
-    },
-    "The Pandemonius": {
-      "slot": "amulet",
-      "base": "Lapis Amulet",
-      "level": 52,
-      "price": 5.784064,
-      "div": 0.01664,
-      "listings": 4003,
-      "change": -60
-    },
-    "Hinekora's Sight": {
+    "Fellflight": {
       "slot": "amulet",
       "base": "Stellar Amulet",
-      "level": 78,
-      "price": 4.998488,
-      "div": 0.01438,
-      "listings": 8679,
-      "change": -40
-    },
-    "Carnage Heart": {
-      "slot": "amulet",
-      "base": "Amber Amulet",
-      "level": 8,
-      "price": 4.90116,
-      "div": 0.0141,
-      "listings": 2970,
-      "change": -18
-    },
-    "Shavronne's Satchel": {
-      "slot": "belt",
-      "base": "Fine Belt",
-      "level": 62,
-      "price": 4.90116,
-      "div": 0.0141,
-      "listings": 7559,
-      "change": -41
+      "level": 42,
+      "price": 9.999662,
+      "div": 0.03002,
+      "listings": 6448,
+      "change": -27
     },
     "Serpent's Egg": {
       "slot": "amulet",
       "base": "Gold Amulet",
       "level": 35,
-      "price": 3.9209280000000004,
-      "div": 0.01128,
-      "listings": 5037,
-      "change": -44
-    },
-    "Prized Pain": {
-      "slot": "ring",
-      "base": "Iron Ring",
-      "level": 48,
-      "price": 3.9209280000000004,
-      "div": 0.01128,
-      "listings": 2474,
-      "change": 228
-    },
-    "Choir of the Storm": {
-      "slot": "amulet",
-      "base": "Jade Amulet",
-      "level": 78,
-      "price": 3.9209280000000004,
-      "div": 0.01128,
-      "listings": 2031,
-      "change": 9
-    },
-    "Belmund's Bandolier": {
-      "slot": "belt",
-      "base": "Loaded Belt",
-      "level": 65,
-      "price": 3.8722640000000004,
-      "div": 0.01114,
-      "listings": 4878,
-      "change": 62
+      "price": 9.899732,
+      "div": 0.02972,
+      "listings": 4727,
+      "change": 58
     },
     "Molten Tenet": {
       "slot": "belt",
       "base": "Plate Belt",
       "level": 24,
-      "price": 2.9997880000000006,
-      "div": 0.00863,
-      "listings": 13011,
-      "change": -79
+      "price": 9.000362,
+      "div": 0.02702,
+      "listings": 13751,
+      "change": 115
     },
-    "Ventor's Gamble": {
+    "Snakepit": {
       "slot": "ring",
-      "base": "Gold Ring",
-      "level": 64,
-      "price": 2.9406960000000004,
-      "div": 0.00846,
-      "listings": 94607,
-      "change": -90,
+      "base": "Pearl Ring",
+      "level": 32,
+      "price": 6.998431000000001,
+      "div": 0.02101,
+      "listings": 3917,
+      "change": 36
+    },
+    "The Pandemonius": {
+      "slot": "amulet",
+      "base": "Lapis Amulet",
+      "level": 52,
+      "price": 5.899201000000001,
+      "div": 0.01771,
+      "listings": 4156,
+      "change": -30
+    },
+    "Thief's Torment": {
+      "slot": "ring",
+      "base": "Emerald Ring",
+      "level": 26,
+      "price": 4.999831,
+      "div": 0.01501,
+      "listings": 1936,
+      "change": 139
+    },
+    "Carnage Heart": {
+      "slot": "amulet",
+      "base": "Amber Amulet",
+      "level": 8,
+      "price": 4.0005310000000005,
+      "div": 0.01201,
+      "listings": 3101,
+      "change": -36
+    },
+    "Choir of the Storm": {
+      "slot": "amulet",
+      "base": "Jade Amulet",
+      "level": 78,
+      "price": 4.0005310000000005,
+      "div": 0.01201,
+      "listings": 2401,
+      "change": 27
+    },
+    "Doedre's Damning": {
+      "slot": "ring",
+      "base": "Lazuli Ring",
+      "level": 0,
+      "price": 4.0005310000000005,
+      "div": 0.01201,
+      "listings": 2783,
+      "change": 91
+    },
+    "Prized Pain": {
+      "slot": "ring",
+      "base": "Iron Ring",
+      "level": 48,
+      "price": 3.9006010000000004,
+      "div": 0.01171,
+      "listings": 2441,
+      "change": 273,
       "mods": [
-        "(6-15)% increased Rarity of Items found",
-        "+(1-80) to maximum Life",
-        "(1-25)% reduced Rarity of Items found",
-        "+(1-20) to Spirit",
-        "(1-25)% increased Rarity of Items found",
-        "+(-40-40)% to Fire Resistance",
-        "+(-40-40)% to Cold Resistance",
-        "+(-40-40)% to Lightning Resistance"
+        "Adds 1 to 4 Physical Damage to Attacks",
+        "+(20-30) to Strength",
+        "Skills Gain 10% of Mana Cost as Extra Life Cost",
+        "(24-35) to (36-53) Physical Thorns damage",
+        "(15-24)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks"
       ]
+    },
+    "Shavronne's Satchel": {
+      "slot": "belt",
+      "base": "Fine Belt",
+      "level": 62,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 8100,
+      "change": -43
     },
     "Blackheart": {
       "slot": "ring",
       "base": "Iron Ring",
       "level": 0,
-      "price": 2.9406960000000004,
-      "div": 0.00846,
-      "listings": 8365,
-      "change": -51,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 8920,
+      "change": -4,
       "mods": [
         "Adds 1 to 4 Physical Damage to Attacks",
         "(3-6) Life Regeneration per second",
@@ -4043,110 +4121,129 @@
         "25% chance to Intimidate Enemies for 4 seconds on Hit"
       ]
     },
-    "Veilpiercer": {
-      "slot": "ring",
-      "base": "Amethyst Ring",
-      "level": 20,
-      "price": 2.9406960000000004,
-      "div": 0.00846,
-      "listings": 3158,
-      "change": 23
-    },
-    "Levinstone": {
-      "slot": "ring",
-      "base": "Topaz Ring",
-      "level": 16,
-      "price": 1.9987000000000001,
-      "div": 0.00575,
-      "listings": 2170,
-      "change": -16
-    },
-    "Ingenuity": {
+    "Goregirdle": {
       "slot": "belt",
-      "base": "Utility Belt",
-      "level": 55,
-      "price": 1.9987000000000001,
-      "div": 0.00575,
-      "listings": 17863,
-      "change": -67
+      "base": "Plate Belt",
+      "level": 24,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 3115,
+      "change": 43
     },
-    "Thief's Torment": {
-      "slot": "ring",
-      "base": "Emerald Ring",
-      "level": 26,
-      "price": 1.9604640000000002,
-      "div": 0.00564,
-      "listings": 1897,
-      "change": -43
+    "Hinekora's Sight": {
+      "slot": "amulet",
+      "base": "Stellar Amulet",
+      "level": 78,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 9266,
+      "change": -52
     },
-    "Doedre's Damning": {
-      "slot": "ring",
-      "base": "Lazuli Ring",
-      "level": 0,
-      "price": 1.9604640000000002,
-      "div": 0.00564,
-      "listings": 2396,
-      "change": -59
+    "Belmund's Bandolier": {
+      "slot": "belt",
+      "base": "Loaded Belt",
+      "level": 65,
+      "price": 3.001231,
+      "div": 0.00901,
+      "listings": 5160,
+      "change": -4
     },
     "Bijouborne": {
       "slot": "belt",
       "base": "Double Belt",
       "level": 78,
-      "price": 1.8631360000000001,
-      "div": 0.00536,
-      "listings": 7152,
-      "change": 56
+      "price": 1.9986000000000002,
+      "div": 0.006,
+      "listings": 7293,
+      "change": 91
     },
-    "Evergrasping Ring": {
+    "Perandus Seal": {
       "slot": "ring",
-      "base": "Pearl Ring",
-      "level": 32,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 8016,
-      "change": -16,
+      "base": "Gold Ring",
+      "level": 40,
+      "price": 1.9986000000000002,
+      "div": 0.006,
+      "listings": 1984,
+      "change": 91
+    },
+    "Levinstone": {
+      "slot": "ring",
+      "base": "Topaz Ring",
+      "level": 16,
+      "price": 1.9986000000000002,
+      "div": 0.006,
+      "listings": 2190,
+      "change": 1,
       "mods": [
-        "(7-10)% increased Cast Speed",
-        "+(60-100) to maximum Mana",
-        "Allies in your Presence Gain (15-24)% of Damage as Extra Chaos Damage",
-        "Enemies in your Presence Gain (6-12)% of Damage as Extra Chaos Damage"
+        "+(20-30)% to Lightning Resistance",
+        "+(40-60) to maximum Mana",
+        "(10-20)% increased chance to Shock",
+        "Lightning Skills Chain +1 times",
+        "(10-20)% increased Magnitude of Shock you inflict"
       ]
+    },
+    "Ingenuity": {
+      "slot": "belt",
+      "base": "Utility Belt",
+      "level": 55,
+      "price": 1.9986000000000002,
+      "div": 0.006,
+      "listings": 18635,
+      "change": 91
+    },
+    "Reins of the Lord": {
+      "slot": "amulet",
+      "base": "Scarlet Pendant",
+      "level": 60,
+      "price": 1.9986000000000002,
+      "div": 0.006,
+      "listings": 6997,
+      "change": -36
+    },
+    "Igniferis": {
+      "slot": "amulet",
+      "base": "Crimson Amulet",
+      "level": 0,
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 12448,
+      "change": 4
+    },
+    "Venopuncture": {
+      "slot": "ring",
+      "base": "Iron Ring",
+      "level": 36,
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 5480,
+      "change": 8
     },
     "Heartbound Loop": {
       "slot": "ring",
       "base": "Pearl Ring",
       "level": 32,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 5822,
-      "change": -16
-    },
-    "Goregirdle": {
-      "slot": "belt",
-      "base": "Plate Belt",
-      "level": 24,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 2889,
-      "change": -58
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 5711,
+      "change": 8
     },
     "Gifts from Above": {
       "slot": "ring",
       "base": "Prismatic Ring",
       "level": 35,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 6926,
-      "change": -16
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 7076,
+      "change": 4
     },
     "Meginord's Girdle": {
       "slot": "belt",
       "base": "Rawhide Belt",
       "level": 0,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 16933,
-      "change": -16,
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 17366,
+      "change": 4,
       "mods": [
         "Has (1-2) Charm Slots",
         "(30-40)% increased Life Recovery from Flasks",
@@ -4162,89 +4259,44 @@
       "slot": "ring",
       "base": "Ruby Ring",
       "level": 8,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 4317,
-      "change": -16
-    },
-    "Cracklecreep": {
-      "slot": "ring",
-      "base": "Ruby Ring",
-      "level": 8,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 11094,
-      "change": -56
-    },
-    "Polcirkeln": {
-      "slot": "ring",
-      "base": "Sapphire Ring",
-      "level": 12,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 11008,
-      "change": -16
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 4259,
+      "change": 8
     },
     "Whisper of the Brotherhood": {
       "slot": "ring",
       "base": "Sapphire Ring",
       "level": 32,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 5616,
-      "change": -16
+      "price": 1.089237,
+      "div": 0.00327,
+      "listings": 5556,
+      "change": 4
     },
-    "Fixation of Yix": {
-      "slot": "amulet",
-      "base": "Stellar Amulet",
-      "level": 24,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 13985,
-      "change": -16
-    },
-    "Call of the Brotherhood": {
-      "slot": "ring",
-      "base": "Topaz Ring",
-      "level": 32,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 8577,
-      "change": -16
+    "Keelhaul": {
+      "slot": "belt",
+      "base": "Linen Belt",
+      "level": 0,
+      "price": 1.059258,
+      "div": 0.00318,
+      "listings": 17372,
+      "change": 1
     },
     "The Burrower": {
       "slot": "ring",
       "base": "Topaz Ring",
       "level": 16,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 4061,
-      "change": -16
-    },
-    "Fellflight": {
-      "slot": "amulet",
-      "base": "Stellar Amulet",
-      "level": 42,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 6221,
-      "change": -93
-    },
-    "Reins of the Lord": {
-      "slot": "amulet",
-      "base": "Scarlet Pendant",
-      "level": 60,
-      "price": 1.0010880000000002,
-      "div": 0.00288,
-      "listings": 6774,
-      "change": -72
+      "price": 1.059258,
+      "div": 0.00318,
+      "listings": 3876,
+      "change": 5
     },
     "Grip of Kulemak": {
       "slot": "ring",
       "base": "Abyssal Signet",
       "level": 0,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
+      "price": 0.9993000000000001,
+      "div": 0.003,
       "listings": 100000,
       "change": -93
     },
@@ -4252,347 +4304,405 @@
       "slot": "ring",
       "base": "Amethyst Ring",
       "level": 20,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 8607,
-      "change": -18
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 8923,
+      "change": -1
     },
     "Idol of Uldurn": {
       "slot": "amulet",
       "base": "Crimson Amulet",
       "level": 24,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 3559,
-      "change": -18
-    },
-    "Igniferis": {
-      "slot": "amulet",
-      "base": "Crimson Amulet",
-      "level": 0,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 10555,
-      "change": -18
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 3709,
+      "change": -4
     },
     "Death Rush": {
       "slot": "ring",
       "base": "Emerald Ring",
       "level": 26,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 4674,
-      "change": -18
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 5030,
+      "change": -4
     },
     "Vigilant View": {
       "slot": "ring",
       "base": "Emerald Ring",
       "level": 26,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 2060,
-      "change": -18
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 2130,
+      "change": -4
     },
     "Darkness Enthroned": {
       "slot": "belt",
       "base": "Fine Belt",
       "level": 62,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 17536,
-      "change": -73
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 19094,
+      "change": -52
     },
-    "Eye of Chayula": {
-      "slot": "amulet",
-      "base": "Gold Amulet",
-      "level": 35,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 1345,
-      "change": -18
-    },
-    "Perandus Seal": {
+    "Ventor's Gamble": {
       "slot": "ring",
       "base": "Gold Ring",
-      "level": 40,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 2009,
-      "change": -18
-    },
-    "Icefang Orbit": {
-      "slot": "ring",
-      "base": "Iron Ring",
-      "level": 36,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 4853,
-      "change": -18
-    },
-    "Venopuncture": {
-      "slot": "ring",
-      "base": "Iron Ring",
-      "level": 36,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 5423,
-      "change": -18
-    },
-    "Glowswarm": {
-      "slot": "ring",
-      "base": "Lazuli Ring",
-      "level": 0,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 7901,
-      "change": -18
-    },
-    "Seed of Cataclysm": {
-      "slot": "ring",
-      "base": "Lazuli Ring",
-      "level": 0,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 2261,
-      "change": -18
-    },
-    "Rondel of Fragility": {
-      "slot": "amulet",
-      "base": "Lunar Amulet",
-      "level": 14,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 9051,
-      "change": -19
-    },
-    "Midnight Braid": {
-      "slot": "belt",
-      "base": "Linen Belt",
-      "level": 0,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 9102,
-      "change": -18
-    },
-    "Dreadroar": {
-      "slot": "amulet",
-      "base": "Bloodstone Amulet",
-      "level": 42,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 4947,
-      "change": -18
-    },
-    "Nighthowl": {
-      "slot": "amulet",
-      "base": "Lunar Amulet",
-      "level": 42,
-      "price": 0.9802320000000001,
-      "div": 0.00282,
-      "listings": 4016,
-      "change": -59
-    },
-    "Beacon of Azis": {
-      "slot": "amulet",
-      "base": "Solar Amulet",
-      "level": 30,
-      "price": 0.8133840000000001,
-      "div": 0.00234,
-      "listings": 9930,
-      "change": -33
-    },
-    "Cat O' Nine Tails": {
-      "slot": "belt",
-      "base": "Utility Belt",
-      "level": 55,
-      "price": 0.8133840000000001,
-      "div": 0.00234,
-      "listings": 4012,
-      "change": -32
-    },
-    "The Everlasting Gaze": {
-      "slot": "amulet",
-      "base": "Azure Amulet",
-      "level": 0,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 20905,
-      "change": -36
-    },
-    "The Anvil": {
-      "slot": "amulet",
-      "base": "Bloodstone Amulet",
-      "level": 18,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 1941,
-      "change": -36
+      "level": 64,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 96837,
+      "change": -94,
+      "mods": [
+        "(6-15)% increased Rarity of Items found",
+        "+(1-80) to maximum Life",
+        "(1-25)% reduced Rarity of Items found",
+        "+(1-20) to Spirit",
+        "(1-25)% increased Rarity of Items found",
+        "+(-40-40)% to Fire Resistance",
+        "+(-40-40)% to Cold Resistance",
+        "+(-40-40)% to Lightning Resistance"
+      ]
     },
     "Zerphi's Genesis": {
       "slot": "belt",
       "base": "Heavy Belt",
       "level": 56,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 3519,
-      "change": -36
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 3793,
+      "change": -4
     },
-    "Stone of Lazhwar": {
-      "slot": "amulet",
-      "base": "Lapis Amulet",
+    "Icefang Orbit": {
+      "slot": "ring",
+      "base": "Iron Ring",
+      "level": 36,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 4951,
+      "change": -1
+    },
+    "Glowswarm": {
+      "slot": "ring",
+      "base": "Lazuli Ring",
+      "level": 0,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 7637,
+      "change": -4
+    },
+    "Seed of Cataclysm": {
+      "slot": "ring",
+      "base": "Lazuli Ring",
+      "level": 0,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 2356,
+      "change": -4
+    },
+    "Evergrasping Ring": {
+      "slot": "ring",
+      "base": "Pearl Ring",
+      "level": 32,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 8208,
+      "change": -4,
+      "mods": [
+        "(7-10)% increased Cast Speed",
+        "+(60-100) to maximum Mana",
+        "Allies in your Presence Gain (15-24)% of Damage as Extra Chaos Damage",
+        "Enemies in your Presence Gain (6-12)% of Damage as Extra Chaos Damage"
+      ]
+    },
+    "Cracklecreep": {
+      "slot": "ring",
+      "base": "Ruby Ring",
       "level": 8,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 8886,
-      "change": -36
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 11395,
+      "change": -4
     },
-    "Keelhaul": {
+    "Polcirkeln": {
+      "slot": "ring",
+      "base": "Sapphire Ring",
+      "level": 12,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 10648,
+      "change": -4
+    },
+    "Fixation of Yix": {
+      "slot": "amulet",
+      "base": "Stellar Amulet",
+      "level": 24,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 14475,
+      "change": -4
+    },
+    "Call of the Brotherhood": {
+      "slot": "ring",
+      "base": "Topaz Ring",
+      "level": 32,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 8997,
+      "change": -4
+    },
+    "Veilpiercer": {
+      "slot": "ring",
+      "base": "Amethyst Ring",
+      "level": 20,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 3651,
+      "change": -52
+    },
+    "Midnight Braid": {
       "slot": "belt",
       "base": "Linen Belt",
       "level": 0,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 16756,
-      "change": -36
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 10931,
+      "change": -1
     },
-    "Soul Tether": {
-      "slot": "belt",
-      "base": "Long Belt",
-      "level": 20,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 7981,
-      "change": -36
-    },
-    "Bonemeld": {
+    "Dreadroar": {
       "slot": "amulet",
-      "base": "Gold Amulet",
-      "level": 45,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 12120,
-      "change": -36
+      "base": "Bloodstone Amulet",
+      "level": 42,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 5159,
+      "change": -4
     },
-    "Vile Communion": {
+    "Nighthowl": {
       "slot": "amulet",
-      "base": "Lapis Amulet",
-      "level": 53,
-      "price": 0.7681960000000001,
-      "div": 0.00221,
-      "listings": 1118,
-      "change": -36
+      "base": "Lunar Amulet",
+      "level": 42,
+      "price": 0.9993000000000001,
+      "div": 0.003,
+      "listings": 4136,
+      "change": -4
     },
-    "Birthright Buckle": {
-      "slot": "belt",
-      "base": "Wide Belt",
-      "level": 14,
-      "price": 0.264176,
-      "div": 0.00076,
-      "listings": 20572,
-      "change": -78
-    },
-    "Umbilicus Immortalis": {
-      "slot": "belt",
-      "base": "Rawhide Belt",
-      "level": 24,
-      "price": 0.264176,
-      "div": 0.00076,
-      "listings": 7630,
-      "change": -78
-    },
-    "Siegebreaker": {
-      "slot": "belt",
-      "base": "Ornate Belt",
-      "level": 50,
-      "price": 0.264176,
-      "div": 0.00076,
-      "listings": 19178,
-      "change": -78
-    },
-    "Revered Resin": {
-      "slot": "amulet",
-      "base": "Amber Amulet",
-      "level": 8,
-      "price": 0.26070000000000004,
-      "div": 0.00075,
-      "listings": 13935,
-      "change": -78
-    },
-    "Ungil's Harmony": {
+    "The Everlasting Gaze": {
       "slot": "amulet",
       "base": "Azure Amulet",
-      "level": 25,
-      "price": 0.26070000000000004,
-      "div": 0.00075,
-      "listings": 9357,
-      "change": -78
+      "level": 0,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 21514,
+      "change": -25
+    },
+    "The Anvil": {
+      "slot": "amulet",
+      "base": "Bloodstone Amulet",
+      "level": 18,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 2077,
+      "change": -23
+    },
+    "Eye of Chayula": {
+      "slot": "amulet",
+      "base": "Gold Amulet",
+      "level": 35,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 1448,
+      "change": -23
     },
     "Ligurium Talisman": {
       "slot": "amulet",
       "base": "Lapis Amulet",
       "level": 35,
-      "price": 0.26070000000000004,
-      "div": 0.00075,
-      "listings": 9586,
-      "change": -78
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 10131,
+      "change": -23
     },
-    "Cradle of Blood": {
-      "slot": "flask",
-      "base": "Anemic Flask",
-      "level": 60,
-      "price": 514.795,
-      "div": 1.49,
-      "listings": 5507,
-      "change": -28
+    "Stone of Lazhwar": {
+      "slot": "amulet",
+      "base": "Lapis Amulet",
+      "level": 8,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 9456,
+      "change": -23
+    },
+    "Soul Tether": {
+      "slot": "belt",
+      "base": "Long Belt",
+      "level": 20,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 8494,
+      "change": 180
+    },
+    "Rondel of Fragility": {
+      "slot": "amulet",
+      "base": "Lunar Amulet",
+      "level": 14,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 10093,
+      "change": -23
+    },
+    "Beacon of Azis": {
+      "slot": "amulet",
+      "base": "Solar Amulet",
+      "level": 30,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 10678,
+      "change": -23,
+      "mods": [
+        "+(10-15) to Spirit",
+        "+(60-100) to maximum Mana",
+        "+30 to Spirit",
+        "30% increased Light Radius",
+        "Critical Hits ignore Enemy Monster Elemental Resistances"
+      ]
+    },
+    "Cat O' Nine Tails": {
+      "slot": "belt",
+      "base": "Utility Belt",
+      "level": 55,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 4299,
+      "change": -23
+    },
+    "Umbilicus Immortalis": {
+      "slot": "belt",
+      "base": "Rawhide Belt",
+      "level": 24,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 7918,
+      "change": -23
+    },
+    "Bonemeld": {
+      "slot": "amulet",
+      "base": "Gold Amulet",
+      "level": 45,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 12915,
+      "change": -23
+    },
+    "Vile Communion": {
+      "slot": "amulet",
+      "base": "Lapis Amulet",
+      "level": 53,
+      "price": 0.7827850000000001,
+      "div": 0.00235,
+      "listings": 1231,
+      "change": -23
+    },
+    "Revered Resin": {
+      "slot": "amulet",
+      "base": "Amber Amulet",
+      "level": 8,
+      "price": 0.496319,
+      "div": 0.00149,
+      "listings": 14197,
+      "change": -51
+    },
+    "Ungil's Harmony": {
+      "slot": "amulet",
+      "base": "Azure Amulet",
+      "level": 25,
+      "price": 0.24649400000000002,
+      "div": 0.00074,
+      "listings": 9813,
+      "change": -12
+    },
+    "Birthright Buckle": {
+      "slot": "belt",
+      "base": "Wide Belt",
+      "level": 14,
+      "price": 0.24649400000000002,
+      "div": 0.00074,
+      "listings": 20928,
+      "change": -76
+    },
+    "Siegebreaker": {
+      "slot": "belt",
+      "base": "Ornate Belt",
+      "level": 50,
+      "price": 0.24649400000000002,
+      "div": 0.00074,
+      "listings": 19213,
+      "change": -76
     },
     "Lavianga's Spirits": {
       "slot": "flask",
       "base": "Gargantuan Mana Flask",
       "level": 49,
-      "price": 462.97,
-      "div": 1.34,
-      "listings": 2181,
-      "change": 44,
+      "price": 385.7,
+      "div": 1.16,
+      "listings": 1862,
+      "change": 25,
       "mods": [
         "This Flask cannot be Used but applies its Effect constantly",
         "(70-80)% reduced Amount Recovered"
+      ]
+    },
+    "Cradle of Blood": {
+      "slot": "flask",
+      "base": "Anemic Flask",
+      "level": 60,
+      "price": 332.5,
+      "div": 1,
+      "listings": 6127,
+      "change": -43,
+      "mods": [
+        "No Mana Recovery",
+        "Gains (2-5) Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
+        "(200-378)% increased maximum Charges",
+        "Requires no charge to use",
+        "Requires no charge to use\nCannot be used more than once per second",
+        "Consumes all charges when used to grant Bloodwell for (8-12) seconds"
       ]
     },
     "Uhtred's Chalice": {
       "slot": "flask",
       "base": "Transcendent Mana Flask",
       "level": 50,
-      "price": 179.83274999999998,
-      "div": 0.5205,
-      "listings": 3568,
-      "change": 147
+      "price": 129.04325,
+      "div": 0.3881,
+      "listings": 4274,
+      "change": 59
     },
     "Melting Maelstrom": {
       "slot": "flask",
       "base": "Ultimate Mana Flask",
       "level": 60,
-      "price": 51.37585,
-      "div": 0.1487,
-      "listings": 1372,
-      "change": 76
+      "price": 36.874249999999996,
+      "div": 0.1109,
+      "listings": 1422,
+      "change": 36
     },
     "Olroth's Resolve": {
       "slot": "flask",
       "base": "Ultimate Life Flask",
       "level": 60,
-      "price": 25.69138,
-      "div": 0.07436,
-      "listings": 1035,
-      "change": -12
+      "price": 18.4338,
+      "div": 0.05544,
+      "listings": 993,
+      "change": 36
     },
     "Opportunity": {
       "slot": "flask",
       "base": "Ultimate Life Flask",
       "level": 60,
-      "price": 14.998154999999999,
-      "div": 0.04341,
-      "listings": 8513,
-      "change": 28,
+      "price": 12.901,
+      "div": 0.0388,
+      "listings": 8631,
+      "change": 48,
       "mods": [
         "Effect is not removed when Unreserved Life is Filled",
         "Cannot be Used manually",
@@ -4607,10 +4717,10 @@
       "slot": "flask",
       "base": "Gargantuan Life Flask",
       "level": 40,
-      "price": 0.998495,
-      "div": 0.00289,
-      "listings": 8360,
-      "change": -58,
+      "price": 1.000825,
+      "div": 0.00301,
+      "listings": 8874,
+      "change": -48,
       "mods": [
         "90% less Life Recovered",
         "Effect is not removed when Unreserved Life is Filled",
@@ -4624,10 +4734,10 @@
       "slot": "flask",
       "base": "Golden Charm",
       "level": 50,
-      "price": 69065.45,
-      "div": 199.9,
-      "listings": 356,
-      "change": 27,
+      "price": 69825,
+      "div": 210,
+      "listings": 602,
+      "change": 29,
       "mods": [
         "Used when you kill a Rare or Unique enemy",
         "Possessed by Spirit Of The Boar for (10-20) seconds on use",
@@ -4643,10 +4753,10 @@
       "slot": "flask",
       "base": "Silver Charm",
       "level": 10,
-      "price": 345.5,
+      "price": 332.5,
       "div": 1,
-      "listings": 2065,
-      "change": -68,
+      "listings": 2415,
+      "change": -37,
       "mods": [
         "Used when you are affected by a Slow",
         "Grants Onslaught during effect"
@@ -4656,19 +4766,23 @@
       "slot": "flask",
       "base": "Stone Charm",
       "level": 8,
-      "price": 345.5,
-      "div": 1,
-      "listings": 832,
-      "change": 83
+      "price": 276.507,
+      "div": 0.8316,
+      "listings": 1209,
+      "change": 67,
+      "mods": [
+        "Used when you become Stunned",
+        "Defend with 200% of Armour during effect"
+      ]
     },
     "Nascent Hope": {
       "slot": "flask",
       "base": "Thawing Charm",
       "level": 12,
-      "price": 51.237649999999995,
-      "div": 0.1483,
-      "listings": 4309,
-      "change": 17,
+      "price": 36.874249999999996,
+      "div": 0.1109,
+      "listings": 4618,
+      "change": -9,
       "mods": [
         "Used when you become Frozen",
         "(20-25)% Chance to gain a charge when you kill an enemy",
@@ -4679,83 +4793,93 @@
       "slot": "flask",
       "base": "Amethyst Charm",
       "level": 40,
-      "price": 10.997264999999999,
-      "div": 0.03183,
-      "listings": 3651,
-      "change": -24,
+      "price": 11.9035,
+      "div": 0.0358,
+      "listings": 3385,
+      "change": -12,
       "mods": [
         "Used when you take Chaos damage from a Hit",
         "(15-24)% increased Duration",
         "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
       ]
     },
-    "The Black Cat": {
-      "slot": "flask",
-      "base": "Grounding Charm",
-      "level": 32,
-      "price": 6.99983,
-      "div": 0.02026,
-      "listings": 1725,
-      "change": 0
-    },
     "Beira's Anguish": {
       "slot": "flask",
       "base": "Dousing Charm",
       "level": 32,
-      "price": 4.999385,
-      "div": 0.01447,
-      "listings": 5396,
-      "change": -29
+      "price": 3.999975,
+      "div": 0.01203,
+      "listings": 5717,
+      "change": -17
     },
     "Sanguis Heroum": {
       "slot": "flask",
       "base": "Staunching Charm",
       "level": 18,
-      "price": 2.99894,
-      "div": 0.00868,
-      "listings": 4975,
-      "change": -16
+      "price": 3.999975,
+      "div": 0.01203,
+      "listings": 4987,
+      "change": 6,
+      "mods": [
+        "Used when you start Bleeding",
+        "Gains (0.15-0.2) Charges per Second",
+        "Creates Consecrated Ground on use"
+      ]
+    },
+    "The Black Cat": {
+      "slot": "flask",
+      "base": "Grounding Charm",
+      "level": 32,
+      "price": 2.99915,
+      "div": 0.00902,
+      "listings": 1813,
+      "change": -38
     },
     "Arakaali's Gift": {
       "slot": "flask",
       "base": "Antidote Charm",
       "level": 24,
-      "price": 0.998495,
-      "div": 0.00289,
-      "listings": 7420,
-      "change": -16
+      "price": 1.000825,
+      "div": 0.00301,
+      "listings": 7904,
+      "change": 3,
+      "mods": [
+        "Used when you become Poisoned",
+        "Recover Life equal to (40-60)% of Mana Flask's Recovery Amount when used",
+        "Recover Mana equal to (15-20)% of Life Flask's Recovery Amount when used"
+      ]
     },
     "Ngamahu's Chosen": {
       "slot": "flask",
       "base": "Ruby Charm",
       "level": 5,
-      "price": 0.998495,
-      "div": 0.00289,
-      "listings": 4215,
-      "change": -72,
+      "price": 1.000825,
+      "div": 0.00301,
+      "listings": 4535,
+      "change": -48,
       "mods": [
         "Used when you take Fire damage from a Hit",
         "(30-40)% increased maximum Charges",
         "Grants up to your maximum Rage on use"
       ]
     },
-    "Valako's Roar": {
-      "slot": "flask",
-      "base": "Topaz Charm",
-      "level": 5,
-      "price": 0.998495,
-      "div": 0.00289,
-      "listings": 9459,
-      "change": -16
-    },
     "Breath of the Mountains": {
       "slot": "flask",
       "base": "Sapphire Charm",
       "level": 5,
-      "price": 0.80156,
-      "div": 0.00232,
-      "listings": 7223,
-      "change": -32
+      "price": 0.9077249999999999,
+      "div": 0.00273,
+      "listings": 7780,
+      "change": -4
+    },
+    "Valako's Roar": {
+      "slot": "flask",
+      "base": "Topaz Charm",
+      "level": 5,
+      "price": 0.9077249999999999,
+      "div": 0.00273,
+      "listings": 10726,
+      "change": -6
     },
     "Voices": {
       "slot": "jewel",
@@ -4810,7 +4934,17 @@
       "price": 1391.4080000000001,
       "div": 3.98,
       "listings": 3098,
-      "change": -2
+      "change": -2,
+      "mods": [
+        "Small Passive Skills in Radius also grant +(2-4)% to Fire Resistance",
+        "Notable Passive Skills in Radius also grant Gain (2-3)% of Damage as Extra Cold Damage",
+        "Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Lightning Damage",
+        "Notable Passive Skills in Radius also grant (2-3)% increased Dexterity",
+        "Notable Passive Skills in Radius also grant (2-3)% increased Intelligence",
+        "Notable Passive Skills in Radius also grant +1% to Maximum Lightning Resistance",
+        "Small Passive Skills in Radius also grant +(2-4)% to Cold Resistance",
+        "Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance"
+      ]
     },
     "Undying Hate": {
       "slot": "jewel",
@@ -4819,7 +4953,17 @@
       "price": 699.2,
       "div": 2,
       "listings": 7662,
-      "change": 48
+      "change": 48,
+      "mods": [
+        "Glorifying the defilement of (4757-25862) souls in tribute to Amanamu\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (331-30929) souls in tribute to Kurgal\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (163-30805) souls in tribute to Ulaman\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (222-30522) souls in tribute to Tecrod\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Glorifying the defilement of (162-30669) souls in tribute to Kulemak\nPassives in radius are Conquered by the Abyssals\nDesecration makes this item unstable",
+        "Historic",
+        "Conquered Attribute Passive Skills also grant +6 to Dexterity",
+        "Conquered Attribute Passive Skills also grant +(2-4) to Tribute"
+      ]
     },
     "Controlled Metamorphosis": {
       "slot": "jewel",
@@ -4884,7 +5028,17 @@
       "price": 17.997408,
       "div": 0.05148,
       "listings": 11923,
-      "change": 22
+      "change": 22,
+      "mods": [
+        "Passives in Radius of Conduit can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Ritual Cadence can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Arcane Archery can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Eternal Youth can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Giant's Blood can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Heartstopper can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Iron Reflexes can be Allocated\nwithout being connected to your tree",
+        "Passives in Radius of Lord of the Wilds can be Allocated\nwithout being connected to your tree"
+      ]
     },
     "Prism of Belief": {
       "slot": "jewel",
@@ -5361,6 +5515,256 @@
         }
       ]
     },
+    "1-0-conquerors-of-wraeclast-thorns-ritualist": {
+      "name": "Thorns Ritualist",
+      "scannedAt": "2027-01-01T03:35:16.418Z",
+      "items": [
+        {
+          "name": "Sculpted Suffering",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Brass Dome",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Briarpatch",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Prized Pain",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Tyranny's Grip",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Essentia Sanguis",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Mageblood",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Lavianga's Spirits",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Cradle of Blood",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Rite of Passage",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Fall of the Axe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "For Utopia",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Nascent Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Sanguis Heroum",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Arakaali's Gift",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Pale Sovereign's Demand",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Undying Hate",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Megalomaniac",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Kalandra's Touch",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "From Nothing",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
+    "1-0-conquerors-of-wraeclast-lightning-spear-amazon": {
+      "name": "Lightning Spear Amazon",
+      "scannedAt": "2027-01-01T03:35:16.595Z",
+      "items": [
+        {
+          "name": "Guiding Palm of the Eye",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Guiding Palm of the Heart",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Guiding Palm of the Mind",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Sacred Flame",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Tangletongue",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Lycosidae",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Mageblood",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Headhunter",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Levinstone",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Beacon of Azis",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Against the Darkness",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Heart of the Well",
+          "from": [
+            "hướng dẫn AI trên trang",
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Flame of Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "The Fall of the Axe",
+          "from": [
+            "maxroll.gg"
+          ]
+        },
+        {
+          "name": "Nascent Hope",
+          "from": [
+            "maxroll.gg"
+          ]
+        }
+      ]
+    },
     "1-0-conquerors-of-wraeclast-t-master-at-arms-duelist": {
       "name": "Master-at-Arms Duelist",
       "scannedAt": "2026-12-31T17:15:48.320Z",
@@ -5473,9 +5877,9 @@
       "scannedAt": "2026-12-31T17:15:49.140Z",
       "items": []
     },
-    "1-0-conquerors-of-wraeclast-t-deadeye-ranger": {
-      "name": "Deadeye Ranger",
-      "scannedAt": "2026-12-31T23:39:19.409Z",
+    "1-0-conquerors-of-wraeclast-t-ice-shot-deadeye": {
+      "name": "Ice Shot Deadeye",
+      "scannedAt": "2027-01-01T03:35:16.721Z",
       "items": [
         {
           "name": "Cadiro's Gambit",
@@ -5488,5 +5892,5 @@
   },
   "errors": [],
   "game": "poe2",
-  "updatedAt": "2026-12-31T23:39:19.409Z"
+  "updatedAt": "2027-01-01T03:35:16.722Z"
 }
