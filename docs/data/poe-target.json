@@ -3,6 +3,508 @@
   "season": "3.30 Covens of Umbra",
   "recipes": [
     {
+      "id": "poe1-target-farm-mageblood-crimson-temple",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Mageblood + Crimson Temple",
+      "targets": [
+        "Mageblood"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Tỉ lệ rơi thẻ The Apothecary rất thấp, cần cày cuốc nhiều",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Crimson Temple",
+          "how": "Mở map Crimson Temple và farm lặp lại để nhặt thẻ The Apothecary"
+        }
+      ],
+      "requirements": [
+        "DPS cao, clear map nhanh, chống chịu tốt cho tier cao"
+      ],
+      "tips": [
+        "Tối ưu Atlas tree, gia tăng độ khó và số lượng quái để tối đa hóa số thẻ The Apothecary rơi ra"
+      ],
+      "timing": [
+        "Giai đoạn cuối mùa khi build đã hoàn thiện"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang trade mua trực tiếp bằng Divine Orb hoặc quy đổi thẻ bài"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poedb.tw/us/The_Apothecary",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-the-light-of-meaning-king-in-the-mists",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm The Light of Meaning + King in the Mists",
+      "targets": [
+        "The Light of Meaning",
+        "The Burden of Shadows"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "20% tỉ lệ nhận The Light of Meaning, biến động giá theo variant",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "King in the Mists",
+          "how": "Sử dụng vật phẩm mở cổng và tiêu diệt boss King in the Mists"
+        }
+      ],
+      "requirements": [
+        "Single-target mạnh, né cơ chế boss tốt"
+      ],
+      "tips": [
+        "Tối ưu thời gian hoàn thành một vòng boss để gia tăng lợi nhuận trên giờ"
+      ],
+      "timing": [
+        "Giai đoạn giữa đến cuối mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "mua trực tiếp trên chợ hoặc dùng jewel thay thế"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-melding-of-the-flesh-eater-of-worlds",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Melding of the Flesh + Eater of Worlds",
+      "targets": [
+        "Melding of the Flesh",
+        "Inextricable Fate",
+        "The Gluttonous Tide"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Melding of the Flesh là phần thưởng hiếm 2%",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Eater of Worlds",
+          "how": "Dùng invitation đánh boss Eater of Worlds"
+        }
+      ],
+      "requirements": [
+        "Kháng nguyên tố cao, cơ chế né đòn hoàn hảo"
+      ],
+      "tips": [
+        "Săn lùng các món đồ định hình sẵn để tối ưu hóa giá trị thu về"
+      ],
+      "timing": [
+        "Giai đoạn endgame khi đã có invitation ổn định"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang mua linh kiện hoặc đổi hướng build"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-crystallised-omniscience-uber-exarch",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Crystallised Omniscience + Uber Exarch",
+      "targets": [
+        "Crystallised Omniscience"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Crystallised Omniscience rơi khoảng 1/4 số lần đánh",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Uber Exarch",
+          "how": "Dùng Four Blazing Fragments để vào đánh Uber Searing Exarch"
+        }
+      ],
+      "requirements": [
+        "DPS cực mạnh và cơ động cao để né sát thương giai đoạn Uber"
+      ],
+      "tips": [
+        "Tập trung farm đủ 4 Blazing Fragments đều đặn"
+      ],
+      "timing": [
+        "Endgame, build đạt ngưỡng tối ưu"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "mua trực tiếp item trên trade"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-impossible-escape-uber-maven",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Impossible Escape + Uber Maven",
+      "targets": [
+        "Impossible Escape"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Impossible Escape rơi khoảng 1/3 số lần đánh và là nguồn giá trị chính",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Uber Maven",
+          "how": "Dùng Four Reality Fragments để vào đánh Uber Maven"
+        }
+      ],
+      "requirements": [
+        "Khả năng né tránh cơ chế phức tạp (memory game, laser) cực tốt"
+      ],
+      "tips": [
+        "Tích lũy Reality Fragments thông qua việc farm Maven thường và các boss liên quan"
+      ],
+      "timing": [
+        "Giai đoạn endgame cao cấp"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "mua trực tiếp Impossible Escape loại thông dụng"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-forbidden-shako-oshabi",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Forbidden Shako + Oshabi",
+      "targets": [
+        "Forbidden Shako"
+      ],
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Forbidden Shako rơi ở khoảng 50% số lần tiêu diệt Oshabi",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Oshabi",
+          "how": "Đánh boss Oshabi, luôn kèm theo Sacred Crystallised Lifeforce"
+        }
+      ],
+      "requirements": [
+        "Single-target DPS ổn định ở giữa game"
+      ],
+      "tips": [
+        "Kết hợp thu thập Lifeforce để gia tăng lợi nhuận phụ"
+      ],
+      "timing": [
+        "Giai đoạn giữa mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "sử dụng các loại mũ độc nhất thay thế khác"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-thread-of-hope-sirus",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Thread of Hope + Sirus",
+      "targets": [
+        "Thread of Hope"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "brutal",
+      "oddsNote": "Thread of Hope là mục tiêu hiếm 5%, các món khác rẻ",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Sirus",
+          "how": "Mở cổng và đánh boss Sirus Awakener of Worlds"
+        }
+      ],
+      "requirements": [
+        "Kháng nguyên tố và hỗn loạn tốt, kiểm soát không gian giao tranh"
+      ],
+      "tips": [
+        "Tập trung rút ngắn thời gian hạ gục boss để tăng số vòng/giờ"
+      ],
+      "timing": [
+        "Giai đoạn giữa mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "mua trực tiếp Thread of Hope trên chợ"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-echoforge-maven",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Echoforge + Maven",
+      "targets": [
+        "Echoforge"
+      ],
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Echoforge có tỉ lệ rơi 1% làm mục tiêu chính",
+      "builds": [
+        "Melee",
+        "Attack"
+      ],
+      "drops": [
+        {
+          "name": "Maven",
+          "how": "Dùng Invitation để khiêu chiến và tiêu diệt Maven"
+        }
+      ],
+      "requirements": [
+        "DPS đơn mục tiêu cao, kỹ năng né đòn tốt trong không gian hẹp"
+      ],
+      "tips": [
+        "Orb of Conflict cũng rơi khoảng 1/3 số lần, giúp bù đắp kinh tế"
+      ],
+      "timing": [
+        "Giai đoạn endgame"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "dùng vũ khí rare craft tay tương đương"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-elder-fragments-elder",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Elder Fragments + Elder",
+      "targets": [
+        "Uber Elder fragment (Terror or Emptiness)"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Luôn rớt 1 mảnh fragment giúp bù đắp chi phí vào cửa",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Elder",
+          "how": "Thu thập mảnh bản đồ và đánh Elder"
+        }
+      ],
+      "requirements": [
+        "Clear map và xử lý boss tầm trung tốt"
+      ],
+      "tips": [
+        "Bán lại mảnh Uber Elder fragment để lấy vốn ổn định"
+      ],
+      "timing": [
+        "Giai đoạn giữa mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang farm Shaper tương tự"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.552Z"
+    },
+    {
+      "id": "poe1-target-farm-shaper-fragments-shaper",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Shaper Fragments + Shaper",
+      "targets": [
+        "Uber Elder fragment (Shape or Knowledge)"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "easy",
+      "oddsNote": "Mảnh fragment luôn rớt giúp trang trải một phần chi phí",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Shaper",
+          "how": "Dùng các mảnh Guardian map để mở và đánh Shaper"
+        }
+      ],
+      "requirements": [
+        "Sát thương dồn (burst damage) tốt để qua giai đoạn giữ chân nhanh"
+      ],
+      "tips": [
+        "Tận dụng giá trị từ mảnh rơi ra để xoay vòng mua fragment mới"
+      ],
+      "timing": [
+        "Giai đoạn giữa mùa"
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển qua mua bán giao dịch nguyên liệu số lượng lớn"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://poestrat.com/farming/bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:43.553Z"
+    },
+    {
+      "id": "poe1-target-farm-allflame-embers-catarina",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Allflame Embers + Catarina",
+      "targets": [
+        "Zorath's Eye",
+        "Veiled Exalted Orb"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "One guaranteed unique from Catarina, with 25% chance for Veiled Exalted Orb and side drops like Allflame Embers contributing to the return.",
+      "builds": [
+        "Exsanguinate Miner Trickster",
+        "Ice Nova Elementalist"
+      ],
+      "drops": [
+        {
+          "name": "Catarina",
+          "how": "Mở và farm lặp lại thông qua cơ chế Syndicate trong bản đồ."
+        }
+      ],
+      "requirements": [
+        "DPS ổn định",
+        "kháng nguyên tố tối thiểu 75%",
+        "level 80+"
+      ],
+      "tips": [
+        "Tập trung hoàn thành các bảng hội đồng Syndicate để ép encounter Catarina."
+      ],
+      "timing": [
+        "Bắt đầu ngay từ giai đoạn đầu map vàng lên map đỏ khi cần thêm currency và Veiled Exalted Orb."
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang mua trực tiếp Veiled Exalted Orb qua trade hoặc tập trung farm các boss khác."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:56.054Z"
+    },
+    {
+      "id": "poe1-target-farm-eldritch-currency-black-star",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Farm Eldritch Currency + Black Star",
+      "targets": [
+        "Grand Eldritch Ember"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "No guaranteed unique, but every drop rolls on its own, yielding consistent embers and Eldritch currency.",
+      "builds": [
+        "Mọi build",
+        "Earthshatter Slayer"
+      ],
+      "drops": [
+        {
+          "name": "Black Star",
+          "how": "Sử dụng invitation để mở và tiêu diệt boss."
+        }
+      ],
+      "requirements": [
+        "Single-target tốt",
+        "kháng hỗn loạn và nguyên tố cơ bản"
+      ],
+      "tips": [
+        "Sử dụng invitation liên tục khi làm tròn cột mốc Atlas influence của Searing Exarch."
+      ],
+      "timing": [
+        "Giai đoạn đầu endgame khi bắt đầu chạy map có Searing Exarch influence."
+      ],
+      "fallbacks": [
+        {
+          "when": "khi farm mãi không ra",
+          "action": "chuyển sang trade mua currency thay thế."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:56.054Z"
+    },
+    {
       "id": "poe1-target-farm-manh-uber-elder-tu-elder",
       "gameId": "poe1",
       "leagueVersion": "3.30 Covens of Umbra",
@@ -797,527 +1299,9 @@
       "sourceRef": "https://poestrat.com/farming/bosses",
       "isCustom": false,
       "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-farm-inextricable-fate-va-melding-of-the-flesh-tu-eater-of-worlds",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Farm Inextricable Fate và Melding of the Flesh từ Eater of Worlds",
-      "targets": [
-        "Inextricable Fate",
-        "The Gluttonous Tide",
-        "Melding of the Flesh"
-      ],
-      "itemSlot": "boots",
-      "stage": "early",
-      "odds": "easy",
-      "oddsNote": "Guaranteed unique hầu như luôn là Inextricable Fate hoặc The Gluttonous Tide; Melding of the Flesh là chase drop tỉ lệ 2%.",
-      "builds": [
-        "Mọi build",
-        "Ice Nova Elementalist"
-      ],
-      "drops": [
-        {
-          "name": "Eater of Worlds",
-          "how": "Mở sàn đấu Eater of Worlds thông qua lời mời tương ứng."
-        }
-      ],
-      "requirements": [
-        "Kháng nguyên tố cơ bản",
-        "DPS đơn mục tiêu vừa phải"
-      ],
-      "tips": [
-        "Theo dõi thời gian hoàn thành mỗi run để tối ưu hóa EV per run."
-      ],
-      "timing": [
-        "Farm ở đầu mùa để kiếm giày hoặc tích lũy Melding of the Flesh."
-      ],
-      "fallbacks": [
-        {
-          "when": "Không rơi Melding of the Flesh",
-          "action": "Dùng Inextricable Fate hoặc giày hiếm có chỉ số kháng cao thay thế."
-        }
-      ],
-      "patchNote": "Trong 3.30, quái vật khó hơn sẽ cho vật phẩm tốt hơn.",
-      "sourceRef": "https://poestrat.com/farming/bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-farm-veiled-exalted-orb-va-allflame-embers-tu-catarina",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Farm Veiled Exalted Orb và Allflame Embers từ Catarina",
-      "targets": [
-        "Veiled Exalted Orb",
-        "Allflame Embers",
-        "Zorath's Eye"
-      ],
-      "itemSlot": "other",
-      "stage": "early",
-      "odds": "lucky",
-      "oddsNote": "Có 1 guaranteed unique rẻ; nguồn lợi nhuận chính là Allflame Embers, Zorath's Eye và 25% cơ hội rơi Veiled Exalted Orb.",
-      "builds": [
-        "Mọi build",
-        "Caster",
-        "Attack"
-      ],
-      "drops": [
-        {
-          "name": "Catarina",
-          "how": "Đánh bại boss Catarina trong căn cứ Betrayal."
-        }
-      ],
-      "requirements": [
-        "Kháng Chaos và phòng thủ ổn định",
-        "DPS đủ dọn dẹp các đợt lính của hiệp hội Betrayal"
-      ],
-      "tips": [
-        "Tập trung farm lặp lại để tận dụng tỉ lệ 25% rơi Veiled Exalted Orb."
-      ],
-      "timing": [
-        "Farm từ early league để tích lũy currency phục vụ craft đồ."
-      ],
-      "fallbacks": [
-        {
-          "when": "Không rơi Veiled Exalted Orb",
-          "action": "Sử dụng Allflame Embers và Zorath's Eye tích lũy được để bán lấy currency."
-        }
-      ],
-      "patchNote": "Độ khó giảm xuống và phần thưởng của cơ chế league tăng lên trong mùa Covens of Umbra.",
-      "sourceRef": "https://poestrat.com/farming/bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-farm-forbidden-shako-va-lifeforce-tu-oshabi",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Farm Forbidden Shako và Lifeforce từ Oshabi",
-      "targets": [
-        "Forbidden Shako",
-        "Sacred Crystallised Lifeforce"
-      ],
-      "itemSlot": "helmet",
-      "stage": "mid",
-      "odds": "lucky",
-      "oddsNote": "Luôn luôn rớt Sacred Crystallised Lifeforce kèm unique; tỉ lệ rơi Forbidden Shako là 50%.",
-      "builds": [
-        "Mọi build",
-        "Minion",
-        "Forged Frostbearer Spectres Necromancer",
-        "Wretched Defiler Spectre Necromancer"
-      ],
-      "drops": [
-        {
-          "name": "Oshabi",
-          "how": "Mở cổng Sacred Grove và đánh bại boss Harvest Oshabi."
-        }
-      ],
-      "requirements": [
-        "Kháng nguyên tố tối đa",
-        "DPS đơn mục tiêu cao để vượt qua các phase cây nở"
-      ],
-      "tips": [
-        "Sacred Crystallised Lifeforce luôn rớt giúp bù đắp đáng kể chi phí vào cửa."
-      ],
-      "timing": [
-        "Farm ở mid league để tìm Forbidden Shako roll cấp cao."
-      ],
-      "fallbacks": [
-        {
-          "when": "Forbidden Shako ra support gem không đúng dòng build",
-          "action": "Bán lại Sacred Crystallised Lifeforce để tích luỹ currency tiếp tục chạy lại."
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://poestrat.com/farming/bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-farm-bottled-faith-tu-cortex",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Farm Bottled Faith từ Cortex",
-      "targets": [
-        "Bottled Faith",
-        "Garb of the Ephemeral",
-        "Offering to the Serpent",
-        "Perepiteia"
-      ],
-      "itemSlot": "other",
-      "stage": "mid",
-      "odds": "brutal",
-      "oddsNote": "Có 1 guaranteed unique nhưng 86% rơi Offering to the Serpent hoặc Perepiteia; Garb of the Ephemeral là 9% và Bottled Faith chỉ có 5%.",
-      "builds": [
-        "Mọi build",
-        "Ice Nova Elementalist",
-        "Smite of Divine Judgement"
-      ],
-      "drops": [
-        {
-          "name": "Cortex",
-          "how": "Mở map Cortex từ bản đồ Synthesis."
-        }
-      ],
-      "requirements": [
-        "Khả năng sống sót cao trước các modifier nguy hiểm của Cortex",
-        "DPS ổn định"
-      ],
-      "tips": [
-        "Cần tích lũy số lượng map đủ lớn vì tỉ lệ rơi Bottled Faith chỉ là 5%."
-      ],
-      "timing": [
-        "Nên chạy ở giai đoạn mid league khi build đã vững vàng về chỉ số phòng ngự."
-      ],
-      "fallbacks": [
-        {
-          "when": "Rơi ra Offering to the Serpent hoặc Perepiteia",
-          "action": "Dùng flask thông thường có chỉ số tăng critical strike chance thay thế."
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://poestrat.com/farming/bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-farm-the-apothecary-tai-crimson-temple",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Farm The Apothecary tại Crimson Temple",
-      "targets": [
-        "The Apothecary",
-        "Mageblood"
-      ],
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Thẻ bài rất hiếm rơi từ quái trong map; cần 5 thẻ (Stack Size: 1/5) để đổi lấy Mageblood.",
-      "builds": [
-        "Mọi build",
-        "Poison Ranged Animate Weapons",
-        "Earthshatter Slayer"
-      ],
-      "drops": [
-        {
-          "name": "Crimson Temple",
-          "how": "Farm lặp lại bản đồ Crimson Temple ở cấp độ DropLevel 75 trở lên."
-        }
-      ],
-      "requirements": [
-        "Clear speed cực nhanh",
-        "Cấp độ nhân vật cao và trang bị đủ mạnh để cày Map liên tục"
-      ],
-      "tips": [
-        "Đảm bảo map Crimson Temple có khu vực cấp độ 75+ theo yêu cầu của thẻ."
-      ],
-      "timing": [
-        "Farm ở giai đoạn endgame khi build đã hoàn thiện tốc độ dọn quái."
-      ],
-      "fallbacks": [
-        {
-          "when": "Chưa gom đủ 5 thẻ The Apothecary",
-          "action": "Tạm thời sử dụng thắt lưng hiếm tăng kháng và máu/EHP."
-        }
-      ],
-      "patchNote": "Trong 3.30, quái vật khó hơn sẽ cho vật phẩm tốt hơn.",
-      "sourceRef": "https://poedb.tw/us/The_Apothecary",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:08:55.096Z"
-    },
-    {
-      "id": "poe1-target-mageblood-the-apothecary-crimson-temple",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Mageblood + The Apothecary (Crimson Temple)",
-      "targets": [
-        "Mageblood"
-      ],
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Tỉ lệ từ Divination Card rất thấp",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Crimson Temple",
-          "how": "Mở map Crimson Temple và farm lặp lại để nhặt thẻ The Apothecary"
-        }
-      ],
-      "requirements": [
-        "DPS cao, clear map cực nhanh, chống chịu tốt, level 95+, tier map đỏ"
-      ],
-      "tips": [
-        "Tối ưu hóa Atlas passive tree cho việc farm Divination Card và tăng số lượng quái trong map"
-      ],
-      "timing": [
-        "Giai đoạn late endgame khi đã có build hoàn chỉnh"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "chuyển sang mua trực tiếp bằng Divine Orb hoặc trade"
-        }
-      ],
-      "patchNote": "In 3.30 we fundamentally changed how Items are generated in Path of Exile, with the goal of killing harder monsters resulting in better items.",
-      "sourceRef": "https://poedb.tw/us/The_Apothecary",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-echoforge-maven",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Echoforge + Maven",
-      "targets": [
-        "Echoforge"
-      ],
-      "itemSlot": "weapon",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Echoforge at 1% is the chase",
-      "builds": [
-        "Melee",
-        "Attack"
-      ],
-      "drops": [
-        {
-          "name": "Maven",
-          "how": "Sử dụng invitation để đánh boss Maven"
-        }
-      ],
-      "requirements": [
-        "Single-target DPS cực mạnh, né skill boss tốt, level 90+"
-      ],
-      "tips": [
-        "Tập trung né các cơ chế memory game và beam của Maven"
-      ],
-      "timing": [
-        "Giai đoạn endgame khi đã có khả năng diệt boss nhanh"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "chuyển sang mua trên thị trường hoặc trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-forbidden-shako-oshabi",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Forbidden Shako + Oshabi",
-      "targets": [
-        "Forbidden Shako"
-      ],
-      "itemSlot": "helmet",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "The unique is Forbidden Shako half the time",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Oshabi",
-          "how": "Mở khu vườn và đánh boss Oshabi để nhận Sacred Crystallised Lifeforce cùng unique"
-        }
-      ],
-      "requirements": [
-        "DPS cao, né đòn tốt, hoàn thành các mốc Harvest"
-      ],
-      "tips": [
-        "Tận dụng cơ chế Harvest để tối ưu hóa việc canh tác và đánh boss"
-      ],
-      "timing": [
-        "Giai đoạn mid đến endgame"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "sử dụng các loại mũ rare thay thế hoặc mua trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-thread-of-hope-sirus",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Thread of Hope + Sirus",
-      "targets": [
-        "Thread of Hope"
-      ],
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Thread of Hope is the 5% chase",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Sirus",
-          "how": "Thu thập các fragment và mở trận chiến Sirus"
-        }
-      ],
-      "requirements": [
-        "DPS single-target tốt, kháng nguyên tố đầy đủ, level 90+"
-      ],
-      "tips": [
-        "Học thuộc các pha bão và beam của Sirus để giảm thiểu tử vong"
-      ],
-      "timing": [
-        "Giai đoạn endgame"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "mua trực tiếp item trên trang trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-melding-of-the-flesh-eater-of-worlds",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Melding of the Flesh + Eater of Worlds",
-      "targets": [
-        "Melding of the Flesh"
-      ],
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Melding of the Flesh is the 2% chase",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Eater of Worlds",
-          "how": "Chạy map và hoàn thành invitation của Eater of Worlds"
-        }
-      ],
-      "requirements": [
-        "Kháng chaos tốt, DPS cao, né skill đập sàn"
-      ],
-      "tips": [
-        "Sử dụng các bổ trợ tăng khả năng rớt đồ Eldritch"
-      ],
-      "timing": [
-        "Giai đoạn endgame"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "sử dụng dây chuyền/nhẫn rare kháng cao hoặc trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-dissolution-of-the-flesh-searing-exarch",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Dissolution of the Flesh + Searing Exarch",
-      "targets": [
-        "Dissolution of the Flesh"
-      ],
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Dissolution of the Flesh is the 2% chase",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Searing Exarch",
-          "how": "Chạy map dưới ảnh hưởng của Searing Exarch và đánh boss"
-        }
-      ],
-      "requirements": [
-        "Tốc độ chạy tốt để né các quả cầu lửa, DPS ổn định"
-      ],
-      "tips": [
-        "Quan sát kỹ giai đoạn lăn cầu và bắn tia lửa của boss"
-      ],
-      "timing": [
-        "Giai đoạn endgame"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "mua item từ người chơi khác"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
-    },
-    {
-      "id": "poe1-target-bottled-faith-cortex",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Bottled Faith + Cortex",
-      "targets": [
-        "Bottled Faith"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "The rest of the value is the 5% Bottled Faith",
-      "builds": [
-        "Caster",
-        "Crit builds"
-      ],
-      "drops": [
-        {
-          "name": "Cortex",
-          "how": "Mở bản đồ tổng hợp Cortex qua Synthesis map"
-        }
-      ],
-      "requirements": [
-        "DPS cực mạnh để kết liễu các phase boss nhanh chóng"
-      ],
-      "tips": [
-        "Tránh các mod map quá nguy hiểm cho tổng hợp Cortex"
-      ],
-      "timing": [
-        "Giai đoạn endgame"
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "sử dụng flask khác thay thế hoặc trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:30:08.362Z"
     }
   ],
-  "added": 10,
+  "added": 12,
   "sources": [
     "https://poestrat.com/farming/bosses",
     "https://poedb.tw/us/The_Apothecary",
@@ -1325,7 +1309,7 @@
     "https://www.pathofexile.com/game",
     "https://poe.com/"
   ],
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3.5-flash-lite",
   "game": "poe",
-  "updatedAt": "2027-01-01T03:17:37.749Z"
+  "updatedAt": "2027-01-02T03:01:56.055Z"
 }

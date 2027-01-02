@@ -3,6 +3,446 @@
   "season": "3.30 Covens of Umbra",
   "recipes": [
     {
+      "id": "poe1-buy-mua-unique-weapon-cho-early-game-caster",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Mua Unique Weapon cho Early Game Caster",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Caster"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Khoảng vài Chaos Orb, có thể check poe.ninja hoặc dùng search site để tìm item giá rẻ."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Tìm kiếm tên Unique, bật Online Only hoặc bật Instant Buyout để mua qua Faustus nếu có merchant tab."
+        }
+      ],
+      "keywords": "Spell Damage, Cast Speed",
+      "mustMods": [
+        "Increased Spell Damage"
+      ],
+      "niceMods": [
+        "Cast Speed",
+        "Mana Regeneration"
+      ],
+      "minRolls": [
+        "50% increased"
+      ],
+      "avoid": [
+        "Physical Damage rolls không hỗ trợ phép"
+      ],
+      "pricing": [
+        "So sánh các item có roll tương tự, tránh mua bản high roll đắt đỏ ở giai đoạn đầu league."
+      ],
+      "timing": [
+        "Mua ngay khi qua act và bắt đầu map để đẩy tốc độ dọn quái."
+      ],
+      "scams": [
+        "Kiểm tra kỹ item có đúng link/socket hoặc phiên bản không bị Corrupted hỏng trừ khi có ý định dùng."
+      ],
+      "alternatives": [
+        {
+          "when": "Khi item quá đắt",
+          "action": "Mua vũ khí hiếm (rare) có dòng +1 to Level of Spell Skill Gems."
+        }
+      ],
+      "patchNote": "Trong patch 3.30, việc đánh quái khó hơn giúp rớt đồ tốt hơn nhưng giai đoạn đầu vẫn cần unique hỗ trợ nhanh.",
+      "sourceRef": null,
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.754Z"
+    },
+    {
+      "id": "poe1-buy-san-unique-chest-cho-ice-nova-elementalist",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Săn Unique Chest cho Ice Nova Elementalist",
+      "itemSlot": "body",
+      "stage": "mid",
+      "builds": [
+        "Ice Nova Elementalist"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Tính bằng Divine Orb hoặc lượng Chaos tương đương dựa trên tỷ giá poe.ninja."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Sử dụng bộ lọc Add Stat Filter, check online hoặc instant buyout qua Faustus."
+        }
+      ],
+      "keywords": "Maximum Life, Elemental Resistance",
+      "mustMods": [
+        "Maximum Life"
+      ],
+      "niceMods": [
+        "Elemental Resistances",
+        "Socketed Gems are supported by..."
+      ],
+      "minRolls": [
+        "100 to maximum Life"
+      ],
+      "avoid": [
+        "Roll kháng cự quá thấp gây thiếu hụt khi vào map đỏ."
+      ],
+      "pricing": [
+        "Xem xét chênh lệch giữa high roll và low roll, tránh dùng Divine Orb để roll lại trừ khi giá trị item vượt trội như Mageblood."
+      ],
+      "timing": [
+        "Mua vào giữa tuần khi thị trường ổn định và nguồn cung item dồi dào."
+      ],
+      "scams": [
+        "Chú ý các món đồ giả mạo link màu hoặc thiếu socket quan trọng."
+      ],
+      "alternatives": [
+        {
+          "when": "Hết hàng unique",
+          "action": "Sử dụng áo giáp Rare đúc sẵn máu và kháng cự cao."
+        }
+      ],
+      "patchNote": "Covens of Umbra điều chỉnh độ khó và phần thưởng league giúp việc farm currency mua áo ổn định hơn.",
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.755Z"
+    },
+    {
+      "id": "poe1-buy-non-rare-cho-earthshatter-slayer",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Nón Rare cho Earthshatter Slayer",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "builds": [
+        "Earthshatter Slayer"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Dựa vào lượng Chaos Orb tích lũy từ việc chạy map và bán nguyên liệu."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Dùng tính năng Pseudo mod để gom tổng lượng kháng cự."
+        }
+      ],
+      "keywords": "Armor, Maximum Life, Elemental Resistance",
+      "mustMods": [
+        "to maximum Life",
+        "Elemental Resistance"
+      ],
+      "niceMods": [
+        "Armor",
+        "Accuracy Rating"
+      ],
+      "minRolls": [
+        "80 to maximum Life"
+      ],
+      "avoid": [
+        "Nón thuần năng lượng hoặc né tránh không phù hợp với Slayer."
+      ],
+      "pricing": [
+        "Lọc theo tổng kháng cự (Pseudo) để tìm món hời."
+      ],
+      "timing": [
+        "Mua khi chuyển từ Act sang Tier map cao."
+      ],
+      "scams": [
+        "Cẩn thận các dòng open prefix/suffix bị lừa là đồ craft full."
+      ],
+      "alternatives": [
+        {
+          "when": "Không tìm được món vừa ý",
+          "action": "Mua base item rồi dùng Deafening Essence để tự bấm."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.755Z"
+    },
+    {
+      "id": "poe1-buy-giay-di-chuyen-cho-exsanguinate-miner-trickster",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Giày di chuyển cho Exsanguinate Miner Trickster",
+      "itemSlot": "boots",
+      "stage": "early",
+      "builds": [
+        "Exsanguinate Miner Trickster"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Tầm vài chục Chaos Orb hoặc quy đổi nhỏ qua Divine Orb."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Lọc chỉ số tốc độ chạy và máu."
+        }
+      ],
+      "keywords": "Movement Speed, Maximum Life, Resistance",
+      "mustMods": [
+        "Movement Speed",
+        "Maximum Life"
+      ],
+      "niceMods": [
+        "Chaos Resistance",
+        "Suppress Spell Damage"
+      ],
+      "minRolls": [
+        "25% increased Movement Speed"
+      ],
+      "avoid": [
+        "Giày không có tốc độ di chuyển hoặc dưới 20%."
+      ],
+      "pricing": [
+        "Đồ early có giá rất rẻ, không nên trả giá quá cao cho các dòng phụ."
+      ],
+      "timing": [
+        "Mua ngay khi bắt đầu tiến vào bản đồ cấp thấp."
+      ],
+      "scams": [
+        "Kiểm tra lại yêu cầu cấp độ (Level Requirement) xem có khớp với nhân vật không."
+      ],
+      "alternatives": [
+        {
+          "when": "Quá đắt",
+          "action": "Mua giày tốc độ 20% và tự phù phép thêm."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.755Z"
+    },
+    {
+      "id": "poe1-buy-gang-tay-minion-cho-forged-frostbearer-spectres-necromancer",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Găng tay Minion cho Forged Frostbearer Spectres Necromancer",
+      "itemSlot": "gloves",
+      "stage": "endgame",
+      "builds": [
+        "Forged Frostbearer Spectres Necromancer",
+        "Minion"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Yêu cầu nguồn vốn lớn tính bằng nhiều Divine Orb."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Sử dụng bộ lọc nâng cao kết hợp nhóm And hoặc Weighted Sum."
+        }
+      ],
+      "keywords": "Minions deal increased Damage, Maximum Life",
+      "mustMods": [
+        "Minions deal increased Damage"
+      ],
+      "niceMods": [
+        "Maximum Life",
+        "Elemental Resistances"
+      ],
+      "minRolls": [
+        "High tier minion damage roll"
+      ],
+      "avoid": [
+        "Găng tay thiên về sát thương phép của người chơi thay vì minion."
+      ],
+      "pricing": [
+        "Tham khảo giá trên poe.ninja và check kỹ các dòng bổ trợ minion."
+      ],
+      "timing": [
+        "Mua vào cuối tuần khi các người chơi hardcore đã đẩy mạnh đồ endgame."
+      ],
+      "scams": [
+        "Đọc kỹ tên dòng tăng sát thương xem áp dụng cho player hay minion."
+      ],
+      "alternatives": [
+        {
+          "when": "Không tìm thấy găng ưng ý",
+          "action": "Sử dụng dịch vụ craft trên TFT Discord hoặc tự mua vật phẩm nguyên bản để chế tác."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.755Z"
+    },
+    {
+      "id": "poe1-buy-day-chuyen-nhan-cho-kinetic-fusillade-ballista-hierophant",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Dây chuyền / Nhẫn cho Kinetic Fusillade Ballista Hierophant",
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "builds": [
+        "Kinetic Fusillade Ballista Hierophant",
+        "Bow",
+        "Attack"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng vừa phải, phụ thuộc vào lượng Divine Orb hiện có."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Sử dụng mod Pseudo để tính tổng thuộc tính hoặc kháng cự."
+        }
+      ],
+      "keywords": "Adds Physical Damage, Critical Strike Multiplier, Maximum Life",
+      "mustMods": [
+        "Critical Strike Multiplier",
+        "Maximum Life"
+      ],
+      "niceMods": [
+        "Elemental Resistances",
+        "Attributes"
+      ],
+      "minRolls": [
+        "30% Critical Strike Multiplier"
+      ],
+      "avoid": [
+        "Nhẫn hoặc dây chuyền thiếu hụt chỉ số mở rộng khi build yêu cầu."
+      ],
+      "pricing": [
+        "So sánh giá trị các dòng sát thương tấn công so với phép thuật."
+      ],
+      "timing": [
+        "Mua khi bắt đầu tối ưu hóa chỉ số chí mạng cho ballista."
+      ],
+      "scams": [
+        "Tránh mua nhầm trang sức có dòng hỗ trợ spell cho build attack."
+      ],
+      "alternatives": [
+        {
+          "when": "Thiếu hụt kháng cự",
+          "action": "Chuyển sang nhẫn có dòng kháng nguyên tố cao thay vì sát thương thuần."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.755Z"
+    },
+    {
+      "id": "poe1-buy-vu-khi-end-game-cho-storm-burst-of-repulsion-totem-hierophant",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Vũ khí End-game cho Storm Burst of Repulsion Totem Hierophant",
+      "itemSlot": "weapon",
+      "stage": "endgame",
+      "builds": [
+        "Storm Burst of Repulsion Totem Hierophant",
+        "Caster"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Nhiều Divine Orb, cần kiểm tra tỷ giá hiện tại."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Sử dụng bộ lọc chi tiết cho phép thuật và tốc độ niệm."
+        }
+      ],
+      "keywords": "Spell Damage, Cast Speed, +1 to Level of all Spell Gems",
+      "mustMods": [
+        "+1 to Level of all Spell Gems"
+      ],
+      "niceMods": [
+        "Increased Spell Damage",
+        "Cast Speed"
+      ],
+      "minRolls": [
+        "+1 level"
+      ],
+      "avoid": [
+        "Vũ khí có dòng tăng sát thương hệ khác không liên quan."
+      ],
+      "pricing": [
+        "Đồ end-game có biên độ giá rộng, hãy kiểm tra kỹ lưỡng các bậc affix."
+      ],
+      "timing": [
+        "Mua khi chuẩn bị chinh phục các Boss cấp cao cuối bản đồ."
+      ],
+      "scams": [
+        "Kiểm tra xem item có bị chia cắt (Split) hoặc bị ảnh hưởng bởi modifier giới hạn craft không."
+      ],
+      "alternatives": [
+        {
+          "when": "Quá đắt đỏ",
+          "action": "Tự mua base item và sử dụng phương pháp craft cơ bản."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.756Z"
+    },
+    {
+      "id": "poe1-buy-trang-bi-phong-thu-nang-luong-energy-shield-cho-trickster",
+      "gameId": "poe1",
+      "leagueVersion": "3.30 Covens of Umbra",
+      "title": "Trang bị phòng thủ năng lượng (Energy Shield) cho Trickster",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "builds": [
+        "Energy Shield",
+        "Exsanguinate Miner Trickster"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Đầu tư lớn bằng Divine Orb."
+      },
+      "channels": [
+        {
+          "name": "pathofexile.com/trade",
+          "how": "Lọc chỉ số tối thiểu cho năng lượng hỗn mang (Energy Shield)."
+        }
+      ],
+      "keywords": "Energy Shield, Increased Energy Shield",
+      "mustMods": [
+        "to Energy Shield"
+      ],
+      "niceMods": [
+        "Foulborn Exalted Orb modifiers",
+        "Resistances"
+      ],
+      "minRolls": [
+        "400 Energy Shield"
+      ],
+      "avoid": [
+        "Áo có chỉ số lai (Hybrid) quá thấp giữa Armor và ES nếu build thuần ES."
+      ],
+      "pricing": [
+        "Định giá dựa trên tổng lượng Energy Shield sau khi tính toán các hệ số tăng trưởng."
+      ],
+      "timing": [
+        "Mua vào giai đoạn cuối league khi các nguồn nguyên liệu cao cấp đã bão hòa."
+      ],
+      "scams": [
+        "Cẩn thận các món đồ nhìn chỉ số cao nhưng thiếu dòng hỗ trợ quan trọng."
+      ],
+      "alternatives": [
+        {
+          "when": "Không đủ tiền mua sẵn",
+          "action": "Sử dụng Eldritch Currency để tự nắn chỉnh dòng phụ trợ."
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:01:18.756Z"
+    },
+    {
       "id": "poe1-buy-mua-unique-weapon-cho-earthshatter-slayer",
       "gameId": "poe1",
       "leagueVersion": "3.30 Covens of Umbra",
@@ -1265,457 +1705,6 @@
       "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
       "isCustom": false,
       "updatedAt": "2026-12-29T04:29:29.058Z"
-    },
-    {
-      "id": "poe1-buy-mua-nhan-endgame-lay-khang-va-mau-moi-build",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Mua Nhẫn Endgame lấy Kháng và Máu (Mọi build)",
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "builds": [
-        "Mọi build"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "50 đến 150 Chaos Orb"
-      },
-      "channels": [
-        {
-          "name": "Trade site",
-          "how": "Dùng Weighted Sum hoặc Pseudo filter để tính tổng giá trị kháng và máu"
-        }
-      ],
-      "keywords": "ring, maximum life, elemental resistance",
-      "mustMods": [
-        "+# to Maximum Life",
-        "+#% to total Elemental Resistance"
-      ],
-      "niceMods": [
-        "Added Damage to Attacks",
-        "Cast Speed"
-      ],
-      "minRolls": [
-        "70 life",
-        "90% total resistance"
-      ],
-      "avoid": [
-        "nhẫn thiếu hụt chỉ số sức mạnh hoặc trí tuệ nếu build yêu cầu"
-      ],
-      "pricing": [
-        "Sử dụng poe.ninja hoặc tìm kiếm tương tự trên trade để định giá chính xác"
-      ],
-      "timing": [
-        "Mua khi chuyển sang giai đoạn tối ưu hóa đồ endgame"
-      ],
-      "scams": [
-        "Kiểm tra các dòng open prefix/suffix để có thể craft thêm hộ"
-      ],
-      "alternatives": [
-        {
-          "when": "hết hàng",
-          "action": "Mua base nhẫn thạch anh hoặc ngọc bích rồi dùng Deafening Essence để tự quay"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:29:29.058Z"
-    },
-    {
-      "id": "poe1-buy-mua-gang-tay-caster-attack-cap-cao-cho-smite-of-divine-judgement",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Mua Găng tay Caster/Attack cấp cao cho Smite of Divine Judgement",
-      "itemSlot": "gloves",
-      "stage": "endgame",
-      "builds": [
-        "Smite of Divine Judgement"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "1 đến 5 Divine Orb"
-      },
-      "channels": [
-        {
-          "name": "Trade site",
-          "how": "Lọc các dòng sát thương nguyên tố chớp giật và tốc độ đánh"
-        }
-      ],
-      "keywords": "gloves, lightning damage, attack speed, maximum life",
-      "mustMods": [
-        "Adds # to # Lightning Damage to Attacks",
-        "Increased Attack Speed"
-      ],
-      "niceMods": [
-        "Maximum Life",
-        "Suppress Spell Damage"
-      ],
-      "minRolls": [
-        "Tier cao cho sát thương cộng thêm"
-      ],
-      "avoid": [
-        "găng tay có dòng lai giữa phép và cận chiến không phù hợp"
-      ],
-      "pricing": [
-        "So sánh giá trên trade site theo chuẩn Divine Orb hiện hành"
-      ],
-      "timing": [
-        "Mua cuối tuần khi thị trường có nhiều người bán đồ craft"
-      ],
-      "scams": [
-        "Tránh mua nhầm găng tay có dòng implicit của Boss mà không có affix tốt"
-      ],
-      "alternatives": [
-        {
-          "when": "quá đắt",
-          "action": "Sử dụng dịch vụ craft trên TFT Discord hoặc dùng Essence of Scorn"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:29:29.059Z"
-    },
-    {
-      "id": "poe1-buy-mua-khien-nang-luong-mau-cho-necromancer-spectre",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Mua Khiên năng lượng/máu cho Necromancer Spectre",
-      "itemSlot": "other",
-      "stage": "endgame",
-      "builds": [
-        "Forged Frostbearer Spectres Necromancer",
-        "Wretched Defiler Spectre Necromancer"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "50 đến 200 Chaos Orb"
-      },
-      "channels": [
-        {
-          "name": "Trade site",
-          "how": "Lọc các dòng tăng cấp minion hoặc độ sống sót cho minion trên khiên"
-        }
-      ],
-      "keywords": "shield, +to level of socketed minion gems, life, resistance",
-      "mustMods": [
-        "+1 to Level of All Minion Skill Gems"
-      ],
-      "niceMods": [
-        "Minions deal #% increased Damage",
-        "Maximum Life"
-      ],
-      "minRolls": [
-        "+1 minion skill gems"
-      ],
-      "avoid": [
-        "khiên thuần khiên năng lượng nếu build đi máu"
-      ],
-      "pricing": [
-        "So sánh giá dựa trên các dòng hỗ trợ minion đi kèm"
-      ],
-      "timing": [
-        "Mua khi nâng cấp đội hình Spectre ở cấp độ cao"
-      ],
-      "scams": [
-        "Chú ý kiểm tra yêu cầu chỉ số (Attribute requirements) của khiên"
-      ],
-      "alternatives": [
-        {
-          "when": "khi không đủ tiền mua khiên hoàn chỉnh",
-          "action": "Mua khiên base +1 minion rồi tự craft thêm máu và kháng"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-29T04:29:29.059Z"
-    },
-    {
-      "id": "poe1-buy-nhan-rare-khang-va-mau-giai-doan-dau-map",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Nhẫn Rare kháng và máu giai đoạn đầu Map",
-      "itemSlot": "jewelry",
-      "stage": "early",
-      "builds": [
-        "Mọi build"
-      ],
-      "budget": {
-        "tier": "low",
-        "text": "Khoảng 5 - 20 Chaos Orb"
-      },
-      "channels": [
-        {
-          "name": "trade site pathofexile.com/trade",
-          "how": "Dùng Instant Buyout từ Faustus để mua nhanh hoặc whisper seller"
-        }
-      ],
-      "keywords": "+#% total Elemental Resistance, +# to maximum Life",
-      "mustMods": [
-        "+#% total Elemental Resistance",
-        "+# to maximum Life"
-      ],
-      "niceMods": [
-        "+# to Attributes",
-        "+#% to Chaos Resistance"
-      ],
-      "minRolls": [
-        "+#% total Elemental Resistance: 60",
-        "+# to maximum Life: 50"
-      ],
-      "avoid": [
-        "Tàn dư mod mana/life regen thấp đẩy giá vô lý",
-        "Đồ Corrupted khiến không thể craft thêm mod ở Crafting Bench"
-      ],
-      "pricing": [
-        "Tìm bằng bộ lọc Pseudo +% total Elemental Resistance trên trade site để so sánh giá Chaos Orb"
-      ],
-      "timing": [
-        "Mua ngay những ngày đầu league (Ngày 1-3) để cap kháng trước khi bước vào Yellow Map"
-      ],
-      "scams": [
-        "Kiểm tra kỹ chỉ số item trước khi bấm trade nếu whisper trực tiếp, ưu tiên giao dịch qua Faustus Instant Buyout"
-      ],
-      "alternatives": [
-        {
-          "when": "Nếu nhẫn rao bán quá đắt ở ngày đầu league",
-          "action": "Tự dùng Essence of Rage hoặc Essence of Contempt nhặt được ép lên Two-Stone Ring base"
-        }
-      ],
-      "patchNote": "Trong 3.30 Covens of Umbra, độ khó quái map đã được điều chỉnh, cap kháng sớm ở đầu game là bắt buộc.",
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:11:16.963Z"
-    },
-    {
-      "id": "poe1-buy-gay-phep-wand-sceptre-tang-spell-damage-cho-caster",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Gậy phép Wand / Sceptre tăng Spell Damage cho Caster",
-      "itemSlot": "weapon",
-      "stage": "early",
-      "builds": [
-        "Storm Burst of Repulsion Totem Hierophant",
-        "Ice Nova Elementalist",
-        "Penance Brand Ignite Elementalist"
-      ],
-      "budget": {
-        "tier": "low",
-        "text": "Khoảng 10 - 50 Chaos Orb"
-      },
-      "channels": [
-        {
-          "name": "trade site pathofexile.com/trade",
-          "how": "Lọc Instant Buyout hoặc thiết lập Live Search cho wand +1 gem"
-        }
-      ],
-      "keywords": "+1 to Level of all Spell Skill Gems, Spell Damage, Cast Speed",
-      "mustMods": [
-        "+#% increased Spell Damage",
-        "+1 to Level of all Spell Skill Gems"
-      ],
-      "niceMods": [
-        "+#% to Damage over Time Multiplier",
-        "+#% to Critical Strike Chance for Spells"
-      ],
-      "minRolls": [
-        "+1 to Level of all Spell Skill Gems: 1",
-        "+#% increased Spell Damage: 40"
-      ],
-      "avoid": [
-        "Mod liên quan tới Attack Damage hoặc Physical Damage to Attacks không có tác dụng cho phép"
-      ],
-      "pricing": [
-        "So sánh giá Chaos Orb trên poe.ninja và lọc loại trừ các đồ corrupted không craft được"
-      ],
-      "timing": [
-        "Nên mua ở tuần đầu tiên của league khi đang chuyển tiếp qua White/Yellow Map"
-      ],
-      "scams": [
-        "Tránh nhầm lẫn giữa +1 Level of all Spell Gems và +1 Level of Fire/Cold/Lightning không tương thích với build"
-      ],
-      "alternatives": [
-        {
-          "when": "Wand +1 All Spell Gems giá vượt ngân sách",
-          "action": "Chọn Wand chỉ có dòng Spell Damage cao và Cast Speed, sau đó craft thêm mod ở Crafting Bench"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:11:16.963Z"
-    },
-    {
-      "id": "poe1-buy-gang-tay-rare-eldritch-implicit-cho-melee-slam",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Găng tay Rare Eldritch Implicit cho Melee Slam",
-      "itemSlot": "gloves",
-      "stage": "mid",
-      "builds": [
-        "Earthshatter Slayer",
-        "Smite of Divine Judgement"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Khoảng 1 - 3 Divine Orb (tương đương 192 - 576 Chaos Orb)"
-      },
-      "channels": [
-        {
-          "name": "trade site pathofexile.com/trade",
-          "how": "Tìm đồ có sẵn Eldritch Implicit hoặc base blank để tự ép Ember/Ichor"
-        }
-      ],
-      "keywords": "Melee Damage, Attack Speed, Physical Damage to Attacks",
-      "mustMods": [
-        "+# to maximum Life",
-        "+#% Attack Speed"
-      ],
-      "niceMods": [
-        "+#% total Elemental Resistance",
-        "Eldritch Implicit: Exposure on Hit"
-      ],
-      "minRolls": [
-        "+# to maximum Life: 70",
-        "+#% Attack Speed: 10"
-      ],
-      "avoid": [
-        "Đồ có prefix và suffix đã đầy 6 mod mà không có dòng mong muốn, không còn ô trống để benchcraft"
-      ],
-      "pricing": [
-        "Định giá dựa trên tổng Chaos Orb và Divine Orb theo tỉ giá poe.ninja (1 Divine Orb ~ 192.1 Chaos Orb)"
-      ],
-      "timing": [
-        "Nên mua ở giữa tuần 1 đến tuần 2 của league khi nâng cấp lên Red Maps"
-      ],
-      "scams": [
-        "Tránh nhầm lẫn giữa hiệu ứng Eldritch Ember và Eldritch Ichor khi đọc thuộc tính implicit"
-      ],
-      "alternatives": [
-        {
-          "when": "Găng tay chế sẵn quá đắt",
-          "action": "Mua găng Armour base tốt, dùng Deafening Essence of Rage (18.79 c) chế thủ công rồi dùng Exceptional Eldritch Ember (167.6 c) ép implicit"
-        }
-      ],
-      "patchNote": "Patch 3.30 mang lại thay đổi về League mechanic rewards và điều chỉnh độ khó quái trong Covens of Umbra.",
-      "sourceRef": "https://www.pathofexile.com/forum/view-thread/4016267",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:11:16.963Z"
-    },
-    {
-      "id": "poe1-buy-ao-giap-energy-shield-armour-6-link-cho-spectre-necromancer",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Áo Giáp Energy Shield / Armour 6-Link cho Spectre Necromancer",
-      "itemSlot": "body",
-      "stage": "mid",
-      "builds": [
-        "Forged Frostbearer Spectres Necromancer",
-        "Wretched Defiler Spectre Necromancer"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Khoảng 2 - 5 Divine Orb (384 - 960 Chaos Orb)"
-      },
-      "channels": [
-        {
-          "name": "trade site pathofexile.com/trade",
-          "how": "Lọc áo 6-Link trên trade site với bộ lọc chỉ số Energy Shield hoặc Armour mong muốn"
-        }
-      ],
-      "keywords": "+# to maximum Energy Shield, Minion Damage, 6-Link",
-      "mustMods": [
-        "6 Links",
-        "+# to maximum Life hoặc Energy Shield"
-      ],
-      "niceMods": [
-        "+#% to Minion Elemental Resistances",
-        "+#% total Elemental Resistance"
-      ],
-      "minRolls": [
-        "6 Links: 6",
-        "+# to maximum Life: 80"
-      ],
-      "avoid": [
-        "Áo 6 sockets nhưng chỉ nối 5 links (5L1S), phải kiểm tra kỹ đường nối socket"
-      ],
-      "pricing": [
-        "Tra cứu poe.ninja để so sánh giá giữa áo Rare 6-Link và các lựa chọn Unique tương đương"
-      ],
-      "timing": [
-        "Giữa tuần 1 đến tuần 2 của league khi tích lũy đủ vốn Divine Orb"
-      ],
-      "scams": [
-        "Bẫy lừa bán áo 6 sockets nhưng nối 4+2 hoặc 5+1 khi giao dịch trực tiếp bằng whisper"
-      ],
-      "alternatives": [
-        {
-          "when": "Áo Rare 6L ngon giá quá đắt",
-          "action": "Mua áo Corrupted 6L có màu Socket phù hợp với giá vài chục Chaos Orb dùng tạm giai đoạn đầu Red Maps"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:11:16.963Z"
-    },
-    {
-      "id": "poe1-buy-gem-skill-transfigured-20-20-quality-cho-trickster-miner",
-      "gameId": "poe1",
-      "leagueVersion": "3.30 Covens of Umbra",
-      "title": "Gem Skill Transfigured 20/20 Quality cho Trickster Miner",
-      "itemSlot": "other",
-      "stage": "mid",
-      "builds": [
-        "Exsanguinate Miner Trickster",
-        "Poison Ranged Animate Weapons"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Khoảng 50 Chaos Orb đến 2 Divine Orb"
-      },
-      "channels": [
-        {
-          "name": "trade site pathofexile.com/trade",
-          "how": "Tìm đúng tên Transfigured Gem dưới mục Misc filters (nhập Quality và Level)"
-        }
-      ],
-      "keywords": "Transfigured Gem, Level 20, 20% Quality",
-      "mustMods": [
-        "Gem Level 20",
-        "Gem Quality 20%"
-      ],
-      "niceMods": [
-        "Corrupted Gem Level 21 / 20% Quality"
-      ],
-      "minRolls": [
-        "Gem Level: 20",
-        "Quality: 20"
-      ],
-      "avoid": [
-        "Gem 20/20 Corrupted bị brick giảm xuống Level 19 hoặc Quality thấp"
-      ],
-      "pricing": [
-        "So sánh giá giữa bản chưa Corrupt 20/20 và bản Corrupted bricked (vốn rẻ hơn đáng kể)"
-      ],
-      "timing": [
-        "Mua ở giai đoạn chuyển giao sang Red Maps (cuối tuần 1)"
-      ],
-      "scams": [
-        "Đọc kỹ chính xác tên Gem transfigured biến thể so với phiên bản gem gốc"
-      ],
-      "alternatives": [
-        {
-          "when": "Gem 20/20 transfigured quá đắt",
-          "action": "Mua gem Level 1 từ Lilly Roth hoặc Faustus, tự nâng level và chạy Divine Font trong Lab để đổi sang Transfigured Gem"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://www.poe-vault.com/guides/how-to-trade-in-path-of-exile",
-      "isCustom": false,
-      "updatedAt": "2026-12-28T16:11:16.963Z"
     }
   ],
   "added": 8,
@@ -1727,5 +1716,5 @@
   ],
   "model": "gemini-3.5-flash-lite",
   "game": "poe",
-  "updatedAt": "2027-01-01T03:15:57.960Z"
+  "updatedAt": "2027-01-02T03:01:18.756Z"
 }

@@ -15,41 +15,478 @@
       "itemSlot": "other",
       "stage": "early",
       "odds": "easy",
-      "oddsNote": "Phiên bản quest được trao trực tiếp theo chuỗi nhiệm vụ Precursor Fortress; phiên bản repeatable rơi từ nội dung này.",
+      "oddsNote": "Phiên bản quest nhận được hoàn toàn tất định (deterministic) thông qua chuỗi cốt truyện Precursor Fortress. Không có số liệu phần trăm rơi cụ thể từ GGG.",
       "builds": [
         "Mọi build",
         "Boneshatter Titan",
+        "Sunder Master At Arms"
+      ],
+      "drops": [
+        {
+          "name": "Precursor Fortress (The Burning Monolith)",
+          "how": "Thu thập 3 mảnh Crisis Fragments (Ancient, Faded, Weathered) từ chuỗi nhiệm vụ Precursor Fortress để mở arena level 74 gặp The Arbiter of Ash. Bản lặp lại farm rơi từ content Precursor Fortress."
+        }
+      ],
+      "requirements": [
+        "Level 74+",
+        "Kháng Fire cao để chống chịu sát thương của The Arbiter of Ash",
+        "Single-target DPS ổn định để hạ boss trong The Burning Monolith"
+      ],
+      "tips": [
+        "Hoàn thành nhiệm vụ cốt truyện Origins of Divinity ngay khi tiếp cận hệ thống Map cấp thấp",
+        "Tận dụng số lượt hồi sinh không giới hạn (unlimited revives) trong đấu trường quest",
+        "Không lo mất điểm kinh nghiệm vì đấu trường The Burning Monolith không tăng hay giảm EXP khi tử nạn"
+      ],
+      "timing": [
+        "Nên farm ngay đầu giai đoạn endgame / early mapping",
+        "Dừng khi hoàn thành quest version để mở khóa tiến trình bản đồ"
+      ],
+      "fallbacks": [
+        {
+          "when": "Bản lặp lại quá khó hoặc chưa nhặt đủ mảnh lặp lại",
+          "action": "Hoàn thành trước bản quest có sẵn, nâng cấp thêm Waystone cấp thấp để tích lũy trang bị"
+        }
+      ],
+      "patchNote": "Từ Early Access 0.5.0, GGG áp dụng cơ chế 2 phiên bản (Quest và Repeatable) cho boss, đồng thời loại bỏ Calamity Fragments cấp Uber.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.026Z"
+    },
+    {
+      "id": "poe2-target-five-effigy-pieces-tu-ritual",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Five effigy pieces từ Ritual",
+      "targets": [
+        "Five effigy pieces"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Được cung cấp tất định thông qua chuỗi nhiệm vụ Ritual; The King in the Mists là một bước đệm trên đường thu thập.",
+      "builds": [
+        "Mọi build",
+        "Minion Army Spirit Walker",
+        "Poisonburst Arrow Acolyte of Chayula"
+      ],
+      "drops": [
+        {
+          "name": "Ritual (Caer Tarth)",
+          "how": "Tham gia cơ chế Ritual trong map, vượt qua bước King in the Mists để gom đủ 5 mảnh effigy pieces mở arena Caer Tarth (level 79) đối đầu The Bodach."
+        }
+      ],
+      "requirements": [
+        "Level 75+",
+        "Khả năng dọn quái Ritual trong phạm vi hẹp",
+        "Kháng cơ bản đầy đủ cho đấu trường Caer Tarth"
+      ],
+      "tips": [
+        "Kích hoạt tối đa các bàn tế Ritual trong map để gom tiến trình nhiệm vụ",
+        "Chết trong Caer Tarth không bị phạt mất điểm kinh nghiệm",
+        "Tối ưu hóa điểm phân nhánh Atlas passive cho Ritual"
+      ],
+      "timing": [
+        "Farm ở đầu giai đoạn mapping khi bắt đầu gặp cơ chế Ritual",
+        "Dừng sau khi hoàn tất quest The Bodach để chuyển sang tối ưu bản lặp lại"
+      ],
+      "fallbacks": [
+        {
+          "when": "Gặp khó trước King in the Mists",
+          "action": "Bổ sung kỹ năng cơ động né tránh chiêu thức và nâng cấp chỉ số phòng ngự trên trang bị cơ bản"
+        }
+      ],
+      "patchNote": "Ritual sử dụng các item tách biệt: Five effigy pieces cho bản quest và Call of the Shadows cho bản lặp lại.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.026Z"
+    },
+    {
+      "id": "poe2-target-the-triskelion-reforged-tu-expedition",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "The Triskelion Reforged từ Expedition",
+      "targets": [
+        "The Triskelion Reforged"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Bản quest của chìa khóa nhận được tất định từ questline của Expedition.",
+      "builds": [
+        "Mọi build",
+        "Shield Wall Warbringer",
+        "Shield Wall Smith of Kitava"
+      ],
+      "drops": [
+        {
+          "name": "Expedition (Ruins of Kingsmarch, the Fallen Star)",
+          "how": "Thực hiện cơ chế nổ mìn Expedition trong map để nhận The Triskelion Reforged, mở cổng vào Ruins of Kingsmarch, the Fallen Star (level 79) gặp The Aberration."
+        }
+      ],
+      "requirements": [
+        "Level 75+",
+        "DPS AOE và single-target cân bằng để dọn tàn tích Expedition",
+        "Khả năng chống chịu vật lý tốt trước quái tàn tích"
+      ],
+      "tips": [
+        "Tránh chọn các di tích gây miễn nhiễm sát thương chính của build khi đặt bộc phá",
+        "Tận dụng việc arena quest Ruins of Kingsmarch cho phép hồi sinh không giới hạn",
+        "Người chơi không nhận hoặc mất EXP trong đấu trường này"
+      ],
+      "timing": [
+        "Nên farm ngay khi gặp Expedition ở early endgame",
+        "Dừng khi hoàn tất hạ gục The Aberration bản quest"
+      ],
+      "fallbacks": [
+        {
+          "when": "Thất bại trong lần mở đầu tiên",
+          "action": "Tận dụng lượt hồi sinh không giới hạn mà không sợ mất cấp độ để luyện lại nhịp tránh né cơ chế"
+        }
+      ],
+      "patchNote": "The Aberration và chìa khóa The Triskelion Reforged được GGG chính thức xác nhận trong patch notes 1.0.0.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.026Z"
+    },
+    {
+      "id": "poe2-target-breachlord-sac-tu-breach",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Breachlord Sac từ Breach",
+      "targets": [
+        "Breachlord Sac"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Bản quest nhận từ questline, bản repeatable rơi ngẫu nhiên từ quái và boss trong cơ chế Breach.",
+      "builds": [
+        "Poisonburst Arrow Acolyte of Chayula",
+        "Lightning Spear Amazon",
+        "Charged Slash Eviscerate Knight"
+      ],
+      "drops": [
+        {
+          "name": "Breach (Twisted Domain)",
+          "how": "Mở các bàn tay Breach trong map để thu thập Breachlord Sac, mở arena Twisted Domain (level 79) đối đầu Xesht, We That Are One."
+        }
+      ],
+      "requirements": [
+        "Level 79+",
+        "Khả năng clear quái mật độ cao nhanh chóng trong vùng mở rộng Breach",
+        "Burst DPS đơn mục tiêu tốt trong Twisted Domain"
+      ],
+      "tips": [
+        "Gia tăng mật độ quái Breach bằng các điểm Atlas passive và Waystone phù hợp",
+        "Đấu trường Twisted Domain không gây mất EXP khi chết",
+        "Không bật tùy chọn Atlas Doryani's Head of the Snake nếu chưa đủ kinh nghiệm vì sẽ cấm hồi sinh"
+      ],
+      "timing": [
+        "Farm ở giai đoạn mid league khi build đã hoàn thiện tốc độ dọn quái",
+        "Tích trữ nhiều chìa khóa để chạy liên tục"
+      ],
+      "fallbacks": [
+        {
+          "when": "Tỷ lệ rơi bản repeatable thấp trong SSF",
+          "action": "Hoàn thành trước bản quest version để tích lũy kinh nghiệm chiến đấu và tối ưu lại cây Atlas tập trung vào Breach"
+        }
+      ],
+      "patchNote": "Breachlord Sac tồn tại ở hai dạng: quest item và non-quest key cho bản farm lặp lại.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.026Z"
+    },
+    {
+      "id": "poe2-target-raven-s-reflection-tu-delirium",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Raven's Reflection từ Delirium",
+      "targets": [
+        "Raven's Reflection"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Nhận qua questline Delirium ở bản quest; rơi ngẫu nhiên từ content Delirium ở bản repeatable.",
+      "builds": [
+        "Eviscerate Master at Arms",
+        "Charged Slash Eviscerate Knight",
+        "Boneshatter Titan"
+      ],
+      "drops": [
+        {
+          "name": "Delirium (The Withered Willow)",
+          "how": "Vượt qua màn sương Delirium trong map để lấy chìa khóa Raven's Reflection mở The Withered Willow (level 79) khiêu chiến Tangmazu (The Raven Trickster)."
+        }
+      ],
+      "requirements": [
+        "Level 79+",
+        "Tốc độ di chuyển và khả năng trụ vững trong màn sương áp lực cao",
+        "Kháng Chaos và hồi phục tốt"
+      ],
+      "tips": [
+        "Duy trì nhịp chạy nhanh để tối ưu hóa lượng quái Delirium hạ gục được",
+        "Đấu trường The Withered Willow có cơ chế hồi sinh không giới hạn ở bản quest và không trừ EXP khi chết",
+        "Tập trung né đòn phân thân của The Raven Trickster"
+      ],
+      "timing": [
+        "Farm khi build đạt mốc mid game đủ độ trâu bò trước sát thương Delirium",
+        "Dừng khi hoàn thành nhiệm vụ Tangmazu"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt được bản repeatable Raven's Reflection",
+          "action": "Tập trung chạy các map có layout thẳng để tối đa hóa phần thưởng Delirium"
+        }
+      ],
+      "patchNote": "The Raven Trickster (Tangmazu) và đấu trường The Withered Willow là pinnacle boss Delirium chính thức trong bản 1.0.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.027Z"
+    },
+    {
+      "id": "poe2-target-kulemak-s-invitation-tu-abyss",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Kulemak's Invitation từ Abyss",
+      "targets": [
+        "Kulemak's Invitation"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Bản quest được cấp qua chuỗi nhiệm vụ Abyss; bản repeatable rơi ngẫu nhiên từ cơ chế Abyss trong map.",
+      "builds": [
+        "Shield Wall Warbringer",
+        "Sunder Master At Arms",
+        "Minion Army Spirit Walker"
+      ],
+      "drops": [
+        {
+          "name": "Abyss (The Well of Souls)",
+          "how": "Lần theo các vết nứt Abyss trong map để nhận Kulemak's Invitation mở đấu trường The Well of Souls pinnacle (level 79) đối đầu Vessel of Kulemak."
+        }
+      ],
+      "requirements": [
+        "Level 79+",
+        "Khả năng dọn quái spawn nhanh từ các hố nứt Abyss",
+        "Single-target DPS vững để giải quyết boss nhanh gọn"
+      ],
+      "tips": [
+        "Bám sát vết nứt Abyss để không bỏ sót các hố trồi quái",
+        "Tận dụng đấu trường The Well of Souls không gây mất điểm kinh nghiệm khi tử nạn",
+        "Tránh kích hoạt Atlas Master Head of the Snake để giữ quyền hồi sinh"
+      ],
+      "timing": [
+        "Farm ở giai đoạn mid league khi đã ổn định lượng máu và kháng",
+        "Dừng sau khi hoàn tất chuỗi nhiệm vụ Abyss"
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu DPS đơn mục tiêu để hạ Vessel of Kulemak",
+          "action": "Nâng cấp gem hỗ trợ và chuẩn bị kỹ năng debuff trước khi bước vào đấu trường repeatable"
+        }
+      ],
+      "patchNote": "Vessel of Kulemak và chìa khóa Kulemak's Invitation được xác nhận trong patch notes 1.0.0.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.027Z"
+    },
+    {
+      "id": "poe2-target-origin-spark-va-origin-cradle-origin-core-tu-precursor-fortress",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Origin Spark và Origin Cradle (Origin Core) từ Precursor Fortress",
+      "targets": [
+        "Origin Spark",
+        "Origin Cradle",
+        "Origin Core"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Bản lặp lại yêu cầu thu thập đủ cả hai mảnh Origin Spark và Origin Cradle từ Precursor Fortress cấp cao để ghép thành Origin Core.",
+      "builds": [
+        "Boneshatter Titan",
+        "Charged Slash Eviscerate Knight",
         "Lightning Spear Amazon"
       ],
       "drops": [
         {
-          "name": "Precursor Fortress / The Burning Monolith",
-          "how": "Thu thập 3 mảnh Crisis Fragments (Ancient, Faded và Weathered) để mở cổng vào đấu trường The Burning Monolith (area level 74) gặp The Arbiter of Ash."
+          "name": "Precursor Fortress (The Origin Tower)",
+          "how": "Cày cuốc content Precursor Fortress endgame để nhặt Origin Spark và Origin Cradle, ghép thành Origin Core mở The Origin Tower (level 79+) gặp The Arbiter of Divinity."
         }
       ],
       "requirements": [
-        "Area level 74",
-        "Kháng nguyên tố cơ bản",
-        "DPS single-target đủ để hạ The Arbiter of Ash"
+        "Level 80+",
+        "Single-target DPS cực cao",
+        "Kháng nguyên tố tối đa và nhiều lớp phòng ngự"
       ],
       "tips": [
-        "Hoàn thành chuỗi nhiệm vụ cốt truyện để nhận key bản quest miễn phí",
-        "Đấu trường The Burning Monolith hỗ trợ hồi sinh không giới hạn (unlimited revives) và không bị trừ EXP khi chết"
+        "Ghép Origin Spark và Origin Cradle thành Origin Core trước khi sử dụng",
+        "Đấu trường The Origin Tower không trừ EXP khi chết",
+        "Tập trung né đòn diện rộng của The Arbiter of Divinity vì bản repeatable có độ khó cao hơn hẳn"
       ],
       "timing": [
-        "Farm ngay khi vừa hoàn thành campaign và bắt đầu bước vào bản đồ endgame",
-        "Dừng lại khi đã hoàn thành bản quest và nâng cấp trang bị lên tier cao hơn"
+        "Farm ở giai đoạn endgame sâu khi nhân vật đã đạt trang bị hoàn chỉnh",
+        "Dừng khi đã khai thác xong các chiến lợi phẩm mong muốn"
       ],
       "fallbacks": [
         {
-          "when": "Chưa nhặt đủ 3 mảnh cho bản repeatable",
-          "action": "Tiếp tục chạy nội dung Precursor Fortress hoặc mua từ người chơi khác nếu chơi trade league"
+          "when": "Thiếu một trong hai mảnh Origin Spark hoặc Origin Cradle",
+          "action": "Tiếp tục chạy Precursor Fortress ở bậc Waystone cao nhất hoặc mua lại mảnh còn thiếu nếu chơi Trade league"
         }
       ],
-      "patchNote": "Từ Early Access 0.5.0, GGG bổ sung bản quest tiếp cận trực tiếp bên cạnh bản repeatable cày vô hạn, đồng thời loại bỏ Calamity Fragments.",
+      "patchNote": "Cốt truyện Origins of Divinity và đấu trường The Origin Tower được bổ sung từ 0.5.0; xác nhận trong 1.0.0.",
       "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
       "isCustom": false,
-      "updatedAt": "2027-01-01T03:26:34.751Z"
+      "updatedAt": "2027-01-02T03:16:15.027Z"
+    },
+    {
+      "id": "poe2-target-sevira-s-signets-tu-league-conquerors-of-wraeclast",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Sevira's Signets từ League Conquerors of Wraeclast",
+      "targets": [
+        "Sevira's First Signet",
+        "Sevira's Second Signet",
+        "Sevira's Third Signet"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Cần thu thập đủ bộ 3 chiếc Signet (First, Second, Third) thuộc phân loại Pinnacle Keys rơi từ content league.",
+      "builds": [
+        "Mọi build",
+        "Shield Wall Smith of Kitava",
+        "Poisonburst Arrow Acolyte of Chayula"
+      ],
+      "drops": [
+        {
+          "name": "Conquerors of Wraeclast League (The Sanguar Sanctuary)",
+          "how": "Tham gia cơ chế league Conquerors of Wraeclast để thu thập cả 3 chiếc Signet, mở đấu trường The Sanguar Sanctuary (level 80) đối đầu Sevira, Sovereign of Silas."
+        }
+      ],
+      "requirements": [
+        "Level 80+",
+        "Khả năng sinh tồn cao trước sát thương bộc phát diện rộng của boss league",
+        "Single-target DPS mạnh mẽ"
+      ],
+      "tips": [
+        "Kể từ bản vá 1.0.1 (23/12/2026), The Sanguar Sanctuary được cấp số lượt hồi sinh không giới hạn",
+        "Dữ liệu cập nhật 24/12/2026 xác nhận chết trong arena này không mất điểm kinh nghiệm",
+        "Không dùng tùy chọn Atlas Doryani's Head of the Snake nếu chưa thành thục cơ chế"
+      ],
+      "timing": [
+        "Nên farm ở giai đoạn late endgame khi đã hoàn thiện toàn bộ trang bị chính",
+        "Dừng khi hoàn thành các thử thách của league boss"
+      ],
+      "fallbacks": [
+        {
+          "when": "Bị kẹt thiếu 1 mảnh Signet cụ thể",
+          "action": "Tập trung cày nội dung league trong Waystone tier cao hoặc trao đổi mảnh tương đương với người chơi khác"
+        }
+      ],
+      "patchNote": "Bản 1.0.1 (23/12) chỉnh sửa The Sanguar Sanctuary cho phép unlimited revives và cập nhật không mất EXP khi chết.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.027Z"
+    },
+    {
+      "id": "poe2-target-call-of-the-shadows-tu-ritual-lap-lai",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Call of the Shadows từ Ritual lặp lại",
+      "targets": [
+        "Call of the Shadows"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Đòi hỏi tích lũy đủ 5 vật phẩm Call of the Shadows rơi từ cơ chế Ritual lặp lại cấp cao.",
+      "builds": [
+        "Minion Army Spirit Walker",
+        "Eviscerate Master at Arms",
+        "Sunder Master At Arms"
+      ],
+      "drops": [
+        {
+          "name": "Ritual repeatable (Caer Tarth)",
+          "how": "Cày các bàn tế Ritual ở Waystone cấp cao để gom đủ 5 Call of the Shadows, mở đấu trường Caer Tarth (level 79+) đối đầu The Bodach bản lặp lại."
+        }
+      ],
+      "requirements": [
+        "Level 80+",
+        "DPS dồi dào để hạ nhanh The Bodach bản repeatable",
+        "Phòng thủ vững chắc trước quái hiến tế mật độ cao"
+      ],
+      "tips": [
+        "Đầu tư toàn bộ điểm Atlas passive cho Ritual để tăng số lượng và chất lượng bàn hiến tế",
+        "Đấu trường Caer Tarth không phạt mất điểm kinh nghiệm khi tử nạn",
+        "Kiểm tra đủ 5 Call of the Shadows trước khi kích hoạt đấu trường"
+      ],
+      "timing": [
+        "Farm ở nửa sau của league khi cần săn đồ độc quyền từ The Bodach",
+        "Dừng khi đã đạt mục tiêu trang bị"
+      ],
+      "fallbacks": [
+        {
+          "when": "Tỷ lệ rơi Call of the Shadows chậm trong SSF",
+          "action": "Sử dụng Waystone có mod tăng density quái để tăng số lượng quái hiến tế trong các vòng Ritual"
+        }
+      ],
+      "patchNote": "GGG phân tách rõ ràng giữa 5 effigy pieces (bản quest) và 5 Call of the Shadows (bản repeatable) từ bản 0.5.0.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.027Z"
+    },
+    {
+      "id": "poe2-target-atziri-s-chamber-tu-atziri-s-temple-fate-of-the-vaal",
+      "gameId": "poe2",
+      "leagueVersion": "1.0 Conquerors of Wraeclast",
+      "title": "Atziri's Chamber từ Atziri's Temple (Fate of the Vaal)",
+      "targets": [
+        "Atziri's Chamber Entrance"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Không cần chìa khóa item độc lập; lối vào mở ra trực tiếp thông qua việc chinh phục Atziri's Temple trong cốt truyện Fate of the Vaal.",
+      "builds": [
+        "Lightning Spear Amazon",
+        "Boneshatter Titan",
+        "Poisonburst Arrow Acolyte of Chayula"
+      ],
+      "drops": [
+        {
+          "name": "Atziri's Temple / Fate of the Vaal (Atziri's Chamber)",
+          "how": "Tiến vào Atziri's Temple trong mạch truyện Fate of the Vaal, vượt qua các thử thách trong đền để mở cửa phòng ngai Atziri's Chamber đối đầu Atziri, the Red Queen."
+        }
+      ],
+      "requirements": [
+        "Level 80+",
+        "Khả năng né tránh các chiêu thức Flameblast và giông sét diện rộng",
+        "Burst DPS cao để vượt qua các giai đoạn phân thân"
+      ],
+      "tips": [
+        "Chú ý cơ chế phân thân và quan sát kỹ vị trí an toàn trong Atziri's Chamber",
+        "Không cần chìa khóa rời, chỉ cần tiếp cận thông qua cấu trúc đền thờ Fate of the Vaal",
+        "Tăng cường kháng Max Fire và Lightning Resistance để giảm thiểu sốc sát thương"
+      ],
+      "timing": [
+        "Farm khi nhân vật đã đạt ngưỡng trang bị endgame hoàn chỉnh",
+        "Dừng sau khi đã chinh phục thành công Nữ Hoàng Đỏ"
+      ],
+      "fallbacks": [
+        {
+          "when": "Thất bại trước sát thương diện rộng của Atziri",
+          "action": "Nâng cấp thêm các chỉ số phòng ngự nguyên tố tối đa và trang bị kỹ năng dịch chuyển linh hoạt"
+        }
+      ],
+      "patchNote": "Atziri, the Red Queen được GGG xác nhận là pinnacle boss chính thức trong 1.0.0 patch notes mà không yêu cầu chìa khóa riêng biệt.",
+      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:16:15.027Z"
     },
     {
       "id": "poe2-target-five-effigy-pieces-tu-co-che-ritual",
@@ -139,97 +576,6 @@
         }
       ],
       "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2027-01-01T03:26:34.751Z"
-    },
-    {
-      "id": "poe2-target-raven-s-reflection-tu-delirium",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Raven's Reflection từ Delirium",
-      "targets": [
-        "Raven's Reflection"
-      ],
-      "itemSlot": "other",
-      "stage": "mid",
-      "odds": "lucky",
-      "oddsNote": "Nhận qua questline Delirium cho bản quest, hoặc rơi từ nội dung sương mù Delirium cho bản repeatable.",
-      "builds": [
-        "Shield Wall Warbringer",
-        "Charged Slash Eviscerate Knight",
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Delirium / The Withered Willow",
-          "how": "Dùng Raven's Reflection kích hoạt lối vào đấu trường The Withered Willow (area level 79) đối đầu Tangmazu (The Raven Trickster)."
-        }
-      ],
-      "requirements": [
-        "Khả năng sống sót và dọn quái ổn định dưới tác động của Delirium",
-        "Lượng EHP và DPS chuẩn bị cho boss cấp độ 79"
-      ],
-      "tips": [
-        "Đấu trường The Withered Willow không trừ EXP khi tử trận và cho phép hồi sinh vô hạn",
-        "Lưu ý không dùng Atlas Master option Doryani's Head of the Snake nếu không muốn bị cấm hồi sinh hoàn toàn"
-      ],
-      "timing": [
-        "Nên bắt đầu farm ở midgame khi nhân vật có thể clear an toàn các map bị phủ sương Delirium"
-      ],
-      "fallbacks": [
-        {
-          "when": "Chưa có bản non-quest rơi từ quái",
-          "action": "Tập trung tối ưu hóa build qua các cơ chế khác rồi mua key qua trade sau"
-        }
-      ],
-      "patchNote": "Bản 1.0.0 làm rõ mô tả Doryani's Head of the Snake thành không thể hồi sinh (trước đó là một lần hồi sinh).",
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2027-01-01T03:26:34.751Z"
-    },
-    {
-      "id": "poe2-target-the-triskelion-reforged-tu-expedition",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "The Triskelion Reforged từ Expedition",
-      "targets": [
-        "The Triskelion Reforged"
-      ],
-      "itemSlot": "other",
-      "stage": "mid",
-      "odds": "lucky",
-      "oddsNote": "Được trao qua questline Expedition hoặc rớt trực tiếp từ nội dung tàn tích Expedition.",
-      "builds": [
-        "Sunder Master At Arms",
-        "Eviscerate Master at Arms",
-        "Melee"
-      ],
-      "drops": [
-        {
-          "name": "Expedition / Ruins of Kingsmarch, the Fallen Star",
-          "how": "Đặt The Triskelion Reforged để mở cổng vào Ruins of Kingsmarch, the Fallen Star (area level 79) gặp The Aberration."
-        }
-      ],
-      "requirements": [
-        "Khả năng đối phó với tàn tích quái Expedition mang nhiều bổ trợ nguy hiểm",
-        "Đủ DPS để kết liễu The Aberration trước các đợt bộc phát sát thương diện rộng",
-        "Area level 79"
-      ],
-      "tips": [
-        "Ruins of Kingsmarch cho phép hồi sinh không giới hạn theo live data của game",
-        "Tử trận trong đấu trường không bị trừ điểm kinh nghiệm"
-      ],
-      "timing": [
-        "Thực hiện ở giữa mùa giải khi đã tích lũy đủ các encounter Expedition trong Waystone"
-      ],
-      "fallbacks": [
-        {
-          "when": "Chưa nhặt được key non-quest",
-          "action": "Tập trung giải quyết bản quest trước để mở khóa tiến trình cốt truyện"
-        }
-      ],
-      "patchNote": "The Aberration và chìa khóa The Triskelion Reforged được GGG chính thức xác nhận trong patch notes 1.0.0.",
       "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
       "isCustom": false,
       "updatedAt": "2027-01-01T03:26:34.751Z"
@@ -1026,309 +1372,6 @@
       "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
       "isCustom": false,
       "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-raven-trickster-tai-delirium-withered-willow",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm Raven Trickster tại Delirium Withered Willow",
-      "targets": [
-        "Raven's Reflection"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Yêu cầu vật phẩm Raven's Reflection từ cơ chế Delirium.",
-      "builds": [
-        "Shrapnel and Dart Trap Infiltrator",
-        "Charged Slash Eviscerate Knight"
-      ],
-      "drops": [
-        {
-          "name": "The Raven Trickster (Tangmazu)",
-          "how": "Dùng Raven's Reflection để truy cập The Withered Willow (area level 79)."
-        }
-      ],
-      "requirements": [
-        "Khả năng chống chịu hiệu ứng sương mù và lượng sát thương đơn mục tiêu cao",
-        "Waystone cấp độ cao"
-      ],
-      "tips": [
-        "Juice map cẩn thận để tối ưu hóa khả năng rớt vật phẩm liên quan đến Delirium."
-      ],
-      "timing": [
-        "Endgame sau khi xây dựng bản đồ hoàn thiện."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "giao dịch tìm mua Raven's Reflection trên sàn trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-the-bodach-tai-ritual-caer-tarth",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm The Bodach tại Ritual Caer Tarth",
-      "targets": [
-        "Call of the Shadows",
-        "Effigy pieces"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Sử dụng 5 mảnh effigy cho bản quest hoặc 5 Call of the Shadows cho bản lặp lại.",
-      "builds": [
-        "Thorns Ritualist",
-        "Shield Wall Smith of Kitava"
-      ],
-      "drops": [
-        {
-          "name": "The Bodach",
-          "how": "Mở đấu trường Caer Tarth (area level 79) thông qua các vật phẩm Ritual tương ứng."
-        }
-      ],
-      "requirements": [
-        "Khả năng sinh tồn tốt trong vòng tròn Ritual khi quái vật liên tục hồi sinh và tấn công",
-        "Đồ đạc có khả năng chống dồn sát thương"
-      ],
-      "tips": [
-        "Hoàn thành chuỗi nhiệm vụ King in the Mists để tiến tới The Bodach."
-      ],
-      "timing": [
-        "Giai đoạn mid-endgame qua hệ thống Ritual."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "mua các mảnh Call of the Shadows từ người chơi khác"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-the-aberration-tai-expedition-ruins-of-kingsmarch",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm The Aberration tại Expedition Ruins of Kingsmarch",
-      "targets": [
-        "The Triskelion Reforged"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Yêu cầu vật phẩm The Triskelion Reforged từ nội dung Expedition.",
-      "builds": [
-        "Eviscerate Master at Arms",
-        "Boneshatter Titan"
-      ],
-      "drops": [
-        {
-          "name": "The Aberration",
-          "how": "Sử dụng The Triskelion Reforged để vào Ruins of Kingsmarch, the Fallen Star (area level 79)."
-        }
-      ],
-      "requirements": [
-        "Đọc kỹ mod quái vật Expedition để tránh các dòng kháng chịu sát thương không mong muốn",
-        "DPS đơn mục tiêu tốt"
-      ],
-      "tips": [
-        "Tận dụng các mốc đặt thuốc nổ tối ưu để thu thập tài nguyên và vật phẩm mở đường."
-      ],
-      "timing": [
-        "Giai đoạn endgame."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "mua chìa khóa The Triskelion Reforged qua cổng trade"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-vessel-of-kulemak-tai-abyss-well-of-souls",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm Vessel of Kulemak tại Abyss Well of Souls",
-      "targets": [
-        "Kulemak's Invitation"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "lucky",
-      "oddsNote": "Phụ thuộc vào việc rớt Kulemak's Invitation từ cơ chế Abyss.",
-      "builds": [
-        "Minion Army Spirit Walker",
-        "Lightning Spear Amazon"
-      ],
-      "drops": [
-        {
-          "name": "Vessel of Kulemak",
-          "how": "Sử dụng Kulemak's Invitation để vào The Well of Souls pinnacle arena (area level 79)."
-        }
-      ],
-      "requirements": [
-        "Khả năng clear đám đông xuất sắc để đi hết các hố Abyss",
-        "Kháng hỗn loạn cao"
-      ],
-      "tips": [
-        "Tìm kiếm các Abyss nứt nẻ trong Waystone có chỉ số dày đặc quái."
-      ],
-      "timing": [
-        "Giai đoạn endgame."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "giao dịch mua Kulemak's Invitation trên sàn"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-atziri-tai-atziri-s-temple",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm Atziri tại Atziri's Temple",
-      "targets": [
-        "Atziri drops"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "easy",
-      "oddsNote": "Không cần chìa khóa, đi thẳng qua Atziri's Temple (Fate of the Vaal).",
-      "builds": [
-        "Mọi build",
-        "Shield Wall Warbringer"
-      ],
-      "drops": [
-        {
-          "name": "Atziri, the Red Queen",
-          "how": "Truy cập trực tiếp thông qua Atziri's Chamber trong Atziri's Temple."
-        }
-      ],
-      "requirements": [
-        "Tránh sát thương phản xạ (reflect damage) nếu build sử dụng sát thương vật lý hoặc nguyên tố quá cao",
-        "Hiểu rõ cơ chế phân thân của Atziri"
-      ],
-      "tips": [
-        "Hoàn thành các phòng trong Temple để tiến đến khu vực phòng của Atziri."
-      ],
-      "timing": [
-        "Giai đoạn mid-game đến endgame."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "tự chạy các khu vực Temple cấu thành để tiếp cận boss"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-arbiter-of-divinity-tai-precursor-fortress-origin-tower",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm Arbiter of Divinity tại Precursor Fortress Origin Tower",
-      "targets": [
-        "Origin Spark",
-        "Origin Cradle",
-        "Origin Core"
-      ],
-      "itemSlot": "other",
-      "stage": "endgame",
-      "odds": "brutal",
-      "oddsNote": "Đòi hỏi thu thập đầy đủ Origin Spark và Origin Cradle để ghép thành Origin Core.",
-      "builds": [
-        "Boneshatter Titan",
-        "Charged Slash Eviscerate Knight",
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "The Arbiter of Divinity",
-          "how": "Sử dụng Origin Core (gồm Origin Spark + Origin Cradle) để mở The Origin Tower (area level 79)."
-        }
-      ],
-      "requirements": [
-        "Cấp độ trang bị tối đa, lượng máu và năng lượng khiên năng lượng (ES) cực cao",
-        "DPS đơn mục tiêu hàng đầu"
-      ],
-      "tips": [
-        "Đây là một trong những boss khó nhất game, chuẩn bị kỹ lưỡng bình máu và kỹ năng né tránh."
-      ],
-      "timing": [
-        "Giai đoạn cuối cùng của endgame mùa 1.0."
-      ],
-      "fallbacks": [
-        {
-          "when": "khi farm mãi không ra",
-          "action": "mua các linh kiện Origin Core qua hệ thống trade của người chơi"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:11.977Z"
-    },
-    {
-      "id": "poe2-target-farm-zarokh-the-temporal-tai-trial-of-the-sekhemas",
-      "gameId": "poe2",
-      "leagueVersion": "1.0 Conquerors of Wraeclast",
-      "title": "Farm Zarokh, the Temporal tại Trial of the Sekhemas",
-      "targets": [
-        "Ascendancy Points"
-      ],
-      "itemSlot": "other",
-      "stage": "early",
-      "odds": "easy",
-      "oddsNote": "Thử thách Ascendancy giai đoạn đầu game, hoàn thành thử thách để mở khóa điểm Ascendancy.",
-      "builds": [
-        "Mọi build"
-      ],
-      "drops": [
-        {
-          "name": "Zarokh, the Temporal / Trial of the Sekhemas",
-          "how": "Tham gia Trial of the Sekhemas trong quá trình thực hiện chuỗi nhiệm vụ Ascendancy."
-        }
-      ],
-      "requirements": [
-        "Cấp độ nhân vật cơ bản, chuẩn bị đủ lượng máu và kháng nguyên tố để né tránh các đòn đánh của boss."
-      ],
-      "tips": [
-        "Đọc kỹ cơ chế di chuyển của Zarokh, tập trung né tránh thay vì cố dồn DPS quá nhanh."
-      ],
-      "timing": [
-        "Nên thực hiện ngay khi tiếp cận Trial of the Sekhemas trong quá trình làm nhiệm vụ Ascendancy."
-      ],
-      "fallbacks": [
-        {
-          "when": "Nếu DPS quá thấp hoặc thất bại trong thử thách",
-          "action": "Nâng cấp trang bị cơ bản, tăng cấp gem skill rồi thử lại"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": null,
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:28:58.638Z"
     }
   ],
   "added": 10,
@@ -1340,5 +1383,5 @@
   ],
   "model": "gemini-3.8-flash",
   "game": "poe2",
-  "updatedAt": "2027-01-01T03:26:34.753Z"
+  "updatedAt": "2027-01-02T03:16:15.028Z"
 }

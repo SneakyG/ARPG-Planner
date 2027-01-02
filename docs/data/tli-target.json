@@ -3,6 +3,410 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-target-farm-flame-sand-va-nguyen-lieu-crafting-co-ban-qua-netherrealm-stages",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm Flame Sand và nguyên liệu Crafting cơ bản qua Netherrealm stages",
+      "targets": [
+        "Flame Sand"
+      ],
+      "itemSlot": "other",
+      "stage": "early",
+      "odds": "easy",
+      "oddsNote": "Flame Sand là nguyên liệu craft cơ bản rơi phổ biến khắp các stage trong Netherrealm",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Netherrealm stages",
+          "how": "Đánh quái và dọn các stage trong Netherrealm để thu thập Flame Sand, sau đó đem tới Arms Dealer để thêm hoặc thay thế affixes cho trang bị"
+        }
+      ],
+      "requirements": [
+        "Hoàn thành cốt truyện mở khóa Netherrealm, DPS cơ bản để dọn stage"
+      ],
+      "tips": [
+        "Sử dụng Netherrealm resonance để thêm Base Affixes cho các stage Netherrealm nhằm tăng thưởng",
+        "Dọn sạch quái trong các plane ban đầu để tích lũy vật phẩm craft"
+      ],
+      "timing": [
+        "Farm ngay khi vừa bước vào Netherrealm đầu mùa để tạo trang bị Rare cơ bản"
+      ],
+      "fallbacks": [
+        {
+          "when": "Thiếu Flame Sand để hoàn thiện trang bị",
+          "action": "Sử dụng trực tiếp các món đồ Magic hoặc Rare rơi ra từ quái vật"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-do-legendary-tu-mystery-chest-va-chest-mimic",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm đồ Legendary từ Mystery Chest và Chest Mimic",
+      "targets": [
+        "Ice Breaker",
+        "Loner's Boots",
+        "Windbreath Convergence",
+        "False God's Skin"
+      ],
+      "itemSlot": "boots",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Mystery Chest có cơ hội xuất hiện trong bất kỳ Netherrealm stage nào và có tỉ lệ rơi trang bị Legendary độc quyền khi đánh bại Chest Mimic",
+      "builds": [
+        "Frost Spike",
+        "Frost Core / Ice Shards",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Chest Mimic",
+          "how": "Tìm và mở Mystery Chest trong bất kỳ stage Netherrealm nào, cẩn thận đối đầu với Chest Mimic giả dạng"
+        }
+      ],
+      "requirements": [
+        "Khả năng dọn map Netherrealm cấp thấp, đủ sát thương tiêu diệt Chest Mimic khi xuất hiện"
+      ],
+      "tips": [
+        "Không bỏ qua bất kỳ Mystery Chest nào trên đường đi trong map",
+        "Hoàn thành các mốc thành tựu mở chest để nhận thêm tài nguyên Jagged Primocryst"
+      ],
+      "timing": [
+        "Farm ở giai đoạn đầu mùa ngay khi bắt đầu mở khóa Netherrealm"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa săn được trang bị Legendary độc quyền",
+          "action": "Dùng trang bị Rare tự chế tạo affixes qua hệ thống Arms Dealer"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-ao-giap-va-vu-khi-legendary-tu-trial-god-of-war",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm áo giáp và vũ khí Legendary từ Trial: God of War",
+      "targets": [
+        "Crimson King",
+        "Ghost Slaughter",
+        "Furious Heart",
+        "Dragon Breath Armor"
+      ],
+      "itemSlot": "body",
+      "stage": "early",
+      "odds": "lucky",
+      "oddsNote": "Trial: God of War yêu cầu tiêu diệt càng nhiều quái vật càng tốt trước khi hết thời gian để tăng reward level, có tỉ lệ rơi Legendary độc quyền",
+      "builds": [
+        "Melee",
+        "Attack",
+        "Howling Gale",
+        "Seething Silhouette"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of War",
+          "how": "Kích hoạt 1 Trial: God of War xuất hiện ngẫu nhiên trong bất kỳ Netherrealm stage nào và hạ quái nhanh để kéo dài thời gian"
+        }
+      ],
+      "requirements": [
+        "Tốc độ clear map nhanh, di chuyển linh hoạt để tiêu diệt nhiều quái nhất có thể"
+      ],
+      "tips": [
+        "Tập trung dọn các đàn quái đông để vừa tăng reward level vừa cộng thêm thời gian sinh tồn trong trial"
+      ],
+      "timing": [
+        "Farm đầu mùa khi bắt đầu mở khóa các Plane đầu tiên như Blistering Lava Sea"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa rơi Dragon Breath Armor hay Furious Heart",
+          "action": "Sử dụng áo Rare có các affixes phòng thủ được nâng cấp"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-trang-bi-phong-ngu-tu-trial-god-of-might",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm trang bị phòng ngự từ Trial: God of Might",
+      "targets": [
+        "Forlorn Crystal",
+        "Polygonal Enclosure",
+        "Last Words of Chaos",
+        "Divine Ember"
+      ],
+      "itemSlot": "other",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Sống sót càng lâu trong Trial: God of Might phần thưởng càng dồi dào và có cơ hội drop đồ Legendary độc quyền",
+      "builds": [
+        "Energy Shield",
+        "Spacetime Elapse DoT",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Might",
+          "how": "Kích hoạt Trial: God of Might xuất hiện trong Netherrealm stage và duy trì khả năng sống sót lâu nhất có thể"
+        }
+      ],
+      "requirements": [
+        "Khả năng chống chịu, hồi phục và kháng hiệu ứng tốt để trụ vững qua các đợt công kích"
+      ],
+      "tips": [
+        "Di chuyển né tránh sát thương dồn dập nhằm tối đa hóa thời gian trụ lại trong sàn đấu"
+      ],
+      "timing": [
+        "Farm giữa mùa khi bắt đầu mở rộng các plane trung cấp như Steel Forge và Thunder Wastes"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa drop được Forlorn Crystal hay Polygonal Enclosure",
+          "action": "Tích lũy Divine Ember nhận được từ trial để phục vụ cho các tính năng chế tác khác"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-phu-kien-va-do-legendary-tu-trial-god-of-machines",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm phụ kiện và đồ Legendary từ Trial: God of Machines",
+      "targets": [
+        "Surging Inspiration",
+        "Mistaken Authority",
+        "Decayed Mind",
+        "Necklace of Firebird"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Tiêu diệt càng nhiều đợt quái vật bảo vệ mechanical core thì phần thưởng nhận được càng phong phú",
+      "builds": [
+        "Minion",
+        "Caster",
+        "Corrosive Throw"
+      ],
+      "drops": [
+        {
+          "name": "Trial: God of Machines",
+          "how": "Kích hoạt Trial: God of Machines trong Netherrealm stage, bảo vệ mechanical core trước các đợt quái tấn công"
+        }
+      ],
+      "requirements": [
+        "DPS AoE diện rộng đủ mạnh để quét sạch quái trước khi chúng tiếp cận phá hủy lõi máy móc"
+      ],
+      "tips": [
+        "Đứng gần mechanical core để bảo vệ trực diện và tung kỹ năng diện rộng bao phủ các hướng xuất hiện của quái"
+      ],
+      "timing": [
+        "Farm ở giai đoạn mid game khi chuẩn bị tiến vào các plane Netherrealm cấp cao hơn"
+      ],
+      "fallbacks": [
+        {
+          "when": "Không drop Necklace of Firebird",
+          "action": "Tạm thời craft dây chuyền Rare với các affixes chỉ số sát thương hoặc kháng phù hợp"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-giay-va-giap-legendary-tu-trial-goddess-of-hunting",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm giày và giáp Legendary từ Trial: Goddess of Hunting",
+      "targets": [
+        "Thunder Jawbone",
+        "Shadow of Thunderlight's Footsteps",
+        "Skin of Malice",
+        "Starlit Body"
+      ],
+      "itemSlot": "boots",
+      "stage": "mid",
+      "odds": "lucky",
+      "oddsNote": "Độ hiếm trial Rarity chọn càng cao thì phần thưởng từ Netherrealm Boss càng phong phú",
+      "builds": [
+        "Split Lightning Bolt",
+        "Wilting Beam",
+        "Vigilant Breeze",
+        "Bow"
+      ],
+      "drops": [
+        {
+          "name": "Trial: Goddess of Hunting",
+          "how": "Gặp Trial: Goddess of Hunting trong Netherrealm stage, chọn blessing và test tương ứng với trial Rarity rồi hạ gục Netherrealm Boss"
+        }
+      ],
+      "requirements": [
+        "DPS single-target mạnh để tiêu diệt Netherrealm Boss sau khi nhận các điểm test bất lợi"
+      ],
+      "tips": [
+        "Lựa chọn mức trial Rarity cao nhất mà build có thể chịu đựng được để nâng tỷ lệ và số lượng phần thưởng"
+      ],
+      "timing": [
+        "Farm giữa mùa khi build đã định hình được lượng DPS ổn định đối đầu boss"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa nhặt được Shadow of Thunderlight's Footsteps",
+          "action": "Dùng giày Rare được nâng cấp affix tốc độ di chuyển và kháng tại Arms Dealer"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Gameplay",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-do-precious-legendary-qua-sprout-of-legends-tai-cradle-of-renewal",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm đồ Precious Legendary qua Sprout of Legends tại Cradle of Renewal",
+      "targets": [
+        "Sprout of Legends"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "easy",
+      "oddsNote": "Mỗi Sprout of Legends đặt vào Cradle of Renewal chắc chắn tạo ra 1 Chest of Legends chứa tối thiểu 1 món đồ Legendary phẩm chất Precious trở lên",
+      "builds": [
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Netherrealm Mentor - Cradle of Renewal",
+          "how": "Thu thập Sprout of Legends rơi rải rác khắp Netherrealm, sau đó đến gặp Netherrealm Mentor để kích hoạt Cradle of Renewal"
+        }
+      ],
+      "requirements": [
+        "Farm bền bỉ ở các map Netherrealm sâu để nhặt Sprout of Legends"
+      ],
+      "tips": [
+        "Tích lũy số lượng lớn Sprout of Legends để mở nhiều Chest of Legends cùng lúc tại Netherrealm Mentor"
+      ],
+      "timing": [
+        "Thực hiện ở giai đoạn endgame khi cần săn lùng các món đồ Precious Legendary độc giá trị cao"
+      ],
+      "fallbacks": [
+        {
+          "when": "Mở Chest of Legends không ra món Precious đúng hệ của build",
+          "action": "Thu thập các thẻ ký ức Fluorescent Memories đổi lấy nguyên liệu hoặc Flame Elementium để chuyển hướng build"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-the-ky-uc-defile-the-stars-doi-ultimate-legendary-darkest-corrosi",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm Thẻ Ký Ức Defile the Stars đổi Ultimate Legendary Darkest Corrosion",
+      "targets": [
+        "Defile the Stars"
+      ],
+      "itemSlot": "other",
+      "stage": "endgame",
+      "odds": "brutal",
+      "oddsNote": "Thẻ ký ức Fluorescent Memories hiếm rơi trong Netherrealm, đổi đủ số lượng sẽ nhận được 1 trang bị Ultimate Legendary dính Darkest Corrosion",
+      "builds": [
+        "Frost Terra",
+        "Corrosive Throw",
+        "Mọi build"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer",
+          "how": "Farm rớt thẻ Defile the Stars khắp Netherrealm stages và mang đến Spacetime Wanderer để đổi thưởng"
+        }
+      ],
+      "requirements": [
+        "DPS cực cao và khả năng cày cuốc liên tục ở các tầng Netherrealm và Voidlands/Void Rift"
+      ],
+      "tips": [
+        "Sử dụng Deep Space Resonance lên các stage Netherrealm (Deep Space) nhằm gia tăng các affixes nguy hiểm nhưng mang lại phần thưởng giá trị cao hơn nhiều",
+        "Dùng Winding Key để tẩy Talent Nodes trong Netherrealm Void Chart khi cần tối ưu điểm rơi đồ"
+      ],
+      "timing": [
+        "Endgame sâu khi cần hoàn thiện slot trang bị Ultimate Legendary có Darkest Corrosion"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa gom đủ thẻ Defile the Stars",
+          "action": "Tận dụng các thẻ dễ gom hơn như Supernova Explosion để lấy Legendary gear hoặc Unfettered Constellation để đổi Ultimate Legendary không độc quyền"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
+      "id": "torchlight-target-farm-nhan-priceless-qua-the-ky-uc-calamity-s-devotion",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Farm Nhẫn Priceless qua thẻ Ký Ức Calamity's Devotion",
+      "targets": [
+        "Calamity's Devotion"
+      ],
+      "itemSlot": "jewelry",
+      "stage": "endgame",
+      "odds": "lucky",
+      "oddsNote": "Gom đủ số lượng Fluorescent Memories Calamity's Devotion đổi chắc chắn 1 Priceless Ring với random Curse Base Affixes",
+      "builds": [
+        "Spacetime Elapse DoT",
+        "Wilting Beam",
+        "DoT",
+        "Caster"
+      ],
+      "drops": [
+        {
+          "name": "Spacetime Wanderer",
+          "how": "Cày cuốc các stage Netherrealm để thu thập thẻ Calamity's Devotion rồi đem đến Trader / Spacetime Wanderer"
+        }
+      ],
+      "requirements": [
+        "Hoàn thành các mốc Cinders mở khóa các plane cao cấp, khả năng dọn stage nhanh chóng"
+      ],
+      "tips": [
+        "Tập trung chạy map đều đặn trong các plane cấp cao để tối đa hóa cơ hội rơi thẻ Fluorescent Memories"
+      ],
+      "timing": [
+        "Giai đoạn endgame khi tối ưu hóa các affixes nguyền rủa (Curse) chuyên biệt trên nhẫn"
+      ],
+      "fallbacks": [
+        {
+          "when": "Chưa đủ số lượng Calamity's Devotion",
+          "action": "Sử dụng Twin Reflection để nhân bản nhẫn tại Zenoth the Lightless hoặc tự chế tạo nhẫn Rare với Flame Sand"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/Netherrealm",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:28:42.259Z"
+    },
+    {
       "id": "torchlight-target-loner-s-boots-do-legendary-doc-quyen-tu-mystery-chest-chest-mimic",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -875,14 +1279,16 @@
       "updatedAt": "2026-12-29T04:46:47.599Z"
     }
   ],
-  "added": 10,
+  "added": 9,
   "sources": [
     "https://tlidb.com/Gameplay",
     "https://tlidb.com/Netherrealm",
+    "https://torchlight.xd.com/",
+    "https://en.m.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlight-i.xd.com/"
+    "https://torchlightcurriculum.com/torchlight/"
   ],
   "model": "gemini-3.8-flash",
   "game": "tli",
-  "updatedAt": "2027-01-01T03:50:12.706Z"
+  "updatedAt": "2027-01-02T03:28:42.260Z"
 }

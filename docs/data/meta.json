@@ -4,59 +4,59 @@
   "status": {
     "poe:items": {
       "ok": true,
-      "at": "2027-01-01T23:44:03.066Z",
-      "info": "584 món",
-      "ms": 1020
+      "at": "2027-01-02T02:53:54.805Z",
+      "info": "545 món",
+      "ms": 587
     },
     "poe:season": {
       "ok": false,
-      "at": "2027-01-01T03:10:55.615Z",
+      "at": "2027-01-02T02:53:56.832Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:builds": {
       "ok": true,
-      "at": "2027-01-01T03:11:32.108Z",
+      "at": "2027-01-02T02:55:58.696Z",
       "info": "10 build",
-      "ms": 36493
+      "ms": 121864
     },
     "poe:farm": {
       "ok": false,
-      "at": "2027-01-01T03:14:29.525Z",
+      "at": "2027-01-02T02:59:22.156Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe:guides": {
       "ok": true,
-      "at": "2027-01-01T03:17:45.755Z",
-      "info": "tạo 0, lỗi 0",
-      "ms": 2
+      "at": "2027-01-02T03:04:16.213Z",
+      "info": "tạo 2, lỗi 0",
+      "ms": 132153
     },
     "tli:season": {
       "ok": false,
-      "at": "2027-01-01T03:35:47.491Z",
+      "at": "2027-01-02T03:17:17.503Z",
       "error": "AI không xác định được tên mùa. Giữ dữ liệu mùa cũ."
     },
     "tli:builds": {
       "ok": true,
-      "at": "2027-01-01T03:36:31.453Z",
-      "info": "8 build",
-      "ms": 35958
+      "at": "2027-01-02T03:18:05.710Z",
+      "info": "10 build",
+      "ms": 40203
     },
     "tli:farm": {
       "ok": false,
-      "at": "2027-01-01T03:39:14.774Z",
+      "at": "2027-01-02T03:23:46.387Z",
       "error": "AI không trả về chiến lược farm nào. Giữ dữ liệu cũ."
     },
     "tli:items": {
       "ok": true,
-      "at": "2027-01-01T03:42:20.775Z",
+      "at": "2027-01-02T03:24:03.500Z",
       "info": "0 món",
-      "ms": 177997
+      "ms": 9109
     },
     "tli:guides": {
       "ok": true,
-      "at": "2027-01-01T03:52:54.220Z",
-      "info": "tạo 3, lỗi 0",
-      "ms": 153511
+      "at": "2027-01-02T03:30:12.077Z",
+      "info": "tạo 2, lỗi 0",
+      "ms": 81813
     },
     "poe:cleanup": {
       "ok": true,
@@ -65,7 +65,7 @@
     },
     "tli:pacts": {
       "ok": false,
-      "at": "2027-01-01T03:42:29.838Z",
+      "at": "2027-01-02T03:24:12.482Z",
       "error": "Chỉ đọc được 0 Pactspirit từ tlidb.com (trang có thể đã chặn máy chủ GitHub hoặc đổi cấu trúc). Giữ danh sách đã có."
     },
     "tli:cleanup": {
@@ -75,131 +75,131 @@
     },
     "poe2:items": {
       "ok": true,
-      "at": "2027-01-01T23:44:08.654Z",
+      "at": "2027-01-02T03:04:31.562Z",
       "info": "605 món",
-      "ms": 231
+      "ms": 350
     },
     "poe2:season": {
       "ok": false,
-      "at": "2027-01-01T03:17:56.040Z",
+      "at": "2027-01-02T03:04:32.247Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:builds": {
       "ok": true,
-      "at": "2027-01-01T03:18:39.909Z",
-      "info": "10 build",
-      "ms": 43869
+      "at": "2027-01-02T03:09:17.111Z",
+      "info": "9 build",
+      "ms": 284864
     },
     "poe2:farm": {
       "ok": false,
-      "at": "2027-01-01T03:19:59.799Z",
+      "at": "2027-01-02T03:10:49.397Z",
       "error": "Không tải được trang nguồn nào (kiểm tra mạng hoặc thêm URL nguồn trong config.json)."
     },
     "poe2:guides": {
       "ok": true,
-      "at": "2027-01-01T03:35:07.366Z",
-      "info": "tạo 2, lỗi 0",
-      "ms": 504608
+      "at": "2027-01-02T03:16:23.032Z",
+      "info": "tạo 0, lỗi 0",
+      "ms": 1
     },
     "poe:craft": {
       "ok": true,
-      "at": "2027-01-01T03:15:35.300Z",
+      "at": "2027-01-02T03:00:49.167Z",
       "info": "9 mục mới, tổng 30",
-      "ms": 57771
+      "ms": 79010
     },
     "poe2:craft": {
       "ok": true,
-      "at": "2027-01-01T03:21:28.405Z",
-      "info": "7 mục mới, tổng 30",
-      "ms": 80601
+      "at": "2027-01-02T03:12:13.800Z",
+      "info": "10 mục mới, tổng 30",
+      "ms": 76399
     },
     "tli:craft": {
       "ok": true,
-      "at": "2027-01-01T03:43:47.654Z",
-      "info": "9 mục mới, tổng 30",
-      "ms": 77816
+      "at": "2027-01-02T03:25:33.523Z",
+      "info": "12 mục mới, tổng 30",
+      "ms": 81041
     },
     "poe2:trade": {
       "ok": true,
-      "at": "2027-01-01T03:24:53.304Z",
-      "info": "8 mục mới, tổng 30",
-      "ms": 196895
+      "at": "2027-01-02T03:13:07.262Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 45458
     },
     "poe2:target": {
       "ok": true,
-      "at": "2027-01-01T03:26:34.754Z",
+      "at": "2027-01-02T03:16:15.028Z",
       "info": "10 mục mới, tổng 30",
-      "ms": 93446
+      "ms": 179762
     },
     "poe:trade": {
       "ok": true,
-      "at": "2027-01-01T03:15:57.960Z",
+      "at": "2027-01-02T03:01:18.757Z",
       "info": "8 mục mới, tổng 30",
-      "ms": 14658
+      "ms": 21586
     },
     "poe:target": {
       "ok": true,
-      "at": "2027-01-01T03:17:37.749Z",
-      "info": "10 mục mới, tổng 30",
-      "ms": 91788
+      "at": "2027-01-02T03:01:56.055Z",
+      "info": "12 mục mới, tổng 30",
+      "ms": 29294
     },
     "tli:trade": {
       "ok": true,
-      "at": "2027-01-01T03:46:06.120Z",
-      "info": "9 mục mới, tổng 25",
-      "ms": 130463
+      "at": "2027-01-02T03:26:55.427Z",
+      "info": "9 mục mới, tổng 30",
+      "ms": 73900
     },
     "tli:target": {
       "ok": true,
-      "at": "2027-01-01T03:50:12.706Z",
-      "info": "10 mục mới, tổng 19",
-      "ms": 238582
+      "at": "2027-01-02T03:28:42.260Z",
+      "info": "9 mục mới, tổng 28",
+      "ms": 98829
     },
     "poe:ninja": {
       "ok": true,
-      "at": "2027-01-01T23:44:08.423Z",
-      "info": "1389 Unique, 14/20 build có gợi ý · lỗi: mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/builds/pohx-right; mobalytics.gg: HTTP 403 khi tải https://mobalytics.gg/poe/profile/fgkorbyn2",
-      "ms": 5357
+      "at": "2027-01-02T03:04:31.212Z",
+      "info": "1388 Unique, 14/20 build có gợi ý",
+      "ms": 6991
     },
     "poe2:ninja": {
       "ok": true,
-      "at": "2027-01-01T23:44:10.142Z",
-      "info": "495 Unique, 14/18 build có gợi ý",
-      "ms": 1488
+      "at": "2027-01-02T03:16:32.553Z",
+      "info": "495 Unique, 13/17 build có gợi ý",
+      "ms": 1513
     },
     "poe:trend": {
       "ok": true,
-      "at": "2027-01-01T03:14:19.286Z",
+      "at": "2027-01-02T02:59:12.689Z",
       "info": "10 build",
-      "ms": 159174
+      "ms": 185988
     },
     "poe2:trend": {
       "ok": true,
-      "at": "2027-01-01T03:19:49.692Z",
+      "at": "2027-01-02T03:10:39.968Z",
       "info": "8 build",
-      "ms": 61779
+      "ms": 74853
     },
     "tli:trend": {
       "ok": false,
-      "at": "2027-01-01T03:37:00.100Z",
-      "error": "Không có trang nào nói về meta của SS15 Torchlight: Infinite × Assassin’s Creed crossover Season. Giữ danh sách Trend cũ."
+      "at": "2027-01-02T03:21:08.928Z",
+      "error": "AI chỉ trả về 0 build Trend hợp lệ. Giữ danh sách Trend cũ."
     }
   },
   "guidesTopN": 5,
-  "updatedAt": "2027-01-01T23:44:10.142Z",
+  "updatedAt": "2027-01-02T03:30:20.085Z",
   "games": {
     "poe2": {
-      "updatedAt": "2027-01-01T03:53:02.226Z",
+      "updatedAt": "2027-01-02T03:30:20.085Z",
       "pricesAt": "2027-01-01T23:44:10.142Z",
       "craftAt": "2026-12-25T03:45:04.133Z"
     },
     "poe": {
-      "updatedAt": "2027-01-01T03:53:02.226Z",
+      "updatedAt": "2027-01-02T03:30:20.085Z",
       "pricesAt": "2027-01-01T23:44:10.142Z",
       "craftAt": "2026-12-24T04:39:38.604Z"
     },
     "tli": {
-      "updatedAt": "2027-01-01T03:53:02.226Z",
+      "updatedAt": "2027-01-02T03:30:20.085Z",
       "pricesAt": "2027-01-01T23:44:10.142Z"
     }
   },

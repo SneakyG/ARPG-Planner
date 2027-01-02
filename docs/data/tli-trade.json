@@ -3,6 +3,529 @@
   "season": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
   "recipes": [
     {
+      "id": "torchlight-buy-vu-khi-caster-khoi-dau-cho-frost-spike-va-frost-core",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Vũ khí Caster khởi đầu cho Frost Spike và Frost Core",
+      "itemSlot": "weapon",
+      "stage": "early",
+      "builds": [
+        "Frost Spike",
+        "Frost Core / Ice Shards",
+        "Caster"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Khoảng vài FE đến vài chục FE tùy theo lượng mod roll được khi mới vào Netherrealm"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Advanced Search để lọc các thuộc tính tăng Spell Damage và Cold Damage"
+        },
+        {
+          "name": "NPC",
+          "how": "Mua vũ khí cơ bản khi leveling nếu Trade House chưa có đồ phù hợp"
+        }
+      ],
+      "keywords": "Spell Damage, Cold Damage, Added Cold Damage to Spells",
+      "mustMods": [
+        "+#% Spell Damage",
+        "+#% Cold Damage"
+      ],
+      "niceMods": [
+        "+#% Cast Speed",
+        "+# Level of Cold Spell Skills"
+      ],
+      "minRolls": [
+        "Spell Damage > 30%",
+        "Cold Damage > 25%"
+      ],
+      "avoid": [
+        "Các mod Attack Damage hoặc Physical Damage không có tác dụng cho build Caster"
+      ],
+      "pricing": [
+        "Sử dụng nút Check Price và tính năng Price Filter trên Trade House để lọc loại bỏ các món đồ giá đắt không tương xứng"
+      ],
+      "timing": [
+        "Nên mua ngay sau khi Season ra mắt (New Season Launch bắt đầu vào Jan 14, 6 PM PST)"
+      ],
+      "scams": [
+        "Kiểm tra kỹ loại tiền tệ FE và mức giá hiển thị bên dưới icon món đồ trước khi nhấn nút Buy"
+      ],
+      "alternatives": [
+        {
+          "when": "Nếu thị trường đầu mùa chưa có vũ khí phù hợp",
+          "action": "Mua phôi trắng từ NPC lúc leveling và dùng nguyên liệu cơ bản để tự craft"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.425Z"
+    },
+    {
+      "id": "torchlight-buy-ao-giap-phong-thu-tang-resistance-va-max-life-giai-doan-dau",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Áo giáp phòng thủ tăng Resistance và Max Life giai đoạn đầu",
+      "itemSlot": "body",
+      "stage": "early",
+      "builds": [
+        "Mọi build",
+        "Howling Gale",
+        "Corrosive Throw"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Giá rẻ chỉ vài FE trên Trade House"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search và Price Filter để lọc các dòng Maximum Life và Elemental Resistance"
+        }
+      ],
+      "keywords": "Maximum Life, Elemental Resistance, Armor, Evasion",
+      "mustMods": [
+        "+# Maximum Life",
+        "+#% Elemental Resistance"
+      ],
+      "niceMods": [
+        "+# Armor",
+        "+# Evasion"
+      ],
+      "minRolls": [
+        "Maximum Life > 60",
+        "Total Elemental Resistance > 40%"
+      ],
+      "avoid": [
+        "Các áo không có Resistance khiến chỉ số phòng thủ bị thiếu hụt khi farm Netherrealm"
+      ],
+      "pricing": [
+        "Cài đặt Price Filter để giới hạn mức giá FE trần vừa với ngân sách đầu mùa"
+      ],
+      "timing": [
+        "Mua ngay trong những ngày đầu sau launch mùa giải Jan 14"
+      ],
+      "scams": [
+        "Lưu ý Trade Tax sẽ được tính toán và trừ khi nhận đồ ở mục History (góc trên bên phải Trade House)"
+      ],
+      "alternatives": [
+        {
+          "when": "Không tìm được áo vừa ý trên Trade House",
+          "action": "Nhặt áo từ map Netherrealm thấp hoặc ghép mod Resistance bằng bàn craft cơ bản"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.425Z"
+    },
+    {
+      "id": "torchlight-buy-trang-suc-tang-damage-over-time-cho-spacetime-elapse-dot-va-wilting-be",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Trang sức tăng Damage over Time cho Spacetime Elapse DoT và Wilting Beam",
+      "itemSlot": "jewelry",
+      "stage": "early",
+      "builds": [
+        "Spacetime Elapse DoT",
+        "Wilting Beam",
+        "DoT"
+      ],
+      "budget": {
+        "tier": "low",
+        "text": "Chi phí thấp, giá dao động khoảng vài FE"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm chỉ số Damage over Time bằng Advanced Search"
+        }
+      ],
+      "keywords": "Damage over Time, Erosion Damage, Continuous Damage",
+      "mustMods": [
+        "+#% Damage over Time",
+        "+#% Erosion Damage"
+      ],
+      "niceMods": [
+        "+# Maximum Life",
+        "+# Continuous Damage Speed"
+      ],
+      "minRolls": [
+        "Damage over Time > 20%"
+      ],
+      "avoid": [
+        "Các mod Critical Strike Rating vì không gia tăng sát thương cho build DoT"
+      ],
+      "pricing": [
+        "So sánh giá các trang sức cùng chỉ số bằng nút Check Price"
+      ],
+      "timing": [
+        "Mua ngay khi vừa hoàn thành leveling và bắt đầu vào Netherrealm"
+      ],
+      "scams": [
+        "Kiểm tra lại giá hiển thị phía dưới icon sản phẩm trước khi mua"
+      ],
+      "alternatives": [
+        {
+          "when": "Thị trường thiếu nhẫn/dây chuyền DoT giá rẻ",
+          "action": "Mua trang sức trắng từ NPC và dùng nguyên liệu tự ép mod DoT"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.425Z"
+    },
+    {
+      "id": "torchlight-buy-vu-khi-physical-erosion-dps-cho-corrosive-throw-va-melee",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Vũ khí Physical / Erosion DPS cho Corrosive Throw và Melee",
+      "itemSlot": "weapon",
+      "stage": "mid",
+      "builds": [
+        "Corrosive Throw",
+        "Melee",
+        "Attack"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng vài chục đến hàng trăm FE tùy theo số lượng dòng DPS cao"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Advanced Search tìm Added Physical Damage và Attack Speed"
+        }
+      ],
+      "keywords": "Added Physical Damage, Attack Speed, Physical Damage, Critical Strike Rating",
+      "mustMods": [
+        "+# Added Physical Damage to Attacks",
+        "+#% Attack Speed"
+      ],
+      "niceMods": [
+        "+#% Critical Strike Rating",
+        "+#% Erosion Damage"
+      ],
+      "minRolls": [
+        "Attack Speed > 15%",
+        "Added Physical Damage tier 2 trở lên"
+      ],
+      "avoid": [
+        "Vũ khí có Corrode bị hỏng làm giảm DPS nghiêm trọng"
+      ],
+      "pricing": [
+        "Giá vật phẩm Legendary đã Corrode và chưa Corrode hiển thị khác nhau, cần kiểm tra kỹ trước khi giao dịch"
+      ],
+      "timing": [
+        "Nên mua vào tuần thứ 1 đến tuần thứ 2 sau New Season Launch (Jan 14)"
+      ],
+      "scams": [
+        "Chú ý phân biệt giá giữa bản chưa Corrode và bản đã Corrode để không mua nhầm món bị nerf chỉ số"
+      ],
+      "alternatives": [
+        {
+          "when": "Vũ khí hoàn chỉnh quá đắt",
+          "action": "Mua nguyên liệu craft từ Basic Search trên Trade House để tự craft vũ khí"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.425Z"
+    },
+    {
+      "id": "torchlight-buy-mu-legendary-craft-tang-skill-level-cho-vigilant-breeze-va-howling-gal",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Mũ Legendary / Craft tăng Skill Level cho Vigilant Breeze và Howling Gale",
+      "itemSlot": "helmet",
+      "stage": "mid",
+      "builds": [
+        "Vigilant Breeze",
+        "Howling Gale",
+        "Split Lightning Bolt"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Khoảng 50 FE đến 300 FE tùy theo cấp độ mod"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Tìm kiếm mũ bằng Advanced Search với tiêu chí Skill Level và Max Life"
+        }
+      ],
+      "keywords": "Level of Skill, Maximum Life, Armor, Energy Shield",
+      "mustMods": [
+        "+# Level of Main Skill",
+        "+# Maximum Life"
+      ],
+      "niceMods": [
+        "+#% Elemental Resistance",
+        "+#% Energy Shield"
+      ],
+      "minRolls": [
+        "Main Skill Level +1",
+        "Maximum Life > 80"
+      ],
+      "avoid": [
+        "Các mũ Corrode bị dính mod tiêu cực làm giảm kháng hoặc giảm máu"
+      ],
+      "pricing": [
+        "Lọc danh sách bán bằng Price Filter để tìm các mức giá cạnh tranh nhất"
+      ],
+      "timing": [
+        "Mua khi bắt đầu chinh phục các cấp map Netherrealm trung cấp"
+      ],
+      "scams": [
+        "Nhớ rằng đồ mua xong nằm trong giao diện History ở góc trên bên phải Trade House chứ không vào ngay Inventory"
+      ],
+      "alternatives": [
+        {
+          "when": "Mũ Legendary tăng Skill Level vượt quá ngân sách",
+          "action": "Mua mũ craft 4-5 dòng mod tím/cam tương đương trên Trade House"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.426Z"
+    },
+    {
+      "id": "torchlight-buy-gang-tay-toc-do-danh-thi-trien-skill-cho-seething-silhouette-va-frost-",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Găng tay tốc độ đánh / thi triển skill cho Seething Silhouette và Frost Terra",
+      "itemSlot": "gloves",
+      "stage": "mid",
+      "builds": [
+        "Seething Silhouette",
+        "Frost Terra",
+        "Attack",
+        "Caster"
+      ],
+      "budget": {
+        "tier": "mid",
+        "text": "Tầm vài chục đến khoảng 200 FE"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Sử dụng Advanced Search với từ khóa Attack Speed / Cast Speed và Critical Strike Damage"
+        }
+      ],
+      "keywords": "Attack Speed, Cast Speed, Critical Strike Damage, Critical Strike Rating",
+      "mustMods": [
+        "+#% Attack Speed hoặc Cast Speed",
+        "+#% Critical Strike Damage"
+      ],
+      "niceMods": [
+        "+# Maximum Life",
+        "+#% Cold Damage"
+      ],
+      "minRolls": [
+        "Attack Speed / Cast Speed > 10%",
+        "Critical Strike Damage > 20%"
+      ],
+      "avoid": [
+        "Găng tay không có tốc độ đánh/thi triển làm giảm nhịp độ xả damage"
+      ],
+      "pricing": [
+        "Xem xét giá đồ đã Corrode nếu muốn tìm dòng đột phá với giá rẻ hơn"
+      ],
+      "timing": [
+        "Thích hợp nâng cấp trong tuần 1 đến tuần 2 của mùa giải"
+      ],
+      "scams": [
+        "Xem số lượng món hàng hiển thị góc trên bên phải icon để tránh bị mua hớ số lượng"
+      ],
+      "alternatives": [
+        {
+          "when": "Găng tay hoàn thiện giá cao",
+          "action": "Mua găng phôi base tốt và mua nguyên liệu ở Basic Search về tự hoàn thiện"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.426Z"
+    },
+    {
+      "id": "torchlight-buy-giay-endgame-voi-movement-speed-toi-da-va-cooldown-recovery",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Giày Endgame với Movement Speed tối đa và Cooldown Recovery",
+      "itemSlot": "boots",
+      "stage": "endgame",
+      "builds": [
+        "Mọi build",
+        "Howling Gale",
+        "Seething Silhouette",
+        "Energy Shield"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Hàng trăm đến hàng ngàn FE tùy thuộc vào các dòng Corrode tối ưu"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng Advanced Search tìm Movement Speed cao và Cooldown Recovery Speed"
+        }
+      ],
+      "keywords": "Movement Speed, Cooldown Recovery Speed, Maximum Life, Energy Shield",
+      "mustMods": [
+        "+#% Movement Speed",
+        "+#% Cooldown Recovery Speed"
+      ],
+      "niceMods": [
+        "+# Maximum Energy Shield",
+        "+#% All Resistances"
+      ],
+      "minRolls": [
+        "Movement Speed > 30%",
+        "Cooldown Recovery Speed > 10%"
+      ],
+      "avoid": [
+        "Các đôi giày bị Corrode hỏng hóc làm mất dòng Movement Speed"
+      ],
+      "pricing": [
+        "Đồ Legendary Corrode ngon thường có biến động giá lớn, dùng Check Price để tham khảo nhiều người bán"
+      ],
+      "timing": [
+        "Nên mua từ tuần thứ 2 đến tuần thứ 3 khi đã tích lũy tài sản FE ở Netherrealm cấp cao"
+      ],
+      "scams": [
+        "Tính toán trước khoản Trade Tax bị khấu trừ khi bấm claim đồ từ History"
+      ],
+      "alternatives": [
+        {
+          "when": "Giày Corrode hoàn hảo giá quá cao",
+          "action": "Dùng giày craft 6 mod T1/T2 chưa qua Corrode với giá hợp lý hơn"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.426Z"
+    },
+    {
+      "id": "torchlight-buy-ao-giap-endgame-cao-cap-tang-skill-level-cho-energy-shield-va-caster",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Áo giáp Endgame cao cấp tăng Skill Level cho Energy Shield và Caster",
+      "itemSlot": "body",
+      "stage": "endgame",
+      "builds": [
+        "Energy Shield",
+        "Frost Core / Ice Shards",
+        "Split Lightning Bolt",
+        "Wilting Beam"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Hàng ngàn FE cho áo Legendary Corrode chuẩn hoặc áo craft 6 dòng T1"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Advanced Search lọc dòng Active Skill Level và Additional Damage / Energy Shield"
+        }
+      ],
+      "keywords": "Level of Active Skills, Additional Damage, Maximum Energy Shield, Armor",
+      "mustMods": [
+        "+# Level of Active Skills",
+        "+#% Additional Damage"
+      ],
+      "niceMods": [
+        "+# Maximum Energy Shield",
+        "+#% Max Resistances"
+      ],
+      "minRolls": [
+        "Active Skill Level +2 trở lên",
+        "Additional Damage > 15%"
+      ],
+      "avoid": [
+        "Áo có thuộc tính Corrode bị trừ kháng nặng hoặc giảm sát thương"
+      ],
+      "pricing": [
+        "So sánh cẩn thận giá hiển thị giữa bản Corrode tốt và chưa Corrode"
+      ],
+      "timing": [
+        "Giai đoạn giữa và cuối season sau khi đã farm xong Netherrealm end-game"
+      ],
+      "scams": [
+        "Xác nhận đúng đơn vị tiền tệ FE và xem kỹ chi tiết món đồ trước khi nhấn Buy"
+      ],
+      "alternatives": [
+        {
+          "when": "Áo Legendary Corrode +2 Skill quá hiếm hoặc đắt",
+          "action": "Tự mua phôi Energy Shield cao cấp và nguyên liệu craft tại Basic Search để tự chế tạo"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.426Z"
+    },
+    {
+      "id": "torchlight-buy-nguyen-lieu-craft-vat-pham-pactspirit-giai-doan-endgame",
+      "gameId": "torchlight",
+      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
+      "title": "Nguyên liệu Craft & Vật phẩm Pactspirit giai đoạn Endgame",
+      "itemSlot": "other",
+      "stage": "endgame",
+      "builds": [
+        "Mọi build"
+      ],
+      "budget": {
+        "tier": "high",
+        "text": "Tùy thuộc vào số lượng nguyên liệu cần mua, giao dịch bằng Flame Elementium (FE)"
+      },
+      "channels": [
+        {
+          "name": "Trade House",
+          "how": "Dùng tính năng Basic Search để mua nguyên liệu craft và vật phẩm Pactspirit"
+        }
+      ],
+      "keywords": "Crafting Materials, Flame Elementium, Pactspirit Material",
+      "mustMods": [
+        "Nguyên liệu craft cấp cao dành cho chế đồ Endgame"
+      ],
+      "niceMods": [
+        "Số lượng lớn (Bulk)"
+      ],
+      "minRolls": [
+        "N/A (Nguyên liệu tiêu chuẩn)"
+      ],
+      "avoid": [
+        "Mua lẻ từng cái bị đội giá chi phí hoặc chọn sai loại nguyên liệu không phù hợp"
+      ],
+      "pricing": [
+        "Kiểm tra đơn giá mỗi nguyên liệu và số lượng hiển thị ở góc trên bên phải icon"
+      ],
+      "timing": [
+        "Mua liên tục trong suốt giai đoạn Endgame để phục vụ craft đồ và tối ưu hóa build"
+      ],
+      "scams": [
+        "Lưu ý khấu trừ Trade Tax khi nhận số lượng lớn nguyên liệu từ History"
+      ],
+      "alternatives": [
+        {
+          "when": "Giá nguyên liệu trên Trade House tăng quá cao",
+          "action": "Tự farm Netherrealm cấp cao để kiếm nguyên liệu thay vì mua trực tiếp"
+        }
+      ],
+      "patchNote": null,
+      "sourceRef": "https://tlidb.com/en/Buy_Items",
+      "isCustom": false,
+      "updatedAt": "2027-01-02T03:26:55.426Z"
+    },
+    {
       "id": "torchlight-buy-mua-vu-khi-khoi-dau-cho-caster-va-wisdom-of-the-gods-splitting-lightni",
       "gameId": "torchlight",
       "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
@@ -1154,243 +1677,17 @@
       "sourceRef": "https://tlidb.com/en/Buy_Items",
       "isCustom": false,
       "updatedAt": "2026-12-30T03:36:29.312Z"
-    },
-    {
-      "id": "torchlight-buy-mua-giay-toc-do-chay-cho-selena-1-howling-gale",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Mua Giày Tốc Độ Chạy Cho Selena 1 Howling Gale",
-      "itemSlot": "boots",
-      "stage": "mid",
-      "builds": [
-        "Selena 1 Howling Gale",
-        "Mọi build"
-      ],
-      "budget": {
-        "tier": "mid",
-        "text": "Ước lượng số lượng FE trực tiếp trên giao diện tìm kiếm Trade House."
-      },
-      "channels": [
-        {
-          "name": "Trade House",
-          "how": "Vào Armor > Boots, dùng từ khóa lọc Movement Speed và Maximum Life."
-        }
-      ],
-      "keywords": "Movement Speed, Elemental Resistance, Maximum Life",
-      "mustMods": [
-        "Movement Speed",
-        "Maximum Life"
-      ],
-      "niceMods": [
-        "Elemental Resistance",
-        "Evasion"
-      ],
-      "minRolls": [
-        "Movement Speed +25%",
-        "Maximum Life +60"
-      ],
-      "avoid": [
-        "Giày không có Movement Speed hoặc bị Corrode giảm tốc độ di chuyển"
-      ],
-      "pricing": [
-        "Tìm các đôi giày có chỉ số Movement Speed cao nhưng thiếu 1 dòng phụ để có giá tốt"
-      ],
-      "timing": [
-        "Mua khi cần tăng tốc độ di chuyển để tối ưu thời gian farm Map ở giai đoạn midgame"
-      ],
-      "scams": [
-        "Kiểm tra mục History sau khi mua để xem số lượng thực nhận sau khi trừ Trade Tax"
-      ],
-      "alternatives": [
-        {
-          "when": "Giày Movement Speed 30%+ vượt quá khả năng chi trả",
-          "action": "Mua giày 20-25% Movement Speed giá rẻ rồi tự craft thêm chỉ số phòng thủ"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://tlidb.com/en/Buy_Items",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:36:29.312Z"
-    },
-    {
-      "id": "torchlight-buy-mua-ao-giap-endgame-cao-cap-cho-erika-1",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Mua Áo Giáp Endgame Cao Cấp Cho Erika 1",
-      "itemSlot": "body",
-      "stage": "endgame",
-      "builds": [
-        "Erika 1 Corrosive Throw",
-        "Attack"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Giá ở phân khúc Endgame; người chơi cần chuẩn bị lượng Flame Elementium tích lũy lớn và tự ước lượng theo thị trường."
-      },
-      "channels": [
-        {
-          "name": "Trade House",
-          "how": "Sử dụng Advanced Search để tìm kiếm các mẫu Áo Giáp Legendary hoặc Crafted Body Armor có nhiều dòng T1."
-        }
-      ],
-      "keywords": "Additional Damage, Maximum Life, Attack Speed, Corroded",
-      "mustMods": [
-        "Additional Damage",
-        "Maximum Life"
-      ],
-      "niceMods": [
-        "Attack Speed",
-        "Critical Strike Damage"
-      ],
-      "minRolls": [
-        "Additional Damage +12%",
-        "Maximum Life +100"
-      ],
-      "avoid": [
-        "Áo Corrode thất bại dính thuộc tính tiêu cực làm giảm lượng DPS hoặc phòng thủ"
-      ],
-      "pricing": [
-        "So sánh kỹ giữa giá bản chưa Corrode và bản đã Corrode hoàn hảo để đặt mức giá mua hợp lý"
-      ],
-      "timing": [
-        "Mua ở giữa đến cuối mùa giải khi đã tích lũy đủ ngân sách Flame Elementium từ việc farm Map cấp cao"
-      ],
-      "scams": [
-        "Không thực hiện bất kỳ giao dịch ngoài game nào; chỉ thao tác qua Trade House"
-      ],
-      "alternatives": [
-        {
-          "when": "Áo Endgame đã Corrode ngon bị hét giá quá cao",
-          "action": "Tự mua phiên bản chưa Corrode về sử dụng hoặc tự thử vận may Corrode nếu có dư dả tài chính"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://tlidb.com/en/Buy_Items",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:36:29.312Z"
-    },
-    {
-      "id": "torchlight-buy-mua-gang-tay-sat-thuong-bang-endgame-cho-gemma-2",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Mua Găng Tay Sát Thương Băng Endgame Cho Gemma 2",
-      "itemSlot": "gloves",
-      "stage": "endgame",
-      "builds": [
-        "Gemma 2 Frost Core / Ice Shards",
-        "Caster"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Thuộc dòng đồ cao cấp; giá tính bằng FE và người chơi cần tự kiểm tra qua Price Filter."
-      },
-      "channels": [
-        {
-          "name": "Trade House",
-          "how": "Vào Armor > Gloves, cài đặt lọc các chỉ số Cold Damage, Cast Speed và Spell Critical Strike Rating."
-        }
-      ],
-      "keywords": "Cold Damage, Cast Speed, Spell Critical Strike Rating",
-      "mustMods": [
-        "Cold Damage",
-        "Cast Speed"
-      ],
-      "niceMods": [
-        "Spell Critical Strike Rating",
-        "Energy Shield"
-      ],
-      "minRolls": [
-        "Cold Damage +30%",
-        "Cast Speed +12%"
-      ],
-      "avoid": [
-        "Găng tay thiếu dòng Cast Speed hoặc dính chỉ số tiêu cực sau khi Corrode"
-      ],
-      "pricing": [
-        "Dùng nút Check Price và tham khảo lịch sử giao dịch trong Trade House để mua đúng giá thị trường"
-      ],
-      "timing": [
-        "Mua ở giai đoạn Endgame khi cần tối ưu hóa tối đa lượng DPS cho các nội dung thử thách cao nhất"
-      ],
-      "scams": [
-        "Đảm bảo kiểm tra đúng biểu tượng Flame Elementium và số lượng niêm yết trước khi nhấp Buy"
-      ],
-      "alternatives": [
-        {
-          "when": "Găng tay Endgame có đủ 4 dòng chuẩn cực kỳ hiếm",
-          "action": "Mua găng tay phôi đẹp có sẵn 2 dòng T1 quan trọng rồi tiếp tục tiến hành craft bổ sung"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://tlidb.com/en/Buy_Items",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:36:29.312Z"
-    },
-    {
-      "id": "torchlight-buy-mua-trang-suc-energy-shield-endgame-cho-rosa-2",
-      "gameId": "torchlight",
-      "leagueVersion": "SS15 Torchlight: Infinite × Assassin’s Creed crossover Season",
-      "title": "Mua Trang Sức Energy Shield Endgame Cho Rosa 2",
-      "itemSlot": "jewelry",
-      "stage": "endgame",
-      "builds": [
-        "Rosa 2 Frost Spike",
-        "Energy Shield"
-      ],
-      "budget": {
-        "tier": "high",
-        "text": "Yêu cầu ngân sách Flame Elementium lớn; dùng Price Filter lọc các trang sức có chỉ số Energy Shield cao nhất."
-      },
-      "channels": [
-        {
-          "name": "Trade House",
-          "how": "Tìm Amulet hoặc Ring trong Trade House bằng từ khóa Energy Shield, Cold Damage và Cooldown Recovery Speed."
-        }
-      ],
-      "keywords": "Maximum Energy Shield, Cold Damage, Cooldown Recovery Speed",
-      "mustMods": [
-        "Maximum Energy Shield",
-        "Cold Damage"
-      ],
-      "niceMods": [
-        "Cooldown Recovery Speed",
-        "Elemental Resistance"
-      ],
-      "minRolls": [
-        "Maximum Energy Shield +80",
-        "Cold Damage +25%"
-      ],
-      "avoid": [
-        "Mua nhầm trang sức cộng Maximum Life thay vì Maximum Energy Shield cho build chuyên ES"
-      ],
-      "pricing": [
-        "Lọc danh sách bằng Price Filter từ thấp đến cao để săn các thương vụ xả hàng của người chơi khác"
-      ],
-      "timing": [
-        "Mua ở giai đoạn late game khi nhân vật đã chuyển đổi hoàn toàn sang cơ chế phòng thủ Energy Shield"
-      ],
-      "scams": [
-        "Không giao dịch qua tin nhắn cá nhân ngoài game để phòng tránh lừa đảo RMT"
-      ],
-      "alternatives": [
-        {
-          "when": "Trang sức ES Endgame bị đẩy giá ảo",
-          "action": "Mua nhẫn hoặc dây chuyền phôi Energy Shield cao để tự craft dòng sát thương Cold Damage"
-        }
-      ],
-      "patchNote": null,
-      "sourceRef": "https://tlidb.com/en/Buy_Items",
-      "isCustom": false,
-      "updatedAt": "2026-12-30T03:36:29.312Z"
     }
   ],
   "added": 9,
   "sources": [
     "https://tlidb.com/en/Buy_Items",
+    "https://torchlight.xd.com/",
+    "https://en.m.wikipedia.org/wiki/Torchlight",
     "https://store.steampowered.com/app/41500/Torchlight/",
-    "https://torchlight-i.xd.com/"
+    "https://torchlightcurriculum.com/torchlight/"
   ],
   "model": "gemini-3.6-flash",
   "game": "tli",
-  "updatedAt": "2027-01-01T03:46:06.119Z"
+  "updatedAt": "2027-01-02T03:26:55.427Z"
 }

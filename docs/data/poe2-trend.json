@@ -6,29 +6,32 @@
       "label": "1.0 Conquerors of Wraeclast",
       "patch": "1.0",
       "name": "Conquerors of Wraeclast",
-      "updatedAt": "2027-01-01T03:19:49.691Z",
+      "updatedAt": "2027-01-02T03:10:39.967Z",
       "builds": [
         {
           "id": "1-0-conquerors-of-wraeclast-t-master-at-arms-duelist",
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 1,
           "name": "Master-at-Arms Duelist",
-          "class": "Master-at-Arms (Duelist)",
-          "tier": "",
+          "class": "Master-at-Arms",
+          "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "",
           "difficulty": "",
-          "why": "Đây là class mới thu hút lượng lớn người chơi thử nghiệm kiếm pháp và đang đứng đầu thị phần ladder ở cả Trade, SSF và Hardcore.",
-          "search_en": "Master-at-Arms Duelist Build",
-          "skill": "",
+          "why": "Dẫn đầu tuyệt đối về tỷ lệ chơi ở Trade và đứng top 1 ở cả ba chế độ HC, SSF, HC SSF.",
+          "search_en": "Master-at-Arms Duelist",
+          "skill": "Greatsword",
           "stage": "both",
           "price": null,
           "pros": [
-            "Dẫn đầu thị phần ladder trên mọi chế độ chơi",
-            "Lối chơi kiếm pháp mới lạ thu hút nhiều người chơi"
+            "Dẫn đầu tỉ lệ chơi toàn ladder",
+            "Rất mạnh ở cả HC và SSF",
+            "Được hưởng lợi từ lớp nhân vật mới"
           ],
           "cons": [
-            "Lượng người chơi đông đảo có thể khiến cạnh tranh đồ cao"
+            "Tỉ lệ chơi quá đông đảo",
+            "Từng gặp lỗi passive Greatsword",
+            "Có thể chịu cạnh tranh trang bị"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -49,22 +52,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 2,
           "name": "Acolyte of Chayula Monk",
-          "class": "Acolyte of Chayula (Monk)",
-          "tier": "",
+          "class": "Acolyte of Chayula",
+          "tier": "S",
           "playstyle": "All-Rounder",
           "budget": "",
           "difficulty": "",
-          "why": "Vượt qua Infiltrator để vươn lên vị trí thứ hai về độ phổ biến trong Trade league và giữ vị trí thứ hai ở Hardcore.",
-          "search_en": "Acolyte of Chayula Monk Build",
+          "why": "Giữ vị trí số 2 trên ladder Trade và chiếm vị trí á quân về độ sống sót trong Hardcore.",
+          "search_en": "Acolyte of Chayula Monk",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Phong độ ổn định ở cả Softcore Trade và Hardcore",
-            "Thuộc nhóm top ascendancy thống trị tuần đầu ra mắt"
+            "Đứng top 2 toàn server Softcore Trade",
+            "Độ bền cực cao trong Hardcore",
+            "Nằm trong top 4 của SSF"
           ],
           "cons": [
-            "Tỷ lệ người chơi đang có xu hướng giảm nhẹ"
+            "Tỉ lệ chơi đang có xu hướng giảm nhẹ",
+            "Đòi hỏi lối chơi cận chiến Monk",
+            "Không còn giữ đà tăng trưởng mạnh"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -85,22 +91,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 3,
           "name": "Knight Duelist",
-          "class": "Knight (Duelist)",
+          "class": "Knight",
           "tier": "",
           "playstyle": "Tanker",
           "budget": "",
           "difficulty": "",
-          "why": "Tăng trưởng mạnh mẽ từ hạng 10 lên hạng 3 trong Trade league sau bản cập nhật 1.0.0c.",
-          "search_en": "Knight Duelist Build",
+          "why": "Tăng trưởng đột biến từ hạng 10 lên hạng 3 trên ladder Trade sau bản cập nhật 1.0.0c.",
+          "search_en": "Knight Duelist",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Tốc độ tăng trưởng lượng người chơi cực nhanh",
-            "Thể hiện tốt ở cả các chế độ Hardcore và SSF"
+            "Thăng hạng nhanh nhất ladder",
+            "Độ sinh tồn ổn định ở Hardcore",
+            "Lối đánh phòng thủ vững chắc"
           ],
           "cons": [
-            "Phụ thuộc vào sự thay đổi balance của các bản patch mới"
+            "Tốc độ clear có thể chậm hơn",
+            "Cạnh tranh trang bị nhóm Duelist",
+            "Phụ thuộc đồ chống chịu"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -121,22 +130,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 4,
           "name": "Infiltrator Shadow",
-          "class": "Infiltrator (Shadow)",
+          "class": "Infiltrator",
           "tier": "",
           "playstyle": "Speed Mapper",
           "budget": "",
           "difficulty": "",
-          "why": "Class Shadow mới mang đến lối chơi bẫy và lén lút thu hút người chơi ngày ra mắt, dù thị phần có giảm nhẹ.",
-          "search_en": "Infiltrator Shadow Build",
+          "why": "Hưởng lợi từ sức hút lớp nhân vật Shadow với bẫy và tàng hình dù thị phần có phần hạ nhiệt.",
+          "search_en": "Infiltrator Shadow",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Lối chơi bẫy và tàng hình độc đáo",
-            "Top 3 phổ biến tại chế độ SSF"
+            "Top 3 lựa chọn trong SSF",
+            "Lối chơi đặt bẫy và tàng hình",
+            "Sát thương diện rộng tốt"
           ],
           "cons": [
-            "Tỷ lệ chơi giảm ở Softcore Trade và Hardcore"
+            "Tỉ lệ chơi Trade đang giảm",
+            "Khó duy trì sinh tồn ở Hardcore",
+            "Lối chơi yêu cầu giữ vị trí"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -157,22 +169,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 5,
           "name": "Infernalist Witch",
-          "class": "Infernalist (Witch)",
+          "class": "Infernalist",
           "tier": "",
           "playstyle": "All-Rounder",
           "budget": "",
           "difficulty": "",
-          "why": "Giữ vững thị phần ổn định trong top 5 với sự cân bằng tốt ở cả Trade, SSF và HC SSF.",
-          "search_en": "Infernalist Witch Build",
+          "why": "Giữ phong độ ổn định ở top 5 Trade và thể hiện cực tốt ở các chế độ Hardcore.",
+          "search_en": "Infernalist Witch",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Thị phần ổn định không bị biến động mạnh",
-            "Xếp hạng cao trong chế độ Hardcore và HC SSF"
+            "Thị phần ổn định, không biến động",
+            "Xếp thứ 3 trong HC SSF",
+            "Sát thương phép thuật mạnh mẽ"
           ],
           "cons": [
-            "Không có sự bứt phá lượng người chơi như các class Duelist mới"
+            "Ít bứt phá về độ phổ biến",
+            "Cần quản lý tài nguyên cẩn thận",
+            "Độ cơ động ở mức trung bình"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -193,23 +208,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 6,
           "name": "Assassin Shadow",
-          "class": "Assassin (Shadow)",
+          "class": "Assassin",
           "tier": "B",
-          "playstyle": "Speed Mapper",
+          "playstyle": "Boss Killer",
           "budget": "",
-          "difficulty": "",
-          "why": "Hồi phục lại một phần thị phần Trade league nhưng bị Mobalytics xếp ở B-tier và nhận nhiều phàn nàn trên diễn đàn.",
-          "search_en": "Assassin Shadow Build",
+          "difficulty": "Khó",
+          "why": "Hồi phục lại thị phần sau đợt tụt dốc, dù nhiều người chơi phàn nàn và phải reroll.",
+          "search_en": "Assassin Shadow",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Tỷ lệ người chơi ở Trade đang tăng trở lại",
-            "Lớp nhân vật Shadow mới thu hút người chơi"
+            "Hồi phục thị phần lên hạng 6",
+            "Sát thương chí mạng bùng nổ",
+            "Được cộng đồng quan tâm cao"
           ],
           "cons": [
-            "Nằm ngoài top 10 ở chế độ Hardcore",
-            "Nhiều phản hồi phàn nàn khiến người chơi phải reroll"
+            "Bị Mobalytics xếp tier B",
+            "Rơi khỏi top 10 Hardcore",
+            "Nhiều phàn nàn và phải reroll"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -230,21 +247,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 7,
           "name": "Ritualist Huntress",
-          "class": "Ritualist (Huntress)",
+          "class": "Ritualist",
           "tier": "",
           "playstyle": "All-Rounder",
           "budget": "",
           "difficulty": "",
-          "why": "Mới xuất hiện trong top 10 thị phần Softcore Trade so với đợt snapshot trước đó.",
-          "search_en": "Ritualist Huntress Build",
+          "why": "Gương mặt mới bất ngờ lọt vào bảng xếp hạng top 10 Trade sau bản snapshot ngày 28/12/2026.",
+          "search_en": "Ritualist Huntress",
           "skill": "",
           "stage": "both",
           "price": null,
           "pros": [
-            "Ascendancy mới nổi lên mạnh mẽ trong Trade league"
+            "Tân binh mới bứt phá vào top 10",
+            "Lối chơi Huntress độc đáo",
+            "Tiềm năng meta đang tăng"
           ],
           "cons": [
-            "Nằm ngoài top 10 ở chế độ SSF và HC SSF"
+            "Chưa lọt top SSF và HC SSF",
+            "Dữ liệu sống sót còn hạn chế",
+            "Chưa có nhiều hướng dẫn chuyên sâu"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -260,23 +281,25 @@
           "season": "1.0 Conquerors of Wraeclast",
           "rank": 8,
           "name": "Ice Shot Deadeye",
-          "class": "Deadeye (Ranger)",
+          "class": "Deadeye",
           "tier": "",
           "playstyle": "Speed Mapper",
           "budget": "",
           "difficulty": "Dễ",
-          "why": "Là một trong những starter an toàn và ít rủi ro nhất cho người chơi mới, dù thị phần tổng thể giảm nhẹ do sự chú ý dồn vào các class mới.",
-          "search_en": "Ice Shot Deadeye Ranger Build",
+          "why": "Là starter an toàn ít rủi ro bậc nhất mùa 1.0, dù độ phổ biến đang giảm dần do các class mới.",
+          "search_en": "Ice Shot Deadeye",
           "skill": "Ice Shot",
           "stage": "starter",
           "price": null,
           "pros": [
-            "Lựa chọn league starter cực kỳ an toàn và ổn định",
-            "Tối ưu cho lối chơi bắn xa và dọn bản đồ"
+            "Starter an toàn, ít drama rủi ro",
+            "Tầm bắn xa và dọn quái nhanh",
+            "Lối vận hành quen thuộc"
           ],
           "cons": [
-            "Thị phần đang giảm dần do người chơi chuyển sang class mới",
-            "Nằm ngoài top 10 ở Hardcore và HC SSF"
+            "Tỉ lệ chơi liên tục giảm",
+            "Rơi khỏi top 10 Hardcore",
+            "Khả năng phòng thủ cơ bản thấp"
           ],
           "upgrades": {},
           "priceTrend": "",
@@ -293,13 +316,13 @@
           ]
         }
       ],
-      "notes": "Thị phần ladder trong tuần đầu ra mắt bản 1.0 bị ảnh hưởng lớn bởi yếu tố trải nghiệm class mới (Duelist và Shadow). Tỷ lệ chơi không hoàn toàn phản ánh sức mạnh tối thượng của build, khi một số starter S-tier trên Maxroll (Spirit Walker, Warbringer, Witchhunter) nằm ngoài top 10 poe.ninja do ít người chọn class cũ trong tuần đầu.",
+      "notes": "Lớp nhân vật mới Duelist (Master-at-Arms, Knight) và Shadow chiếm lượng lớn người chơi ban đầu do hiệu ứng mới lạ. Bản cập nhật 1.0.0c đã sửa lỗi Keeper of the Flame, Pathfinder và vòng Greatsword, đồng thời giảm 50% chi phí vàng của endgame troops.",
       "sources": [
         "https://arpgmeta.com/poe-2-builds-tier-list/"
       ],
-      "model": "gemini-3.6-flash"
+      "model": "gemini-3.8-flash"
     }
   ],
   "game": "poe2",
-  "updatedAt": "2027-01-01T03:19:49.691Z"
+  "updatedAt": "2027-01-02T03:10:39.967Z"
 }
